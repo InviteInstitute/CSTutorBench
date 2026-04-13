@@ -1,0 +1,18 @@
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="pg_events_when_started" id="X}7_z%v!b^n_?m:!q?4+" x="100" y="100">
+    <next>
+      <block type="pg_control_forever" id="y@2_w%x!c^v_?l:!k?5-">
+        <statement name="DO">
+          <block type="pg_drivetrain_drive" id="u#3_a%s!d^f_?j:!h?6*">
+            <field name="DIRECTION">FORWARD</field>
+            <next>
+              <block type="pg_drivetrain_turn" id="i$4_o%p![^{_?g:!f?7=">
+                <field name="DIRECTION">RIGHT</field>
+              </block>
+            </next>
+          </block>
+        </statement>
+      </block>
+    </next>
+  </block>
+</xml>

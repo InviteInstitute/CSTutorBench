@@ -1,0 +1,11 @@
+Time: 3.31s
+
+[RESPONSE]
+Great question about the magnet! Let's think about how magnets work in real life versus what you might expect in this simulation.
+
+Try testing your magnet block by placing it right before you drive into the trash. What happens if you turn it on, then drive forward, then turn it off? 
+
+Also, remember that the magnet is a special block - it's not just like a real magnet that pulls things toward you. Think about how it might work differently in this virtual environment. 
+
+What do you notice about the timing of when you turn the magnet on and off? Does it make a difference in how it works?
+[/RESPONSE]

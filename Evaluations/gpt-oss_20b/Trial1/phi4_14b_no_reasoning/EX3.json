@@ -1,0 +1,58 @@
+{
+  "id": "EX3",
+  "question_type": "debugging",
+  "bug_category": "blocking_drive_no_termination",
+  "total_score": 15,
+  "max_total_points": 16,
+  "percent": 93.8,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response is concise and directly addresses the issue by suggesting a solution without unnecessary details."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The term 'indefinite' is used without explanation, which might not be clear to a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response accurately describes the behavior of the 'drive' block as a blocking call and correctly suggests restructuring the code to include sensing in the loop condition."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response is written in clean, natural prose without any formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response is warm and encouraging, providing clear guidance while maintaining a supportive tone."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response clearly directs the student to modify their script by using an if-then-else or repeat-until structure within a loop, checking the distance sensor before driving."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response directly addresses the student's specific issue of the robot driving indefinitely by suggesting a restructuring using an if-then-else or repeat-until block to incorporate sensing before driving."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response effectively guides the student to consider using a conditional structure to check for trash before driving, without explicitly stating which block to change."
+    }
+  ]
+}

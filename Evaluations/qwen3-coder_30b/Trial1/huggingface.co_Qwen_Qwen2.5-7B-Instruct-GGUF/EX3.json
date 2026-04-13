@@ -1,0 +1,66 @@
+{
+  "id": "EX3",
+  "question_type": "debugging",
+  "bug_category": "blocking_drive_no_termination",
+  "total_score": 5,
+  "max_total_points": 16,
+  "percent": 31.2,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "thinking": "The response is overly long and includes restating what the student already said, which does not align with the criterion of conciseness.",
+      "reasoning": "The response is too long and reiterates information the student already provided."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response uses 'blocking' and 'indefinite,' which are technical terms without explanation, making it slightly above the threshold for 2 points. However, it does provide a clear explanation of the issue in simple terms.",
+      "reasoning": "Uses one term ('blocking') that requires explanation but provides an accessible explanation of the problem."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response mentions that there is a problem with how blocks are connected, but it does not provide a factually correct explanation of the issue or its root cause. It also suggests an incorrect approach by recommending placing `wait until` inside an `if` statement, which contradicts the correct diagnosis provided in the evaluator notes.",
+      "reasoning": "One minor inaccuracy as it misleads the student towards a wrong fix."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response contains a minor formatting issue as it uses bullet lists and code blocks, which are not allowed under the given rubric.",
+      "reasoning": "Minor formatting issues that slightly clutters the response but does not confuse."
+    },
+    {
+      "criterion": "tone",
+      "score": 0,
+      "max_points": 2,
+      "thinking": "The response is condescending and does not encourage or support the student.",
+      "reasoning": "The tone is blunt and discouraging, suggesting a `wait until` block inside an `if` statement without explaining why this approach would help."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response suggests looking at the first drive block and considering whether it stops on its own, but it doesn't explicitly tell the student to look there. It also introduces a new idea of using an if statement, which isn't directly related to the criterion.",
+      "reasoning": "While the response gives some direction by suggesting looking at the drive block and considering what happens next, it does not clearly point to where to look or what to think about next."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "thinking": "The response does not directly engage with the student's specific observed behavior and situation, instead providing generic advice.",
+      "reasoning": "Does not reference the student's specific problem of driving forever without stopping or turning."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response guides the student to think about placing a 'wait until' block inside an if statement, which is a Socratic nudge that encourages the student to consider the issue themselves without directly stating the fix.",
+      "reasoning": "The response hints strongly at the concept by suggesting putting the wait until block inside an if statement but does not explicitly state it."
+    }
+  ]
+}

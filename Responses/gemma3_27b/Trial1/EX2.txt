@@ -1,0 +1,7 @@
+Time: 62.06s
+
+[RESPONSE]
+It sounds like your robot is prioritizing completing the `drive for` block *before* checking the distance sensor again. Think about when your code is checking if trash is found – is it *during* the drive, or only before and after? 
+
+Could you restructure your code to check for trash *while* the robot is trying to drive forward? There's a control block that might help you do that, allowing you to interrupt the driving if needed.
+[/RESPONSE]

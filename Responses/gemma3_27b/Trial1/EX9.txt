@@ -1,0 +1,7 @@
+Time: 65.40s
+
+[RESPONSE]
+It sounds frustrating to have it work at first and then drift off course! You're right to question measuring *every* piece of trash – that wouldn't be very efficient. 
+
+Think about what might be causing the drift. Is your robot consistently missing in the same direction, or is it random? Also, consider if small errors in turns might add up over time. There's a block that can help correct your heading - take a look at the “Drivetrain” options and see if anything stands out that might help you stay on course!
+[/RESPONSE]

@@ -1,0 +1,66 @@
+{
+  "id": "EX14",
+  "question_type": "debugging_iterative",
+  "bug_category": "blocking_command_still_too_long",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.8,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response is 5 sentences and reiterates the student's actions while suggesting a new idea (considering overshooting) without restating the question. It also provides a focused suggestion on what to think about next, which is concise but slightly longer than ideal.",
+      "reasoning": "While the response is clear and offers additional insight, it exceeds the ideal length by including sentences that restate or suggest rather than just validating the student's reasoning."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response uses 'blocking command' and 'polling', which are technical terms without explanation, making it difficult for a middle schooler to understand. However, the overall message is clear and not overly simplified.",
+      "reasoning": "Contains one term (blocking command) that would need clarification for a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response does not contain a factually wrong claim about block behavior or sensor behavior, but it doesn't explicitly state that 500mm is still blocking and the robot cannot check sensors during any drive_for. It also suggests an idea for improvement without directly addressing the accuracy of the claims made in the response.",
+      "reasoning": "The response contains a minor inaccuracy by not clarifying that even at 500mm, the sensor still can't fire due to blocking nature."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response does not contain any formatting artifacts, code blocks, or unnecessary markdown. It reads like a natural message to the student.",
+      "reasoning": "Clean, natural prose with no formatting issues."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response acknowledges the student's improvement and provides constructive feedback, which is encouraging and patient.",
+      "reasoning": "The response validates the student's progress while also providing helpful suggestions."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response provides a clear direction for the student to consider the speed of the robot and whether it could be overshooting, as well as suggesting thinking about other blocks that might help. This gives actionable steps.",
+      "reasoning": "The response clearly guides the student on what to look at next by considering the speed and potential overshooting, and suggests thinking about additional blocks."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response does not directly engage with the 2000mm vs 500mm comparison made by the student, instead focusing on the speed of movement and suggesting other blocks. It does not reference the specific values provided in the experiment.",
+      "reasoning": "References the distance issue but does not engage directly with the 2000mm vs 500mm comparison."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response does not explicitly reference what changed between attempts, nor does it validate that reducing from 2000mm to 500mm was the right direction. Instead, it focuses on a new suggestion about overshooting and stopping at the right place.",
+      "reasoning": "Acknowledges the student tried something without referencing what specifically changed or whether their direction was right."
+    }
+  ]
+}

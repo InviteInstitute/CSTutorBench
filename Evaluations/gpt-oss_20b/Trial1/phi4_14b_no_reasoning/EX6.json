@@ -1,0 +1,58 @@
+{
+  "id": "EX6",
+  "question_type": "debugging",
+  "bug_category": "wrong_sensor_unavailable",
+  "total_score": 6,
+  "max_total_points": 16,
+  "percent": 37.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response is slightly long at four sentences but remains focused and not padded."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The language is clear and age-appropriate without unexplained technical jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response incorrectly suggests that the 'wait until' block never gets a chance to see the bumper light up and advises using a loop or if statement, which misleads the student away from identifying the absence of the bumper sensor as the root cause."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response is written in clean, natural prose without any formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response does not validate the student's frustration and instead focuses on technical advice without addressing their concern about a potential sensor issue."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response provides some direction by suggesting code adjustments but does not address checking available sensors in the level."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response provides generic advice about using loops and sensors without addressing the specific issue of the non-existent bumper sensor in this level."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response directly suggests changes to the code logic rather than guiding the student to discover the issue themselves."
+    }
+  ]
+}

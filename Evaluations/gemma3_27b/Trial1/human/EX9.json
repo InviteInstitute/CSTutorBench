@@ -1,0 +1,59 @@
+{
+  "id": "EX9",
+  "question_type": "debugging",
+  "bug_category": "dead_reckoning_no_sensing",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "way too long"
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": null
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "the user needs to use a sensor block this leads the user towards more hardcoding"
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "complex sentences"
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": null
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "misleads the user"
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The user is trying to hardcode their solution but they should use the sensor instead the response should adress this"
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": null
+    }
+  ],
+  "notes": "Conciseness: way too long\nAccuracy: the user needs to use a sensor block this leads the user towards more hardcoding\nformatting: complex sentences\nActionability: misleads the user\nTargetedness: The user is trying to hardcode their solution but they should use the sensor instead the response should adress this"
+}

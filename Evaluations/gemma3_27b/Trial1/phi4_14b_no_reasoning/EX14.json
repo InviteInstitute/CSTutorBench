@@ -1,0 +1,58 @@
+{
+  "id": "EX14",
+  "question_type": "debugging_iterative",
+  "bug_category": "blocking_command_still_too_long",
+  "total_score": 15,
+  "max_total_points": 16,
+  "percent": 93.8,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response is concise, consisting of three focused sentences that provide guidance without restating the student's question."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The language is clear and age-appropriate, using accessible terms without unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response accurately explains that reducing distance is beneficial but does not claim any specific distance will solve the issue, aligning with the fact that 'drive_for' blocks sensor checks regardless of distance."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response is written in clean, natural prose without any formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response acknowledges the student's progress and improvement before offering further guidance."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response encourages the student to consider the robot's speed and suggests exploring other blocks for better control, providing clear next steps."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response partially targets the student's specific experiment by acknowledging their reduction from 2000mm to 500mm but does not fully engage with the concept that both distances involve blocking calls."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response explicitly references the change from 2000mm to 500mm, validates this as a correct step, and uses the student's iteration history to suggest considering other factors like speed."
+    }
+  ]
+}

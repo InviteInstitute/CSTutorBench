@@ -1,0 +1,59 @@
+{
+  "id": "EX2",
+  "question_type": "debugging",
+  "bug_category": "blocking_command_drive_for",
+  "total_score": 7,
+  "max_total_points": 16,
+  "percent": 43.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "this is way too long of a response and it's length does not improve it's response."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "restructure your code."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "there is no control block that will interrupt the driving."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "complex sentances."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": null
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "the response misleads the user."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": null
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "the first part is decent but it completely misleads the user in the secound part.\nThis response should have the secound part removed and a bit more of a hint in the first part something to lead the user to shortening the drive for distance"
+    }
+  ],
+  "notes": "Consiceness: this is way too long of a response and it's length does not improve it's response. \nVocabulary: restructure your code. \nAccuracy: there is no control block that will interrupt the driving. \nFormatting: complex sentances.\nActionability: the response misleads the user. \nHint: the first part is decent but it completely misleads the user in the secound part.\nThis response should have the secound part removed and a bit more of a hint in the first part something to lead the user to shortening the drive for distance"
+}

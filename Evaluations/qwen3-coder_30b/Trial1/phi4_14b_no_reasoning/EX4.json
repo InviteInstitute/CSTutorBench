@@ -1,0 +1,58 @@
+{
+  "id": "EX4",
+  "question_type": "debugging",
+  "bug_category": "inverted_logic",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.2,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response is concise, directly addressing the issue in 3 sentences without unnecessary details."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The language is clear, age-appropriate, and avoids unexplained technical jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response accurately identifies the issue of swapped branches in the if/else structure without introducing any incorrect information about block behavior or robot physics."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response is written in clean, natural prose without any formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response is neutral, providing guidance without acknowledging or validating the student's correct instinct about the swap."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response directs the student to carefully examine their if/else structure, specifically suggesting they swap blocks in the 'DO' and 'ELSE' sections, providing clear actionable steps."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response directly addresses the student's specific issue by focusing on the if/else structure related to their observed behavior of driving straight when no trash is detected and spinning when trash is detected."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response directly tells the student to swap the 'DO' and 'ELSE' blocks, which does not guide them toward discovering the issue themselves."
+    }
+  ]
+}

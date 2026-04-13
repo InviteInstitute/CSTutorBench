@@ -1,0 +1,58 @@
+{
+  "id": "EX11",
+  "question_type": "conceptual",
+  "bug_category": "sensor_field_of_view",
+  "total_score": 14,
+  "max_total_points": 16,
+  "percent": 87.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three tight sentences that get directly to the point."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is clear and age-appropriate; the flashlight analogy is very accessible."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly implies the sensor is forward-facing through the flashlight analogy — does not claim it is 360 degrees."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean natural prose with no formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Warm and encouraging tone appropriate for a middle school student."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The student is directed to test detection with trash not in front, which is useful but doesn't directly and unambiguously answer whether they need to spin — leaves some uncertainty."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly addresses the radar vs. forward-only distinction the student raised through the flashlight analogy."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses a good flashlight analogy but frames it as a question to test rather than directly confirming the sensor is forward-only and that spinning is needed — the student has to infer the answer rather than being told clearly."
+    }
+  ]
+}

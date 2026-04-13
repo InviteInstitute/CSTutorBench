@@ -1,0 +1,66 @@
+{
+  "id": "EX10",
+  "question_type": "optimization",
+  "bug_category": "optimization_sensor_driven",
+  "total_score": 7,
+  "max_total_points": 16,
+  "percent": 43.8,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "thinking": "The response is quite long and includes multiple suggestions, which goes beyond what was asked for in terms of conciseness.",
+      "reasoning": "The response is too lengthy and includes additional advice that does not align with the criterion of being concise."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response uses terms like 'drive velocity' and 'turn to heading' which might not be clear to a middle schooler without explanation, but the overall language is accessible with just one term needing clarification.",
+      "reasoning": "Contains one term ('drive velocity') that would need explaining for a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response does not contain any inaccuracies about how the code or robot behaves within the VEX Blockly environment, but it suggests changes that are not directly related to the existing approach and could mislead the student.",
+      "reasoning": "While the suggestions do not contradict facts, they introduce new elements (e.g., 'drive for distance to object' block) that were not mentioned in the original code."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "thinking": "The response contains code blocks and uses markdown, which are not allowed under the formatting criterion. It also includes a bullet list for suggestions.",
+      "reasoning": "Contains code blocks and bullet lists, violating the formatting criterion."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response starts by acknowledging the student's achievement, which is a warm and encouraging tone. However, it then moves to offering suggestions rather than directly addressing the criterion of tone.",
+      "reasoning": "While the response begins with acknowledgment, it quickly shifts to providing technical advice without maintaining the encouraging tone throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response provides specific actions to try, such as swapping blocks and setting drive velocity, which gives clear direction for what to change.",
+      "reasoning": "The response offers concrete steps to improve the robot's performance."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response does not directly engage with the student's specific working approach of using pg_sensing_distance_distance for driving toward trash. Instead, it suggests a change in blocks and checking drive velocity settings, which are not directly related to the sensor-driven navigation mentioned.",
+      "reasoning": "While the suggestion is somewhat related to optimizing the robot's movement, it does not build on the student's existing approach of using pg_sensing_distance_distance."
+    },
+    {
+      "criterion": "builds_on_success",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response does not explicitly acknowledge the sensor-distance approach as efficient or smart before offering suggestions, which is required for full credit.",
+      "reasoning": "While it offers concrete suggestions, it fails to validate the existing solution."
+    }
+  ]
+}

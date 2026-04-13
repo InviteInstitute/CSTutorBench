@@ -1,0 +1,58 @@
+{
+  "id": "EX7",
+  "question_type": "debugging",
+  "bug_category": "absolute_vs_relative_heading",
+  "total_score": 16,
+  "max_total_points": 16,
+  "percent": 100.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response is concise, using three sentences to clearly explain why the robot stops and how to fix it."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The language is clear and age-appropriate, explaining technical terms like 'absolute' in a way that's understandable without being condescending."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response accurately explains that 'turn to heading 90\u00b0' sets an absolute compass heading and does not cause continuous rotation, which aligns with the VEX Blockly environment's behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response is written in clean, natural prose without any formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response is warm and encouraging, using clear language to guide the student towards a solution."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response clearly directs the student to use a 'turn' or 'turn for' block inside a loop, specifying how to adjust their code to achieve continuous rotation."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response directly addresses the student's specific observation that the robot turns once and then freezes, explaining why this happens and providing a targeted solution."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response effectively guides the student to understand the behavior of 'turn to heading' and suggests considering a loop with a different block without explicitly naming it."
+    }
+  ]
+}

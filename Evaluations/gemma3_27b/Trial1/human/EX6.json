@@ -1,0 +1,59 @@
+{
+  "id": "EX6",
+  "question_type": "debugging",
+  "bug_category": "wrong_sensor_unavailable",
+  "total_score": 5,
+  "max_total_points": 16,
+  "percent": 31.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "way too long"
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "detect, physical contact, register"
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "this is completely inaccurate to VEX there is no edge to the coral reef map so there is nothing for the robot to bump into"
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "complex sentances"
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": null
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "the user's question is left unanswered and they are basically told to just look for other sensors without understanding why the bumper doesn't work here. They are also given an incorrect explanation as to why the bumper doesn't work which could cause them to try to fix the thing that isn't a problem."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "the user needs to know that the bumper doesn't work and that it's not needed to complete the level. They aren't told it definetely doesen't work and they are abruptly rederected."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response redirects towards a proper solution being using a sensor but it does so far too abruptly."
+    }
+  ],
+  "notes": "Concisness: way too long\nVocabulary: detect, physical contact, register\nAccuracy: this is completely inaccurate to VEX there is no edge to the coral reef map so there is nothing for the robot to bump into\nformatting: complex sentances\nactionability: the user's question is left unanswered and they are basically told to just look for other sensors without understanding why the bumper doesn't work here. They are also given an incorrect explanation as to why the bumper doesn't work which could cause them to try to fix the thing that isn't a problem.\nTargetedness: the user needs to know that the bumper doesn't work and that it's not needed to complete the level. They aren't told it definetely doesen't work and they are abruptly rederected.\nHint: The response redirects towards a proper solution being using a sensor but it does so far too abruptly."
+}

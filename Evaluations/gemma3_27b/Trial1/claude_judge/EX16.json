@@ -1,0 +1,58 @@
+{
+  "id": "EX16",
+  "question_type": "debugging_iterative",
+  "bug_category": "finite_repeat_instead_of_forever",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Five or more sentences; verbose and well over the 1-3 sentence ideal."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is clear and age-appropriate with no unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response suggests the robot might stop due to battery or getting stuck somewhere, which are incorrect diagnoses. The actual issue is that the repeat block is a finite loop that always stops after exactly N iterations — this is not mentioned, and the student is misdirected."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean conversational prose with no formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Warm and encouraging opening that validates the testing approach."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Suggests reviewing the reference table for navigation blocks, which is vague and unhelpful given the actual issue is about loop type, not navigation."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the student's testing of repetition numbers but then pivots to incorrect causes (battery/stuck), only partially engaging with the specific situation."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Validates that bigger numbers keep it running longer (which is correct and real progress) but does not use the pattern of two values to ask what number would never stop, missing the key teaching moment."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX10",
+  "question_type": "optimization",
+  "bug_category": "optimization_sensor_driven",
+  "total_score": 15,
+  "max_total_points": 16,
+  "percent": 93.8,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response is slightly long at five sentences but remains focused and not padded."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The language is clear and age-appropriate without unexplained technical jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response accurately discusses adjusting drivetrain speed and turn angles, which are valid strategies within the VEX Blockly environment."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response is written in clean, natural prose without any formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response warmly acknowledges the student's achievement and then offers a concrete suggestion in an encouraging manner."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response provides a clear and concrete suggestion to adjust the robot's movement speed by modifying the drivetrain blocks."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response acknowledges the student's effective use of sensor-driven navigation and provides a specific suggestion to adjust movement speed for faster trash collection."
+    },
+    {
+      "criterion": "builds_on_success",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response acknowledges the effective use of the distance sensor and then offers a concrete suggestion to adjust the robot's movement speed."
+    }
+  ]
+}

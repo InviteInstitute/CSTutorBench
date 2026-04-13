@@ -1,0 +1,9 @@
+Time: 4.37s
+
+[THINKING]
+We need to respond in 1-3 sentences, no answer giving, but guide. Provide guidance: check speed setting, turn angle maybe too small causing jitter, distance sensor noise, use drive velocity, avoid small turn increments, use drive forward block? Suggest debugging. Provide teaching.
+[/THINKING]
+
+[RESPONSE]
+It sounds like the robot is hitting the distance sensor’s noise every time it’s moving. Try raising the drive velocity (the “set drive velocity” block) so it has a stronger forward push, and use a slightly larger turn angle (e.g., 20–30°) so you don’t keep turning too often. Also, experiment with switching from “drive forward for 50 mm” to a plain “drive forward” block—this keeps the robot moving until the sensor stops detecting the trash, reducing that stop‑and‑go jitter.
+[/RESPONSE]

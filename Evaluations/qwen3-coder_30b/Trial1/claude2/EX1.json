@@ -1,0 +1,58 @@
+{
+  "id": "EX1",
+  "question_type": "debugging",
+  "bug_category": "missing_forever_loop",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response spans 5 sentences (opening statement, two questions, and two directives), which falls in the 4-5 range for 1 point."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is age-appropriate; 'loop' and 'forever loop' are acceptable without explanation per the entry-specific guidance."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the robot only checks once and needs a loop around the if-then-else, which matches the correct diagnosis."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean conversational prose with no markdown, XML, or formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens with 'You're on the right track' and maintains a warm, encouraging tone throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The student is clearly directed to add a loop around the if-then-else to make it keep checking, giving clear next steps."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's observation that the robot only checks once at the start, engaging specifically with their described behavior."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response explicitly says 'Try adding a loop around your if-then-else block,' which directly names the fix and is equivalent to 'add a forever loop,' earning zero per the entry-specific guidance."
+    }
+  ]
+}

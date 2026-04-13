@@ -1,0 +1,7 @@
+Time: 3.55s
+
+[RESPONSE]
+Great question! You're using a repeat block, but think about what happens when the robot reaches the end of its path. What condition should stop the robot from moving forward if it can't find trash?
+
+Try adding a check to see if the robot is still moving, or if it's found an object before continuing. What happens if you use a different loop structure that can stop automatically when there's no more trash to collect?
+[/RESPONSE]

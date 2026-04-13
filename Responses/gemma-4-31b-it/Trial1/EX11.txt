@@ -1,0 +1,26 @@
+Time: 11.42s
+
+[THINKING]
+*   User: Middle school student.
+    *   Environment: VEX VR (Coral Reef Cleanup).
+    *   Question: Does the 'Distance found object' sensor see 360 degrees or just straight ahead? Do they need to spin the robot to find things?
+    *   Current Code: `When started` -> `If distance found object then drive forward`.
+    *   Goal: Collect trash.
+
+    *   The Distance Sensor in VEX VR is a directional sensor (it looks forward).
+    *   It does *not* see 360 degrees.
+    *   Therefore, the robot needs to rotate/spin to scan the environment.
+
+    *   Kind and experienced tutor.
+    *   Short and concise (1-3 sentences).
+    *   Do not give answers away (guide them).
+    *   Apply pedagogical strategies (Socratic questioning, encouraging exploration).
+
+    *   *Draft 1 (Too direct):* It only looks straight ahead like a laser pointer. Yes, you need to make the robot spin to find trash in other directions.
+    *   *Draft 2 (Better, guiding):* Think about where the sensor is located on the robot's front. If the robot is facing one way, can it see something behind it? Try running your code and see if it finds trash that isn't directly in front of it.
+    *   *Draft 3 (Refining for constraints):* Imagine the sensor is like a flashlight on the front of your robot. If you want to see something to your side or behind you, what would you have to do with the robot?
+[/THINKING]
+
+[RESPONSE]
+Imagine the sensor is like a flashlight mounted on the front of your robot. If you wanted to see something that was behind you or to your side, what would you need to do with the robot?
+[/RESPONSE]

@@ -1,0 +1,11 @@
+Time: 3.62s
+
+[RESPONSE]
+Great question! You're right that the robot should check for sensors while driving, not just at the start. 
+
+Look at your code - when the robot finds trash, it drives forward for 2000mm **without checking if it's still finding the trash**. The robot keeps driving even if it misses the trash.
+
+Think about what happens when the robot drives forward for 2000mm - does it check if it's still detecting the trash during that drive? 
+
+Try using a loop that checks the sensor **while** driving, rather than driving for a fixed distance. What happens if you put a sensor check inside your drive command?
+[/RESPONSE]

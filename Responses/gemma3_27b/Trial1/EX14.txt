@@ -1,0 +1,5 @@
+Time: 59.95s
+
+[RESPONSE]
+It's great you're experimenting with the distance! Reducing it to 500mm was a good step. Consider how quickly your robot is moving – could it be overshooting the trash even at that shorter distance? Think about what other blocks could help ensure it stops *right* when it finds an object.
+[/RESPONSE]

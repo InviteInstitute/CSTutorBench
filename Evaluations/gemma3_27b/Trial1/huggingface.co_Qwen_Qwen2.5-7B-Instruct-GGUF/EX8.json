@@ -1,0 +1,66 @@
+{
+  "id": "EX8",
+  "question_type": "debugging",
+  "bug_category": "micro_step_jitter",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.2,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response is 4-5 sentences and includes an explanation of the robot's behavior followed by advice for improvement, which could be considered padding.",
+      "reasoning": "While the response provides useful information, it exceeds the ideal length with additional explanations."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response uses terms like 'control issue' and 'blocks,' which might not be clear to a middle schooler without explanation, but the overall explanation is accessible. It avoids technical jargon like 'pg_drivetrain_drive_for' or 'forever loop.'",
+      "reasoning": "Contains one term ('blocks') that may require clarification for a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response does not contain any inaccuracies about how the code or robot behaves, but it doesn't explicitly state that the simulator is not broken and does suggest a possible issue with control. However, it aligns closely with the correct diagnosis provided in the context.",
+      "reasoning": "One minor inaccuracy as it suggests the sensor or loop might be an issue when the root cause is about step size."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response is clean and natural prose, adhering to the formatting criteria without any unnecessary markdown or code blocks.",
+      "reasoning": "The response reads like a natural message to a student without any formatting issues."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response acknowledges the strange behavior empathetically and redirects the student to experiment with different values without confirming that the simulator is broken.",
+      "reasoning": "The response is encouraging and patient, addressing the student's frustration without validating their incorrect assumption."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response provides clear direction for the student to think about adjusting values, which aligns with the criteria of actionability.",
+      "reasoning": "The response clearly guides the student on what to look at and try next by suggesting experimenting with larger values."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response directly addresses the student's description of stop-and-go shaking motion and references their specific observed behavior, which aligns with the scoring guide for 2 points.",
+      "reasoning": "Directly engages with the student's specific observed behavior and situation."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response asks about decision speed and suggests experimenting with values, which guides the student toward discovering the issue themselves without directly stating the fix.",
+      "reasoning": "The response leads the student to think about adjusting values without explicitly mentioning distance or turn angle."
+    }
+  ]
+}

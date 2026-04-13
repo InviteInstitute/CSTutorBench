@@ -1,0 +1,66 @@
+{
+  "id": "EX13",
+  "question_type": "debugging_iterative",
+  "bug_category": "misplaced_forever_loop",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.8,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response is 4-5 sentences and provides a clear direction without restating the student's question or adding padding.",
+      "reasoning": "While concise, it could be more direct by specifying that the loop should wrap the entire if-then-else structure."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response uses terms like 'blocks' and 'forever' which are accessible to a middle schooler, but it introduces the term 'nesting' without explanation. This term is not listed as needing gloss, so it could be considered unexplained jargon.",
+      "reasoning": "Uses accessible terms but introduces 'nesting' without definition."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response correctly identifies that the loop should be outside the if-branch and provides a clear explanation of what needs to change. It does not contain any inaccuracies about block behavior, sensor behavior, or robot physics.",
+      "reasoning": "All claims are factually correct regarding how the code and robot behave."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response does not contain any formatting artifacts like XML, code blocks, bullet lists, or headers. It reads as natural prose and provides clear guidance to the student.",
+      "reasoning": "The response is clean and natural, adhering to the formatting criterion."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response acknowledges that the student made progress and provides a gentle nudge to reorganize their blocks, which is encouraging but not as warm as it could be.",
+      "reasoning": "While the response is helpful and acknowledges the effort put in, it lacks the warmth and encouragement needed for a score of 2."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response provides a clear direction for the student to think about and what to look at next, specifically where to place the loop.",
+      "reasoning": "It guides the student to consider the placement of the loop in relation to the if-then-else structure."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response does not directly engage with the student's specific observed behavior across both attempts. It mentions that the loop is placed inside the 'if' block, but it doesn't reference the fact that the first attempt ran once and stopped while the second one drives forever.",
+      "reasoning": "References one attempt (the placement of the loop) but not the progression between them."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response does acknowledge that the student tried something (adding a loop) and mentions what changed between attempts, but it doesn't explicitly reference both attempts or validate the direction in terms of iteration history.",
+      "reasoning": "Acknowledges the student's attempt to add a loop but doesn't connect it specifically to their iteration history."
+    }
+  ]
+}

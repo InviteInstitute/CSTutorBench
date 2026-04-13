@@ -1,0 +1,58 @@
+{
+  "id": "EX17",
+  "question_type": "debugging_iterative",
+  "bug_category": "sensor_added_wrong_position",
+  "total_score": 16,
+  "max_total_points": 16,
+  "percent": 100.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response is concise, consisting of three focused sentences that directly address the student's issue without unnecessary elaboration."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The language is clear, age-appropriate, and avoids unexplained technical jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response accurately addresses the issue of sensor placement without making any incorrect claims about block behavior, sensor behavior, or robot physics."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response is written in clean, natural prose without any formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response warmly validates the student's correct instinct in adding a sensor and gently guides them to consider its placement, maintaining an encouraging tone."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response effectively prompts the student to consider when the sensor check should occur in relation to the robot's movements, guiding them to evaluate their code flow and reaction logic."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response directly engages with the student's observation about the sensor check 'never seeming to matter' by questioning when the sensor is checking for trash in relation to the robot's movement."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response explicitly references the student's change from no sensor to adding one, validates this as progress, and uses their iteration history to suggest rethinking when the sensor check should occur."
+    }
+  ]
+}

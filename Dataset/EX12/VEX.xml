@@ -1,0 +1,14 @@
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="pg_events_when_started" id="P!5_q*R]s~@t_?u:!v?9+" x="100" y="100">
+    <next>
+      <block type="pg_magnet_set_magnet_state" id="c$2_d%e!f^g_?h:!i?3-">
+        <field name="STATE">BOOST</field>
+        <next>
+          <block type="pg_drivetrain_drive" id="k@6_l%m!n^o_?p:!q?7*">
+            <field name="DIRECTION">FORWARD</field>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

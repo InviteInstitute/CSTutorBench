@@ -1,0 +1,66 @@
+{
+  "id": "EX18",
+  "question_type": "debugging_iterative",
+  "bug_category": "absolute_heading_escalating_numbers",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.2,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response is 4 sentences and introduces a new concept (compass direction) without reiterating what the student already knew. It also hints at an alternative block, which adds value but slightly exceeds the ideal conciseness.",
+      "reasoning": "While it introduces a relevant concept, it slightly extends beyond the concise limit."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response uses 'compass' as a metaphor, which is clear and accessible to middle schoolers without needing explanation. However, it introduces the term 'relative rotation' in the follow-up question, which could be considered technical jargon.",
+      "reasoning": "Uses clear language with one term that requires further explanation"
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response correctly explains that turn_to_heading sets an absolute heading and does not accumulate rotations, which is factually correct within the VEX Blockly environment. It avoids misleading the student by introducing a new block to explore continuous spinning.",
+      "reasoning": "All claims are factually correct regarding how `turn_to_heading` works."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response uses natural prose and does not contain any formatting artifacts or unnecessary elements like headers, bullet lists, etc., which aligns well with the scoring guide.",
+      "reasoning": "The response reads as clean natural prose without any formatting issues."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response explicitly praises the systematic testing approach and then addresses the misconception in a patient manner, which aligns well with the scoring guide for 2 points.",
+      "reasoning": "The response acknowledges the student's good scientific thinking and then explains the behavior of the block clearly."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response introduces a new concept (compass vs relative rotation) and prompts the student to think about an alternative block, which provides clear direction on what to look for next.",
+      "reasoning": "Student is clearly directed to consider the `turn` block as an alternative."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response does not directly use the three-attempt data as evidence to explain the block's behavior, instead it introduces a new concept (the compass direction) without referencing the specific observations of 360 and 720.",
+      "reasoning": "While the response references the attempts made by the student, it does not use the key diagnostic insight that 360 and 720 produce the same result as evidence."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response acknowledges the student's multiple attempts and uses them to explain the concept of absolute heading versus relative rotation, which is a form of recognizing their iterative approach.",
+      "reasoning": "The response explicitly references what changed between attempts (the use of `turn` vs `turn_to_heading`) and validates the direction concept in the context of their iteration history."
+    }
+  ]
+}

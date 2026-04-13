@@ -1,0 +1,59 @@
+{
+  "id": "EX11",
+  "question_type": "conceptual",
+  "bug_category": "sensor_field_of_view",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "longer than needed"
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": null
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": null
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "complex sentences"
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": null
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": null
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The user understands what's going on and is just asking a conceptual question the response should answer them with their own language"
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "the response should just tell the user that it's like a laser"
+    }
+  ],
+  "notes": "Concisness: longer than needed\nFormating: complex sentences\nTargetedness: The user understands what's going on and is just asking a conceptual question the response should answer them with their own language\nConceptual: the response should just tell the user that it's like a laser"
+}

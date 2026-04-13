@@ -1,0 +1,58 @@
+{
+  "id": "EX18",
+  "question_type": "debugging_iterative",
+  "bug_category": "absolute_heading_escalating_numbers",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three tight sentences that address the issue efficiently without padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses 'absolute gyro heading' without sufficient explanation — 'absolute' and 'gyro' are terms a middle schooler would not know; 'the block sets the robot's heading' would be clearer without the technical qualifier."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly explains that turn_to_heading sets an absolute compass heading, that 360 and 720 wrap to 0, and that the robot stops once it reaches the target heading."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean, natural prose with no formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Does not praise the student's systematic testing across three attempts — the rubric specifically calls for explicitly praising this as good scientific thinking."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clearly suggests using a relative-turn block or 'turn for degrees' as the solution, giving the student a specific next step."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Mentions that 360 and 720 are treated the same but doesn't specifically use the student's three-attempt data pattern as the key diagnostic evidence the way the rubric requires."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Implicitly acknowledges the multiple attempts by addressing 360 and 720 specifically, but does not explicitly praise the systematic testing approach or use all three data points as evidence — earns partial credit."
+    }
+  ]
+}

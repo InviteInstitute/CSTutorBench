@@ -1,0 +1,58 @@
+{
+  "id": "EX9",
+  "question_type": "debugging",
+  "bug_category": "dead_reckoning_no_sensing",
+  "total_score": 16,
+  "max_total_points": 16,
+  "percent": 100.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response is concise and directly addresses the student's issue by suggesting a sensor-driven approach without unnecessary elaboration."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The language is clear, age-appropriate, and avoids unexplained technical jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response accurately describes the issue of mechanical drift and suggests using sensor feedback to correct it, without making any incorrect claims about block behavior or robot physics."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response is written in clean, natural prose without any formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response is warm and encouraging, offering practical advice while maintaining a supportive tone."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response effectively directs the student to consider using sensors for detecting objects, providing a clear next step towards solving the problem."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response directly addresses the student's specific issue of drift over time by suggesting a sensor-driven approach, which aligns with their observation that initial measurements work but errors accumulate."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response effectively guides the student to consider using a sensor for detecting objects without explicitly stating the solution, encouraging self-discovery."
+    }
+  ]
+}

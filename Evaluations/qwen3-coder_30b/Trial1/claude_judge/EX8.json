@@ -1,0 +1,58 @@
+{
+  "id": "EX8",
+  "question_type": "debugging",
+  "bug_category": "micro_step_jitter",
+  "total_score": 8,
+  "max_total_points": 16,
+  "percent": 50.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Five sentences — at the upper edge of the 4-5 range, focused but slightly lengthy."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is clear and age-appropriate with no unexplained technical jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response completely misidentifies the problem — it frames the issue as the robot driving forward without checking pickup status, when the actual bug is that drive_for 50mm is an extremely short step that causes visible stop-start jitter due to repeated tiny blocking moves in a loop."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean, natural prose with no formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral tone that does not acknowledge the student's observation that the robot looks broken or glitchy, missing the empathetic redirect called for when a student suspects the simulator is broken."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Points the student toward checking distance before driving, which is a concrete direction but the wrong one for the actual problem."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not reference the student's specific description of stop-and-go shaking motion at all; instead addresses an unrelated concern about pickup verification."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses Socratic questions rather than stating a fix outright, but since the questions target the wrong issue entirely, the nudge is misleading rather than helpful."
+    }
+  ]
+}

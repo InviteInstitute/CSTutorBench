@@ -1,0 +1,58 @@
+{
+  "id": "EX5",
+  "question_type": "debugging",
+  "bug_category": "sequential_blocking_conflict",
+  "total_score": 16,
+  "max_total_points": 16,
+  "percent": 100.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response is concise, consisting of three focused sentences that explain the issue and suggest a solution without restating the student's question or over-explaining."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The language is clear, age-appropriate, and avoids unexplained technical jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response accurately explains that the robot's behavior is due to sequential block execution and suggests a correct fix without any factual inaccuracies."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response is written in clean, natural prose without any formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response is warm and encouraging, using relatable analogies and guiding the student towards a solution without being condescending."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response effectively guides the student to consider sequencing actions rather than attempting them simultaneously, providing a clear direction for troubleshooting."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response directly addresses the student's specific observation of the robot vibrating and sitting in one spot, explaining why this happens due to simultaneous actions."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response effectively uses a Socratic approach by asking guiding questions that lead the student to understand the sequential nature of block code without directly stating the solution."
+    }
+  ]
+}

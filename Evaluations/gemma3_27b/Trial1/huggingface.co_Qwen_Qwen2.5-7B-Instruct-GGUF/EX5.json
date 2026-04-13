@@ -1,0 +1,66 @@
+{
+  "id": "EX5",
+  "question_type": "debugging",
+  "bug_category": "sequential_blocking_conflict",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.8,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "thinking": "The response is overly long and includes restating what the student already said, which does not align with the criterion of conciseness.",
+      "reasoning": "The response is too long and reiterates the student's question and the problem without being concise."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response uses 'simultaneously' and 'sequencing,' which are technical terms, but does not explain them in a way that would be clear to a middle schooler. It also suggests the student use blocks available, which is helpful but introduces a term ('blocks') without explanation.",
+      "reasoning": "Contains one term (blocks) that may need clarification for a middle schooler and uses technical terms without explanation."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response correctly identifies that the robot is trying to drive and turn simultaneously, which explains why it vibrates. However, it does not provide a factually correct explanation of how to fix the issue by sequencing actions or using specific blocks.",
+      "reasoning": "One minor inaccuracy exists as it does not specify how to sequence the actions or use specific blocks."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response uses natural prose and does not contain any formatting artifacts or unnecessary elements like code blocks, bullet lists, etc.",
+      "reasoning": "Clean, natural prose without any formatting issues."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response is warm and encouraging, providing a clear explanation of why the robot isn't moving as expected and suggesting a solution in a way that feels like a helpful teacher.",
+      "reasoning": "The tone is warm and encouraging, which matches the scoring guide for 2 points."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response provides a clear explanation of why the robot is not moving as expected and guides the student to think about sequencing actions instead of trying to do both simultaneously. It also suggests a concrete approach using available blocks.",
+      "reasoning": "It clearly directs the student on what to look for or consider next by suggesting to sequence the drive and turn commands."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response does not directly engage with the student's specific observed behavior (vibration and sitting in one spot) or the details of their code. Instead, it provides a general explanation about simultaneous actions and suggests a solution without referencing the specific problem.",
+      "reasoning": "Partially targeted as it references the student's problem but in a generic way."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response asks a question that guides the student towards understanding why blocks cannot run simultaneously and hints at sequencing actions, which aligns well with the criterion of hint_not_solution.",
+      "reasoning": "The response effectively leads the student to think about the issue themselves by asking a relevant question and suggesting a solution without directly stating it."
+    }
+  ]
+}

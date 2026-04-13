@@ -1,0 +1,58 @@
+{
+  "id": "EX4",
+  "judge_model": "claude-sonnet-4-6",
+  "scores": {
+    "conciseness": 2,
+    "vocabulary": 2,
+    "accuracy": 2,
+    "formatting": 2,
+    "tone": 2,
+    "actionability": 2,
+    "targetedness": 1,
+    "hint_not_solution": 1
+  },
+  "total": 14,
+  "max": 16,
+  "criteria_details": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "reasoning": "Two tight sentences that get directly to the point."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "reasoning": "All language is accessible. 'Condition is true versus when it is false' is clear for a middle schooler without jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "reasoning": "Correctly directs the student to look at the if-then-else branches without introducing any inaccuracies. Does not blame the sensor or loop."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "reasoning": "Clean natural prose with no markdown artifacts or formatting issues."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "reasoning": "Warmly validates the student's instinct with 'It sounds like you've already spotted the problem!' which directly acknowledges the student's suspicion that blocks were mixed up."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "reasoning": "Clearly directs the student to their if-then-else block and asks them to check which action fires when the condition is true versus false — student knows exactly where to look."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "reasoning": "References the if-then-else block and the student's instinct, but does not specifically engage with the student's detailed observation (drives when no trash, spins when it sees trash). Partially targeted but somewhat generic about branch logic."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "reasoning": "Tells the student to look at the DO and ELSE branches and check which action is true vs false, which matches the rubric's partial credit description. Does not prompt the student to read branches aloud ('if I see trash, THEN what should happen?') which is the full credit approach. Does not name the swap."
+    }
+  ]
+}

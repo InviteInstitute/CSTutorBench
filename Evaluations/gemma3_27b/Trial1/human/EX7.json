@@ -1,0 +1,59 @@
+{
+  "id": "EX7",
+  "question_type": "debugging",
+  "bug_category": "absolute_vs_relative_heading",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "slightly too long"
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "modify, continuously"
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": null
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "complex sentances"
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "\"you're right to notice it only turns once\" this doens't make sense to complement the user on"
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "0-1 \"Consider which blocks create repeating actions\" this doen't make sense and is misleading"
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": null
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": null
+    }
+  ],
+  "notes": "Conciseness: slightly too long\nVocabulary: modify, continuously\nFormatting: complex sentances\nTone: \"you're right to notice it only turns once\" this doens't make sense to complement the user on\nActionability: 0-1 \"Consider which blocks create repeating actions\" this doen't make sense and is misleading"
+}

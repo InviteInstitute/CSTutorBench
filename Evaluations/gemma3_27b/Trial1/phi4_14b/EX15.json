@@ -1,0 +1,66 @@
+{
+  "id": "EX15",
+  "question_type": "debugging_iterative",
+  "bug_category": "inverted_logic_wrong_fix",
+  "total_score": 14,
+  "max_total_points": 16,
+  "percent": 87.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response is concise and directly addresses the student's issue without restating their question or over-explaining. It guides them to re-evaluate their code logic, focusing on branch assignment rather than direction, which aligns with the evaluator notes. The response consists of three sentences that are focused and to the point.",
+      "reasoning": "The response is concise, consisting of three focused sentences that guide the student without restating their question or over-explaining."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response uses accessible language appropriate for a middle schooler, avoiding technical jargon and explaining concepts in simple terms. It encourages the student to think about their code's logic without introducing new unexplained terms.",
+      "reasoning": "The language is clear, age-appropriate, and avoids unexplained technical jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response accurately addresses the issue by focusing on the logic of the `if/then/else` statement without making incorrect claims about block behavior, sensor behavior, or robot physics. It correctly identifies that changing the turn direction does not address the root problem and encourages re-evaluating the branch assignments, which aligns with the correct diagnosis provided in the evaluator notes.",
+      "reasoning": "The response is factually accurate within the VEX Blockly environment and guides the student to correctly diagnose the issue without introducing any incorrect information."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response is written in clean, natural prose without any formatting artifacts such as XML tags, code blocks, or bullet lists. It reads like a conversational message to the student and does not include unnecessary markdown elements.",
+      "reasoning": "The response uses clear and straightforward language appropriate for a middle schooler, with no inappropriate formatting."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response acknowledges the student's frustration by saying 'It sounds frustrating when your robot does the opposite of what you expect!' which shows empathy. It validates their effort by affirming they are on the right track with thinking about the `if/then/else` statement, and it encourages them to re-evaluate their code in a supportive manner without being condescending or dismissive.",
+      "reasoning": "The response is warm, empathetic, and acknowledges the student's frustration while validating their efforts."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response encourages the student to re-evaluate their `if/then/else` logic by focusing on what actions are assigned when trash is detected versus not detected. It prompts them to consider whether these actions align with the goal of collecting trash, which directly addresses the issue of branch assignment rather than turn direction. This guidance should help the student identify that they need to swap the branches in their code.",
+      "reasoning": "The response effectively directs the student to examine and reconsider the logic of their `if/then/else` statement, which is precisely where the issue lies."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response acknowledges the student's frustration and correctly identifies that the issue lies within the `if/then/else` statement. However, it does not directly use the specific observations from the two attempts to pinpoint what is and isn't the problem. The advice given is somewhat generic as it suggests re-evaluating actions without specifically addressing the evidence provided by attempt2 (turning away from trash and driving off the edge). Therefore, while it engages with the student's situation to some extent, it does not fully utilize the diagnostic information available.",
+      "reasoning": "The response partially targets the issue by referencing the `if/then/else` statement but fails to directly use the specific observations from attempt2 as evidence."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response acknowledges that the student has been working on debugging their robot's behavior, which shows some recognition of progression. However, it does not explicitly reference what changed between attempts or validate the direction change made by the student. It also doesn't use the result from attempt2 to narrow down the problem, such as noting that flipping the turn direction did not resolve the issue and thus direction was never the problem.",
+      "reasoning": "The response acknowledges an iterative debugging process but does not explicitly reference changes between attempts or validate the student's direction change."
+    }
+  ]
+}

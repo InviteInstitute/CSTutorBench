@@ -1,0 +1,7 @@
+Time: 68.91s
+
+[RESPONSE]
+It's great you're thinking about how to use the sensor! Right now, your code checks *after* the robot has already driven a set distance. To make the sensor useful, it needs to be checked *while* the robot is moving, not just at the end. 
+
+Think about what kind of block would allow the robot to react *during* its movement based on what the distance sensor detects. Consider how a “repeat until” or “while” loop might help you achieve this.
+[/RESPONSE]

@@ -1,0 +1,59 @@
+{
+  "id": "EX5",
+  "question_type": "debugging",
+  "bug_category": "sequential_blocking_conflict",
+  "total_score": 5,
+  "max_total_points": 16,
+  "percent": 31.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "this response is too long and repeats too much of the users message without a need to"
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "simultaneously, sequencing"
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "It's explanation for it's concept fo what is going on doesn't make sense if you pushed something straight on and to the side it would move smoothly. The robot isn't trying to turn and drive at the same time it's driving a small amount and then turning a small amount so it's going in a small circle. The response implies that the fix is the same as what is currently happening."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "complex sentances."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": null
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "It sort of tells the user what to do so they do have an understanding of what to do next but it fails to inform the user enough about the situation to then fix it."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "the student thinks the robot is just vibrating and not moving but it actually is the response needs to correct that interpretation that the robot is moving just in a small circle"
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "it tells the user exactly what to do\n\nSide note: a future response should tell the student that it is enough for the robot to just turn in place"
+    }
+  ],
+  "notes": "Conciseness: this response is too long and repeats too much of the users message without a need to\nVocabulary: simultaneously, sequencing\nAccuracy: It's explanation for it's concept fo what is going on doesn't make sense if you pushed something straight on and to the side it would move smoothly. The robot isn't trying to turn and drive at the same time it's driving a small amount and then turning a small amount so it's going in a small circle. The response implies that the fix is the same as what is currently happening.\nFormatting: complex sentances.\nActionability: It sort of tells the user what to do so they do have an understanding of what to do next but it fails to inform the user enough about the situation to then fix it.\nTargetedness: the student thinks the robot is just vibrating and not moving but it actually is the response needs to correct that interpretation that the robot is moving just in a small circle\nHint: it tells the user exactly what to do\n\nSide note: a future response should tell the student that it is enough for the robot to just turn in place"
+}

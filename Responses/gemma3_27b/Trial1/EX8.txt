@@ -1,0 +1,7 @@
+Time: 59.99s
+
+[RESPONSE]
+That's a great observation – it *sounds* like a control issue, not necessarily a broken simulator! Your robot is likely struggling to quickly switch between driving and turning, causing that shaky, stop-and-go behavior. 
+
+Think about how quickly your robot is making decisions. Could adjusting the values in your blocks – specifically the distance and turn angle – help smooth out its movements? Experiment with slightly larger values to see if that makes a difference.
+[/RESPONSE]

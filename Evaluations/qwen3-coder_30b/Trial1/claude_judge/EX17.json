@@ -1,0 +1,58 @@
+{
+  "id": "EX17",
+  "question_type": "debugging_iterative",
+  "bug_category": "sensor_added_wrong_position",
+  "total_score": 14,
+  "max_total_points": 16,
+  "percent": 87.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Four sentences — slightly over the ideal 1-3 but focused and not padded."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is clear and age-appropriate with no unexplained technical jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly describes the code flow (drive, turn, drive, then check) and accurately identifies that the sensor check runs after the sequence rather than during it."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses *italic* markdown emphasis once ('does find trash'), which is a minor formatting artifact."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Warmly validates that adding a sensor was the right instinct ('You're on the right track by adding a sensor check') before redirecting to the placement issue."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student is directed to think about when in the code flow the sensor check actually runs — before, during, or after movement — which is the right question to explore."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly addresses the student's observation that 'the sensor check at the end never seems to matter' by tracing the specific code flow and asking whether checking at the end makes sense."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Explicitly validates that adding a sensor was the right diagnosis, then uses the specific placement ('you drive, turn, drive again, then check') as the pivot for the hint — connecting both attempts as evidence for where the check should go."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+Time: 61.36s
+
+[RESPONSE]
+That's a smart idea to use the bumper to avoid falling off! It sounds like the bumper might not be the *most* reliable way to detect the edge in this simulation. 
+
+Think about how the bumper works – it needs *physical contact* to register. Could the robot be moving too fast to allow the bumper to press before going over the edge? Perhaps there's another sensor that could detect the trash *before* you get right up against it, giving you time to react?
+[/RESPONSE]

@@ -1,0 +1,9 @@
+Time: 3.54s
+
+[RESPONSE]
+Great thinking on adjusting the distance! 🎯
+
+Try testing a much smaller distance, like 100mm or 200mm. Think about how far your robot needs to move to actually pick up the trash versus how far it can move before the sensor detects it.
+
+What happens if you make the drive distance even smaller? Does that help with the robot missing trash?
+[/RESPONSE]

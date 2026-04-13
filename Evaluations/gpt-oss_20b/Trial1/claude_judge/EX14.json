@@ -1,0 +1,58 @@
+{
+  "id": "EX14",
+  "question_type": "debugging_iterative",
+  "bug_category": "blocking_command_still_too_long",
+  "total_score": 8,
+  "max_total_points": 16,
+  "percent": 50.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three tight sentences that address the question without padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Does not use 'blocking command' or 'polling' — uses accessible language like 'sensor-based block' and 'stops just before the trash.'"
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Misdiagnoses the root issue: suggests 500mm is still too far and recommends trying 200-300mm or lowering velocity — but the real issue is that drive_for is a blocking call regardless of distance. The response reinforces the wrong hypothesis (distance is the problem) rather than correcting it."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean, natural prose with no formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Does not validate the student's real progress in reducing from 2000mm to 500mm — moves straight to further reduction without acknowledging the improvement was good thinking."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Gives clear next steps (try 200-300mm, use sensor block, lower velocity) that the student can act on, even if misdirected."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the 2000mm vs 500mm comparison but uses it to suggest further reduction rather than as evidence that distance is not the root issue."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not validate that reducing from 2000mm to 500mm was correct reasoning and real progress; instead reinforces the wrong direction by suggesting even shorter distances."
+    }
+  ]
+}

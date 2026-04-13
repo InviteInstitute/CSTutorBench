@@ -1,0 +1,9 @@
+Time: 2.64s
+
+[RESPONSE]
+Great question about how your robot's distance sensor works! Think about it like a flashlight - it only sees things directly in front of it, not everything around the robot. 
+
+Try this: if you were looking for something in a dark room, would you need to turn around to find it, or could you just look straight ahead? 
+
+What happens if you test your current code with the distance sensor - does it find objects right in front of the robot?
+[/RESPONSE]

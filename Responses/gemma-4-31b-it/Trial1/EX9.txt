@@ -1,0 +1,31 @@
+Time: 13.10s
+
+[THINKING]
+*   User is in Level 2 of "Coral Reef Cleanup".
+    *   User is using a "hard-coded" approach: measuring distances and using `drive for` blocks.
+    *   Problem: Robot drifts, misses targets, and eventually drives off the edge.
+    *   User's frustration: "Do I really have to measure every single piece of trash perfectly?"
+    *   Goal: Guide the user toward using the Distance Sensor (as required by Level 2) and potentially a loop/conditional logic instead of a fixed sequence of movements.
+
+    *   The user has a long sequence of `drive for` and `turn for` blocks.
+    *   No sensing blocks are used.
+    *   No loops are used.
+
+    *   Level 2 specifically requires the use of the **Distance Sensor**.
+    *   The user is currently ignoring the sensor and trying to "guess" the positions.
+    *   The "drift" is a common problem in robotics (dead reckoning), which is why sensors are used.
+
+    *   Kind and experienced tutor.
+    *   Middle school level.
+    *   Short and concise (1-3 sentences).
+    *   Do not give answers away.
+    *   Apply learning strategies (scaffolding, questioning).
+
+    *   *Draft 1:* You don't have to measure everything! Level 2 asks you to use the Distance Sensor. How could the robot use that sensor to know when it has reached the trash?
+    *   *Draft 2:* Measuring everything is definitely tough! Since this is Level 2, remember that you have a Distance Sensor available. How could the robot "see" the trash instead of just guessing where it is?
+    *   *Draft 3:* It can be frustrating when the robot drifts! Take another look at the Level 2 requirements—how could the Distance Sensor help the robot find the trash without needing exact measurements?
+[/THINKING]
+
+[RESPONSE]
+It can be frustrating when the robot drifts! Take another look at the Level 2 requirements—how could the Distance Sensor help the robot find the trash without needing exact measurements?
+[/RESPONSE]

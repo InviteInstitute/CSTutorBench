@@ -1,0 +1,58 @@
+{
+  "id": "EX2",
+  "question_type": "debugging",
+  "bug_category": "blocking_command_drive_for",
+  "total_score": 8,
+  "max_total_points": 16,
+  "percent": 50.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three tight, focused sentences that get to the point without padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible; does not use 'blocking command' or 'polling' without explanation, keeping it age-appropriate."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the 2000mm drive command finishes regardless of sensor state, but the suggestion to check 'drive is done?' is not the fix for the core blocking issue, and framing 'drive forward for distance to object' as the solution somewhat misdirects; nonetheless the core claim is accurate enough to avoid fully misleading."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean, natural prose with no formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and helpful but not particularly warm or encouraging for a middle schooler."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clearly directs the student to think about what the robot can do while the drive command is executing, and offers a concrete alternative approach."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's 2000mm drive command and the specific observation that sensors are ignored during driving."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Explicitly says 'use a drive for distance to object block' and 'check drive is done?' — directly naming the solution blocks, earning zero credit."
+    }
+  ]
+}

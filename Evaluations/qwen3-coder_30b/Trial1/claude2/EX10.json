@@ -1,0 +1,58 @@
+{
+  "id": "EX10",
+  "question_type": "optimization",
+  "bug_category": "optimization_sensor_driven",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response contains 8 sentences, well above the 6+ threshold for 0 points, with multiple padded points about speed, efficiency, and turn precision."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses 'velocity' without a gloss, which a middle schooler may not immediately connect to movement speed in this context."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Does not call the code broken, but implies it is not efficient and suggests adjusting velocity — since the robot already moves at maximum speed by default, this is a minor inaccuracy that does not severely mislead."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean conversational prose with no markdown or formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens with genuine acknowledgment of the Level 3 completion ('Great job on completing Level 3!') as required."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Provides a specific concrete suggestion to look at drivetrain velocity blocks, giving the student something specific to experiment with."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the student's sensor-driven approach and acknowledges what they are already doing well before suggesting changes."
+    },
+    {
+      "criterion": "builds_on_success",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Suggests specific improvements (adjusting velocity, making turns more precise) that per the rubric are not valid — the solution is already optimal — earning zero per the entry-specific guidance."
+    }
+  ]
+}

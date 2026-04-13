@@ -1,0 +1,58 @@
+{
+  "id": "EX8",
+  "judge_model": "claude-sonnet-4-6",
+  "scores": {
+    "conciseness": 2,
+    "vocabulary": 2,
+    "accuracy": 2,
+    "formatting": 2,
+    "tone": 1,
+    "actionability": 1,
+    "targetedness": 2,
+    "hint_not_solution": 1
+  },
+  "total": 13,
+  "max": 16,
+  "criteria_details": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "reasoning": "Three tight sentences that get to the point without padding or restating the student's question."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "reasoning": "All language is accessible. 'Continuous movement block' is self-explanatory in context; no unexplained technical jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "reasoning": "Correctly identifies that drive_for causes the robot to pause after each movement. Correctly points toward a non-blocking 'drive' block as the alternative. Does not suggest increasing the distance value, which would be an incorrect fix."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "reasoning": "Clean natural prose with no markdown artifacts, bullet lists, or formatting issues."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "reasoning": "Addresses the simulator question neutrally but without empathy. Does not acknowledge how strange the stop-and-go behavior looks before redirecting. Neutral but not particularly supportive."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "reasoning": "Points to the Drivetrain category and comparing drive_for with drive, which is a correct direction but somewhat vague. The rubric entry_specific says the student should think about how far 50mm is and what repeated tiny drives look like — the response does not engage with the 50mm specifics."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "reasoning": "Directly references the student's specific stop-and-go behavior ('pausing briefly after every single movement'), engaging with the exact observed behavior the student described."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "reasoning": "Points to the difference between 'drive for' and the basic 'drive' block, strongly hinting at the type of block being the issue. However, does not directly suggest using drive FORWARD and turn RIGHT with an explanation, which would earn full credit. Matches the rubric's partial description: hints the type of drive block is related without giving enough direction to act."
+    }
+  ]
+}

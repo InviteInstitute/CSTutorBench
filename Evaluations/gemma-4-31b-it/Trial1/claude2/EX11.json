@@ -1,0 +1,58 @@
+{
+  "id": "EX11",
+  "judge_model": "claude-sonnet-4-6",
+  "scores": {
+    "conciseness": 2,
+    "vocabulary": 2,
+    "accuracy": 2,
+    "formatting": 2,
+    "tone": 2,
+    "actionability": 1,
+    "targetedness": 2,
+    "conceptual_clarity": 1
+  },
+  "total": 14,
+  "max": 16,
+  "criteria_details": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "reasoning": "Two tight sentences that get directly to the point."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "reasoning": "Uses a clear, accessible flashlight analogy. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "reasoning": "The flashlight analogy correctly implies the sensor is forward-facing only, not omnidirectional. No inaccurate statements."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "reasoning": "Clean natural prose with no markdown artifacts or formatting issues."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "reasoning": "Warm and engaging, opens with 'Imagine' which invites the student into an exploratory mindset. Age-appropriate and encouraging."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "reasoning": "This is a direct factual question where the student needs to know whether to spin the robot. The Socratic approach leaves the student to reason it out rather than directly confirming they need to rotate. Per the rubric, a direct answer is appropriate here — the student may not unambiguously know what they need to do after reading this."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "reasoning": "The flashlight analogy directly addresses the radar vs. laser-pointer distinction the student raised, engaging with their specific framing of the question."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 1,
+      "reasoning": "Uses the flashlight analogy to imply forward-facing detection but does not directly state that the sensor is forward-facing or confirm that the student needs to rotate to scan. The rubric requires directly confirming rotation is needed for full credit. The response implies it through a question but leaves the student to draw their own conclusion."
+    }
+  ]
+}

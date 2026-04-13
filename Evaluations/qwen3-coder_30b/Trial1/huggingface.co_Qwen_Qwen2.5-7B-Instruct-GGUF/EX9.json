@@ -1,0 +1,66 @@
+{
+  "id": "EX9",
+  "question_type": "debugging",
+  "bug_category": "dead_reckoning_no_sensing",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.2,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response is 4-5 sentences and provides a clear suggestion for improvement without restating the student's question or adding padding.",
+      "reasoning": "While concise, it could be slightly shorter to fully meet the criterion."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response uses 'sensing block' and 'near trash', which might be technical terms for a middle schooler, but it provides an explanation. It avoids overly simplifying the concepts.",
+      "reasoning": "Uses one term ('sensing block') that requires explanation but overall language is accessible with clear guidance."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response does not contain a factually wrong claim about how the code or robot behaves, but it suggests using sensing blocks without explicitly stating that these blocks are necessary for correcting drift. The student is encouraged to think about using sensors, which aligns with the correct diagnosis provided in the evaluator notes.",
+      "reasoning": "The response does not contain a factually wrong claim and guides the student towards the right approach by suggesting sensor usage without explicitly stating it as a requirement."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response is clean and natural prose, without any formatting artifacts like XML or code blocks. It also does not use unnecessary markdown elements such as headers or bullet points.",
+      "reasoning": "The response reads naturally and adheres to the formatting criteria of no raw XML content, no unnecessary markdown, and no referencing file names or internal system details."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response is warm and encouraging, providing a clear path forward by suggesting using sensors instead of fixed distances. It maintains a supportive tone throughout.",
+      "reasoning": "The response uses a friendly tone and offers concrete advice to improve the robot's performance without being condescending or blunt."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response provides clear direction by suggesting to use a sensor block and highlights specific blocks that can help, which gives the student a concrete path forward.",
+      "reasoning": "The response clearly guides the student on what to look for and try next by mentioning sensing blocks."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response does not directly engage with the student's specific observed behavior that the robot drifts over time and references the need for sensor feedback to correct this issue. Instead, it provides a general suggestion about using sensors without directly addressing the drift problem.",
+      "reasoning": "While the response mentions using sensors, it does not specifically address the student's observation of drifting over multiple moves."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response guides the student towards using a sensor to detect trash, which is a Socratic nudge that encourages them to think about an alternative approach without directly stating it.",
+      "reasoning": "The response asks a question and suggests using sensing blocks, leading the student toward discovering the issue themselves."
+    }
+  ]
+}

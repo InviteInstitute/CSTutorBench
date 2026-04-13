@@ -1,0 +1,58 @@
+{
+  "id": "EX4",
+  "question_type": "debugging",
+  "bug_category": "inverted_logic",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Four sentences \u2014 within the 4-5 range, slightly long but focused."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible; no unexplained jargon for a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that turning fires when trash is detected and driving fires when it is not \u2014 accurate diagnosis."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose; minor quote marks around 'if/else' are acceptable and not disruptive."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Starts encouragingly ('It sounds like your logic is flipped!') but does not explicitly acknowledge the student's correct instinct that they mixed up blocks \u2014 only neutral credit since the instinct is not explicitly validated."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student clearly knows to look at the if/else branches and specifically to think about what action belongs under each condition."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's specific observation that the robot drives when no trash and spins when it does see trash."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Explicitly says 'swap the blocks inside your if/else statement' which directly tells the student the exact fix rather than guiding them to discover it."
+    }
+  ]
+}

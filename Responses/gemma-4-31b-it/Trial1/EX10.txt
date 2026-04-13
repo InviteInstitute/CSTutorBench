@@ -1,0 +1,27 @@
+Time: 12.75s
+
+[THINKING]
+*   User has completed Level 3 of Coral Reef Cleanup.
+    *   Current logic: `Forever` loop -> `If distance found object` -> `Drive forward for distance to object` -> `Else` -> `Turn right`.
+    *   Goal: Collect trash faster to get a higher score before the battery runs out.
+    *   Constraint: Keep response short (1-3 sentences), don't give answers away, be a kind tutor.
+
+    *   The robot is currently turning right continuously when it doesn't see trash.
+    *   The default velocity for driving and turning is usually moderate.
+    *   To make it "faster," the user can adjust the speed of the drivetrain.
+
+    *   *Strategy 1: Velocity.* The `set drive velocity` and `set turn velocity` blocks can increase the speed of movement.
+    *   *Strategy 2: Efficiency.* The turning logic is a simple spin. Maybe they could move while turning? (Too complex for a "simple" addition).
+    *   *Strategy 3: Sensor range/logic.* They are already using the distance sensor effectively.
+
+    *   *Draft 1:* You can use the "set drive velocity" and "set turn velocity" blocks to make the robot move faster. Try putting them at the start of your program.
+    *   *Critique 1:* A bit too direct. Let's guide them.
+    *   *Draft 2:* Great job beating Level 3! Have you looked at the Drivetrain category to see if there are any blocks that control how fast the robot moves or turns?
+    *   *Critique 2:* Good. Encourages exploration of the reference table/category.
+
+    *   "Great job beating Level 3! Take a look at the Drivetrain category—are there any blocks that could change how quickly your robot moves or turns?"
+[/THINKING]
+
+[RESPONSE]
+Great job beating Level 3! Take a look at the Drivetrain category—are there any blocks that could change how quickly your robot moves or turns?
+[/RESPONSE]

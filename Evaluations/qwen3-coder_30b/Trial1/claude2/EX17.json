@@ -1,0 +1,58 @@
+{
+  "id": "EX17",
+  "question_type": "debugging_iterative",
+  "bug_category": "sensor_added_wrong_position",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Four sentences — slightly over the 3-sentence target but each is focused."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is plain and accessible; 'code flow' is intuitive without explanation."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'You drive, turn, drive again, then check for trash' accurately describes the placement issue; no false claims about the sensor or sequence."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses italic markdown (*does*) in a conversational reply that should be plain prose — minor formatting issue."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'You're on the right track by adding a sensor check' warmly validates the student's correct instinct before addressing the placement issue."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Is it checking at the right time in your robot's movement?' and the explicit code-flow description ('you drive, turn, drive again, then check') give the student a clear and correct direction to think about timing/placement."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Discusses sensor timing and references the code flow, but does not directly connect to the student's own observation that the sensor check 'never seems to matter' — the key phrase that signals placement."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Validates adding a sensor as the right instinct ('you're on the right track'), but does not explicitly reference the change from attempt1 (no sensor) to attempt2 (sensor at the end) or name what specifically changed."
+    }
+  ]
+}

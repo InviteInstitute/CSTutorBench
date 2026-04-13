@@ -1,0 +1,58 @@
+{
+  "id": "EX1",
+  "question_type": "debugging",
+  "bug_category": "missing_forever_loop",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two tight sentences that get directly to the point with no padding or restating."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is age-appropriate; 'if/else block' and 'continuously' are clear to a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies the if/else runs only once without anything making it repeat — accurate diagnosis of the missing forever loop."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses backtick formatting around 'if/else' which is a minor markdown artifact in what should be plain conversational prose."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral but not particularly warm; gets to the point without encouragement or emotional acknowledgment."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student clearly knows to look at what makes the if/else keep running, pointing them directly at the concept of a repeating block."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's specific observation that the robot only checks once at the beginning."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Asks about 'what kind of block would allow that continuous checking' which hints strongly at a loop concept but implicitly points toward the forever loop without naming it explicitly — partial credit as it's a strong hint that nearly names the solution."
+    }
+  ]
+}

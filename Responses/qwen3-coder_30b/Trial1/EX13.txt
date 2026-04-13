@@ -1,0 +1,9 @@
+Time: 3.95s
+
+[RESPONSE]
+Great question! You're on the right track with using loops, but let's think about what happens when your robot finds trash. What should it do after it drives to the trash? 
+
+Also, remember that your robot needs to keep looking for new trash after it picks up one piece. Try thinking about how to structure your code so it keeps checking for trash and responding to each new piece it finds. 
+
+What happens if you put the "if then else" block inside a forever loop? That way it keeps checking for trash and moving accordingly.
+[/RESPONSE]

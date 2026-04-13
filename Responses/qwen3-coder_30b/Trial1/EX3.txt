@@ -1,0 +1,7 @@
+Time: 3.20s
+
+[RESPONSE]
+Great question! You're using `wait until` to pause your robot, but there's a problem with how the blocks are connected. Look at what happens after the robot drives forward - it immediately starts waiting for the distance sensor to detect something, but if nothing is there, it never gets to turn.
+
+Try thinking about how you can make your robot check for trash and then decide what to do - either drive to it or turn around if it's not there. What happens if you put the `wait until` block inside an `if` statement?
+[/RESPONSE]

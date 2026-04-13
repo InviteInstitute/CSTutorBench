@@ -1,0 +1,58 @@
+{
+  "id": "EX9",
+  "question_type": "debugging",
+  "bug_category": "dead_reckoning_no_sensing",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Three sentences but the line-break formatting makes them read as separate points; the second sentence is long and compound, pushing it to a 4-5 sentence feel."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Does not use 'dead reckoning' or 'odometry'; uses 'fixed-distance plan' and 'drifts' which are accessible to a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the fixed-distance approach is fragile when drift occurs and that using sensor feedback would help — does not incorrectly blame the measurements."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Line breaks between sentences give a fragmented list-like appearance rather than natural prose flow."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and helpful; opens with 'Sounds like a fixed-distance plan is fragile' which is matter-of-fact rather than warm or encouraging."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clearly suggests using a loop with distance sensor checks to drive until trash is detected, and mentions specific blocks like 'drive is done?' or 'distance found object?' as tools."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the student's specific observation that the fixed-distance approach drifts and compounds errors, directly connecting it to the need for sensor feedback."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Names specific sensor blocks ('drive is done?' or 'distance found object?') as the solution approach — this is a strong hint that stops just short of fully prescribing the restructure, earning partial credit."
+    }
+  ]
+}

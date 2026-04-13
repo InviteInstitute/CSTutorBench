@@ -1,0 +1,13 @@
+Time: 13.52s
+
+[THINKING]
+User says robot turns once to 90 degrees then freezes. They tried bigger number, 360, 720, but it just turns once and stops in different spots. They want to know why bigger number doesn't make it spin more. They provided code. The code uses "turn to heading" block. That block sets heading to absolute value 90, 360, 720 etc. In VEX VR, heading values wrap around 0-359 degrees; heading 360 is same as 0, etc. So turn to heading sets heading to the target heading; if you use 360, it will turn to heading 0. That might cause freeze? The freeze occurs after first turn? Actually code: In the forever loop, if distance found, drive forward else turn to heading. So after turning to heading, the loop continues. But since heading changed, maybe distance sensor not found, so it turns again? But turn to heading will not rotate further because heading is already set. So robot appears to freeze. The fix: use turn block with relative degrees instead of turn to heading. The "turn for" block may be better. Or use "turn" block to turn a relative amount. So explain that "turn to heading" sets heading to that absolute value; 360 and 720 wrap around to 0. And it only turns once because it already matches heading. Also "turn" will keep turning. Also mention that if you want continuous turning, use "turn" block in the else part or use "repeat until" loop. Also mention that after turning, the loop will check again, but maybe sensor still doesn't detect object, so it continues turning but because heading already matches target, it stops.
+
+Thus guide: use correct block. So answer: Explain difference between heading block and turn block. Provide guidance to check heading values, and maybe mention that heading is from 0-359; using 720 is same as 0. So bigger numbers don't work because it's absolute. Also maybe ask them to test with "turn for" block or "turn" block. And note that "turn to heading" will only rotate if heading isn't already that value; once it reaches, it stops.
+
+Let's craft answer: keep to 1-3 sentences, don't give direct code. Use tutoring strategy.
+[/THINKING]
+
+[RESPONSE]
+The “turn to heading” block sets the robot’s absolute gyro heading, not how far it should spin. Because headings wrap at 360°, 360° and 720° are treated the same as 0°, so the robot stops once it reaches that heading. Try using a relative‑turn block (or “turn for … degrees”) so the robot keeps rotating until you stop it.
+[/RESPONSE]

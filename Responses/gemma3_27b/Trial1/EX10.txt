@@ -1,0 +1,5 @@
+Time: 58.05s
+
+[RESPONSE]
+That’s fantastic to hear you completed Level 3! It sounds like you've built a really effective trash-collecting robot. To increase your score, think about *how* your robot is moving when it’s not actively collecting trash. Could you adjust its turning speed to cover more ground quickly, or perhaps make small adjustments to how it searches for trash?
+[/RESPONSE]

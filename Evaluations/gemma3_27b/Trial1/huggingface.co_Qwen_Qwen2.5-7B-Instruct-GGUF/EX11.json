@@ -1,0 +1,66 @@
+{
+  "id": "EX11",
+  "question_type": "conceptual",
+  "bug_category": "sensor_field_of_view",
+  "total_score": 14,
+  "max_total_points": 16,
+  "percent": 87.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response uses a simple analogy (flashlight) and directly addresses whether the sensor needs to be spun, which is concise.",
+      "reasoning": "The response is just over one sentence but clearly conveys the necessary information without padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response uses a simple analogy (flashlight) and avoids technical jargon like 'omnidirectional' or 'cone'. It is accessible to middle school students.",
+      "reasoning": "The language used is clear and age-appropriate with no unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response uses a simple analogy (flashlight) and directly confirms that the sensor is forward-facing, which aligns with the correct answer provided in the context. However, it does not explicitly state that the robot must rotate to scan different directions.",
+      "reasoning": "While the response correctly uses an analogy and avoids misleading statements, it does not directly confirm the need for rotation."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response uses natural prose and does not contain any formatting artifacts or unnecessary elements like headers, bullet lists, etc., which aligns well with the scoring guide.",
+      "reasoning": "Natural prose without any formatting issues."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response uses a simple analogy (flashlight) and encourages the student to test different scenarios, which is warm and supportive.",
+      "reasoning": "The response maintains an encouraging tone by using a familiar analogy and suggesting tests, fitting well within the scoring guide for middle school students."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response provides a clear analogy (flashlight) and an action to test, which helps the student understand whether they need to spin the robot or not.",
+      "reasoning": "The response uses a simple analogy and suggests testing, making it clear whether spinning is necessary."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response does not directly answer the radar vs. forward-only question, instead it provides a general analogy and does not clearly resolve the student's specific comparison.",
+      "reasoning": "While the response addresses sensing generally by using an analogy, it does not clearly resolve the student's specific comparison between radar and laser pointer."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response provides a clear analogy (flashlight vs. radar) and helps build intuition by comparing it to something the student is familiar with, which aids in understanding the concept.",
+      "reasoning": "Explains the concept correctly and builds intuition with a clear analogy."
+    }
+  ]
+}

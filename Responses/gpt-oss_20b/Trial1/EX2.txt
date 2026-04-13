@@ -1,0 +1,13 @@
+Time: 8.23s
+
+[THINKING]
+We need to guide the student to understand sensors during movement: need to use drive for distance to object or turn after reaching object, use stop driving or wait until drive is done. They use distance_found but not distance to object. They drive 2000 mm which is large. Should use drive until drive is done? They need to check for wall by using position or distance? They might need to set drive timeout. Also need to check if sensor triggers before drive is finished. Suggest using "drive for distance to object" or "drive forward until sensor is true" with drive timeout or check for battery. Provide advice but not answer fully.
+
+We should say: In a forever loop you check sensor, but you send a long drive command that continues until completion regardless of sensor changes. Use a shorter drive or drive_for distance to object block that stops once sensor no longer true. Also maybe use a repeat loop to keep checking. Suggest adding stop driving after each move. Use "drive is done?" sensor to wait before next iteration. Provide hint: combine "drive for distance to object" with "stop driving" or use "drive forward for X" and use "drive is moving?" sensor. Also maybe "drive is done?" after each drive to make sure it's finished.
+
+We must keep within 1-3 sentences. Provide guidance.
+[/THINKING]
+
+[RESPONSE]
+It looks like you’re giving the robot a 2000 mm drive command that will finish no matter what the sensor says. Try using a “drive for distance to object” block (or a short “drive forward” with a timeout) so the robot stops as soon as the sensor changes, and then check “drive is done?” before the next loop. This way the robot can react to walls or missed trash before the long drive completes.
+[/RESPONSE]

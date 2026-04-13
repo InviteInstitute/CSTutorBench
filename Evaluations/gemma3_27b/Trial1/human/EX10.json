@@ -1,0 +1,59 @@
+{
+  "id": "EX10",
+  "question_type": "optimization",
+  "bug_category": "optimization_sensor_driven",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": null
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": null
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "the robot by default moves at maxium speed, this fits the example solution perfectly there are no improvements to be made"
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": null
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": null
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "There are no more imporvements to be made but the response implies there are"
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": null
+    },
+    {
+      "criterion": "builds_on_success",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "there are no improvements to be made"
+    }
+  ],
+  "notes": "Accuracy: the robot by default moves at maxium speed, this fits the example solution perfectly there are no improvements to be made\nActionability: There are no more imporvements to be made but the response implies there are\nbuilds: there are no improvements to be made"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "EX10",
+  "question_type": "optimization",
+  "bug_category": "optimization_sensor_driven",
+  "total_score": 14,
+  "max_total_points": 16,
+  "percent": 87.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response is concise, consisting of three sentences that directly address the student's question without restating it or adding unnecessary information. It acknowledges the student's success and provides a focused suggestion on adjusting turning speed for efficiency.",
+      "reasoning": "The response is within the 1-3 sentence range and effectively communicates a concrete suggestion."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response uses clear and age-appropriate language without introducing unexplained technical jargon, making it accessible to a middle schooler. It acknowledges the student's achievement and provides a suggestion in simple terms about adjusting movement strategies.",
+      "reasoning": "The language is clear, age-appropriate, and free of unexplained technical jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response does not contain any incorrect statements about block behavior, sensor behavior, or robot physics within the VEX Blockly environment. It suggests adjusting turning speed and search adjustments without implying inaccuracies in how the code or robot operates.",
+      "reasoning": "All claims are factually correct and align with the capabilities of the VEX Blockly environment."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response is written in clean, natural prose without any raw XML content, unnecessary markdown, or inappropriate formatting for a conversational reply. It reads like a message to the student and does not include headers, bullet lists, or code blocks.",
+      "reasoning": "The response maintains clean, natural prose with no formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response begins by warmly acknowledging the student's achievement of completing Level 3, which aligns well with the criterion for a score of 2. It then transitions into offering a suggestion in an encouraging and patient manner, maintaining a supportive tone throughout.",
+      "reasoning": "The response effectively acknowledges the student's success before providing constructive feedback."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response acknowledges the student's success and suggests considering adjustments to how the robot moves when not collecting trash, specifically mentioning turning speed. However, it does not provide a specific, concrete action for the student to try next, such as adjusting the turn angle or pre-activating the magnet.",
+      "reasoning": "The response suggests a direction by mentioning turning speed but lacks specificity about what exactly to change."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response acknowledges the student's success and existing approach, which is sensor-driven navigation. However, it does not specifically reference the use of 'pg_sensing_distance_distance' or any other detail from the student's code. The suggestion to adjust turning speed is somewhat related but lacks direct engagement with the specific mechanics described by the student.",
+      "reasoning": "The response partially targets the student's context by suggesting adjustments in movement, but it does not directly build on the specific sensor-driven approach mentioned."
+    },
+    {
+      "criterion": "builds_on_success",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response begins by acknowledging the student's success in completing Level 3 and describes their robot as 'effective,' which validates the existing approach. It then suggests a potential improvement related to how the robot moves when not collecting trash, specifically mentioning adjusting turning speed or making small adjustments to searching for trash. This aligns with offering one concrete suggestion while affirming what works well.",
+      "reasoning": "The response explicitly acknowledges the student's success and effectiveness of their current approach before suggesting a specific improvement."
+    }
+  ]
+}

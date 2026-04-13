@@ -1,0 +1,5 @@
+Time: 3.97s
+
+[RESPONSE]
+Great question! You're using `turn to heading` which moves the robot to a **specific angle** rather than turning a certain amount. Try using `turn for` instead - it turns the robot by a specific number of degrees relative to its current position. This will let you control exactly how far it spins!
+[/RESPONSE]

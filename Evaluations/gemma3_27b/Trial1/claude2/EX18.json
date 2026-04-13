@@ -1,0 +1,58 @@
+{
+  "id": "EX18",
+  "question_type": "debugging_iterative",
+  "bug_category": "absolute_heading_escalating_numbers",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Four sentences — slightly long but focused, within the 4-5 sentence range."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Uses 'absolute heading' with a clear compass gloss — well-explained for a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly explains turn_to_heading sets an absolute compass bearing rather than accumulating rotation — accurate diagnosis."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses backtick markdown around 'turn to heading' and 'turn' block names — minor formatting artifact in conversational prose."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Opens with 'That's a great observation' but doesn't explicitly praise the systematic three-attempt testing approach — falls to neutral rather than the explicit praise the rubric calls for."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly suggests looking at the 'turn' block as an alternative — clear and correct direction for finding the fix."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the three attempts implicitly via the compass analogy but doesn't specifically use the 360=720 observation as the key diagnostic data point."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Acknowledges the testing ('great observation') but doesn't explicitly reference all three attempts or use the pattern that 360 and 720 produce the same result as the foundation for the explanation."
+    }
+  ]
+}

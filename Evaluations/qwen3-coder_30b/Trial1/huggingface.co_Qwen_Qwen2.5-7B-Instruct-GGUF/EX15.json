@@ -1,0 +1,66 @@
+{
+  "id": "EX15",
+  "question_type": "debugging_iterative",
+  "bug_category": "inverted_logic_wrong_fix",
+  "total_score": 8,
+  "max_total_points": 16,
+  "percent": 50.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "thinking": "The response is overly long and restates what the student already mentioned, including a suggestion to re-read which branch fires when trash is seen. It also introduces new concepts without directly addressing the issue of branch assignment.",
+      "reasoning": "The response is verbose and includes restating the problem rather than providing concise guidance."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response uses 'sensor' and 'object', which are technical terms, but does not explain them. It also avoids being overly simplified or condescending.",
+      "reasoning": "Uses technical terms without explanation and maintains a level of accessibility for middle school students."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response does not contain a factually wrong claim about how the code or robot behaves, but it does not directly address the specific issue of branch assignment. It suggests changing logic based on sensor detection, which is not addressing the core problem identified in the attempt2.",
+      "reasoning": "One minor inaccuracy: The response does not identify that the issue is with the branch assignment rather than the direction."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response uses natural prose and does not contain any formatting artifacts or unnecessary elements like headers, bullet lists, etc., which aligns well with the scoring guide.",
+      "reasoning": "The response reads as a natural message to a student without any formatting issues."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response is not warm and empathetic; it does not acknowledge the student's frustration or validate their experience.",
+      "reasoning": "While the response provides a helpful hint about logic, it lacks warmth and empathy."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response does not clearly guide the student to look at which branch fires when trash is detected vs. when it isn't, but rather suggests a different approach that may or may not align with the specific issue described.",
+      "reasoning": "While the response provides some direction by suggesting how to think about the sensor's detection and turn logic, it does not explicitly guide the student to re-examine the branch conditions."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response does not directly use the student's two-attempt comparison as evidence to pinpoint the issue, instead it provides a general suggestion about what to do based on sensor detection.",
+      "reasoning": "While it references the backwards issue, it does not engage with the specific observation that flipping the direction only made it circle the other way."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response does not explicitly reference what changed between attempts, nor does it validate the direction based on attempt2's result.",
+      "reasoning": "While it acknowledges that something has been tried (the student's attempts), it does not ground the hint in their iteration history or use the specific result to narrow down the problem."
+    }
+  ]
+}

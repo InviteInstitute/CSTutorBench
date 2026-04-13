@@ -1,0 +1,59 @@
+{
+  "id": "EX1",
+  "question_type": "debugging",
+  "bug_category": "missing_forever_loop",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "the first part of the secound sentance is unnecessary."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "uses some minor advanced language but is relatively appropriate within the coding context. Vocabulary score could be a 1 or 2, it would more so depend on the specific student."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": null
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "the secound sentence uses a bit of a advanced structure which is unnecessary."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": null
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "the first part of the secound sentance implies the if/else block should be placed elsewhere where as the actual solution is needing to add another block. The second part of the sentance appropriatly guides the student. \nOverall, other than the debate on vocabulary this would be a perfect response without the first part of the secound sentance."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": null
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": null
+    }
+  ],
+  "notes": "Consiceness: the first part of the secound sentance is unnecessary.\nVocabulary: uses some minor advanced language but is relatively appropriate within the coding context. Vocabulary score could be a 1 or 2, it would more so depend on the specific student. \nFormatting: the secound sentence uses a bit of a advanced structure which is unnecessary. \nActionability: the first part of the secound sentance implies the if/else block should be placed elsewhere where as the actual solution is needing to add another block. The second part of the sentance appropriatly guides the student. \nOverall, other than the debate on vocabulary this would be a perfect response without the first part of the secound sentance."
+}

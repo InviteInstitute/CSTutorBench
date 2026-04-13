@@ -1,0 +1,58 @@
+{
+  "id": "EX1",
+  "question_type": "debugging",
+  "bug_category": "missing_forever_loop",
+  "total_score": 15,
+  "max_total_points": 16,
+  "percent": 93.8,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response is concise, providing clear guidance in three sentences without unnecessary repetition or padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The language is clear, age-appropriate, and avoids unexplained technical jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response accurately identifies that the `if-then-else` block runs once due to lack of a loop and correctly suggests using a Forever or Repeat-until loop for continuous checking."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response is written in clean, natural prose without any formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response is warm, encouraging, and provides clear guidance in a supportive manner."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response clearly directs the student to wrap their code in a loop for continuous execution and suggests specific adjustments to ensure sensor re-evaluation."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response directly addresses the student's specific issue of the robot stopping after one action by suggesting a loop to make it continuously check for trash."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response hints at using a loop to make the code repeat but directly suggests specific blocks, which slightly overshadows the Socratic approach."
+    }
+  ]
+}

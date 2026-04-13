@@ -1,0 +1,58 @@
+{
+  "id": "EX16",
+  "question_type": "debugging_iterative",
+  "bug_category": "finite_repeat_instead_of_forever",
+  "total_score": 8,
+  "max_total_points": 16,
+  "percent": 50.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response is concise, providing clear suggestions in three sentences without restating the student's question or over-explaining."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response mostly uses accessible language but includes 'CPU' without explanation, which might be unfamiliar to a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response incorrectly suggests that using a `repeat` loop causes CPU timing issues, which is not accurate in the context of VEX Blockly."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response uses clean, natural prose without any formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The tone is neutral, providing technical advice without additional encouragement or warmth."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response provides clear actionable steps by suggesting specific changes like using a `forever` loop and adding a `wait 0.1`, guiding the student on how to address the issue."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response provides generic advice about loop timing issues without directly engaging with the student's specific experiment of using repeat loops with values 10 and 100."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response ignores the student's iteration history and treats the question as a fresh first attempt."
+    }
+  ]
+}

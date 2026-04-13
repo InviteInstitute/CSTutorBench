@@ -1,0 +1,66 @@
+{
+  "id": "EX4",
+  "question_type": "debugging",
+  "bug_category": "inverted_logic",
+  "total_score": 15,
+  "max_total_points": 16,
+  "percent": 93.8,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response is 4-5 sentences and provides a clear correction without restating the student's question or adding padding.",
+      "reasoning": "While concise, it could be more direct by simply stating that the blocks are swapped."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response uses clear and accessible language, avoiding technical jargon like 'if\u2011then\u2011else' by referring to it as a 'branch'. It also explains the concept of 'drive forward' in simple terms.",
+      "reasoning": "All language is clear and age-appropriate with no unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response correctly identifies that the blocks are swapped and provides a clear explanation of what should happen when the sensor detects an object. It does not contain any inaccuracies about block behavior, sensor behavior, or robot physics.",
+      "reasoning": "The response is factually correct and accurately describes the issue without minor inaccuracies."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response uses natural prose and does not contain any formatting artifacts or unnecessary elements like XML, code blocks, bullet lists, etc., which is consistent with the scoring guide.",
+      "reasoning": "The response reads as clean, natural prose without any formatting issues."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response validates the student's instinct and encourages them to recheck their blocks, which is warm and encouraging.",
+      "reasoning": "The response acknowledges that the student suspects a swap and directs them to re-read their branches aloud, making it encouraging and patient."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response provides clear direction to re-read the if-then-else branches carefully and double-check which block should go inside the DO section, encouraging the student to take specific actions. It also mentions that 'drive forward' should be used when the sensor detects an object, giving a concrete step.",
+      "reasoning": "The response clearly guides the student on what to look for and what action to take next by re-reading the branches aloud."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response directly addresses the student's specific observation that the robot spins when there is trash and drives straight otherwise, which aligns with the criteria of being targeted to the student's exact situation.",
+      "reasoning": "The response references the student's specific observed behavior and situation."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response guides the student to re-examine their blocks by asking them to double-check which block should go inside the DO or ELSE section and remember that 'drive forward' is needed. This aligns with the criterion of prompting the student to discover the issue themselves without directly stating it.",
+      "reasoning": "The response prompts the student to read the branches aloud by asking them to double-check which block should go inside the DO or ELSE section, leading them towards discovering the swap needed."
+    }
+  ]
+}

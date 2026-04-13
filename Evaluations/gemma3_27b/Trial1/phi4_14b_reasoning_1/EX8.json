@@ -1,0 +1,66 @@
+{
+  "id": "EX8",
+  "question_type": "debugging",
+  "bug_category": "micro_step_jitter",
+  "total_score": 16,
+  "max_total_points": 16,
+  "percent": 100.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response is concise and directly addresses the issue without restating the student's question or over-explaining. It provides a clear suggestion to adjust distance values, fitting within the 1-3 sentence guideline.",
+      "reasoning": "The response is succinct, focused, and offers actionable advice in three sentences."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response uses clear and age-appropriate language without any unexplained technical jargon, making it accessible to a middle schooler. It explains the issue in simple terms and suggests an experiment with larger values, which is understandable for the target audience.",
+      "reasoning": "The language is clear, age-appropriate, and free of unexplained technical jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response correctly identifies the issue as related to control and not a broken simulator, aligning with the correct diagnosis that small blocking moves cause jitter. It suggests experimenting with larger values for distance and turn angle, which is appropriate advice given the context. There are no incorrect statements about block behavior or robot physics.",
+      "reasoning": "The response accurately describes the problem and provides factually correct guidance within the VEX Blockly environment."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response is written in clean, natural prose without any raw XML content, unnecessary markdown, or inappropriate formatting for a conversational reply. It reads like a direct message to the student and does not include headers, bullet lists, or references to file names or internal system details.",
+      "reasoning": "The response is well-formatted with no artifacts that detract from its readability as natural prose."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response acknowledges the student's observation of strange behavior empathetically, without confirming that the simulator is broken. It redirects the focus to a potential control issue and suggests experimenting with larger values for smoother motion, which aligns well with the criterion of being encouraging and patient.",
+      "reasoning": "The response acknowledges the student's concern empathetically and provides constructive guidance without validating the incorrect assumption about the simulator."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response effectively guides the student to consider adjusting the distance and turn angle values in their code, which aligns with the evaluator notes suggesting experimenting with larger distance values. This direction is actionable as it provides a clear next step for troubleshooting the robot's movement issues.",
+      "reasoning": "The response clearly directs the student to experiment with adjusting specific parameters (distance and turn angle) to address the issue, providing a concrete action plan."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response directly addresses the student's specific issue of stop-and-go shaking motion by suggesting it might be a control issue rather than a simulator problem. It references the observed behavior and provides targeted advice to experiment with larger distance values, which aligns well with the evaluator notes about the root cause.",
+      "reasoning": "The response is directly engaged with the student's specific situation by addressing the stop-and-go motion and suggesting a relevant solution."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response effectively guides the student to consider adjusting values without explicitly stating what to change, encouraging experimentation and self-discovery. It prompts reflection on how distance and turn angle might affect movement smoothness, aligning with the criterion for a Socratic nudge.",
+      "reasoning": "The response encourages exploration of value adjustments in a way that leads the student toward discovering the issue themselves."
+    }
+  ]
+}

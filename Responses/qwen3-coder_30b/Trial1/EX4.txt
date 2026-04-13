@@ -1,0 +1,9 @@
+Time: 2.28s
+
+[RESPONSE]
+Look at your if/else structure carefully. What happens when the robot **does** find an object vs when it **doesn't** find one? 
+
+You have the blocks in the wrong places. Think about what should happen in each case.
+
+Try swapping the blocks inside the "DO" and "ELSE" sections.
+[/RESPONSE]

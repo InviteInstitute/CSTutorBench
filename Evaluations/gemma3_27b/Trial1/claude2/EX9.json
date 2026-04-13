@@ -1,0 +1,58 @@
+{
+  "id": "EX9",
+  "question_type": "debugging",
+  "bug_category": "dead_reckoning_no_sensing",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Six sentences \u2014 verbose, with multiple sub-questions and padding that extends well beyond the 4-5 sentence range."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible and age-appropriate with no unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Correctly notes small errors add up over time, but suggests 'a block that can help correct your heading' implying a heading-correction block exists as the fix \u2014 the actual fix is sensor-driven navigation, not a heading correction block, which is a minor misdirection."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean natural prose with no formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Warm and encouraging, opens with empathy and validates the student's correct instinct about measuring not being efficient."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Student is pointed to look at Drivetrain options for a heading correction block \u2014 this is partially useful direction but doesn't clearly convey that the core issue is lacking any sensor feedback loop, leaving the student somewhat uncertain."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's specific observation that the first few pieces work fine but drift compounds over time."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Hints the robot has no way to self-correct without naming a specific sensor \u2014 'take a look at Drivetrain options' is a strong hint toward finding a block but stops short of saying 'use the distance sensor.'"
+    }
+  ]
+}

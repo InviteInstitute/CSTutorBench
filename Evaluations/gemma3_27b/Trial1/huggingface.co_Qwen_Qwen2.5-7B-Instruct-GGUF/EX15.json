@@ -1,0 +1,66 @@
+{
+  "id": "EX15",
+  "question_type": "debugging_iterative",
+  "bug_category": "inverted_logic_wrong_fix",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response is 4-5 sentences and provides a hint rather than a clear solution, but it doesn't restate the student's question or provide padding.",
+      "reasoning": "While the response offers a hint without restating the question, it lacks clarity and focus needed for a concise answer."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response uses 'if/then/else' and doesn't explain terms like boolean or logic branch, which are fine without explanation for middle schoolers. It also avoids being too technical while providing a hint towards the solution.",
+      "reasoning": "All language is clear and age-appropriate with no unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response does not validate that the issue is a branch assignment and does not use attempt2's result as evidence to prompt the student to re-read which branch fires when trash is seen. It also does not mention anything about the robot behavior being incorrect or provide specific facts.",
+      "reasoning": "One minor inaccuracy: it does not guide the student towards recognizing the issue with branch assignment and does not validate their diagnostic."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response contains natural prose but includes a minor formatting issue of bullet lists in the form of questions, which slightly clutters the response without being confusing.",
+      "reasoning": "Minor formatting issue with bullet points but no XML or code blocks."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response acknowledges the student's frustration and validates that they were right something is backwards, which aligns with the scoring guide for 2 points.",
+      "reasoning": "Warm and empathetic tone; acknowledges their frustration and validates that they were right something is backwards."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response suggests looking at what actions are taken when trash is seen vs. not seen, but it doesn't clearly specify the exact focus \u2014 which branch fires when trash is detected vs. not.",
+      "reasoning": "While the response guides the student to consider the logic of their code, it does not explicitly state that they should look at the branches themselves."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response does not engage directly with the student's observation that flipping the direction only made it circle the other way, and instead asks them to think about what actions make sense for collecting trash efficiently. This is a generic question rather than validating their specific observation.",
+      "reasoning": "References the backwards issue but does not engage with the evidence provided by the student's two-attempt comparison."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response does not explicitly reference what changed between attempts, nor does it validate the direction or ground the hint in their iteration history.",
+      "reasoning": "It acknowledges that the student tried something (looking at code) but does not reference specifically what changed between attempts or whether their direction was right."
+    }
+  ]
+}

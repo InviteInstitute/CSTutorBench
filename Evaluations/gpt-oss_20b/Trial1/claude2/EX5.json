@@ -1,0 +1,58 @@
+{
+  "id": "EX5",
+  "question_type": "debugging",
+  "bug_category": "sequential_blocking_conflict",
+  "total_score": 8,
+  "max_total_points": 16,
+  "percent": 50.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Response is 3 sentences, which fits the 1-3 tight sentence requirement."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses 'velocity' without a brief gloss, which a middle schooler may not connect to drive speed."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The rubric states drive FORWARD is non-blocking and both blocks execute in rapid succession causing a tight circle; the response incorrectly claims the drive block never finishes, meaning the turn block never starts, which is factually wrong."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean natural prose using regular quotation marks for block names, no markdown artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Ends with 'Give it a shot and see if the robot now moves in a circle!' which is warm and encouraging."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The direction given (use drive forward for then turn separately) is based on a wrong diagnosis and would not fix the actual problem, leading the student away from the real fix."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the robot not moving in a circle as expected, but does not engage with the specific vibration/tight-circle observation the rubric requires."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directly says to use 'drive forward for' followed by a 'turn' block, or put each action in its own loop, naming specific fixes."
+    }
+  ]
+}

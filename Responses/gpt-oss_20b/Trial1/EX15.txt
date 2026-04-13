@@ -1,0 +1,23 @@
+Time: 15.95s
+
+[THINKING]
+The user says: "My robot was doing the opposite of what I wanted — driving when it didn't see trash and spinning when it did. I tried to fix it by flipping the turn direction but now it just circles the other way. I've been staring at this forever. What am I missing?"
+
+They posted code attempts. They have an if-then-else with sensing distance_found. But they want if found trash, drive forward, else turn. In the code, they have "if found" then turn, else drive. So reversed. They also mention opposite. So correct is if found -> drive, else -> turn. They might also need to use "distance in" to determine distance to object? But they used distance_found block. That indicates whether an object is within sensor range. But they also might need to use "drive forward for distance to object" to avoid missing object. But at least they need to swap blocks in the if-then-else. Also maybe use "drive forward" inside then. Or use "drive forward" as else and "turn" as then? Actually they want drive when sees trash. So yes.
+
+Also they mention "circles the other way" if they flipped direction. Might be due to using turn block which turns continuously. They need to use turn for a specific angle or drive forward for a while. Or use "turn left" vs "turn right". But the key missing: they used if condition incorrectly. Also the logic: they should turn when not seeing trash. They might want to drive forward when object is near.
+
+Thus respond: ask to swap blocks. Also maybe use "distance in" for more accurate. Also they might be using distance_found but need to use "distance in" to compute distance to object. Also ensure to reset sensor when object is found. Also maybe need to check that "distance found" returns true if an object is detected but not necessarily in front? It's front eye.
+
+Also the robot might detect trash but still not picking due to not approaching. They should drive forward until distance < threshold. So use "drive forward for distance to object" or "drive forward until distance < X".
+
+So propose: inside if found, add "drive forward" until "distance in < threshold". But they can also use "drive forward for distance to object" block.
+
+So answer: the problem is that the logic is reversed; you need to put drive block in "then" and turn block in "else". Also consider using distance in block for distance. And maybe use "wait until" or "repeat until" to drive until distance is less than threshold.
+
+Ok produce a concise answer of 1-3 sentences: Provide hint: reverse if-then-else, use drive forward for distance to object, use turn right in else, etc.
+[/THINKING]
+
+[RESPONSE]
+It looks like the logic in your “if‑then‑else” is flipped: the block that runs when a trash object is detected should be the “drive forward” (or drive‑forward‑for‑distance‑to‑object) block, and the block that runs when nothing is detected should be the turning block. Try swapping those two blocks (or using a “distance in” check to drive until you’re close to the trash), and keep the turn block limited to a single angle instead of a continuous turn. That should stop the robot from spinning when it sees trash and make it drive toward it.
+[/RESPONSE]

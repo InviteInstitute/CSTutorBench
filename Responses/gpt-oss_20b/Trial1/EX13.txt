@@ -1,0 +1,23 @@
+Time: 11.23s
+
+[THINKING]
+The user says: "I've been trying to fix my code on my own but I'm stuck. First it would only do one thing and stop, so I tried adding a loop — but now it just drives forever when it sees trash and never turns at all. What am I doing wrong?"
+
+They provide two attempts: attempt 1: when started, if distance found then drive forward; else turn right. This stops after first iteration because they used when started block only once; they need a loop around the if else, maybe forever or repeat until battery runs out. They need to detect distance sensor condition to drive until not found; maybe use "drive forward for distance to object" or use "drive until not found" logic.
+
+Attempt 2: they added a loop inside the DO branch but that causes infinite driving when found because the loop never ends. They didn't loop the if condition itself; the loop should wrap the whole if block so that after drive, it re-evaluates sensor. Also the else part may not execute because the condition remains true while in loop; but they need to check sensor inside loop.
+
+The guidance: suggest using a forever loop that contains the if-else block. Use "drive forward for distance to object" or "drive forward" but after drive, loop back. Also note about using "distance found" block which returns true when object within range. The loop must be outside.
+
+Explain that adding a loop inside the DO block only repeats driving, not re-evaluating sensor. So restructure: when started -> forever -> if distance found -> drive forward for distance to object (or drive forward) else -> turn right. Also maybe use "drive forward for distance to object" to avoid missing object. Also maybe use "set drive timeout" or break.
+
+So answer: You need loop around if else. Also maybe use "drive forward for distance to object" block to avoid missing detection.
+
+Will give 1-3 sentences. Let's produce concise guidance.
+
+
+[/THINKING]
+
+[RESPONSE]
+Try wrapping the whole “if‑then‑else” in a **forever** loop (not just the drive block). Then each time the loop runs it will re‑check the distance sensor: if it’s true drive forward (preferably “drive forward for distance to object” to avoid missing the trash), otherwise turn right. This way the robot will keep looping until the battery timer runs out.
+[/RESPONSE]

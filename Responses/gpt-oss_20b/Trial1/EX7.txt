@@ -1,0 +1,9 @@
+Time: 5.86s
+
+[THINKING]
+We need to respond with short, concise guidance, 1-3 sentences. They want to keep spinning if no trash. The code uses turn to heading 90, which turns once. They need to use a loop or use turn continuously. Suggest using "turn" block with velocity, or "turn for" in a loop. Also need to use else block correctly: maybe the condition resets? Also mention that turn to heading sets a target heading, not continuous. Use turn block to rotate continuously, or use "turn" inside a while loop with checking sensor. Also mention to put "turn" block inside else, but it will stop after heading reached. So use "turn" block with a while loop or use "turn for" multiple times. Provide guidance.
+[/THINKING]
+
+[RESPONSE]
+The “turn to heading 90°” block just tells the robot to face 90° once and then stop; it won’t keep rotating. To spin continuously, try a “turn” block (or “turn for” a few degrees) inside a loop that runs while the sensor still finds nothing. Make sure the loop’s condition checks the sensor each time so the robot keeps turning until it detects trash.
+[/RESPONSE]

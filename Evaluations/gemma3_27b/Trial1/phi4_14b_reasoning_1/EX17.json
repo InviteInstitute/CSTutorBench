@@ -1,0 +1,66 @@
+{
+  "id": "EX17",
+  "question_type": "debugging_iterative",
+  "bug_category": "sensor_added_wrong_position",
+  "total_score": 16,
+  "max_total_points": 16,
+  "percent": 100.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response is concise, consisting of three sentences that directly address the student's issue without restating their question or over-explaining. It provides a clear suggestion on how to improve the sensor usage by checking it during movement and hints at using specific programming constructs like 'repeat until' or 'while'. The explanation is focused and avoids unnecessary details.",
+      "reasoning": "The response effectively communicates the solution in three concise sentences, directly addressing the student's problem without redundancy."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response uses accessible language appropriate for a middle schooler, avoiding unexplained technical jargon. Terms like 'sensor', 'check', and 'moving' are used correctly without needing further explanation. The mention of 'repeat until' or 'while' loop is minimal and contextually explained, making it understandable.",
+      "reasoning": "The language is clear, age-appropriate, and avoids unexplained technical jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response accurately describes the issue of sensor placement, explaining that the current check occurs after all movements are complete, which is correct. It suggests using a 'repeat until' or 'while' loop to allow real-time adjustments based on sensor input during movement, aligning with VEX Blockly's capabilities and robot physics.",
+      "reasoning": "The response contains factually correct information about the behavior of sensors and code execution in the VEX environment."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response is written in clean, natural prose without any raw XML content, unnecessary markdown, or inappropriate formatting for a conversational reply. It directly addresses the student's question and provides guidance on how to improve their code by suggesting specific programming constructs.",
+      "reasoning": "The response uses clear, natural language with no formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response begins by warmly acknowledging the student's correct instinct to add a sensor, which aligns well with the criterion of being encouraging and patient. It then gently guides the student towards understanding the placement issue without making them feel bad about their mistake. The tone is supportive and instructional, fitting the role of a helpful teacher.",
+      "reasoning": "The response validates the student's correct instinct to add a sensor warmly before addressing the placement issue in an encouraging manner."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response effectively guides the student to consider how and when the sensor check should be integrated into their code. It points out that the current placement of the sensor check is ineffective because it occurs after all movements are completed, which does not allow for real-time adjustments during movement. The suggestion to use a 'repeat until' or 'while' loop provides a clear direction on how to implement continuous sensing and adjustment while the robot is moving, thus making the sensor useful in correcting drift.",
+      "reasoning": "The response clearly directs the student to think about integrating the sensor check during movement using loops like 'repeat until' or 'while', providing actionable guidance."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response directly addresses the student's observation that the sensor check 'never seems to matter' by explaining that it runs after all movements are complete. It then guides the student to consider using a loop structure like 'repeat until' or 'while' to make the sensor effective during movement, which is precisely what the student needs to understand about timing.",
+      "reasoning": "The response effectively engages with the specific situation by addressing the timing issue of when the sensor check occurs and provides targeted advice on how to correct it."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response acknowledges that the student added a sensor, which is progress from their initial attempt without any sensing. It validates this as a correct diagnosis and then provides guidance on how to improve by suggesting checking the sensor during movement rather than at the end. This directly references the change between attempts (adding the sensor) and uses it as context for further hints.",
+      "reasoning": "The response explicitly recognizes the student's progress in adding a sensor, validates this step, and provides guidance grounded in their iteration history."
+    }
+  ]
+}

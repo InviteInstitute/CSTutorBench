@@ -1,0 +1,58 @@
+{
+  "id": "EX3",
+  "question_type": "debugging",
+  "bug_category": "blocking_drive_no_termination",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Four sentences; focused but slightly over the 1-3 sentence ideal."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is clear and age-appropriate with no unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response misdiagnoses the problem: it implies the wait_until block can finish and the robot continues past it, but the actual bug is that the indefinite drive block never completes so wait_until is never reached at all. This is a factually wrong claim about the code's execution order."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean conversational prose with no formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Warm and patient framing appropriate for a middle school student."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Suggests adding an alternate path, but because the diagnosis is wrong, this direction would not lead the student to the actual fix of examining whether the drive block ever stops."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the robot driving forward and falling off, but the framing around wait_until is incorrect, making the engagement with the specific situation only partial."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Hints at restructuring without explicitly naming the fix, but the hint points toward the wrong diagnosis so the student would not be nudged toward examining the drive block itself."
+    }
+  ]
+}

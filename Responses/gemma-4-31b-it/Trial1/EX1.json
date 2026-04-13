@@ -1,0 +1,34 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "*   User's goal: Collect trash in Coral Reef Cleanup.\n    *   User's problem: Robot does one action (turns a bit) and then stops.\n    *   User's logic: \"drive if it sees trash or turn if it doesn't.\"\n    *   Code analysis:\n        *   `when started`\n        *   `if distance found object? then drive forward else turn right`\n    *   Issue: The `if-then-else` block is not inside a loop. It runs exactly once when the program starts and then finishes.\n\n    *   Kind and experienced tutor.\n    *   Middle school level.\n    *   Short and concise (1-3 sentences).\n    *   Do not give answers away.\n    *   Apply learning strategies (guiding, questioning).\n\n    *   The robot only checks the condition once.\n    *   To make it check continuously, it needs a loop.\n    *   Reference table has `forever`, `repeat`, `while`, `repeat until`.\n\n    *   *Draft 1:* You forgot a loop! Put your if-statement inside a forever block so it keeps checking. (Too direct, gives answer).\n    *   *Draft 2:* Your robot is only checking for trash one time at the very beginning. How can you tell the robot to keep checking over and over again? (Better).\n    *   *Draft 3:* Right now, your robot checks for trash once and then finishes its program. Which block from the Control category would allow it to repeat that check continuously? (Good, guides to the category and the concept).",
+            "thought": true
+          },
+          {
+            "text": "Right now, your robot checks for trash only once at the very beginning and then finishes its program. Which block from the Control category would allow the robot to repeat that check continuously?"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 5467,
+    "candidatesTokenCount": 36,
+    "totalTokenCount": 5852,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 5467
+      }
+    ],
+    "thoughtsTokenCount": 349
+  },
+  "modelVersion": "gemma-4-31b-it",
+  "responseId": "qjPRadbdEIyn_uMPgZuGgQQ"
+}

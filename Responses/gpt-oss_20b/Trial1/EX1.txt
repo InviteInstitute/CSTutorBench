@@ -1,0 +1,15 @@
+Time: 33.43s
+
+[THINKING]
+The user: code: on started event, single if-then-else. They want continuous reaction. Need loop (forever or repeat). Also sensor "distance found" not persistent? They only check once. Should use while loop or forever block. Suggest adding a forever loop after the when started. Also sensor returns true when an object is within range. They used distance found, but might need to use "front eye near object?"? The problem: robot just turns a little then stops. Because drive block is continuous, but not stopping? The drive forward block continues until stopped; but if no condition to stop, will run forever. But after turning, nothing triggers again. They need loop. Also might need to set a timeout or use "drive for" with distance to object sensor.
+
+Need to guide: check event block, use loop. Also check that "distance found" returns true while object is in sensor range, but might be false initially. Add sensor sensor? Actually "distance found" returns true when object detected within range. The if-else only executes once at start; need a loop. Use "forever" or "repeat until" with wait. Also "drive forward" block will keep driving until something else interrupts; maybe the turn block after turn will not run until after drive stops; but drive never stops because no stop. So robot stuck driving, but initial condition maybe false so turns once then stops. Need to use drive forward for distance. Provide hints: add a forever loop; put the if inside; maybe add "stop driving" or set drive timeout.
+
+Also ask if they need to reset sensor. Provide hints.
+
+Let's respond with 1-3 sentences, guiding.
+[/THINKING]
+
+[RESPONSE]
+It sounds like the `if‑then‑else` only runs once—right when the project starts. Wrap that whole block in a loop (e.g., a Forever or Repeat‑until) so the robot keeps checking the sensor each time. Also remember that a plain `drive` block keeps going until something else stops it; you might want a `drive for distance to object` or a `stop driving` after the turn to give the sensor a chance to re‑detect. Try adding a loop first and see if the robot starts reacting continuously.
+[/RESPONSE]

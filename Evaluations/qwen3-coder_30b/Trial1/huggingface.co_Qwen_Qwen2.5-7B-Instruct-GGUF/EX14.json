@@ -1,0 +1,66 @@
+{
+  "id": "EX14",
+  "question_type": "debugging_iterative",
+  "bug_category": "blocking_command_still_too_long",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.8,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response is 5 sentences and provides additional guidance without restating the student's question or making it too long.",
+      "reasoning": "While concise, it could be shorter by removing the part about testing a much smaller distance."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response uses 'blocking command' and 'polling' without explanation, which are technical terms. It also provides a brief gloss on these terms but does not explain them further.",
+      "reasoning": "Uses one term ('blocking command') without explanation, otherwise clear and accessible."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response does not contain a factually wrong claim about how the code or robot behaves, but it doesn't fully validate the student's reasoning either. It suggests testing smaller distances without explicitly acknowledging that drive_for is still blocking regardless of distance.",
+      "reasoning": "While the response avoids incorrect statements and encourages further experimentation, it does not fully correct the conceptual gap regarding block behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response does not contain any formatting artifacts and reads as natural prose, which aligns well with the scoring guide.",
+      "reasoning": "Natural prose without any formatting issues or unnecessary markdown."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response acknowledges the student's improvement and encourages them to continue experimenting, which is a patient and encouraging tone.",
+      "reasoning": "The response validates the student's progress by mentioning their adjustment and then guides them further with specific suggestions."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response provides a clear direction for the student to test smaller distances and think about the necessary movement versus sensor detection range, which gives actionable guidance.",
+      "reasoning": "The response clearly guides the student on what to look at or try next by suggesting specific distance values and encouraging them to consider the sensor's role."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response does not directly engage with the 2000mm vs 500mm comparison made by the student and instead provides generic advice about adjusting the distance. It also doesn't reference the specific values or the blocking issue.",
+      "reasoning": "References the distance issue but does not engage specifically with the 2000mm vs 500mm values."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response does not explicitly reference what changed between attempts, nor does it validate that reducing from 2000mm to 500mm was correct reasoning. Instead, it focuses on suggesting a new value for the student to try without acknowledging their previous efforts.",
+      "reasoning": "Acknowledges the student tried something but does not reference what specifically changed or whether their direction was right."
+    }
+  ]
+}

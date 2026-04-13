@@ -1,0 +1,9 @@
+Time: 3.30s
+
+[RESPONSE]
+Great observation about the robot going off the map! Let me ask you something to help figure this out: 
+
+What do you think happens when the robot drives off the edge of the map? The bumper sensor is located on the robot itself - does it detect the edge of the map or just objects in front of it?
+
+Try thinking about how you might use the distance sensor or position sensing to detect when you're getting close to the edge instead of relying on the bumper. What other sensors could help you know when you're near the boundary?
+[/RESPONSE]

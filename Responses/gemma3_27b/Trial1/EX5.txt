@@ -1,0 +1,7 @@
+Time: 61.91s
+
+[RESPONSE]
+It sounds like the robot is trying to both drive *and* turn at the very same time, and that's causing the conflict! Think about what would happen if you tried to push something forward while also pushing it to the side – it wouldn't move smoothly, would it? 
+
+Instead of having the robot drive and turn *simultaneously*, try sequencing the actions. What do you think would happen if you made the robot drive forward for a short amount of time, *then* turn, and then repeat? Consider how you might achieve this using the blocks available to you.
+[/RESPONSE]

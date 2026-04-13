@@ -1,0 +1,11 @@
+Time: 3.11s
+
+[RESPONSE]
+Great question! You're on the right track with using the "else" statement to make the robot turn when it doesn't see trash. 
+
+Think about what happens when the robot turns to 90 degrees - does it keep turning, or does it stop? 
+
+What would happen if you added a way to make the robot keep turning in a circle? 
+
+Try using a different turn block that keeps turning continuously, or see if you can make the robot turn to a new heading each time it doesn't find trash.
+[/RESPONSE]

@@ -1,0 +1,58 @@
+{
+  "id": "EX14",
+  "question_type": "debugging_iterative",
+  "bug_category": "blocking_command_still_too_long",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Four sentences; focused but slightly over the 1-3 sentence ideal."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is clear and age-appropriate; no unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response attributes the problem to the robot overshooting the trash, which is incorrect. The actual bug is that drive_for is a blocking call regardless of distance — the sensor cannot check during any drive_for execution. Framing it as an overshoot problem misleads the student toward the wrong fix."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean conversational prose with no formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Validates the student's effort with 'It's great you're experimenting' and 'was a good step' before redirecting."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Asks about other blocks that could stop when an object is found, but because the framing is about overshoot rather than blocking, the direction is partially misleading."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References 500mm and calls it a good step, but does not engage with the 2000mm vs. 500mm comparison the student made to draw out that the issue is the type of block rather than the number."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Validates that reducing the distance was 'a good step' but does not explicitly reference both values (2000mm to 500mm) or use the comparison to draw out that distance is not the root issue — just that the blocking nature of drive_for is."
+    }
+  ]
+}

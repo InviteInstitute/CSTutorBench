@@ -1,0 +1,7 @@
+Time: 18.13s
+
+[RESPONSE]
+You're on the right track with checking for trash, but your robot only checks once at the start! Think about how you can make it keep checking for trash while it's moving. What block could repeat your trash-checking behavior over and over?
+
+Try adding a loop around your if-then-else block to make it check continuously. What happens if you put your trash detection inside a forever loop?
+[/RESPONSE]

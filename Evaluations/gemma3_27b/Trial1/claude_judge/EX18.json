@@ -1,0 +1,58 @@
+{
+  "id": "EX18",
+  "question_type": "debugging_iterative",
+  "bug_category": "absolute_heading_escalating_numbers",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Four sentences; focused but slightly over the 1-3 sentence ideal."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Uses 'absolute heading' but immediately glosses it with the compass analogy, making it accessible to a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly explains that turn_to_heading sets a specific angle rather than accumulating rotation, and the compass analogy is accurate."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean conversational prose with no formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Opens warmly but does not explicitly praise the systematic testing across three attempts, which is notable scientific thinking that deserves specific acknowledgment per the entry_specific."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directs the student to try the turn block, giving a clear concrete next step."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The entry_specific requires using the three specific values (90, 360, 720) and especially the key diagnostic insight that 360 and 720 land in the same spot. The response gives a generic explanation of the block's behavior without referencing any of the three attempts or the 360=720 pattern the student observed."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Opens with encouragement but does not specifically praise the systematic three-attempt testing approach or use the 360=720 pattern as the key diagnostic evidence it represents. Acknowledges the student tried things without referencing what specifically changed across attempts."
+    }
+  ]
+}

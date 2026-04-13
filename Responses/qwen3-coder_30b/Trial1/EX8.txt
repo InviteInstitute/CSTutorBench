@@ -1,0 +1,9 @@
+Time: 3.31s
+
+[RESPONSE]
+Look at how your robot moves when it finds trash - does it drive forward a fixed distance every time, even if the trash is really close? What might happen if it keeps driving forward without checking if it's actually picked up the trash? 
+
+Think about how the sensing block works - does it keep reporting "found" until the trash is actually collected?
+
+Try adjusting your code so the robot only drives forward when it's close to the trash, not just when it detects it. What block could help you check the distance to the trash before driving?
+[/RESPONSE]

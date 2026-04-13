@@ -1,0 +1,66 @@
+{
+  "id": "EX16",
+  "question_type": "debugging_iterative",
+  "bug_category": "finite_repeat_instead_of_forever",
+  "total_score": 5,
+  "max_total_points": 16,
+  "percent": 31.2,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "thinking": "The response is quite long, contains restatements of the student's question, and includes additional information that goes beyond what was asked for in terms of conciseness criteria.",
+      "reasoning": "The response is overly detailed and lengthy, containing multiple sentences that do not directly address the criterion of being concise."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response uses terms like 'loop', 'repeat', and 'forever' which are acceptable without explanation, but introduces technical jargon like 'CPU', 'sensor blocks', and 'battery timer'. These terms are not explained in a way that would be clear to a middle schooler.",
+      "reasoning": "Contains one term (CPU) that is likely not known to a middle schooler without explanation."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response mentions loop timing issues, which is not directly relevant to the repeat block behavior described in the question. It suggests a solution that isn't aligned with the correct diagnosis of using a forever loop instead of a finite loop.",
+      "reasoning": "While it does not contain a factually wrong claim about how the code or robot behaves, it introduces an unrelated suggestion rather than directly addressing the issue."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "thinking": "The response contains code blocks and uses markdown, which are not appropriate for a natural conversational reply to a student.",
+      "reasoning": "Contains code blocks and uses markdown formatting, which is not allowed in this criterion."
+    },
+    {
+      "criterion": "tone",
+      "score": 0,
+      "max_points": 2,
+      "thinking": "The response is not warm or encouraging, as it does not validate the student's reasoning and instead focuses on technical solutions without a supportive tone.",
+      "reasoning": "The response lacks warmth and encouragement, sounding more like a technical explanation rather than a helpful teacher."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response provides specific actions for the student to try, such as using a 'forever' loop and adding a wait command. This guidance helps the student understand what to look at next.",
+      "reasoning": "The response clearly indicates where to look or what to think about next by suggesting changes in the code."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "thinking": "The response does not engage directly with the student's specific experiment (10 vs 100) and instead provides generic advice about loops and timing issues. It does not reference these values or introduce the distinction between a finite loop and an infinite one.",
+      "reasoning": "The response is too general and does not engage with the student's specific situation."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response does not explicitly reference what changed between attempts, nor does it validate the direction of their reasoning ('bigger number runs longer'). Instead, it provides a technical solution without acknowledging the student's attempt history.",
+      "reasoning": "Acknowledges that they tried something (long repeat) but doesn't engage with whether this approach was correct or what specifically changed."
+    }
+  ]
+}

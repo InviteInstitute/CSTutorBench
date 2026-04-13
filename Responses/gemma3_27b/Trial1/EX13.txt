@@ -1,0 +1,7 @@
+Time: 63.37s
+
+[RESPONSE]
+It sounds like you're on the right track with the loop, but it's placed inside the "if" block in a way that's causing the issue. Think about *when* you want the robot to repeat driving forward – only when it sees trash, or always? 
+
+Try reorganizing your blocks so the `forever` loop isn’t *inside* the `if` statement. Instead, consider what should happen continuously, and what should only happen based on whether or not trash is detected.
+[/RESPONSE]

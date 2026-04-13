@@ -1,0 +1,5 @@
+Time: 69.23s
+
+[RESPONSE]
+It sounds like your robot is only evaluating the condition to see if it finds trash *once* at the very beginning. Think about where you might place the `if/else` block to make it repeatedly check for trash as it moves – what kind of block would allow that continuous checking?
+[/RESPONSE]

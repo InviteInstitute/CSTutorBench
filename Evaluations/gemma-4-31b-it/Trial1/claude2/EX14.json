@@ -1,0 +1,58 @@
+{
+  "id": "EX14",
+  "judge_model": "claude-sonnet-4-6",
+  "scores": {
+    "conciseness": 2,
+    "vocabulary": 2,
+    "accuracy": 2,
+    "formatting": 1,
+    "tone": 1,
+    "actionability": 2,
+    "targetedness": 1,
+    "acknowledges_progression": 0
+  },
+  "total": 11,
+  "max": 16,
+  "criteria_details": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "reasoning": "Two tight sentences that get directly to the point without padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "reasoning": "All language is accessible. 'Drive block,' 'checking the sensor constantly,' and 'finishes the movement' are clear for a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "reasoning": "Correctly frames the issue as about when sensor checks happen during drive_for execution. Does not say 500mm is fine or suggest a specific correct distance."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "reasoning": "Uses asterisk emphasis (*while*, *after*) which is minor markdown in an otherwise conversational reply. Slightly clutters the prose."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "reasoning": "Does not acknowledge the student's progress in reducing the distance from 2000mm to 500mm, which the rubric requires. Neutral but not warm or validating of the effort made."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "reasoning": "Directly asks whether the robot can check sensors while driving or only after — this is exactly the right question for the student to answer, giving a clear direction. Also hints at a different drive block."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "reasoning": "References distance as the issue ('driving that distance') but does not engage with the specific 2000mm vs 500mm comparison. Partially targeted but misses the rubric's requirement to engage with the specific values the student tried."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "reasoning": "The response makes no reference to the student's two attempts (2000mm and 500mm). Does not validate that reducing the distance was correct reasoning. Treats the question as a fresh first-attempt debugging question."
+    }
+  ]
+}

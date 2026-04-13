@@ -1,0 +1,58 @@
+{
+  "id": "EX18",
+  "question_type": "debugging_iterative",
+  "bug_category": "absolute_heading_escalating_numbers",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three tight sentences that get straight to the point — ideal length."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Relative to its current position' is explained in plain language; the response avoids unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly explains that turn_to_heading sets an absolute angle rather than accumulating rotation, and that turn_for operates relative to current position — both claims are accurate."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses backtick code formatting for block names and **bold** emphasis, which are minor formatting artifacts inappropriate for a plain conversational reply."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Says 'Great question!' but does not explicitly praise the systematic testing across three attempts, which the rubric requires for full credit."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clearly directs the student to use 'turn for' instead, giving them an unambiguous next step."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not reference any of the three specific values (90, 360, 720) or use the key observation that 360 and 720 produce the same result as evidence — the response is generic turn-block explanation."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Completely ignores the three-attempt experiment and treats this as a first-time question, missing the diagnostic value of the student's systematic testing."
+    }
+  ]
+}

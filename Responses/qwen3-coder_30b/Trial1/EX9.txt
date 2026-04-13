@@ -1,0 +1,11 @@
+Time: 4.51s
+
+[RESPONSE]
+You're right that measuring each piece perfectly would be time-consuming! Think about how you can make your robot more accurate without measuring every single distance. 
+
+What happens if you use a sensor to detect when you've reached an object, instead of driving a fixed distance? This way, you don't have to worry about small errors in distance measurement.
+
+Try using a sensing block to detect when you're near trash, then drive forward just enough to pick it up. This will make your robot more precise than using fixed distances.
+
+Look at the sensing blocks in your toolbox - do you see any that can help you detect when you're near an object?
+[/RESPONSE]

@@ -1,0 +1,66 @@
+{
+  "id": "EX8",
+  "question_type": "debugging",
+  "bug_category": "micro_step_jitter",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.2,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "thinking": "The response is overly long and includes multiple suggestions, which are not necessary for a concise answer.",
+      "reasoning": "The response is too lengthy and includes additional advice beyond what was asked."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response uses terms like 'sensing block' and 'distance to the trash,' which are technical jargon not explained here, making it difficult for a middle schooler to understand without further explanation.",
+      "reasoning": "Contains one term (sensing block) that would likely need explaining to a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response does not contain a factually incorrect claim about how the code or robot behaves, but it does not fully address the specific issue of the very short blocking moves causing visible stuttering. It suggests adjusting the code to only drive when close to trash, which is not directly addressing the root cause.",
+      "reasoning": "One minor inaccuracy as it does not directly address the root cause of the problem."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response does not contain any formatting artifacts like XML, code blocks, or unnecessary markdown. It reads as natural prose and provides clear guidance to the student.",
+      "reasoning": "Clean, natural prose with no formatting issues."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response does not acknowledge the strange-looking behavior empathetically and instead redirects to troubleshooting without validating any assumptions.",
+      "reasoning": "While the response is helpful in redirecting the student towards a solution, it lacks empathy for the student's frustration."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response provides a clear direction for the student to think about and experiment with, specifically focusing on adjusting the code to check distance before driving.",
+      "reasoning": "Student is directed to consider how the robot's movement relates to its sensing mechanism and to adjust the code accordingly."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "thinking": "The response does not directly engage with the student's specific observed behavior of stop-and-go shaking motion or reference the details of their code.",
+      "reasoning": "Lacks references to the student's specific problem and stops moving pattern."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response asks students to think about their robot's behavior and the sensing mechanism, which guides them towards understanding why a small step size might cause issues without directly stating it. It also encourages them to experiment with code adjustments by suggesting they check the distance to the trash before driving.",
+      "reasoning": "The response leads students to think about their robot's behavior and the sensing mechanism without explicitly mentioning the issue or solution."
+    }
+  ]
+}

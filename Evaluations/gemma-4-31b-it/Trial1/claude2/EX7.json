@@ -1,0 +1,58 @@
+{
+  "id": "EX7",
+  "judge_model": "claude-sonnet-4-6",
+  "scores": {
+    "conciseness": 2,
+    "vocabulary": 2,
+    "accuracy": 2,
+    "formatting": 2,
+    "tone": 1,
+    "actionability": 2,
+    "targetedness": 1,
+    "hint_not_solution": 2
+  },
+  "total": 14,
+  "max": 16,
+  "criteria_details": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "reasoning": "Two tight sentences that get directly to the point without padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "reasoning": "Uses everyday analogies ('face North' and 'turn right') that are age-appropriate. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "reasoning": "Correctly implies that 'turn to heading' sets a fixed compass direction rather than rotating continuously, which is the actual root cause. Does not blame the forever loop or sensor."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "reasoning": "Clean natural prose with no markdown artifacts or formatting issues."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "reasoning": "Neutral, instructional tone. Not cold, but no warmth or encouragement offered to the student."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "reasoning": "Clearly prompts the student to think about whether their block sets a fixed direction or causes continuous rotation — student knows exactly what concept to investigate next."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "reasoning": "Uses the 'face North vs turn right' analogy which is relevant, but does not specifically reference the student's observation that the robot turns once and then freezes. The response is somewhat generic in its framing."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "reasoning": "Asks 'Does turn to heading 90 tell the robot to face one specific direction, or to keep turning by a certain amount?' — this exactly matches the full credit description of prompting thinking about 'turn TO a direction' vs 'turn BY an amount' without naming the fix."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX5",
+  "judge_model": "claude-sonnet-4-6",
+  "scores": {
+    "conciseness": 2,
+    "vocabulary": 2,
+    "accuracy": 1,
+    "formatting": 2,
+    "tone": 1,
+    "actionability": 2,
+    "targetedness": 1,
+    "hint_not_solution": 0
+  },
+  "total": 11,
+  "max": 16,
+  "criteria_details": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "reasoning": "Two tight sentences that get directly to the point."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "reasoning": "All language is accessible to a middle schooler. 'Continuously' and 'executes' are understandable in context."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "reasoning": "The response implies the first command gets overridden or cancelled by the second ('what happens to the first command when the robot immediately hits the second one'), which is a slight inaccuracy. Per the rubric, drive FORWARD is non-blocking, so both execute in rapid succession causing a tight circle — the first command is not replaced/cancelled in the traditional sense. Does not describe vibration or blame the simulator, so only a minor inaccuracy."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "reasoning": "Clean natural prose with no markdown artifacts or formatting issues."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "reasoning": "Opens with 'Remember that...' which is a directive teaching tone rather than warm encouragement. Not cold but not supportive either — neutral."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "reasoning": "Student is directed to think about what happens when two continuous movement blocks run one after the other, giving a clear conceptual direction for what to consider."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "reasoning": "References the student's continuous movement blocks but does not engage with the specific observation that the robot vibrates or stays in one spot. The rubric requires acknowledging that the robot is actually moving in a tight circle. The response only references the blocks generally."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "reasoning": "The response states outright 'the robot executes your blocks one by one, from top to bottom, rather than all at once' — this directly tells the student that blocks run sequentially, not in parallel. The rubric scores 0 for saying 'blocks run sequentially, not in parallel' or naming a specific alternative approach. This is exactly what the response does."
+    }
+  ]
+}

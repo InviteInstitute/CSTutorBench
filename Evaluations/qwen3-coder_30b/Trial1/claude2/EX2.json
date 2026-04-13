@@ -1,0 +1,58 @@
+{
+  "id": "EX2",
+  "question_type": "debugging",
+  "bug_category": "blocking_command_drive_for",
+  "total_score": 7,
+  "max_total_points": 16,
+  "percent": 43.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response contains 7 sentences including padding ('Great question!') and excessive restatement of the student's problem, well above the 6+ threshold for 0 points."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Language is accessible to a middle schooler with no unexplained technical jargon; 'blocking command' is never used."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The suggestion to 'put a sensor check inside your drive command' is factually wrong in VEX Blockly — sensor checks cannot be embedded inside drive commands — and this misleads the student away from the correct fix."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Uses bold markdown (**without checking if it's still finding the trash**, **while**) which is inappropriate for a conversational reply to a student."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Generally warm but validates the student's incorrect framing ('You're right that the robot should check for sensors while driving'), making it only neutral rather than fully encouraging."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Points the student toward thinking about what happens during the 2000mm drive, which is partially correct, but the suggestion to put a sensor check inside the drive command is a wrong direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the specific 2000mm drive and the student's observation that sensors are ignored during driving, engaging with the specific scenario."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Hints that sensor checking is blocked during the long drive without explicitly naming drive_for as a blocking command, stopping short of directly naming the fix."
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+Time: 55.82s
+
+[RESPONSE]
+That’s a great question – understanding your sensor is key! Think about how you use a flashlight; does it light up everything around you, or just where you point it? Try testing what happens when trash is *not* directly in front of the robot. Does your robot detect it, or do you need to help it "look around"?
+[/RESPONSE]

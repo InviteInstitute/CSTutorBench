@@ -1,0 +1,58 @@
+{
+  "id": "EX18",
+  "question_type": "debugging_iterative",
+  "bug_category": "absolute_heading_escalating_numbers",
+  "total_score": 16,
+  "max_total_points": 16,
+  "percent": 100.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response is concise, using three sentences to clearly explain why larger numbers don't result in more rotation and suggests an alternative solution."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The language is clear and age-appropriate, explaining technical terms like 'absolute gyro heading' in a way that middle schoolers can understand."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response accurately explains that 'turn_to_heading' sets an absolute heading, and headings wrap at 360\u00b0, making 360\u00b0 and 720\u00b0 equivalent to 0\u00b0."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response is written in clean, natural prose without any formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response praises the student's systematic testing approach and explains the concept clearly, maintaining an encouraging and patient tone."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response clearly directs the student to try a different block that accumulates rotation, providing actionable next steps."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response directly uses the student's data, especially noting that 360 and 720 produce the same result, to explain how the 'turn to heading' block works."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response explicitly references the student's attempts, validates their systematic testing approach, and uses the pattern observed in those attempts to explain the concept of absolute vs. relative headings."
+    }
+  ]
+}

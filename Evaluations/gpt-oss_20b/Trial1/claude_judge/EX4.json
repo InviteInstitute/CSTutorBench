@@ -1,0 +1,58 @@
+{
+  "id": "EX4",
+  "question_type": "debugging",
+  "bug_category": "inverted_logic",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three tight sentences that address the issue without restating or padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible — uses 'DO' and 'ELSE' as block labels which are visible in the interface, and 'if-then-else' is standard, age-appropriate."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the DO branch runs when the sensor sees something (true condition) and turning is happening there instead of driving — accurately diagnoses the inverted logic."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses italics for 'DO' and 'ELSE' which are minor markdown formatting artifacts in what should be plain prose."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Does not validate the student's instinct that they mixed up blocks — the student specifically said 'I think I mixed up my blocks' and the response doesn't acknowledge that insight positively, earning only neutral credit."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clearly directs the student to check which block is in DO vs ELSE, and confirms drive forward should be the response when the sensor detects an object."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's specific observation (turning when sees trash, driving when doesn't) and connects it to the if-then-else branch logic."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Explicitly states 'drive forward should be the response when the sensor detects an object' — directly tells the student the fix rather than guiding them to discover it."
+    }
+  ]
+}

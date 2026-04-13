@@ -1,0 +1,13 @@
+Time: 8.93s
+
+[THINKING]
+We need to provide a concise response, 1-3 sentences, guiding. The user wants to improve score by collecting trash faster. Suggest optimization: maybe use drive forward for distance to object instead of generic drive for distance; use set drive velocity higher; use more efficient turning strategy; use sensors to turn less; maybe use 'set drive heading' or 'turn to heading'. But keep simple. Should not give full answer but guide. Also refer to reference table. Use suggestion: try turning more sharply, or use smaller distance increments, or use "drive for distance to object" block. Encourage them to think about battery life: increase drive velocity or turn faster.
+
+Let's propose: check if they are using max velocity; set drive velocity to 100%. Or use "turn to heading" to face next trash. Or add small wait after collecting. Use "drive forward for distance to object" which may be more consistent. Also "drive forward for distance to object" block is available.
+
+Let's craft: "Have a look at the 'drive for distance to object' block in the Drivetrain category; replacing your current drive block could reduce missed pickups. Also, experiment with setting the drive velocity to the maximum (100%) so the robot moves quicker. Try tweaking your turning angle or using 'turn to heading' to align better before moving." Keep 1-3 sentences.
+[/THINKING]
+
+[RESPONSE]
+Try swapping the simple “drive forward for distance” block for the “drive for distance to object” block in the Drivetrain category—this keeps the robot moving until it reaches the trash, which often catches it faster. Also, check that you’ve set the drive velocity to the maximum (100 %) so the robot uses its full speed. Finally, consider using a “turn to heading” or a smaller right‑angle turn so the robot reorients more quickly and spends less time spinning before heading back for the next trash.
+[/RESPONSE]

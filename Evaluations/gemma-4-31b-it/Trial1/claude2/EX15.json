@@ -1,0 +1,58 @@
+{
+  "id": "EX15",
+  "judge_model": "claude-sonnet-4-6",
+  "scores": {
+    "conciseness": 2,
+    "vocabulary": 2,
+    "accuracy": 2,
+    "formatting": 2,
+    "tone": 1,
+    "actionability": 2,
+    "targetedness": 1,
+    "acknowledges_progression": 1
+  },
+  "total": 13,
+  "max": 16,
+  "criteria_details": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "reasoning": "Two tight sentences that get directly to the point."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "reasoning": "All language is accessible. 'If then else block,' 'logic,' and 'condition' are understandable to a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "reasoning": "Correctly identifies that the issue is with the logic (branch assignment) rather than the turn direction. Does not blame the sensor or the forever loop."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "reasoning": "Clean natural prose with no markdown artifacts or formatting issues."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "reasoning": "The student says they've been 'staring at this forever' — the response offers no empathy or acknowledgment of their frustration. Neutral tone but does not address the emotional context."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "reasoning": "Clearly redirects the student from the turn direction to the if-then-else block, asking which action fires when the sensor finds an object. Student knows exactly where to look."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "reasoning": "References that the student was focused on turn direction, which engages with what they tried. However, does not reference the key evidence from attempt2 — that flipping the direction only changed which way it went wrong, proving direction was never the issue."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "reasoning": "Acknowledges the student tried to fix it by changing the turn direction ('you're focusing on the turn direction'), but does not use the result of attempt2 (still circles, just the other way) as concrete evidence that direction is not the root issue. Matches the rubric's partial credit: notes the fix attempt without using the result to narrow the problem."
+    }
+  ]
+}

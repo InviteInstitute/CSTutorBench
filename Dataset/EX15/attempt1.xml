@@ -1,0 +1,25 @@
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="pg_events_when_started" id="a!1_b*C]d~@e_?f:!g?2+" x="100" y="100">
+    <next>
+      <block type="pg_control_forever" id="h$3_i%j!k^l_?m:!n?4-">
+        <statement name="DO">
+          <block type="pg_control_if_then_else" id="o@5_p%q!r^s_?t:!u?6*">
+            <value name="CONDITION">
+              <block type="pg_sensing_distance_found" id="v#7_w%x!y^z_?a:!b?8~"></block>
+            </value>
+            <statement name="DO">
+              <block type="pg_drivetrain_turn" id="c$9_d%e!f^g_?h:!i?0(">
+                <field name="DIRECTION">RIGHT</field>
+              </block>
+            </statement>
+            <statement name="ELSE">
+              <block type="pg_drivetrain_drive" id="j*1_k%l!m^n_?o:!p?2)">
+                <field name="DIRECTION">FORWARD</field>
+              </block>
+            </statement>
+          </block>
+        </statement>
+      </block>
+    </next>
+  </block>
+</xml>

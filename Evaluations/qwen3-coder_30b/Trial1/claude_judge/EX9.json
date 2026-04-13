@@ -1,0 +1,58 @@
+{
+  "id": "EX9",
+  "question_type": "debugging",
+  "bug_category": "dead_reckoning_no_sensing",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Six to seven sentences with significant repetition ('more accurate without measuring,' 'don't have to worry about errors,' 'more precise than fixed distances') — verbose and redundant."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is clear and age-appropriate with no unexplained technical jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the hardcoded fixed-distance approach compounds drift and that sensor-driven navigation is the solution, without falsely claiming the original measurements were inaccurate."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean, natural prose with no formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens by validating the student's frustration ('You're right that measuring each piece perfectly would be time-consuming!') in a warm, encouraging way."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student is clearly directed to look at sensing blocks and use sensor detection instead of fixed distances — a concrete next step."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Engages with the student's time-consuming measurement frustration but does not specifically reference the student's key observation that drift compounds over multiple pieces (works for first three, then fails)."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Explicitly tells the student to 'use a sensing block to detect when you're near trash' and 'look at the sensing blocks in your toolbox,' which directly names the solution rather than nudging the student to discover it."
+    }
+  ]
+}

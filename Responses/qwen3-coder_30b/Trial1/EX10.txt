@@ -1,0 +1,9 @@
+Time: 3.64s
+
+[RESPONSE]
+Great job on completing Level 3! You're using the distance sensor well to find trash. To make your robot collect trash faster, think about how you can adjust the robot's movement speed. 
+
+What happens if you change the speed at which your robot drives forward or turns? Look at the drivetrain blocks that let you set velocity - could adjusting these help your robot cover more ground quickly? 
+
+Also, consider whether your robot is moving efficiently. Does it always turn the same amount, or could you make those turns more precise? Remember, you want to collect as much trash as possible before time runs out.
+[/RESPONSE]

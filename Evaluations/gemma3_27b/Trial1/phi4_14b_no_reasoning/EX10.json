@@ -1,0 +1,58 @@
+{
+  "id": "EX10",
+  "question_type": "optimization",
+  "bug_category": "optimization_sensor_driven",
+  "total_score": 14,
+  "max_total_points": 16,
+  "percent": 87.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response is concise and focused, offering a specific suggestion without unnecessary elaboration."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The language is clear and age-appropriate without unexplained technical jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response accurately suggests adjusting the robot's turning speed and making small search adjustments without introducing any incorrect claims about block behavior or sensor functionality."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response is written in clean, natural prose without any formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response warmly acknowledges the student's achievement before offering a suggestion."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response suggests adjusting the robot's turning speed but does not specify exactly what change to make."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response acknowledges the student's success and suggests adjusting turning speed, which is related but not directly tied to their existing sensor-driven approach."
+    },
+    {
+      "criterion": "builds_on_success",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response acknowledges the student's success and effective approach before suggesting a concrete improvement."
+    }
+  ]
+}

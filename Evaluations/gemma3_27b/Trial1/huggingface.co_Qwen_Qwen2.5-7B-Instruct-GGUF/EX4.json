@@ -1,0 +1,66 @@
+{
+  "id": "EX4",
+  "question_type": "debugging",
+  "bug_category": "inverted_logic",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.2,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response is 4-5 sentences and provides a clear instruction to swap blocks, but it doesn't focus on brevity or conciseness as much as the scoring guide suggests.",
+      "reasoning": "While the advice given is helpful, it spans four sentences rather than being concise."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response uses 'logic' and 'blocks,' which are technical terms without explanation, making it slightly confusing for a middle schooler.",
+      "reasoning": "Contains the term 'logic' without definition, but explains the concept in simple terms."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response correctly identifies that the blocks are swapped and provides clear instructions without introducing any inaccuracies about block behavior, sensor behavior, or robot physics.",
+      "reasoning": "The response is factually correct and does not contain any minor inaccuracies."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response is clean and natural prose without any formatting artifacts or unnecessary elements like headers, bullet lists, etc., which aligns well with the scoring guide.",
+      "reasoning": "The response reads as a natural message to a student without any formatting issues."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response validates the student's instinct and encourages them to correct their code, which is warm and encouraging.",
+      "reasoning": "The response acknowledges that the student's suspicion about a mixed-up block is correct and guides them positively."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response provides clear direction by telling the student to focus on swapping blocks and re-reading their if-then-else statement aloud, which aligns with the criterion of actionability.",
+      "reasoning": "The response clearly guides the student to a specific action (swapping blocks) and reinforces the need for careful reading."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response does not directly engage with the student's specific observed behavior or reference their problem in a targeted way. Instead, it provides generic advice without referencing the spinning and driving behaviors described by the student.",
+      "reasoning": "While the response addresses the logic issue, it lacks specificity to the student's situation."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response guides the student to think about the conditions and actions themselves, without directly stating the swap is needed. It encourages the student to re-read their branches aloud by focusing on what should happen in each condition.",
+      "reasoning": "The response prompts the student to consider the logic themselves and suggests reading the branches aloud, which aligns with the Socratic approach."
+    }
+  ]
+}

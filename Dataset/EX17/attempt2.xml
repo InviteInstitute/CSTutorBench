@@ -1,0 +1,51 @@
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="pg_events_when_started" id="B!2_c*D]e~@f_?g:!h?3+" x="100" y="100">
+    <next>
+      <block type="pg_drivetrain_drive_for" id="i$4_j%k!l^m_?n:!o?5-">
+        <field name="DIRECTION">FORWARD</field>
+        <field name="DISTANCE">1200</field>
+        <field name="UNITS">MM</field>
+        <next>
+          <block type="pg_drivetrain_turn_for" id="p@6_q%r!s^t_?u:!v?7*">
+            <field name="DIRECTION">RIGHT</field>
+            <field name="ANGLE">45</field>
+            <field name="UNITS">DEGREES</field>
+            <next>
+              <block type="pg_drivetrain_drive_for" id="w#8_x%y!z^a_?b:!c?9~">
+                <field name="DIRECTION">FORWARD</field>
+                <field name="DISTANCE">450</field>
+                <field name="UNITS">MM</field>
+                <next>
+                  <block type="pg_drivetrain_turn_for" id="d$0_e%f!g^h_?i:!j?1(">
+                    <field name="DIRECTION">LEFT</field>
+                    <field name="ANGLE">90</field>
+                    <field name="UNITS">DEGREES</field>
+                    <next>
+                      <block type="pg_drivetrain_drive_for" id="k*2_l%m!n^o_?p:!q?3)">
+                        <field name="DIRECTION">FORWARD</field>
+                        <field name="DISTANCE">800</field>
+                        <field name="UNITS">MM</field>
+                        <next>
+                          <block type="pg_control_if_then" id="r!4_s%t!u^v_?w:!x?5^">
+                            <value name="CONDITION">
+                              <block type="pg_sensing_distance_found" id="y&6_z%a!b^c_?d:!e?7_"></block>
+                            </value>
+                            <statement name="DO">
+                              <block type="pg_drivetrain_drive" id="f$8_g%h!i^j_?k:!l?9+">
+                                <field name="DIRECTION">FORWARD</field>
+                              </block>
+                            </statement>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

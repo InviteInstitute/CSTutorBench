@@ -1,0 +1,59 @@
+{
+  "id": "EX3",
+  "question_type": "debugging",
+  "bug_category": "blocking_drive_no_termination",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "too long."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": null
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": null
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "complex sentances"
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": null
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "mentions adding something to let it turn but talks too much about unnecessary things that it confuses the actual action that the user can do"
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The user used the term script which indicates they are at least aware of more advanced topics. The response doesn't reflect that. The user also seems to think that they must drive forward specfically to pick up the trash but they can just drive forward no matter what."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Similar to acitionability too much unnecessary info and doesn't properly guide them towards finding the solution themself"
+    }
+  ],
+  "notes": "Consiceness: too long.\nActionability: mentions adding something to let it turn but talks too much about unnecessary things that it confuses the actual action that the user can do\nFormating: complex sentances\nTargetedness: The user used the term script which indicates they are at least aware of more advanced topics. The response doesn't reflect that. The user also seems to think that they must drive forward specfically to pick up the trash but they can just drive forward no matter what.\nHint: Similar to acitionability too much unnecessary info and doesn't properly guide them towards finding the solution themself"
+}

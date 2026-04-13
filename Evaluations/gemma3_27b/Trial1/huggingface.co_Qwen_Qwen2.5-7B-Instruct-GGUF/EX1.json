@@ -1,0 +1,66 @@
+{
+  "id": "EX1",
+  "question_type": "debugging",
+  "bug_category": "missing_forever_loop",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.2,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response is 4-5 sentences and provides a hint without being overly detailed or restating what the student already said.",
+      "reasoning": "It offers a concise hint about placing the if/else block for continuous checking but isn't too long."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response uses terms like 'if/else' and 'block', which are not explained here, but they are necessary for the context of programming. It does not use unexplained technical jargon like 'iteration' or 'execution flow'.",
+      "reasoning": "Uses terms a middle schooler might not know without explanation, but it is clear and relevant to the task."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response correctly identifies a potential issue and provides guidance without introducing inaccuracies.",
+      "reasoning": "The response accurately describes the problem and suggests a solution without containing any factual errors."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response is clean and natural prose, adhering to the formatting criteria without any unnecessary markdown or code blocks.",
+      "reasoning": "The response reads like a natural message to a student without any formatting issues."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response provides a hint to the student about where to place the block for continuous checking, but it does not explicitly encourage or show patience towards the student.",
+      "reasoning": "While the response offers a technical hint, it lacks the warm and encouraging tone needed for middle school students."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response provides a clear direction for the student to consider placing a block that allows continuous checking, which aligns well with the actionability criterion.",
+      "reasoning": "It guides the student on what to look for and where to place specific blocks."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response directly addresses the student's specific observation about the robot reacting once and then stopping, by suggesting that they need to place an `if/else` block in a way that allows continuous checking. This is very targeted to their situation.",
+      "reasoning": "The response directly engages with the student's specific observed behavior and situation."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response asks a question that guides the student to think about placing the block in a way that allows continuous checking, without directly stating the fix.",
+      "reasoning": "The response leads the student towards considering loops or repetition by asking them to place the 'if/else' block appropriately."
+    }
+  ]
+}

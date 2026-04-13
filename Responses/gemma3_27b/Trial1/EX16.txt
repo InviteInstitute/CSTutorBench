@@ -1,0 +1,7 @@
+Time: 64.68s
+
+[RESPONSE]
+It's great you're testing different repetition numbers! Increasing the repetitions will only keep the program running *longer*, not necessarily fix the freezing. Think about what's causing the robot to stop – is it running out of battery, or is it getting stuck somewhere?
+
+Consider what happens *inside* the loop. Is the robot able to reliably complete the actions within the `if` and `else` statements every time, or could something be preventing it? Perhaps reviewing the reference table for blocks that can help with navigation could be helpful.
+[/RESPONSE]

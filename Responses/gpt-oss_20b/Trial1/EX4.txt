@@ -1,0 +1,17 @@
+Time: 8.89s
+
+[THINKING]
+User says: robot finds trash, but acts backwards. They say when it doesn't see anything, it drives straight, okay. But whenever it sees trash, it stops and spins in a circle instead of driving forward to pick it up. They think mixed up blocks.
+
+Look at code: In if then else: CONDITION is "distance found". That returns TRUE if distance sensor detects object within range. So when found object, DO: "turn right". ELSE: drive forward. So they turned right when they found object. That's wrong; they should drive forward to pick up. Also "drive forward" when not seeing object. That seems reversed. They need to reverse logic: if found object, drive forward; else turn right.
+
+Also maybe they misinterpreted "distance found" as found object. Actually the description: "distance found object?" returns true if the distance sensor detects an object within its range. Yes. So correct logic is if distance found object? then drive forward (for distance to object) else turn right. Also they might need to use drive forward for distance to object. But basic fix: switch blocks.
+
+Also need to explain maybe use of distance sensor? Provide guidance.
+
+We need 1-3 sentences, short. Also no answers. So we can say: check the condition and action blocks. If you're turning when you see an object, that's probably why. Also confirm that you're using distance sensor correctly. Ask them to think about what they want to happen when sensor returns true. Provide hint.
+[/THINKING]
+
+[RESPONSE]
+It looks like the action inside the “if” is the one that runs when the sensor sees something. When the distance sensor reports true you’re turning right, but you actually want to drive forward toward the trash. Double‑check which block should go inside the *DO* (or *ELSE*) section of the if‑then‑else, and remember that “drive forward” should be the response when the sensor detects an object.
+[/RESPONSE]

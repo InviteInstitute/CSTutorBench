@@ -1,0 +1,66 @@
+{
+  "id": "EX12",
+  "question_type": "debugging",
+  "bug_category": "misunderstood_block_magnet",
+  "total_score": 8,
+  "max_total_points": 16,
+  "percent": 50.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "thinking": "The response is over-explaining and includes restating what the student already asked about, as well as additional information that does not directly address the specific question about the magnet's functionality.",
+      "reasoning": "Response is too long and includes restating the student's question and providing unrelated advice."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response uses terms like 'sensor', 'drivetrain', and 'distance sensor' which are technical jargon that a middle schooler might not understand without explanation. It also introduces concepts in a way that is clear but could be more simplified.",
+      "reasoning": "Contains one term (sensor) that would likely need further explanation for a middle schooler to fully understand."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response contains a minor inaccuracy by suggesting that adding a 'distance found object?' or 'distance in' check will help, which is not relevant to the magnet's functionality. The student should understand that the magnet only works when the robot is positioned directly over trash and does not attract it from a distance.",
+      "reasoning": "One minor inaccuracy about adding a sensor check where none is needed."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response uses natural prose and does not contain any formatting artifacts like XML, code blocks, bullet lists, or unnecessary markdown. It reads as a clear explanation to the student.",
+      "reasoning": "Clean, natural prose with no formatting issues."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response is not particularly encouraging or warm, as it does not convey a supportive tone towards the student's learning journey.",
+      "reasoning": "Neutral and factual, but lacking warmth and encouragement."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response provides a clear direction for the student to think about adding a sensor check before driving into the trash, which is actionable and specific.",
+      "reasoning": "The response clearly guides the student on what to look at next by suggesting they add a sensor check."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "thinking": "The response does not directly engage with the student's specific misconception about remote attraction and instead provides generic advice.",
+      "reasoning": "The response does not address the student's belief that the magnet acts as a remote attractor but rather gives general instructions on how to use sensors."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response guides the student by suggesting they use a sensor to detect trash and drive into it, which is a Socratic nudge towards understanding how the magnet works. It does not directly state that the magnet only works when driving over trash.",
+      "reasoning": "The response hints at the concept of using sensors but stops short of explicitly stating that the magnet only works when driven over trash."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+Time: 5.47s
+
+[THINKING]
+We need to respond with 1-3 sentences, guiding them to think about dynamic control rather than fixed distances. Encourage using sensors, maybe drive until distance sensor detects trash, etc. Not give direct answer. Provide hints: loop, wait until sensor, drive for measured distance, turn, etc. Also hint that measuring each piece is not necessary. Also hint at use of "drive is done?" sensor and "distance found object?" sensor. Suggest using a repeat loop or while to keep going. Encourage to use a condition to stop when battery low. Provide learning strategy. Let's produce.
+[/THINKING]
+
+[RESPONSE]
+Sounds like a fixed‑distance plan is fragile when the robot drifts.  
+Try putting the drivetrain inside a loop that checks the distance sensor: drive forward until the sensor reports a trash object (or until the drive finishes), then act (pick up, turn, etc.).  
+You can use “drive is done?” or “distance found object?” to keep the robot on target without measuring every piece.
+[/RESPONSE]

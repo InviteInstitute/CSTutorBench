@@ -1,0 +1,5 @@
+Time: 62.98s
+
+[RESPONSE]
+It sounds frustrating when your robot does the opposite of what you expect! You're on the right track with thinking about the `if/then/else` statement. Take a close look at what your code is *telling* the robot to do when it *does* see trash, and when it *doesn't*. Think about whether those actions make sense for collecting trash efficiently. Does turning help you collect trash, or does driving help?
+[/RESPONSE]

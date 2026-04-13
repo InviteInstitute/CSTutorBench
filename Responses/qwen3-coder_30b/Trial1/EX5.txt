@@ -1,0 +1,9 @@
+Time: 2.09s
+
+[RESPONSE]
+Great question! You're on the right track with using a forever loop. 
+
+Think about what happens when you tell a robot to drive forward and then immediately turn right - does it make sense that it would move in a curve? 
+
+What would happen if you gave your robot a command to drive forward for a specific distance before turning?
+[/RESPONSE]

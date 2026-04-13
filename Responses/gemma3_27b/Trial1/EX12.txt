@@ -1,0 +1,7 @@
+Time: 60.85s
+
+[RESPONSE]
+That's a great idea to try the magnet! It's good you're thinking about how each block could help solve the problem. Looking at how the game works – how does the robot actually *collect* the trash when it gets close? Think about what action needs to happen *at the moment* of contact. 
+
+The 'energize magnet' block doesn’t pull trash towards the robot, but rather changes its state to either pick up or drop off an item when it makes contact. Consider where in your sequence that contact needs to happen for the trash to be collected.
+[/RESPONSE]

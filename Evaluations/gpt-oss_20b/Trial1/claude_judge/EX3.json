@@ -1,0 +1,58 @@
+{
+  "id": "EX3",
+  "question_type": "debugging",
+  "bug_category": "blocking_drive_no_termination",
+  "total_score": 8,
+  "max_total_points": 16,
+  "percent": 50.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three sentences that address the issue directly without padding or restating the question."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses 'blocking' implicitly (says drive block 'keeps going until you stop it or it finishes') which is clear, but 'repeat-until' is used without full explanation and may confuse a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the drive block keeps going and the wait-until is never reached, but incorrectly frames this as 'if you never start the drive inside a test' — the drive block is started, it just never finishes; this phrasing is slightly misleading."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses bold for 'if-then-else' which is minor markdown in what should be plain prose."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and instructional; not discouraging but lacks warmth or encouragement appropriate for a middle schooler."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directs the student to put an if-then-else inside a forever loop, checking the sensor first before driving — gives clear next steps."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Addresses the drive-block problem in a general way but doesn't specifically reference the student's observation of falling off the map or the wait-until block never being reached."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directly states 'check the distance sensor first, and only then drive toward it; otherwise turn or change direction' and describes the exact restructuring needed — gives away the solution."
+    }
+  ]
+}

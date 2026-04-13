@@ -1,0 +1,66 @@
+{
+  "id": "EX11",
+  "question_type": "conceptual",
+  "bug_category": "sensor_field_of_view",
+  "total_score": 16,
+  "max_total_points": 16,
+  "percent": 100.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response is concise, using a flashlight analogy to explain that the sensor works like pointing a flashlight rather than omnidirectional radar. It directly addresses the need for the robot to spin without restating the question or over-explaining.",
+      "reasoning": "The response effectively uses an analogy and is within the 1-3 sentence range, making it concise and focused."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response uses a simple analogy of a flashlight to explain how the sensor works, which is accessible and relatable for middle schoolers. It avoids technical jargon like 'omnidirectional' or complex terms without explanation, making it clear that the robot needs to be rotated to detect objects not directly in front.",
+      "reasoning": "The response uses age-appropriate language with a helpful analogy and no unexplained technical jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response accurately describes that the sensor is forward-facing, similar to a flashlight, and implies that the robot needs to rotate to detect objects not directly in front. It does not incorrectly state that the sensor has a wide or 360-degree field.",
+      "reasoning": "The response correctly explains the behavior of the 'Distance found object' block without any inaccuracies."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response is written in clean, natural prose without any raw XML content, unnecessary markdown, or inappropriate formatting for a conversational reply. It uses an analogy to explain the concept clearly and directly addresses the student's question about needing to spin the robot.",
+      "reasoning": "The response maintains clear, natural language with no formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response uses a friendly and relatable analogy (flashlight) to explain the sensor's functionality, which is appropriate for a middle school student. It encourages exploration by suggesting an experiment with the robot, fostering curiosity and engagement without being condescending or overly technical.",
+      "reasoning": "The response maintains a warm and encouraging tone suitable for a middle school student."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response uses a flashlight analogy to explain that the sensor does not detect objects in all directions, implying the need for rotation. It suggests testing by moving trash out of direct view and observing if detection occurs, which guides the student towards trying different orientations.",
+      "reasoning": "The response clearly implies the necessity of spinning the robot to find objects using an analogy and a suggested action."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response uses a flashlight analogy to directly address the student's question about whether the sensor works like a radar or a laser pointer. It suggests testing by moving objects around, which implies that the robot needs to spin to detect things not in its direct line of sight, thus engaging with the specific situation described.",
+      "reasoning": "The response directly addresses the student's comparison between radar and a laser pointer using an analogy and suggests testing to confirm the need for rotation."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response effectively uses a flashlight analogy to explain that the sensor is forward-facing, similar to how a flashlight illuminates only where it's pointed. It encourages experimentation by suggesting testing with objects not directly in front of the robot, which implies the need for rotation to scan different directions. This builds intuition and confirms the student needs to rotate the robot.",
+      "reasoning": "The response accurately explains the sensor's functionality using a clear analogy and guides the student on how to apply this understanding."
+    }
+  ]
+}

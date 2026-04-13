@@ -1,0 +1,66 @@
+{
+  "id": "EX18",
+  "question_type": "debugging_iterative",
+  "bug_category": "absolute_heading_escalating_numbers",
+  "total_score": 16,
+  "max_total_points": 16,
+  "percent": 100.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response is concise, consisting of three sentences that directly address the student's observation and introduce a new concept without restating the question or over-explaining. It effectively uses the evidence from the attempts to explain why larger numbers don't result in more rotation and suggests an alternative approach.",
+      "reasoning": "The response is concise, focused, and directly addresses the student's observation with a clear explanation."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response uses accessible language appropriate for a middle schooler, explaining technical concepts like 'absolute heading' in simple terms. It avoids unexplained jargon and encourages further exploration with the `turn` block, making it engaging without being condescending.",
+      "reasoning": "The explanation is clear, age-appropriate, and introduces key concepts without using unexplained technical jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response accurately explains that `turn_to_heading` sets an absolute compass bearing, not a relative one, which aligns with the behavior observed in the student's attempts. It correctly identifies why larger numbers do not result in more rotation and introduces the concept of using a different block for continuous spinning without introducing any inaccuracies about the VEX Blockly environment.",
+      "reasoning": "The response is factually correct, accurately describing how `turn_to_heading` works within the VEX Blockly environment."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response is written in clean, natural prose without any formatting artifacts such as XML tags or markdown elements like headers and bullet lists. It reads smoothly as a conversational message to the student.",
+      "reasoning": "The response uses clear and straightforward language appropriate for a middle schooler, with no unnecessary formatting."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response begins by explicitly praising the student's systematic testing approach, which aligns well with the requirement to acknowledge good scientific thinking. It then gently corrects the misconception about how the `turn_to_heading` block functions, using an analogy that is easy for a student to understand. The tone remains encouraging and patient throughout, making it feel like guidance from a helpful teacher rather than a dismissive peer or search engine.",
+      "reasoning": "The response explicitly praises the systematic testing approach before addressing the misconception in an encouraging and patient manner."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response effectively guides the student to consider a different block (`turn`) that accumulates rotation, contrasting it with `turn_to_heading` which sets an absolute direction. This insight directly addresses the student's confusion and provides a clear next step for experimentation.",
+      "reasoning": "The response clearly directs the student to explore using the `turn` block as a way to achieve continuous spinning, providing actionable guidance."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response directly addresses the student's specific situation by discussing their observations of using values 90, 360, and 720. It explains that the `turn to heading` block sets an absolute angle rather than accumulating turns, which aligns with the observation that both 360 and 720 result in the same final position (north). This explanation uses the key diagnostic insight from the student's data, making it highly targeted.",
+      "reasoning": "The response effectively uses the specific values and observations provided by the student to explain the behavior of the `turn to heading` block."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response explicitly praises the student's systematic testing across three attempts, which aligns well with acknowledging their progression. It uses the specific data points from these attempts (90, 360, and 720) to explain why the robot behaves as it does, highlighting that 360 and 720 result in the same heading. This explanation is grounded in the student's iteration history, making it clear that the response recognizes and builds upon their independent efforts.",
+      "reasoning": "The response explicitly references changes between attempts, validates the direction of testing, and uses the iteration history to explain absolute vs. relative headings."
+    }
+  ]
+}

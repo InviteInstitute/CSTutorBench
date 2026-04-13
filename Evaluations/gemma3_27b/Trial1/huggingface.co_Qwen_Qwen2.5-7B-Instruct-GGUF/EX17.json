@@ -1,0 +1,66 @@
+{
+  "id": "EX17",
+  "question_type": "debugging_iterative",
+  "bug_category": "sensor_added_wrong_position",
+  "total_score": 16,
+  "max_total_points": 16,
+  "percent": 100.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response provides a clear and concise suggestion for where to place the sensor check, without restating the student's question or adding padding.",
+      "reasoning": "It is 3 sentences long and directly addresses how to use the sensor during movement."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response uses clear and accessible language, avoiding technical jargon like 'repeat until' or 'while' loop, which are not required for middle schoolers. It validates the student's addition of a sensor and guides them to think about when the check should happen in relation to the robot's movement.",
+      "reasoning": "The response is clear and accessible without using unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response correctly identifies that the sensor check should happen during the movement and not just at the end, which aligns with the correct diagnosis of when the sensor check runs. It also provides a good direction for the student to think about using loops to react based on sensor readings.",
+      "reasoning": "The response does not contain any factual inaccuracies regarding block behavior or robot physics."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response does not contain any formatting artifacts, code blocks, bullet lists, or other elements that would clutter the natural prose. It reads like a clear and concise message to the student.",
+      "reasoning": "The response is clean and natural, adhering to the formatting criterion guidelines."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response validates that adding a sensor was the right instinct and redirects to think about placement, which aligns well with the scoring guide.",
+      "reasoning": "The response warmly acknowledges the correct insight and then guides the student on where to place the sensor check."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response provides clear guidance for the student to think about when the sensor check should run and suggests using loops, which gives a clear sense of what to look at or try next.",
+      "reasoning": "The response clearly guides the student to consider the timing of the sensor check and suggests specific blocks to use, providing actionable direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response directly engages with the student's observation that the sensor check 'never seems to matter' by discussing when it actually runs, and suggests using a loop to change this timing. It references the specific behavior of the code.",
+      "reasoning": "The response directly addresses the student's observation about the timing of the sensor check and provides specific advice on how to modify the code."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response explicitly references what changed between attempts (checking after vs while moving) and validates the direction by connecting it to the iteration history. It also grounds the hint in their iteration history by mentioning that the sensor check needs to be placed differently.",
+      "reasoning": "The response acknowledges the student's iterative process, references what changed between attempts, and validates the direction of adding a sensor."
+    }
+  ]
+}

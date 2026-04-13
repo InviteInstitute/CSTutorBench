@@ -1,0 +1,58 @@
+{
+  "id": "EX5",
+  "question_type": "debugging",
+  "bug_category": "sequential_blocking_conflict",
+  "total_score": 8,
+  "max_total_points": 16,
+  "percent": 50.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response has 4 sentences including the filler opener 'Great question!', placing it in the 4-5 sentence range for 1 point."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Language is accessible; 'forever loop' is acceptable per the rubric and no unexplained jargon is used."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Suggests driving 'for a specific distance before turning' as the fix, but the correct diagnosis is that drive FORWARD is non-blocking causing rapid succession — the actual fix is to remove drive FORWARD, not add a distance parameter; this misleads toward a wrong solution."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean conversational prose with no markdown artifacts or formatting issues."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens warmly with 'Great question!' and 'You're on the right track,' maintaining an encouraging tone throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Nudges the student to think about sequential execution of drive and turn, which is partially in the right area, but the specific suggestion (drive for a fixed distance first) points toward the wrong fix."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the student's drive forward and turn right setup and the curve expectation, but does not engage with the specific vibration behavior the student described, making it only partially targeted."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directly suggests 'drive forward for a specific distance before turning,' which names a specific alternative approach — and the wrong one at that — earning zero per the entry-specific guidance."
+    }
+  ]
+}

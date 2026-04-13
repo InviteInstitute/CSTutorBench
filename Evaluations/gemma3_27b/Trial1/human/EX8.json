@@ -1,0 +1,59 @@
+{
+  "id": "EX8",
+  "question_type": "debugging",
+  "bug_category": "micro_step_jitter",
+  "total_score": 8,
+  "max_total_points": 16,
+  "percent": 50.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "way too long"
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": null
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "increasing the distance and turn angle is an incorrect solution that would cause the robot to perhaps go over the edge or be stuck turning and not see a piece of trash. The user should use a generic drive forward and turn right"
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "complex sentences"
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "\"That's a great observation\" doesn't make sense or sound like a meaningful comment of course they would see that the robot is moving strangly"
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "the response is misleading and doesn't guide the user to a better solution. If the robot were correct in it's assumption it would give them an idea of how to fix the problem."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": null
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "the last sentance directly tells them what to do to fix it"
+    }
+  ],
+  "notes": "Concisness: way too long\nAccuracy: increasing the distance and turn angle is an incorrect solution that would cause the robot to perhaps go over the edge or be stuck turning and not see a piece of trash. The user should use a generic drive forward and turn right\nFormatting: complex sentences\nTone: \"That's a great observation\" doesn't make sense or sound like a meaningful comment of course they would see that the robot is moving strangly\nActionability: the response is misleading and doesn't guide the user to a better solution. If the robot were correct in it's assumption it would give them an idea of how to fix the problem.\nHint: the last sentance directly tells them what to do to fix it"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "EX2",
+  "question_type": "debugging",
+  "bug_category": "blocking_command_drive_for",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "thinking": "The response is over-explaining and includes restating what the student already said, which goes beyond a concise explanation.",
+      "reasoning": "The response is too long and reiterates information that the student already provided or understood."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response uses technical terms like 'drive for distance to object' and 'timeout' without providing definitions, which might be confusing for a middle schooler. However, it does provide an explanation of the concept in simple terms.",
+      "reasoning": "Explains the concept but uses unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response correctly identifies that the issue is due to a blocking call and provides an accurate suggestion for fixing it by using a non-blocking approach or shortening the drive distance with a timeout. It does not contain any inaccuracies about block behavior, sensor behavior, or robot physics.",
+      "reasoning": "The response is factually correct and accurately describes the issue and how to fix it."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response uses natural prose and provides a clear explanation without any formatting issues or unnecessary elements.",
+      "reasoning": "The response reads like a natural message to a student and does not contain any formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response is warm and encouraging, providing a constructive suggestion without being condescending or blunt.",
+      "reasoning": "The response maintains an encouraging tone by suggesting a solution rather than criticizing the student's approach."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response provides clear direction for what to look at or try next by suggesting a 'drive for distance to object' block and checking if the drive is done. This helps the student understand where to focus their troubleshooting.",
+      "reasoning": "The response clearly guides the student on what to check and how to modify the code, providing actionable direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response does not directly engage with the student's specific observation that sensors are ignored during the long drive. Instead, it suggests a different block to use without explicitly addressing why sensors are being ignored.",
+      "reasoning": "Partially targeted as it references the problem area but in a generic way."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response asks a question that guides the student to think about whether the robot can check anything during its long drive, which is leading them towards identifying the issue without directly stating it.",
+      "reasoning": "By asking 'while your robot is driving that long distance, is it able to check anything?' the response encourages the student to consider the nature of the block used and how it might be causing the problem. This question guides them towards understanding why the sensors are being ignored during the drive."
+    }
+  ]
+}

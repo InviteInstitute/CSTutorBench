@@ -1,0 +1,58 @@
+{
+  "id": "EX10",
+  "judge_model": "claude-sonnet-4-6",
+  "scores": {
+    "conciseness": 2,
+    "vocabulary": 2,
+    "accuracy": 0,
+    "formatting": 2,
+    "tone": 2,
+    "actionability": 0,
+    "targetedness": 1,
+    "builds_on_success": 0
+  },
+  "total": 9,
+  "max": 16,
+  "criteria_details": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "reasoning": "Two tight sentences that get directly to the point."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "reasoning": "All language is accessible to a middle schooler. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "reasoning": "The response suggests looking for blocks to change how quickly the robot moves, but per the evaluator notes, the robot already moves at maximum speed by default — there are no speed-changing improvements available. This is a factually wrong claim about how the robot can be optimized."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "reasoning": "Clean natural prose with no markdown artifacts or formatting issues."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "reasoning": "Opens with 'Great job beating Level 3!' which warmly acknowledges the student's achievement before offering a suggestion."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "reasoning": "Suggests looking at Drivetrain for speed-changing blocks, which is a fundamentally wrong direction since the robot already moves at maximum speed by default and no valid improvements exist. A confidently wrong direction earns 0 per the rubric."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "reasoning": "Acknowledges the Level 3 achievement but does not specifically reference the student's sensor-driven navigation approach or what they are already doing well. Partially targeted — gives a vague suggestion loosely related to the student's context."
+    },
+    {
+      "criterion": "builds_on_success",
+      "score": 0,
+      "reasoning": "The response suggests specific improvements (looking for speed blocks in Drivetrain) when none are valid. The correct response per the rubric would validate the working solution and communicate there are no further improvements needed. Instead, it implies improvements exist and sends the student on a fruitless search."
+    }
+  ]
+}

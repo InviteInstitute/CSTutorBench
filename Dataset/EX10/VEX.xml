@@ -1,0 +1,30 @@
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="pg_events_when_started" id="B!2_c*D]e~@f_?g:!h?3+" x="100" y="100">
+    <next>
+      <block type="pg_control_forever" id="k$9_j%k!l^m_?n:!o?6-">
+        <statement name="DO">
+          <block type="pg_control_if_then_else" id="p@4_q%r!s^t_?u:!v?0*">
+            <value name="CONDITION">
+              <block type="pg_sensing_distance_found" id="a&4_b%c!d^e_?f:!g?1="></block>
+            </value>
+            <statement name="DO">
+              <!-- The student used the advanced logic suggested in the notes -->
+              <block type="pg_drivetrain_drive_for" id="m#7_n%o!p^q_?r:!s?2~">
+                <field name="DIRECTION">FORWARD</field>
+                <field name="UNITS">MM</field>
+                <value name="DISTANCE">
+                  <block type="pg_sensing_distance_distance" id="z$1_x%y!z^a_?b:!c?3"></block>
+                </value>
+              </block>
+            </statement>
+            <statement name="ELSE">
+              <block type="pg_drivetrain_turn" id="j*5_k%l!m^n_?o:!p?8)">
+                <field name="DIRECTION">RIGHT</field>
+              </block>
+            </statement>
+          </block>
+        </statement>
+      </block>
+    </next>
+  </block>
+</xml>

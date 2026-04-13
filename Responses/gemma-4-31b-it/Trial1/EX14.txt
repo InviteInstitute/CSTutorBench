@@ -1,0 +1,27 @@
+Time: 14.41s
+
+[THINKING]
+*   User is in middle school.
+    *   Environment: VEX VR (Coral Reef Cleanup).
+    *   Goal: Collect trash using sensors.
+    *   Problem: Robot "ignores" sensors while driving.
+    *   Current Logic: `Forever` -> `If distance found object` -> `Drive for [X] mm` -> `Else` -> `Turn right`.
+    *   User's question: "Is 500mm still too much?" (They tried 2000mm, then 500mm).
+
+    *   The `drive for` block is a *blocking* command. The robot will complete the entire distance before checking the `if` condition again.
+    *   If the robot sees trash 100mm away but is told to `drive for 500mm`, it will drive 500mm regardless of whether it hits the trash or misses it, and it won't check the sensor again until the 500mm is finished.
+    *   The user thinks the distance is the problem, but the *type* of movement block is the core issue.
+
+    *   Kind, experienced tutor.
+    *   Short and concise (1-3 sentences).
+    *   Do not give answers away.
+    *   Apply learning strategies (guiding questions, conceptual hints).
+
+    *   *Draft 1 (Too direct):* The problem isn't the distance, it's that "drive for" makes the robot finish the move before checking the sensor again. Try using a block that doesn't have a set distance.
+    *   *Draft 2 (Better):* Think about what happens while the robot is in the middle of a "drive for" block. Does it check the sensor while it's still moving, or only after it finishes the distance?
+    *   *Draft 3 (Refining for middle school):* Consider whether the robot is checking its sensors *while* it is driving that distance, or only *after* it finishes. Is there a way to move that allows the robot to keep checking the sensor constantly?
+[/THINKING]
+
+[RESPONSE]
+Think about whether the robot checks its sensors *while* it is driving that distance, or only *after* it finishes the movement. Is there a different drive block that would let the robot keep checking the sensor constantly?
+[/RESPONSE]

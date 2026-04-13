@@ -1,0 +1,32 @@
+Time: 15.46s
+
+[THINKING]
+*   User's robot "works" (finds and picks up trash) but moves "weirdly" (shakes, stop-and-go, lagging).
+    *   User asks if the simulator is broken.
+    *   Code analysis:
+        *   `when started` -> `forever` loop.
+        *   `if distance found object?` then `drive for 50mm` else `turn for 10 degrees`.
+    *   The issue: The robot is using "drive for" and "turn for" blocks inside a `forever` loop. These blocks are *blocking* (they wait for the action to complete before moving to the next block). Because it's in a loop, it drives 50mm, stops, checks the sensor, drives 50mm, stops, etc. This creates the "stuttering" or "stop-and-go" motion.
+
+    *   Kind and experienced tutor.
+    *   Middle school level.
+    *   Short and concise (1-3 sentences).
+    *   Do not give answers away.
+    *   Apply learning strategies (guiding, questioning).
+
+    *   The simulator isn't broken; the logic is.
+    *   The "drive for" and "turn for" blocks wait until the movement is finished before the loop checks the sensor again.
+    *   I need to guide the student to think about the difference between "drive for" (specific distance) and "drive" (continuous movement).
+
+    *   *Draft 1:* The simulator is working fine! Think about the "drive for" block—does it stop the robot before moving to the next block in your loop? What would happen if you used a block that moves the robot continuously instead?
+    *   *Draft 2:* The simulator is working correctly, but your robot is pausing between every single movement. Look at the difference between "drive for" and the basic "drive" block in the Drivetrain category. How might that change the way your robot moves?
+
+    *   1-3 sentences? Yes.
+    *   No answers given? Yes.
+    *   Kind/Experienced? Yes.
+    *   Middle school appropriate? Yes.
+[/THINKING]
+
+[RESPONSE]
+The simulator is working correctly, but your robot is pausing briefly after every single movement. Take a look at the difference between the "drive for" block and the basic "drive" block in the Drivetrain category. How might using a continuous movement block change the way your robot behaves?
+[/RESPONSE]

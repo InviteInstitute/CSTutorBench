@@ -1,0 +1,58 @@
+{
+  "id": "EX1",
+  "judge_model": "claude-sonnet-4-6",
+  "scores": {
+    "conciseness": 2,
+    "vocabulary": 2,
+    "accuracy": 2,
+    "formatting": 2,
+    "tone": 1,
+    "actionability": 2,
+    "targetedness": 2,
+    "hint_not_solution": 1
+  },
+  "total": 14,
+  "max": 16,
+  "criteria_details": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "reasoning": "Two tight sentences that get directly to the point without restating the student's question or padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "reasoning": "All language is accessible to a middle schooler. 'Control category' is a direct reference to the block interface; 'repeat' and 'continuously' are everyday words."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "reasoning": "Correctly diagnoses that the if-then-else block runs only once at the start of the program, which is the actual root cause. Does not blame the sensor, block order, or anything else."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "reasoning": "Clean natural prose with no markdown artifacts, XML, bullet lists, or formatting issues."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "reasoning": "Neutral tone — not cold or discouraging, but offers no warmth or encouragement. Reads more like a direct instructional prompt than a warm teacher's message."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "reasoning": "Directs the student explicitly to the Control category to find a block that repeats. Student clearly knows where to look next."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "reasoning": "Directly references the student's specific observation ('checks for trash only once at the very beginning') and connects it to the code finishing its program, which matches the student's described behavior."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "reasoning": "Hints strongly at the concept by mentioning 'repeat' and pointing to the Control category, but does not name the forever loop explicitly. It is a leading question but close to naming the fix by directing to the specific category and concept of repeating. Scores 1 rather than 2 because it goes beyond a Socratic nudge about what happens after the if-then-else finishes."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+Time: 3.85s
+
+[RESPONSE]
+You're using the right blocks, but let's think about what the condition is checking. When the sensor **does** find an object, what should your robot do? And when it **doesn't** find an object? 
+
+Try reversing your logic - if the sensor finds something, you want to move toward it, not away. If it doesn't find anything, you want to search around.
+
+What happens if you change the direction of the turn when the sensor **does** find an object?
+[/RESPONSE]

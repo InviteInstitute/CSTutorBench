@@ -1,0 +1,53 @@
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="pg_events_when_started" id="A!1_b*C]d~@e_?f:!g?2+" x="100" y="100">
+    <next>
+      <block type="pg_drivetrain_drive_for" id="h$8_i%j!k^l_?m:!n?5-">
+        <field name="DIRECTION">FORWARD</field>
+        <field name="DISTANCE">1200</field>
+        <field name="UNITS">MM</field>
+        <next>
+          <block type="pg_drivetrain_turn_for" id="o@3_p%q!r^s_?t:!u?9*">
+            <field name="DIRECTION">RIGHT</field>
+            <field name="ANGLE">45</field>
+            <field name="UNITS">DEGREES</field>
+            <next>
+              <block type="pg_drivetrain_drive_for" id="v#6_w%x!y^z_?a:!b?1~">
+                <field name="DIRECTION">FORWARD</field>
+                <field name="DISTANCE">450</field>
+                <field name="UNITS">MM</field>
+                <next>
+                  <block type="pg_drivetrain_turn_for" id="c$0_d%e!f^g_?h:!i?2(">
+                    <field name="DIRECTION">LEFT</field>
+                    <field name="ANGLE">90</field>
+                    <field name="UNITS">DEGREES</field>
+                    <next>
+                      <block type="pg_drivetrain_drive_for" id="j*4_k%l!m^n_?o:!p?7)">
+                        <field name="DIRECTION">FORWARD</field>
+                        <field name="DISTANCE">800</field>
+                        <field name="UNITS">MM</field>
+                        <next>
+                          <block type="pg_drivetrain_turn_for" id="q&8_r%s!t^u_?v:!w?3^">
+                            <field name="DIRECTION">RIGHT</field>
+                            <field name="ANGLE">135</field>
+                            <field name="UNITS">DEGREES</field>
+                            <next>
+                              <block type="pg_drivetrain_drive_for" id="x!2_y%z!a^b_?c:!d?6_">
+                                <field name="DIRECTION">FORWARD</field>
+                                <field name="DISTANCE">1500</field>
+                                <field name="UNITS">MM</field>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>

@@ -1,0 +1,66 @@
+{
+  "id": "EX1",
+  "question_type": "debugging",
+  "bug_category": "missing_forever_loop",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.2,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "thinking": "The response is over-explaining by providing multiple suggestions and restating what the student already mentioned. It also includes padding about driving blocks which isn't necessary for conciseness.",
+      "reasoning": "The response is too long and includes unnecessary explanations and reiteration."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response uses terms like 'loop' and 'Forever,' which are accessible to middle schoolers, but it introduces the term 'iteration' without explanation. This term might be unfamiliar to a middle schooler without additional context.",
+      "reasoning": "Uses accessible terms like 'loop' and 'Forever' but introduces 'iteration' without definition."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response correctly identifies that the issue is due to the lack of a loop and provides accurate advice about how to fix it by adding a loop. It does not contain any inaccuracies regarding block behavior, sensor behavior, or robot physics.",
+      "reasoning": "All claims are factually correct as they accurately describe the problem and provide appropriate solutions."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response does not contain any formatting artifacts like XML, code blocks, bullet lists, or headers. It reads as natural prose and provides clear advice to the student.",
+      "reasoning": "Clean, natural prose with no formatting issues."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response is warm and encouraging, providing a clear explanation of why the robot stops and suggesting how to fix it by adding a loop. It maintains an appropriate tone for a middle school student.",
+      "reasoning": "The response uses a friendly tone and offers helpful advice, which aligns with the scoring guide for 2 points."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response provides clear direction for what to look at next by suggesting wrapping the if-then-else block in a loop and adding specific blocks to keep the robot checking the sensor. This guidance is actionable and leaves the student with a clear sense of what to do.",
+      "reasoning": "The response clearly indicates where to look or what to think about next by suggesting loops and specific blocks."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response directly addresses the student's specific observation that the robot reacts once and then stops, suggesting a loop to keep checking the sensor. It also references the exact behavior described by the student.",
+      "reasoning": "The response is directly targeted to the student's specific observed behavior and situation."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response asks a question that guides the student to think about loops and continuous execution without directly stating it, aligning well with the Socratic nudge approach.",
+      "reasoning": "The response effectively guides the student by asking them to consider what happens after their if-then-else block finishes and whether there is anything telling it to keep going."
+    }
+  ]
+}

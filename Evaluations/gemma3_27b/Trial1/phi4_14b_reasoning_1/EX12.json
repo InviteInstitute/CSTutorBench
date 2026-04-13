@@ -1,0 +1,66 @@
+{
+  "id": "EX12",
+  "question_type": "debugging",
+  "bug_category": "misunderstood_block_magnet",
+  "total_score": 16,
+  "max_total_points": 16,
+  "percent": 100.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response is concise, consisting of three sentences that directly address the student's misunderstanding without restating their question or over-explaining. It guides the student to consider how the magnet functions at contact and where in the sequence this should occur.",
+      "reasoning": "The response effectively communicates the necessary information within the concise limit of 1-3 sentences."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response uses clear and age-appropriate language without any unexplained technical jargon, making it accessible to a middle schooler. It encourages the student to think about how the magnet works in terms of contact rather than attraction from a distance, which aligns with their current understanding level.",
+      "reasoning": "The response is clear and uses language appropriate for a middle schooler without any unexplained technical jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response accurately explains that the 'energize magnet' block does not attract trash from a distance but enables collection when in contact. It correctly identifies the need for the robot to be positioned over the trash and suggests considering where this action should occur in the sequence, aligning with the correct diagnosis provided.",
+      "reasoning": "The response contains no incorrect statements about block behavior or robot physics within the VEX Blockly environment."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response is written in clean, natural prose without any formatting artifacts such as XML tags, code blocks, or bullet lists. It reads like a conversational message to the student, addressing their question directly and encouraging them to think about how the magnet works.",
+      "reasoning": "The response uses clear, natural language with no inappropriate formatting for a conversational reply."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response begins by acknowledging and praising the student's idea, which is a positive reinforcement strategy. It then gently guides the student to reconsider how the magnet functions in relation to their goal, encouraging them to think critically about the mechanics of the game without directly correcting or dismissing their initial misunderstanding. The language used is supportive and aimed at fostering understanding rather than simply providing an answer, aligning well with the criteria for a warm and encouraging tone suitable for a middle school student.",
+      "reasoning": "The response effectively uses a warm and encouraging tone, praising the student's initiative and guiding them towards deeper understanding without being condescending."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response effectively guides the student by explaining that the magnet block does not attract trash from a distance but requires direct contact for collection. It prompts the student to consider where in their code this contact should occur, providing clear direction on what to focus on next.",
+      "reasoning": "The response clearly directs the student to think about the moment of contact and how it fits into their sequence."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response acknowledges the student's specific belief about the magnet's function and gently redirects them to understand its actual behavior, which is enabling collection upon contact rather than remote attraction. It directly addresses the misconception by asking the student to consider how the robot collects trash when it gets close, thus engaging with their observed behavior.",
+      "reasoning": "The response effectively engages with the student's specific belief about the magnet's function and redirects them towards understanding its actual purpose."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response effectively guides the student toward understanding the magnet's functionality without directly stating it. It prompts the student to think about what happens at the moment of contact, which aligns with the Socratic method of teaching by asking questions that lead to self-discovery.",
+      "reasoning": "The response uses a question to guide the student toward understanding how the magnet works without explicitly stating its function."
+    }
+  ]
+}

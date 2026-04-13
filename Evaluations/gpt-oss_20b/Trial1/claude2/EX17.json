@@ -1,0 +1,58 @@
+{
+  "id": "EX17",
+  "question_type": "debugging_iterative",
+  "bug_category": "sensor_added_wrong_position",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "3 sentences total, each purposeful and focused."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible to a middle schooler. 'Forever stack' is intuitive given the VEX Blockly context."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that sensor placement is the issue and that the check needs to come before the drive command inside a loop. No inaccurate claims about block behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses bold (**inside a loop**) and italic (*before*) markdown in what should be plain conversational prose. The three-line structure also resembles a bulleted list rather than natural paragraph text. Minor but noticeable formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The student correctly diagnosed the need for a sensor and added one — the rubric requires warmly validating that correct instinct before redirecting. The response immediately redirects to placement without acknowledging the student's correct diagnosis."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student clearly knows what to do: place the sensor check inside a forever loop before the drive block. The direction is correct and concrete."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Addresses sensor placement in a loop but doesn't directly connect to the student's specific observation that the sensor check 'never seems to matter' as the timing clue."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "No reference to attempt1 (pure hardcoded sequence, no sensing) or that adding a sensor in attempt2 was the correct diagnosis. Does not validate the student's progress. Treats it as a first-time question about sensor placement."
+    }
+  ]
+}

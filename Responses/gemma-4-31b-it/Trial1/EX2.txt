@@ -1,0 +1,29 @@
+Time: 14.59s
+
+[THINKING]
+*   User is working on Level 2 of Coral Reef Cleanup.
+    *   Problem: Robot finds trash, drives toward it, but if it misses, it keeps driving straight (2000mm) and goes off the edge.
+    *   User's question: "Why is it ignoring the sensors while it drives?"
+    *   Code analysis:
+        *   `when started` -> `forever` loop.
+        *   `if distance found object?`
+            *   `then`: `drive for 2000 mm` (This is the culprit).
+            *   `else`: `turn right`.
+
+    *   The `drive for` block is a "blocking" block. The robot will not move to the next block in the sequence (or restart the loop to check the `if` condition again) until it has completed the full 2000mm distance.
+    *   The robot isn't "ignoring" sensors; it's simply busy executing a specific command that takes a long time to finish.
+
+    *   Kind and experienced tutor.
+    *   Middle school level.
+    *   Short and concise (1-3 sentences).
+    *   Do not give answers away.
+    *   Apply learning strategies (guiding questions, conceptual explanation).
+
+    *   *Draft 1:* The `drive for` block tells the robot to finish that entire distance before it checks the `if` statement again. Think about how the robot handles blocks that have a specific distance attached to them.
+    *   *Draft 2:* In block coding, some blocks make the robot wait until the action is completely finished before moving to the next step. If you tell it to drive 2000mm, when does it actually go back to the top of the loop to check the sensors?
+    *   *Draft 3:* The `drive for` block is a "blocking" command, meaning the robot must finish the entire distance before it can check your `if` condition again. How could you make the robot move while still allowing it to check its sensors more frequently?
+[/THINKING]
+
+[RESPONSE]
+The `drive for` block tells the robot to complete the entire distance before moving to the next block or restarting the loop. If the robot is busy driving 2000mm, when does it actually get a chance to check the `if` condition again?
+[/RESPONSE]

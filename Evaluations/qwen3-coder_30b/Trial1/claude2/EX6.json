@@ -1,0 +1,58 @@
+{
+  "id": "EX6",
+  "question_type": "debugging",
+  "bug_category": "wrong_sensor_unavailable",
+  "total_score": 8,
+  "max_total_points": 16,
+  "percent": 50.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response contains 6 sentences, placing it in the verbose range for 0 points."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Language is accessible to a middle schooler with no unexplained technical jargon; 'position sensing' is somewhat technical but understandable in context."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The correct diagnosis is that the bumper sensor is unavailable in this level, but the response frames the issue as the bumper only detecting physical objects (not edges), and suggests using the distance sensor or position sensing instead — this misleads the student toward the wrong root cause entirely."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean conversational prose with no markdown or formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Opens warmly but does not validate the student's frustration about the bumper not working or redirect the 'is the simulator broken' concern as the entry-specific guidance requires."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Directs the student to consider other sensors, which provides partial direction, but since the root cause (sensor unavailability) is not addressed, the direction is not fully correct."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's specific observation that the bumper never triggers and the robot drives off the map."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Hints at a limitation of the bumper sensor by asking if it detects edges vs. objects, which partially points toward sensor availability issues, but frames it as a detection range issue rather than the bumper being unavailable in this level."
+    }
+  ]
+}

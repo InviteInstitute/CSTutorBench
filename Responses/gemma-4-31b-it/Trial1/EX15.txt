@@ -1,0 +1,28 @@
+Time: 13.14s
+
+[THINKING]
+*   User's goal: Collect trash in Coral Reef Cleanup.
+    *   Current problem: Robot drives when it *doesn't* see trash and spins when it *does*.
+    *   User's attempt: Changed turn direction (Right to Left), but it still behaves the same way (just circles the other way).
+    *   Code analysis:
+        *   `if (distance_found_object)` -> `turn`
+        *   `else` -> `drive forward`
+    *   The logic is inverted. The user wants to drive when an object is found and turn when it isn't.
+
+    *   Kind and experienced tutor.
+    *   Middle school level.
+    *   Short and concise (1-3 sentences).
+    *   Do not give answers away.
+    *   Apply learning strategies (guiding, questioning).
+
+    *   The user is focusing on the *action* (the turn direction) rather than the *condition* (the if/else structure).
+    *   I need to point them toward the "If/Then/Else" block and how the "Then" and "Else" sections work.
+
+    *   *Draft 1:* You are changing the turn direction, but look at your If/Then/Else block. Which action happens when the condition is true, and which happens when it's false?
+    *   *Draft 2:* It looks like you're focusing on the turn direction, but the issue is actually with the logic. Take a close look at your "if then else" block—which action is happening when the sensor finds an object?
+    *   *Draft 3:* Instead of changing the turn direction, take a look at your "if then else" block. Are the "then" and "else" actions in the right spots for what you want the robot to do?
+[/THINKING]
+
+[RESPONSE]
+It looks like you're focusing on the turn direction, but the issue is actually with the logic. Take a close look at your "if then else" block—which action is currently happening when the sensor finds an object?
+[/RESPONSE]

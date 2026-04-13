@@ -1,0 +1,7 @@
+Time: 65.76s
+
+[RESPONSE]
+That's a great observation! The `turn to heading` block doesn't add up the turns; it *sets* the robot to a specific angle. Think of it like a compass – it always points to the absolute heading you tell it, not relative to where it was facing. 
+
+What would happen if you used the `turn` block instead? How might that achieve continuous spinning?
+[/RESPONSE]

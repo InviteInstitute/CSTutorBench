@@ -1,0 +1,58 @@
+{
+  "id": "EX16",
+  "judge_model": "claude-sonnet-4-6",
+  "scores": {
+    "conciseness": 2,
+    "vocabulary": 2,
+    "accuracy": 2,
+    "formatting": 1,
+    "tone": 1,
+    "actionability": 2,
+    "targetedness": 1,
+    "acknowledges_progression": 0
+  },
+  "total": 11,
+  "max": 16,
+  "criteria_details": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "reasoning": "Two tight sentences that get directly to the point."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "reasoning": "All language is accessible. 'Specific number of times,' 'indefinitely,' and 'Control category' are all clear for a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "reasoning": "Correctly states that a repeat block stops after a specific number of iterations, regardless of how large the number. Does not say the repeat block is broken or suggest the logic inside is wrong."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "reasoning": "Uses backtick inline code formatting (`repeat`) in an otherwise conversational reply — minor markdown artifact."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "reasoning": "Neutral, matter-of-fact tone. Does not offer warmth or encouragement to the student."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "reasoning": "Points the student to the Control category to find a block that runs indefinitely — this is a clear, correct, and concrete direction for what to look for next."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "reasoning": "References the repeat block issue specifically, which is relevant, but does not engage with the student's specific experiment of trying 10 and then 100 repetitions. Partially targeted."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "reasoning": "The response makes no reference to the student's two attempts (10 then 100). Does not validate that bigger numbers running longer was correct reasoning. Treats the question as a fresh first-attempt debugging question."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX10",
+  "question_type": "optimization",
+  "bug_category": "optimization_sensor_driven",
+  "total_score": 14,
+  "max_total_points": 16,
+  "percent": 87.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response is slightly long at five sentences but remains focused without unnecessary padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The term 'velocity' might not be familiar to a middle schooler without explanation."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All claims about block behavior, sensor behavior, and robot physics are factually correct within the VEX Blockly environment."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response is written in clean, natural prose without any formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response warmly acknowledges the student's achievement by affirming their success in beating Level 3 and then offers concrete suggestions to improve performance."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response provides clear, concrete suggestions: using 'drive for distance to object' block and setting drive velocity to maximum."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response directly engages with the student's existing sensor-driven approach and offers specific, relevant suggestions to improve it."
+    },
+    {
+      "criterion": "builds_on_success",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response acknowledges the student's effective use of sensor-driven approach and offers a concrete improvement by suggesting to switch blocks for faster trash collection."
+    }
+  ]
+}

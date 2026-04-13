@@ -1,0 +1,66 @@
+{
+  "id": "EX9",
+  "question_type": "debugging",
+  "bug_category": "dead_reckoning_no_sensing",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.8,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "thinking": "The response is quite long and includes restating what the student already said, as well as providing advice that goes beyond the conciseness criterion.",
+      "reasoning": "The response is too long and includes restatements of the student's question and additional advice, which does not meet the 'conciseness' criterion."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response uses 'drift' and 'Drivetrain,' which are technical terms, without providing clear explanations or simplifying them for a middle schooler. It does not contain any unexplained jargon but could be clearer.",
+      "reasoning": "Contains one term ('Drivetrain') that might not be clear to a middle schooler without explanation."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response does not contain any inaccuracies about block behavior, sensor behavior, or robot physics. It provides helpful suggestions without introducing errors.",
+      "reasoning": "The response is accurate and provides useful advice to the student."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response does not contain any formatting artifacts like XML, code blocks, bullet lists, or unnecessary markdown. It reads as natural prose and provides helpful advice to the student.",
+      "reasoning": "Clean, natural prose with no formatting issues."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response is warm and encouraging, providing a helpful suggestion without being condescending or blunt.",
+      "reasoning": "The response maintains an encouraging tone by acknowledging the student's frustration and suggesting they think about the root cause of drift. It also provides a concrete action (checking drivetrain options) to help them solve the problem."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response provides specific actions for the student to consider, such as examining drift patterns and using drivetrain options. This gives clear direction on what to look at next.",
+      "reasoning": "The response clearly guides the student to examine potential causes of drift and offers a concrete step by suggesting to check drivetrain options."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response references the student's specific observation about drift but in a generic way, rather than directly engaging with their situation.",
+      "reasoning": "While it acknowledges the issue and suggests looking into drivetrain options, it does not specifically address the drift pattern observed by the student."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response asks a question about consistency in drift and mentions small errors adding up, which guides the student toward considering sensor feedback without directly stating it. It also suggests looking at drivetrain options, hinting at the concept of sensing but stopping short of explicitly naming the solution.",
+      "reasoning": "The response hints strongly at the concept of sensor feedback and drift correction but does not state it explicitly."
+    }
+  ]
+}

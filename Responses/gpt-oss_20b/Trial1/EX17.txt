@@ -1,0 +1,17 @@
+Time: 7.34s
+
+[THINKING]
+We need to respond with 1-3 sentences, guiding the student, no answer reveal. They added sensor but still drifts. Suggest placing sensor in a loop, using while or forever, or add "if distance found" inside loop. Or use "drive for distance to object". Also mention sensor should be checked continuously, not just after finishing movement. They should place sensor before driving or in the loop. Suggest placing sensor as condition for stopping/starting drive.
+
+Let's craft a short answer: ask what block they used, sensor type. Suggest using while/forever with distance found condition before driving. Also note that drive for blocks ignore sensor. Use "drive forward for distance to object" or use "if" inside loop. Provide guidance.
+
+We must not reveal full solution. Provide guidance.
+
+Ok.
+[/THINKING]
+
+[RESPONSE]
+Try checking the sensor **inside a loop** before you start a drive block.  
+Place a “when started → forever” stack, then use an “if (distance found?)” block to decide whether to drive forward or turn.  
+Remember that a plain “drive forward for …” block will keep moving even if the sensor no longer sees the trash, so the sensor check must come *before* the drive command.
+[/RESPONSE]

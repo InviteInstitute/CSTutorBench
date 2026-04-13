@@ -1,0 +1,7 @@
+Time: 60.17s
+
+[RESPONSE]
+It sounds like your logic is flipped! Think about what you want the robot to do *when* it sees trash versus when it *doesn't* see trash. 
+
+Right now, your code is turning when it sees trash and driving forward when it doesn’t. Can you swap the blocks inside your “if/else” statement to change this behavior? Remember to focus on what action should happen for each condition.
+[/RESPONSE]

@@ -1,0 +1,58 @@
+{
+  "id": "EX16",
+  "question_type": "debugging_iterative",
+  "bug_category": "finite_repeat_instead_of_forever",
+  "total_score": 7,
+  "max_total_points": 16,
+  "percent": 43.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two compact sentences that address the issue directly without padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses 'CPU busy' which is a term a middle schooler might not understand in this context — it's unexplained jargon that could confuse."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Completely misdiagnoses the problem: claims it's a 'loop-timing issue' where a long repeat keeps the CPU busy so sensor blocks don't update. The real issue is a finite repeat loop has a count limit and stops when done — the fix is a forever loop, not adding a wait or fixing sensor update timing."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses backtick code formatting for 'repeat …' and 'forever' which are minor markdown artifacts in what should be plain prose."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and instructional; not discouraging but not particularly warm or encouraging."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Suggests swapping repeat for forever (which is the right fix), but buries it in a wrong rationale about CPU timing, creating confusion about why that change would help."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the repeat block generally but doesn't engage with the student's specific 10 vs 100 repetitions experiment or use that data to explain the concept."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Ignores both attempts entirely — doesn't validate that bigger numbers running longer was correct reasoning, and doesn't use the two data points to build toward the forever loop concept."
+    }
+  ]
+}

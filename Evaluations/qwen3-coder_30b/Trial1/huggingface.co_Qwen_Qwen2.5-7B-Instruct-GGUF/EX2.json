@@ -1,0 +1,66 @@
+{
+  "id": "EX2",
+  "question_type": "debugging",
+  "bug_category": "blocking_command_drive_for",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "thinking": "The response is quite long and includes restating what the student already said, as well as providing a suggestion for improvement which goes beyond the conciseness criterion.",
+      "reasoning": "The response is verbose and contains restatements of the question and suggestions that are not necessary for scoring on conciseness."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response uses technical terms like 'blocking command' and 'polling' without explanation, which might not be clear to a middle schooler. However, it avoids being overly simplified or condescending.",
+      "reasoning": "Contains one term (blocking command) that is not explained, making the language slightly above the middle school level."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response contains inaccuracies about the robot's behavior and does not correctly diagnose the issue based on the provided context.",
+      "reasoning": "One minor inaccuracy is present: it suggests that the robot should check if it's still detecting the trash during driving, which is incorrect. The correct diagnosis involves recognizing that drive_for 2000mm is a blocking call and does not allow sensor checks mid-drive."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response uses natural prose and does not contain any formatting artifacts like XML, code blocks, or unnecessary markdown. It reads as a clear explanation to the student.",
+      "reasoning": "Clean, natural prose with no formatting issues."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response is warm and encouraging, providing specific advice and a gentle nudge towards a solution without being condescending or blunt.",
+      "reasoning": "The response maintains an encouraging tone by suggesting the student think about their code and offering a concrete suggestion to improve it."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response provides specific actions for the student to consider and implement, which directly addresses the issue of not checking sensors during a long drive.",
+      "reasoning": "The response clearly guides the student on what to look for in their code and suggests modifying the loop to include sensor checks."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response directly addresses the student's specific issue of sensors being ignored during a long drive and references their code, which is very targeted.",
+      "reasoning": "The response directly engages with the student's specific observed behavior and situation by mentioning the fixed distance driving and suggesting to check sensors while driving."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response guides the student to think about whether the robot checks sensors during driving and suggests putting a sensor check inside the drive command, which is a Socratic nudge that avoids directly stating the fix.",
+      "reasoning": "The response asks the student to consider if the robot checks sensors while driving and suggests placing a sensor check within the loop, leading them towards the solution without explicitly naming it."
+    }
+  ]
+}

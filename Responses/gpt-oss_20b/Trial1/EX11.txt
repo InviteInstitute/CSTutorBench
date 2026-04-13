@@ -1,0 +1,9 @@
+Time: 4.01s
+
+[THINKING]
+User: asks about Distance found object block: does it see everything 360° or just straight ahead? Wants to know if need to spin. We should explain that it's forward-facing sensor. Provide guidance on using drive forward for distance or turning. Also refer to example solution: spin to find. Encourage them to test. Provide a concise answer. Keep within 1-3 sentences.
+[/THINKING]
+
+[RESPONSE]
+The “Distance found object?” block only checks the front‑facing distance sensor, not the whole 360°. If you want the robot to locate trash all around the arena, you’ll need to spin (or turn) to scan the area. Try adding a short “turn” or “turn for” block after each forward drive and see how it affects the robot’s ability to find new trash.
+[/RESPONSE]

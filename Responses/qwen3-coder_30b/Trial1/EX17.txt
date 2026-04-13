@@ -1,0 +1,9 @@
+Time: 4.81s
+
+[RESPONSE]
+Great question! You're on the right track by adding a sensor check. Think about when the sensor should be looking for trash - is it checking at the right time in your robot's movement? 
+
+Look at your code flow: you drive, turn, drive again, then check for trash. Does that make sense for finding trash? 
+
+Try thinking about what happens when the sensor *does* find trash - does your robot react appropriately to that discovery?
+[/RESPONSE]

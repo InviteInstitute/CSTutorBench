@@ -1,0 +1,66 @@
+{
+  "id": "EX5",
+  "question_type": "debugging",
+  "bug_category": "sequential_blocking_conflict",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response is 4-5 sentences and provides specific advice without restating the student's question or adding padding.",
+      "reasoning": "While concise, it could be more direct by mentioning that 'drive' blocks are blocking and suggesting a specific solution."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response uses 'drive forward' and 'turn right' which are technical terms without explanation, but it does not use the term 'parallel execution,' 'concurrent,' or 'sequential.' It explains that the 'drive' block keeps motors running until stopped and suggests using a 'drive for' block instead. This is clear to a middle schooler with some tech knowledge.",
+      "reasoning": "The response uses technical terms without explanation but provides an accessible alternative, making it mostly accessible."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response correctly identifies that the 'drive' block is blocking and does not finish on its own, which explains why the robot sits in one spot. It also provides a correct fix by suggesting using 'drive forward for' or adding a wait to ensure the drive completes before turning. However, it doesn't explicitly state that both blocks fight over drivetrain motors causing vibration, which is part of the root cause as per the provided context.",
+      "reasoning": "The response contains one minor inaccuracy by not mentioning the vibration issue."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response uses natural prose without any formatting artifacts like XML, code blocks, bullet lists, or other elements that would clutter the text. It reads as a clear and direct explanation to the student.",
+      "reasoning": "Clean, natural prose with no formatting issues."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response is warm and encouraging, providing constructive feedback without being condescending or blunt.",
+      "reasoning": "The tone of the response is warm and encouraging, offering a helpful suggestion rather than dismissing the student's problem."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response provides clear guidance for the student to think about whether block code can actually do two movement commands at the exact moment, and suggests specific actions to try. This helps the student understand where to look or what to think about next.",
+      "reasoning": "The response clearly guides the student on how to modify their blocks to ensure one action completes before starting another."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response does not directly engage with the student's specific observed behavior (vibrating and sitting in one spot) or the details of their code. Instead, it provides a general explanation about how blocks work without referencing the specific issue.",
+      "reasoning": "Partially targeted as it references the student's problem but in a generic way."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response asks a question that guides the student to think about why the 'drive' block does not stop on its own and suggests trying alternative approaches without directly stating the fix.",
+      "reasoning": "The response leads the student to consider the issue by asking if the 'drive' block keeps running until stopped, which is a Socratic nudge towards understanding sequential execution."
+    }
+  ]
+}

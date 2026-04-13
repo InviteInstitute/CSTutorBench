@@ -1,0 +1,66 @@
+{
+  "id": "EX10",
+  "question_type": "optimization",
+  "bug_category": "optimization_sensor_driven",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.8,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response is 4-5 sentences and provides a concrete suggestion without restating the student's question or adding padding.",
+      "reasoning": "Four sentences provide a focused suggestion while remaining concise."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response uses 'how' and 'adjust its turning speed,' which might be terms a middle schooler would not know without explanation, but it does not use any unexplained technical jargon. It also provides a concrete suggestion.",
+      "reasoning": "The response contains one term ('adjust') that may require further explanation for a middle schooler to understand fully."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response does not contain any inaccuracies about the robot's behavior or sensor functionality within the VEX Blockly environment, and it correctly suggests adjusting turning speed as a potential improvement.",
+      "reasoning": "The response is factually correct and does not imply any errors in the existing code."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response uses natural prose and does not contain any formatting artifacts or unnecessary elements like headers, bullet lists, etc.",
+      "reasoning": "The response reads as a natural message to the student without any formatting issues."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response starts by acknowledging the student's achievement, which is a warm and encouraging tone before offering a suggestion.",
+      "reasoning": "It begins with genuine acknowledgment of completing Level 3 and then offers a concrete suggestion to improve performance."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response suggests adjusting turning speed but does not provide a specific concrete action.",
+      "reasoning": "It suggests a direction (adjusting turning speed) but is vague about what specifically to change."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response mentions specific aspects of the student's robot (turning speed and search for trash) but does not directly build on the existing sensor-driven approach. It suggests a general adjustment rather than referencing the solid sensor-driven approach.",
+      "reasoning": "While it references the robot\u2019s behavior, it does not directly build on the existing approach."
+    },
+    {
+      "criterion": "builds_on_success",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response acknowledges the student's achievement and then offers a concrete suggestion, but it does not explicitly mention the sensor-driven approach as efficient or smart.",
+      "reasoning": "Offers a suggestion without directly acknowledging the working solution."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+Time: 63.05s
+
+[RESPONSE]
+It sounds like your robot is getting stuck in a loop because it doesn't have a way to handle situations when trash *isn't* immediately in front of it. Think about what should happen if the `wait until` block doesn't detect anything – right now, it just continues to the next block, but is that what you want? 
+
+Consider how you might add a way for the robot to change direction if it doesn't find trash after driving for a bit. What blocks could help you create an alternate path?
+[/RESPONSE]

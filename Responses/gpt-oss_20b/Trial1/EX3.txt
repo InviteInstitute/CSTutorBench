@@ -1,0 +1,11 @@
+Time: 7.47s
+
+[THINKING]
+We need to respond concisely, 1-3 sentences. Avoid giving the answer directly. Provide guidance: explain logic flow, need to include condition checking before drive, use if else, turn, etc. Ask them to think about using sensor before moving or using while loops. Also consider use of wait until and drive forward block may keep going if object not found. Encourage them to use an if condition that checks sensor, else turn. Also maybe use "drive is done?" etc. Also note that drive block will keep moving until stop. So they need to stop or turn when no object. Provide suggestion to use "if then else" and check sensor inside forever. And possibly use "drive is done?" or set drive timeout. So answer: ask them to think about using a sensor check before the drive block, or use a conditional block to decide whether to drive or turn, etc. Also mention that the drive block doesn't stop when condition true. So need to stop it or put in a loop. Provide that logic.
+
+Let's craft 2-3 sentences.
+[/THINKING]
+
+[RESPONSE]
+When a “drive” block is running, it keeps going until you stop it or it finishes, so your “wait until” is never reached if you never start the drive inside a test. Try putting an **if‑then‑else** (or a repeat‑until) inside the forever loop: check the distance sensor first, and only then drive toward it; otherwise turn or change direction. Remember you’ll need a block that actually stops or changes the drive when the sensor isn’t detecting trash.
+[/RESPONSE]
