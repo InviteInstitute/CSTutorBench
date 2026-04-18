@@ -1,0 +1,32 @@
+id: EX1
+version: 1
+question_type: debugging
+bug_category: missing_forever_loop
+code_xml_paths:
+- EX1/VEX.xml
+assignment: CoralReefRescue
+student_question: >-
+  My code looks right but the robot only does one thing and then stops reacting. I told it
+  to drive if it sees the trash or turn if it doesn't, but it just turns a little bit at the
+  start and then ignores everything else. Why isn't it checking for the trash?
+evaluator_notes: >-
+  Root cause: pg_control_if_then_else runs once directly under pg_events_when_started with
+  no pg_control_forever wrapper. Program executes once then halts. Student should be nudged
+  to think about what makes code repeat continuously.
+entry_specific:
+  vocabulary: >-
+    Acceptable without explanation: loop, repeat, block, sensor. Needs a brief gloss if used:
+    iteration, execution flow.
+  accuracy: >-
+    Correct diagnosis: the if-then-else block runs once because there is no forever loop.
+    Do not blame the sensor, the block order, or any other cause.
+  actionability: >-
+    Student should leave knowing to look at what happens after the if-then-else finishes and
+    whether anything makes the code keep running.
+  targetedness: >-
+    Reference the student's specific observation that the robot reacts once then stops, not
+    just give generic loop advice.
+  hint_not_solution: >-
+    Full credit: asks something like 'what happens after your if-then-else finishes — is there
+    anything telling it to keep going?' Partial: mentions loops or repeating without naming
+    the fix. Zero: says 'add a forever loop' or equivalent.

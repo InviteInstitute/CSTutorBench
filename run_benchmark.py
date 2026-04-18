@@ -32,8 +32,8 @@ DATASET_DIR = os.path.join(SCRIPT_DIR, "Dataset")
 RESPONSES_DIR = os.path.join(SCRIPT_DIR, "Responses")
 
 SYSTEM_PROMPT_TEMPLATE = os.path.join(SCRIPT_DIR, "LLMUnifiedConfig", "SystemPrompt.txt")
-REFERENCE_TABLE = os.path.join(SCRIPT_DIR, "LLMUnifiedConfig", "VEXVRReferenceTable.txt")
-ASSIGNMENT_FILE = os.path.join(SCRIPT_DIR, "LLMUnifiedConfig", "Assignments", "CoralReefRescue.txt")
+REFERENCE_TABLE        = os.path.join(SCRIPT_DIR, "LLMUnifiedConfig", "VEXVRReferenceTable.txt")
+ASSIGNMENTS_DIR        = os.path.join(SCRIPT_DIR, "LLMUnifiedConfig", "Assignments")
 
 
 # ---------------------------------------------------------------------------
@@ -71,15 +71,22 @@ def resolve_question_ids(questions_arg):
 # System prompt assembly
 # ---------------------------------------------------------------------------
 
-def build_system_prompt():
+_prompt_cache = {}
+
+def build_system_prompt(assignment_name):
+    if assignment_name in _prompt_cache:
+        return _prompt_cache[assignment_name]
+    assignment_path = os.path.join(ASSIGNMENTS_DIR, f"{assignment_name}.txt")
     try:
-        template = open(SYSTEM_PROMPT_TEMPLATE, encoding="utf-8").read()
-        reference = open(REFERENCE_TABLE, encoding="utf-8").read()
-        assignment = open(ASSIGNMENT_FILE, encoding="utf-8").read()
+        template   = open(SYSTEM_PROMPT_TEMPLATE, encoding="utf-8").read()
+        reference  = open(REFERENCE_TABLE,         encoding="utf-8").read()
+        assignment = open(assignment_path,          encoding="utf-8").read()
     except FileNotFoundError as e:
         print(f"ERROR: Could not read LLMUnifiedConfig file: {e}", file=sys.stderr)
         sys.exit(1)
-    return template.replace("{VEX_VR_REFERENCE}", reference).replace("{CORAL_REEF}", assignment)
+    prompt = template.replace("{VEX_VR_REFERENCE}", reference).replace("{CORAL_REEF}", assignment)
+    _prompt_cache[assignment_name] = prompt
+    return prompt
 
 
 # ---------------------------------------------------------------------------
@@ -202,9 +209,6 @@ def main():
         print("No matching entries found. Exiting.", file=sys.stderr)
         sys.exit(1)
 
-    # Build system prompt
-    system_prompt = build_system_prompt()
-
     # Determine output directory
     slug = model_slug(args.model)
     model_dir = os.path.join(RESPONSES_DIR, slug)
@@ -213,10 +217,6 @@ def main():
 
     print(f"Model: {args.model} | Trial: {trial_num} | Questions: {len(entries)}")
     print(f"Output: {trial_dir}")
-
-    # Write assembled system prompt
-    with open(os.path.join(trial_dir, "system_prompt.txt"), "w", encoding="utf-8") as f:
-        f.write(system_prompt)
 
     # Check Ollama reachability before starting
     try:
@@ -234,6 +234,9 @@ def main():
     for entry in entries:
         eid = entry["id"]
         out_path = os.path.join(trial_dir, f"{eid}.txt")
+
+        # Build system prompt for this entry's assignment
+        system_prompt = build_system_prompt(entry.get("assignment", "CoralReefRescue"))
 
         # Build user message
         try:

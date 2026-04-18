@@ -1,0 +1,38 @@
+id: EX9
+version: 1
+question_type: debugging
+bug_category: dead_reckoning_no_sensing
+code_xml_paths:
+- EX9/VEX.xml
+assignment: CoralReefRescue
+student_question: >-
+  Level 2 is driving me crazy! I measured the distance to the first few pieces of trash and
+  put in 'Drive For' blocks to get them. It catches the first three perfectly, but then the
+  robot starts drifting a little bit. By the time it gets to the fourth piece, it misses by
+  an inch, and then the whole rest of the program is wrong and it drives off the edge. Do
+  I really have to measure every single piece of trash perfectly? It takes forever!
+evaluator_notes: >-
+  Root cause: the entire program is a hardcoded sequence of drive_for and turn_for blocks
+  with no sensor feedback. This is a block-based simulation with no mechanical drift — small
+  errors are due to imperfect measurements by the user. Measuring more carefully is not the
+  solution; the approach is fundamentally flawed. Fix: replace the hardcoded sequence with
+  a sensor-driven approach (detect trash, drive toward it). Student should be nudged to ask
+  whether the robot can self-correct rather than measure more carefully.
+entry_specific:
+  vocabulary: >-
+    Do not use "dead reckoning" or "odometry" — these terms are too advanced and should not
+    appear in the response even with explanation.
+  accuracy: >-
+    Correct diagnosis: hardcoded sequences with no sensing mean small drift compounds uncorrected.
+    The measurements may have been accurate initially — do not say the measurements are wrong.
+  actionability: >-
+    Student should understand the question is not about measuring more precisely but about
+    whether the robot has any way to notice and correct drift as it goes.
+  targetedness: >-
+    Reference the student's specific observation that the first few pieces work fine but drift
+    compounds over time.
+  hint_not_solution: >-
+    Full credit: asks something like 'if the robot drifts just a tiny bit on one turn, is
+    there anything in your code that notices and corrects it?' Partial: hints the robot has
+    no way to check its position. Zero: says 'use the distance sensor' or 'add sensing to
+    find the trash' explicitly.

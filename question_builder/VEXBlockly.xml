@@ -1,0 +1,116 @@
+<xml xmlns="https://developers.google.com/blockly/xml" id="toolbox" style="display: none">
+  <!-- Drivetrain -->
+  <category name="Drivetrain" colour="#4C97FF">
+    <block type="pg_drivetrain_drive"></block>
+    <block type="pg_drivetrain_drive_for"></block>
+    <block type="pg_drivetrain_turn"></block>
+    <block type="pg_drivetrain_turn_for"></block>
+    <block type="pg_drivetrain_turn_to_heading"></block>
+    <block type="pg_drivetrain_turn_to_rotation"></block>
+    <block type="pg_drivetrain_stop_driving"></block>
+    <block type="pg_drivetrain_set_drive_velocity"></block>
+    <block type="pg_drivetrain_set_turn_velocity"></block>
+    <block type="pg_drivetrain_set_drive_heading"></block>
+    <block type="pg_drivetrain_set_drive_rotation"></block>
+    <block type="pg_drivetrain_set_drive_timeout"></block>
+  </category>
+
+  <!-- Magnet -->
+  <category name="Magnet" colour="#F04F53">
+    <block type="pg_magnet_set_magnet_state"></block>
+  </category>
+
+  <!-- Looks / Drawing -->
+  <category name="Looks" colour="#9966FF">
+    <block type="pg_looks_move_pen"></block>
+    <block type="pg_looks_set_pen_width"></block>
+    <block type="pg_looks_set_pen_color"></block>
+    <block type="pg_looks_set_pen_color_plus"></block>
+    <block type="pg_looks_fill_color_plus"></block>
+    <block type="pg_looks_print"></block>
+    <block type="pg_looks_next_row"></block>
+    <block type="pg_looks_clear_all_rows"></block>
+    <block type="pg_looks_set_print_precision"></block>
+    <block type="pg_looks_set_print_color"></block>
+  </category>
+
+  <!-- Control -->
+  <category name="Control" colour="#FFAB19">
+    <block type="pg_control_wait"></block>
+    <block type="pg_control_wait_until"></block>
+    <block type="pg_control_repeat"></block>
+    <block type="pg_control_forever"></block>
+    <block type="pg_control_repeat_until"></block>
+    <block type="pg_control_while"></block>
+    <block type="pg_control_if_then"></block>
+    <block type="pg_control_if_then_else"></block>
+    <block type="pg_control_if_elseif_else"></block>
+    <block type="pg_control_break"></block>
+    <block type="pg_control_stop_project"></block>
+  </category>
+
+  <!-- Sensing -->
+  <category name="Sensing" colour="#4CBFE6">
+    <block type="pg_sensing_drive_is_done"></block>
+    <block type="pg_sensing_drive_is_moving"></block>
+    <block type="pg_sensing_optical_near_object"></block>
+    <block type="pg_sensing_optical_color"></block>
+    <block type="pg_sensing_distance_found"></block>
+    <block type="pg_sensing_distance_distance"></block>
+    <block type="pg_sensing_optical_brightness"></block>
+    <block type="pg_sensing_position"></block>
+    <block type="pg_sensing_position_angle"></block>
+    <block type="pg_sensing_timer_value"></block>
+    <block type="pg_sensing_reset_timer"></block>
+    <block type="pg_sensing_bumper"></block>
+  </category>
+
+  <!-- Operators -->
+  <category name="Operators" colour="#59C059">
+    <block type="pg_operator_and_or"></block>
+    <block type="pg_operator_not"></block>
+    <block type="pg_operator_range"></block>
+    <block type="pg_operator_contains"></block>
+    <block type="pg_operator_join"></block>
+    <block type="pg_operator_find"></block>
+    <block type="pg_operator_random"></block>
+    <block type="pg_operator_round"></block>
+    <block type="pg_operator_function"></block>
+    <block type="pg_operator_function_atan2"></block>
+    <block type="pg_operator_remainder"></block>
+    <block type="pg_operator_convert"></block>
+  </category>
+
+  <!-- Variables -->
+  <category name="Variables" colour="#FF8C1A">
+    <block type="pg_variables_boolean_variable"></block>
+    <block type="pg_variables_set_variable"></block>
+    <block type="pg_variables_change_variable"></block>
+    <block type="pg_variables_set_boolean_variable"></block>
+  </category>
+
+  <!-- Events -->
+  <category name="Events" colour="#FFD500">
+    <block type="pg_events_when_started"></block>
+    <block type="pg_events_when_bumper"></block>
+    <block type="pg_events_optical_detect_object"></block>
+    <block type="pg_events_when_timer"></block>
+    <block type="pg_events_when_broadcasted"></block>
+    <block type="pg_events_broadcast"></block>
+    <block type="pg_events_broadcast_and_wait"></block>
+  </category>
+  
+  <!-- Comments/Other -->
+  <category name="Comments" colour="#E0E0E0">
+    <block type="aim_other_comment"></block>
+  </category>
+
+  <!-- Standard Logic/Math -->
+  <category name="Logic" colour="#5C81A6">
+    <block type="controls_if"></block>
+    <block type="logic_compare"></block>
+    <block type="controls_repeat_ext"></block>
+    <block type="math_number"></block>
+    <block type="text"></block>
+  </category>
+</xml>
