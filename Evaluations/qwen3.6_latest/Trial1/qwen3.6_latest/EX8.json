@@ -1,0 +1,66 @@
+{
+  "id": "EX8",
+  "question_type": "debugging",
+  "bug_category": "micro_step_jitter",
+  "total_score": 16,
+  "max_total_points": 16,
+  "percent": 100.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response consists of exactly three sentences. It directly addresses the student's concern, explains the root cause concisely, and ends with a guiding question. It meets the length requirement and avoids padding or restating the question.",
+      "reasoning": "The response is exactly three sentences long, focused, and avoids padding or restating the student's question, perfectly matching the 2-point criterion."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response uses clear, age-appropriate language suitable for a middle schooler. It references standard block-coding interface terms (e.g., `Forever` loop, `Drive for 50mm` block, `Drivetrain category`) which are contextually appropriate and not unexplained technical jargon. The tone is encouraging and avoids condescension. Therefore, it meets the criteria for 2 points.",
+      "reasoning": "The language is clear, age-appropriate, and uses standard interface terms without unexplained jargon or condescension."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response correctly states the simulator is not broken and accurately describes how repeatedly executing the 'Drive for' block in a loop causes the stop-and-go motion. It appropriately guides the student to compare it with the continuous 'drive' block, aligning with the correct fix without making any factually incorrect claims about block behavior or robot physics.",
+      "reasoning": "The response accurately diagnoses the issue in plain language, correctly identifies the problematic block, and guides the student toward the correct non-blocking solution without any factual errors."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response is written in clean, conversational prose appropriate for a middle school student. It uses backticks only for block names, which is standard and helpful rather than cluttering. There are no headers, bullet lists, XML, or complex sentence structures. It fully meets the criteria for a score of 2.",
+      "reasoning": "The response uses clean, natural prose with appropriate inline formatting for block names, avoiding clutter or complex structures, perfectly matching the 2-point criteria."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response directly addresses the student's misconception about the simulator, clearly explains the technical cause of the stuttering motion, and guides the student toward a solution with a pedagogical question. It maintains a helpful, teacher-like tone and successfully redirects without validating the wrong assumption, meeting the criteria for a 2.",
+      "reasoning": "The response effectively corrects the misconception, explains the cause of the behavior, and guides the student with a helpful, pedagogical question, fulfilling the tone criteria for a 2."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response directly addresses the student's concern, explains the root cause (repeated tiny steps from `Drive for 50mm`), and gives a clear, specific direction to compare `drive for` with the continuous `drive` block. This aligns perfectly with the intended fix and leaves the student with a precise next step.",
+      "reasoning": "The response clearly identifies the problematic block, explains why it causes the issue, and directs the student to compare it with the continuous `drive` block, providing a precise and actionable next step."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response explicitly references the student's described 'stop-and-go motion,' identifies the specific code blocks causing the issue (`Forever` loop and `Drive for 50mm`), and directly answers the student's question about the simulator. It meets the 2-point criterion by directly engaging with the specific observed behavior and situation.",
+      "reasoning": "The response explicitly references the student's described 'stop-and-go motion,' identifies the specific code blocks causing the issue, and directly answers the student's question, fully meeting the targetedness criterion."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response correctly identifies the stop-and-go motion as the cause and guides the student to compare `drive` and `drive for` blocks, effectively pointing toward the non-blocking solution with a Socratic question. This aligns perfectly with the 2-point criterion.",
+      "reasoning": "The response accurately explains the stop-and-go behavior and guides the student to compare `drive` and `drive for` blocks, effectively pointing toward the non-blocking solution with a Socratic question."
+    }
+  ]
+}

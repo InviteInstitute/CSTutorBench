@@ -1,0 +1,9 @@
+Time: 19.92s
+
+[THINKING]
+We need to respond with tutoring advice, not giving direct answer. Explain that the logic is inverted: when distance_found true means object detected, they are turning instead of moving forward. The issue: condition logic reversed or using "distance_found" incorrectly (maybe it reports true when no object? Actually distance_found reports true when object within range). The code: if object found then turn; else drive forward. They want opposite: drive when object found, turn when not found. So they need to swap DO and ELSE or change condition to not. Suggest using "not" operator or swapping blocks. Also maybe need to stop after picking up? Encourage them to test with prints to see condition state. Use learning strategies: ask them to trace logic, use a variable to log condition, etc. Keep 1-3 sentences.
+[/THINKING]
+
+[RESPONSE]
+It looks like your condition is set up backward: when the distance sensor **does** detect trash, you’re telling the robot to turn, and when it doesn’t detect anything you drive forward. Try swapping what happens in the “DO” and “ELSE” sections (or add a “not” block around the sensor check) so the robot moves forward when trash is seen and only turns when it isn’t. Test it step by step—maybe add a print block to see what the sensor reports—to confirm the logic matches what you want.
+[/RESPONSE]

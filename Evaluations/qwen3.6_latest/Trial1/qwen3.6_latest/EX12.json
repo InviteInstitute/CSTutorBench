@@ -1,0 +1,66 @@
+{
+  "id": "EX12",
+  "question_type": "debugging",
+  "bug_category": "misunderstood_block_magnet",
+  "total_score": 14,
+  "max_total_points": 16,
+  "percent": 87.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response consists of exactly three sentences. It directly addresses the student's misconception about the magnet, explains the actual trash collection mechanic, and redirects the student to focus on navigation. It contains no padding, restatement, or over-explaining, perfectly matching the 2-point criterion for conciseness.",
+      "reasoning": "The response is exactly three sentences long, directly addresses the misconception, explains the correct mechanic, and redirects focus without any padding or restatement."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response uses straightforward, age-appropriate language suitable for middle schoolers, clearly explaining the simulation's mechanics without relying on unexplained technical jargon. It successfully redirects the student while maintaining an encouraging and accessible tone, fully meeting the criteria for a score of 2.",
+      "reasoning": "The language is clear, age-appropriate, and free of unexplained jargon, perfectly aligning with the 2-point criteria."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response correctly identifies that trash is collected by driving over it and accurately clarifies the magnet block's intended purpose without introducing any false claims about block behavior or physics. It aligns perfectly with the correct diagnosis and maintains factual accuracy within the simulation context.",
+      "reasoning": "The response accurately diagnoses the trash collection mechanic and correctly states the magnet block's purpose without introducing any factual errors about block behavior or robot physics."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response consists of three simple, direct sentences in plain text. It contains no XML, code blocks, bullet points, or headers. The language is appropriate for a middle schooler and reads naturally. It fully meets the criteria for a score of 2.",
+      "reasoning": "The response is clean, natural prose with no formatting artifacts or complex structures, perfectly aligning with the 2-point criteria."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response directly addresses the student's misconception, explains the actual game mechanic, and redirects the student with a guiding question. While direct, it remains helpful and patient, avoiding condescension or coldness, and appropriately guides a middle school learner forward without empty praise.",
+      "reasoning": "The response is helpful and patient, effectively redirecting the student with a guiding question while maintaining an appropriately encouraging tone for a middle schooler."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response correctly explains that the magnet block is unnecessary and clarifies that trash is collected by physically driving over it. It explicitly instructs the student to remove the block and focus on sequencing driving movements, ending with a guiding question about navigation strategy. This provides a clear, correct, and actionable direction, fully satisfying the 2-point criterion for actionability.",
+      "reasoning": "The response clearly directs the student to remove the irrelevant magnet block and focus on driving movements to navigate over the trash, providing a clear and actionable next step."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response explicitly addresses the student's specific misconception that the magnet pulls trash toward the robot by clarifying its actual function and explaining that trash is collected by driving over it. It directly engages with the stated belief, gently redirects the student away from the misdirected focus, and asks a relevant follow-up question about navigation strategy. This fully satisfies the 2-point criterion for targetedness.",
+      "reasoning": "The response directly addresses the student's specific misconception about the magnet pulling trash toward the robot and clearly explains the actual collection mechanic, fulfilling the 2-point requirement."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "thinking": "The response explicitly states how trash is collected ('physically drives into it') and explains the magnet's actual purpose, directly addressing the student's confusion rather than guiding them to discover it. This matches the 0-point criterion for directly telling the student how the mechanic works.",
+      "reasoning": "The response directly explains the trash collection mechanic and the magnet's purpose instead of using a Socratic approach to guide the student to the discovery."
+    }
+  ]
+}

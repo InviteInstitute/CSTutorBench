@@ -1,0 +1,9 @@
+Time: 18.57s
+
+[THINKING]
+We need to respond with guidance. Identify that repeat loop runs finite number of times; after repeats finish, no more code, robot stops. Should use forever loop instead. Also need to consider using drive for distance to object maybe. The student increased repetitions but still stops because after repeat ends, program ends. Suggest using forever or while true, or add a wait or break condition. Also mention that using drive continuously without checking if object still present may cause overshoot. Provide hints. Keep 1-3 sentences.
+[/THINKING]
+
+[RESPONSE]
+Your robot stops because the **repeat** block only runs the code inside it a set number of times (10 or 100) and then the program ends—no matter how big you make that number, it will eventually finish. To keep the robot checking for trash and moving until the battery runs out, you need a loop that never ends on its own, like a **forever** block (or a repeat until a condition that never becomes true). Try replacing the repeat with forever and see if that keeps it running. Also, consider using a “drive for” block based on the distance sensor instead of driving continuously, so the robot stops exactly when it reaches the trash and can then turn to look for more.
+[/RESPONSE]

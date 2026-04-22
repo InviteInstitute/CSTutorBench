@@ -1,0 +1,9 @@
+Time: 15.62s
+
+[THINKING]
+We need to respond guiding student about sensor field of view. Use reference: distance sensor reports if object within range. Likely it's forward facing? Actually distance sensor on VEX VR robot is forward-facing, detects objects directly ahead within a cone? Need to check typical: VEX VR distance sensor is forward facing with a limited field of view, not 360. So answer: it's directional forward, not 360. Suggest they may need to turn to scan. Encourage them to test. Also mention they can combine with turn. Keep 1-3 sentences.
+[/THINKING]
+
+[RESPONSE]
+The distance sensor on the VR robot points forward and only detects objects that are in front of it within its range—it does not give a 360‑degree radar view. If you want to find trash that might be to the side or behind, you’ll need to turn the robot (or sweep it) so the sensor can face different directions. Try adding a turn block before checking the sensor to see how the robot’s detection changes.
+[/RESPONSE]

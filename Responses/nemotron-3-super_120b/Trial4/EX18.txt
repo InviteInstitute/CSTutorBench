@@ -1,0 +1,13 @@
+Time: 20.61s
+
+[THINKING]
+We need to respond as a tutor, encouraging reasoning, not giving direct answer. Explain difference between turn_to_heading and turn_for. Use reference table: turn_to_heading sets absolute heading (0-359). Larger numbers wrap? Actually heading values beyond 359 may be interpreted modulo 360? Probably turn_to_heading with 360 = 0 heading, so robot goes to that heading (which may be same as start). So using bigger numbers doesn't increase spin; you need turn_for block to specify degrees relative.
+
+We should ask them to think about what each block does, check reference, maybe try turn for or turn to rotation. Encourage experimenting with turn for block.
+
+We must keep 1-3 sentences. Provide guidance.
+[/THINKING]
+
+[RESPONSE]
+The block you’re using, **turn to heading**, tells the robot to face a specific compass direction (0‑359°), not to spin a certain number of turns. When you give it 360° or 720°, those values are interpreted as the same heading (0°), so the robot turns once to that direction and then stops. Try using the **turn for** block instead, which lets you specify how many degrees to rotate relative to where you are now. Experiment with different values there and see how the robot’s spin changes.
+[/RESPONSE]

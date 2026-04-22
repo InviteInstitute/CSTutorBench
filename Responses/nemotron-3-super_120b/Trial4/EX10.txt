@@ -1,0 +1,15 @@
+Time: 19.35s
+
+[THINKING]
+We need to respond as a tutor, give hints, not give answers. Provide suggestions to improve speed: perhaps add a turn velocity setting, reduce turning time, use a more efficient search pattern, adjust velocity, add waiting for sensor, reduce pause, maybe add a drive for distance to object but also set drive velocity higher, or set turn velocity higher. Also could add a small forward drive when no object detected to avoid spinning in place.
+
+We need to keep 1-3 sentences. Use learning strategies: ask guiding questions. Provide suggestions like: consider adjusting motor speeds, using a small forward movement when not detecting, using a proportional turn based on distance, etc.
+
+We must not give away direct code. So we can say: try increasing drive velocity, or adding a short forward bump when not detecting, or using a turn for a set angle instead of continuous turn.
+
+Let's craft response.
+[/THINKING]
+
+[RESPONSE]
+Great job getting Level 3 working reliably! To pick up trash more quickly, think about how you can make each movement cover more ground or reduce wasted time—could you increase the robot’s speed when it’s moving forward, or adjust how long it turns when it doesn’t see trash? A small tweak like setting a higher drive velocity or using a fixed‑angle turn instead of continuous turning might help you collect more before the battery runs out. Try experimenting with those settings and see how the score changes.
+[/RESPONSE]

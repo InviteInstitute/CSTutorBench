@@ -1,0 +1,66 @@
+{
+  "id": "EX9",
+  "question_type": "debugging",
+  "bug_category": "dead_reckoning_no_sensing",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.2,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response contains four distinct sentences, exceeding the target of roughly three sentences, but each sentence is focused on the solution without unnecessary padding, so it fits the 'slightly over' category.",
+      "reasoning": "Slightly over three sentences but still concise and on-topic."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response uses the term \"dead reckoning,\" which is advanced jargon and was specifically prohibited, and it isn\u2019t explained, making the language not fully age\u2011appropriate; otherwise the rest is fairly accessible.",
+      "reasoning": "Contains one unexplained technical term (dead reckoning), so it gets 1 point."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response correctly explains that dead\u2011reckoning errors accumulate and that using the distance sensor with loops can correct them, which is factually accurate. The only slight issue is the mention of block names like \"distance found object?\" which aren't exact VEX Blockly block names, a minor inaccuracy that doesn't mislead the overall solution.",
+      "reasoning": "Mostly correct but contains a minor block\u2011name inaccuracy."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The reply is plain text but includes markdown inline code (`forever`) and italics (*dynamically*), which are unnecessary formatting for a conversational answer, though it doesn't contain major issues like XML or bullet lists.",
+      "reasoning": "Minor markdown usage clutters the response, so it gets 1 point."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response explains the issue and gives a constructive solution without being dismissive, but it lacks explicit warm encouragement or praise, making it more neutral than warmly supportive.",
+      "reasoning": "The tone is helpful but not overtly encouraging, fitting a neutral rating."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response tells the student that the drift is due to using pre\u2011measured distances and advises switching to a sensor\u2011driven approach, specifically using the Distance Sensor, loops, and relevant blocks, giving concrete next steps.",
+      "reasoning": "It provides clear, correct guidance on what to try next."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response explicitly mentions the student's observed drift and error accumulation after the first few pieces, explains why the hardcoded distances cause this, and advises switching to a sensor-driven approach, directly addressing the specific situation.",
+      "reasoning": "It directly engages with the student's specific behavior and problem."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "thinking": "The response explicitly tells the student to use the distance sensor, add loops, and specific blocks, rather than asking guiding questions, so it directly names the solution.",
+      "reasoning": "It provides a direct fix instead of a Socratic hint."
+    }
+  ]
+}

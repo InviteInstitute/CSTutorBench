@@ -1,0 +1,9 @@
+Time: 14.21s
+
+[THINKING]
+We need to respond with short concise response (1-3 sentences) guiding them, not giving answer. Explain that 'turn to heading' sets a fixed heading, not continuous turn. They need to use 'turn' or 'turn for' inside forever loop to keep turning. Also suggest using 'turn' block for continuous turning or use a variable to increment heading each loop. Provide learning strategy: ask them to think about difference between setting heading vs turning continuously. Keep within 1-3 sentences.
+[/THINKING]
+
+[RESPONSE]
+The **turn to heading** block tells the robot to rotate to a specific absolute angle and then stop; it doesn’t keep turning. To make the robot continuously scan, use a block that causes ongoing rotation (like the **turn** block) inside your forever loop, or update the target heading each time through the loop. Think about the difference between “set a destination” and “keep moving.”
+[/RESPONSE]

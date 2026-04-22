@@ -1,0 +1,66 @@
+{
+  "id": "EX13",
+  "question_type": "debugging_iterative",
+  "bug_category": "misplaced_forever_loop",
+  "total_score": 16,
+  "max_total_points": 16,
+  "percent": 100.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response consists of exactly three sentences. It validates the student's approach, briefly explains the underlying issue, and ends with a guiding question. There is no padding, restating of the question, or over-explaining, perfectly matching the 2-point criterion for conciseness.",
+      "reasoning": "The response is exactly three sentences long, directly addresses the issue, validates the student, and asks a guiding question without any padding or restatement."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response uses clear, age-appropriate language and only employs standard, acceptable terms like 'loop' and 'block' without introducing unexplained jargon. It aligns perfectly with the 2-point criteria for vocabulary.",
+      "reasoning": "The response uses clear, age-appropriate language and only employs standard, acceptable terms like 'loop' and 'block' without introducing unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response correctly identifies that the if/then/else block executes only once without an outer loop, accurately describing the block behavior in VEX Blockly. It makes no factually incorrect claims about code or sensor behavior and correctly guides the student toward the solution, meeting the criteria for a perfect score.",
+      "reasoning": "The response accurately describes the block behavior and correctly guides the student without any factual errors."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response uses clean, natural prose with appropriate inline code formatting and simple, direct sentences suitable for a middle schooler. It contains no XML, unnecessary markdown, or complex structures, fully aligning with the 2-point criteria.",
+      "reasoning": "The response is clean, natural prose with appropriate inline formatting and simple sentences that meet the 2-point criteria."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response opens with specific, meaningful praise that validates the student's correct intuition about using a loop, directly addressing their progress and frustration. It maintains a patient, teacher-like tone by clearly explaining the technical issue and ending with a guiding question rather than a blunt answer. This aligns perfectly with the 2-point criterion for being warm, encouraging, and acknowledging effort.",
+      "reasoning": "The response is warm and encouraging, validating the student's correct intuition about using a loop while patiently guiding them toward the solution with a helpful question."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response correctly identifies the student's progress and explains the current behavior. It then asks a targeted question about the placement of the `forever` loop relative to the `if/then/else` structure, which directly addresses the scope issue without giving away the answer. This gives the student a clear and actionable next step to fix their code.",
+      "reasoning": "The response provides a clear, targeted question that directs the student to reconsider the scope of their loop, fulfilling the actionability criterion perfectly."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response explicitly acknowledges the student's addition of a loop (attempt 2) and explains the single-run behavior of the if/then/else block (attempt 1). It directly addresses the core issue by asking where the loop should be placed relative to the if/else structure, showing a clear understanding of the student's specific progression and code structure. This meets the criteria for 2 points.",
+      "reasoning": "The response directly addresses both the initial single-run behavior and the subsequent loop addition, asking a targeted question about their relative placement to guide the student to the correct fix."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response explicitly validates the student's instinct to use a loop, acknowledges the limitation of their first attempt (the if/else running once), and directly addresses their second attempt by asking where the loop should be placed relative to the structure, fully meeting the full credit criteria.",
+      "reasoning": "The response explicitly validates the student's loop instinct, references the scope issue from their first attempt, and uses their second attempt to frame the hint, satisfying the full credit requirements."
+    }
+  ]
+}

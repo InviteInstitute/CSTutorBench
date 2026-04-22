@@ -1,0 +1,66 @@
+{
+  "id": "EX5",
+  "question_type": "debugging",
+  "bug_category": "sequential_blocking_conflict",
+  "total_score": 7,
+  "max_total_points": 16,
+  "percent": 43.8,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response consists of exactly three sentences that explain the sequential execution, prompt parallel thinking, and ask a guiding question. It avoids padding and restating the prompt, perfectly aligning with the 2-point criteria for conciseness.",
+      "reasoning": "The response is exactly three sentences long, focused, and avoids padding or restating the student's question, meeting the 2-point criteria."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 0,
+      "max_points": 2,
+      "thinking": "The response explicitly uses the forbidden term 'sequentially' along with other advanced concepts like 'parallel tracks' and 'simultaneously,' which directly violates the explicit constraint against using unexplained technical jargon for middle schoolers. This clearly falls under the 0-point criterion for using multiple unexplained technical terms.",
+      "reasoning": "The response violates the explicit constraint by using the forbidden term 'sequentially' and other advanced jargon like 'parallel tracks' and 'simultaneously,' making it inappropriate for the target audience."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "thinking": "The response incorrectly diagnoses the issue as a lack of parallel execution and suggests using parallel blocks to run the commands simultaneously. In VEX Blockly, drivetrain commands are non-blocking and already execute without pausing the loop; the actual problem is that the drive command is unnecessary and creates a tight circle when combined with turning. The suggested fix contradicts the correct diagnosis and would mislead the student toward an incorrect solution, constituting a factually wrong claim about the appropriate code behavior.",
+      "reasoning": "The response incorrectly suggests using parallel execution to fix the issue, whereas the correct diagnosis is that the drive command is unnecessary and should be removed entirely."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response uses appropriate inline code formatting for the context, avoids headers, bullet lists, or XML, and maintains a clear, conversational tone. The sentence structures are direct and accessible for a middle schooler, meeting the criteria for a top score.",
+      "reasoning": "The response uses appropriate inline formatting, avoids clutter or inappropriate markdown, and maintains clear, conversational prose suitable for the target audience."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response is pedagogically sound and uses guiding questions to help the student reason through the problem, which is helpful. However, its tone is primarily instructional and neutral. It lacks the explicit warmth, empathy, or encouraging language that would qualify it for a 2, while remaining patient and supportive enough to avoid a 0.",
+      "reasoning": "The response is helpful and uses guiding questions but maintains a neutral, technical tone rather than the warm and encouraging tone required for a 2."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response provides a specific direction to investigate parallel execution, which is actionable and addresses the loop execution misconception. However, it encourages combining commands simultaneously rather than realizing that turning in place alone is sufficient, slightly misaligning with the intended pedagogical fix. This fits the criteria for partial credit as a mildly off nudge that still prompts investigation.",
+      "reasoning": "The response gives a clear direction to search for parallel execution commands, but it slightly misaligns with the intended fix of simply removing the drive command, making it a partially actionable nudge."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response addresses the student's code structure (forever loop, drive/turn blocks) but completely misses the student's specific observation about the robot vibrating and appearing stuck. It also fails to acknowledge the key detail that the robot is actually moving in a tight circle, which the criterion explicitly requires. Because it references the specific problem area but lacks engagement with the observed behavior, it is only partially targeted.",
+      "reasoning": "The response addresses the loop structure but fails to acknowledge the student's specific observation of vibration or correct the misconception that the robot is actually moving in a tight circle, making it only partially targeted."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "thinking": "The response explicitly states that blocks execute sequentially and directly tells the student to look for commands that run simultaneously on parallel tracks. This matches the zero-point condition for directly explaining the concept and naming the solution approach rather than guiding discovery.",
+      "reasoning": "The response explicitly states that blocks run sequentially and directs the student to look for parallel commands, directly giving away the solution rather than prompting discovery."
+    }
+  ]
+}

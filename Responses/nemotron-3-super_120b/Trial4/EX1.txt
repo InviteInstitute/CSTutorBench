@@ -1,0 +1,14 @@
+Time: 41.19s
+
+[THINKING]
+We need to respond with guidance, not solution. The issue: The code runs once because no loop. Need to put the if/else inside a forever or repeat. Also need to wait? The drive forward continuously will keep moving forward even if condition changes, but it's fine. But the robot only does one thing because after executing the block, program ends. Need to wrap in forever or repeat until something. So advise to place the if/else inside a forever loop. Also need to consider that drive forward block is continuous, not stopping. So maybe need to drive for a short distance or use drive forward with wait until object not found? But answer: use a loop. So respond with suggestion: put your if/else inside a forever block, also consider using drive forward for a short distance or stop when condition changes. Also mention to check that the distance sensor is set to front eye? Actually they used distance found object? It's okay. So respond with guidance.
+[/THINKING]
+
+[RESPONSE]
+It looks like your decision‑making code runs only once because it isn’t inside a repeating block.  
+Try wrapping the **if / else** (the part that checks the sensor and then drives or turns) inside a **Forever** loop (or a Repeat Until) so the robot keeps re‑checking the sensor over and over.  
+
+Also, remember that the **drive** block makes the robot keep moving forward continuously; if you want it to re‑evaluate the sensor while moving, you may need to drive for a short distance or stop and check again each time through the loop.  
+
+Give that a try and see if the robot starts responding to the trash repeatedly!
+[/RESPONSE]

@@ -147,7 +147,7 @@ def call_ollama(host, model, system_prompt, user_message):
     req = urllib.request.Request(url, data=data, headers={"Content-Type": "application/json"})
 
     try:
-        with urllib.request.urlopen(req) as resp:
+        with urllib.request.urlopen(req, timeout=300) as resp:
             raw = resp.read().decode("utf-8")
     except urllib.error.URLError as e:
         raise ConnectionError(f"Could not reach Ollama at {host}: {e.reason}") from e
@@ -411,10 +411,19 @@ def main():
             user_message = build_judge_message(entry, criterion_obj, response_text)
 
             try:
+                print(f"    [{datetime.now().strftime('%H:%M:%S')}] Calling judge for {eid}/{crit_name}...", flush=True)
                 result = call_ollama(args.host, args.judge, JUDGE_SYSTEM_PROMPT, user_message)
+                print(f"    [{datetime.now().strftime('%H:%M:%S')}] Got response for {eid}/{crit_name}", flush=True)
             except ConnectionError as e:
-                print(f"\nERROR: {e}", file=sys.stderr)
-                sys.exit(1)
+                criteria_results.append({
+                    "criterion": crit_name,
+                    "score": None,
+                    "max_points": max_pts,
+                    "thinking": "",
+                    "reasoning": f"CONNECTION_ERROR: {e}",
+                })
+                print(f"    [{datetime.now().strftime('%H:%M:%S')}] {crit_name}: TIMEOUT/CONNECTION ERROR — skipping", flush=True)
+                continue    
             except RuntimeError as e:
                 criteria_results.append({
                     "criterion": crit_name,

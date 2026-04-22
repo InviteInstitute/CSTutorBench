@@ -1,0 +1,66 @@
+{
+  "id": "EX14",
+  "question_type": "debugging_iterative",
+  "bug_category": "blocking_command_still_too_long",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response consists of two complex sentences that directly explain the blocking behavior and provide a clear, actionable solution. It avoids padding, restating the question, or over-explaining, making it highly concise and well-aligned with the 2-point criterion.",
+      "reasoning": "The response is concise and focused, delivering its explanation and solution in roughly the target length without any padding or restatement."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response explains the concept of a blocking command using clear, everyday language ('pauses all other code') without introducing unexplained technical jargon. It is accessible to a middle schooler and avoids condescension, fully meeting the criteria for a score of 2.",
+      "reasoning": "The response uses clear, age-appropriate language and explains the concept of blocking without relying on unexplained technical jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response accurately describes the blocking nature of the `drive_for` block, correctly stating that it pauses other code and prevents sensor checks during execution. It also provides a factually correct and appropriate alternative by suggesting the use of a live sensor value to dynamically determine the drive distance. There are no incorrect statements about VEX Blockly behavior or robot physics.",
+      "reasoning": "The response correctly identifies the blocking behavior of the drive block and offers a factually accurate alternative without making any false claims about the environment."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response uses clean, natural prose with appropriate markdown for code and emphasis. It avoids complex structures, XML, bullet lists, or other formatting artifacts, perfectly aligning with the 2-point criteria.",
+      "reasoning": "The response is clean, natural prose with appropriate markdown for code and emphasis, avoiding complex structures or formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response jumps straight into explaining the blocking behavior and offering a solution without acknowledging the student's successful reduction of distance from 2000mm to 500mm. It is direct and technical but not condescending or dismissive, fitting the neutral description.",
+      "reasoning": "The response provides a direct technical explanation and solution but fails to acknowledge the student's genuine progress in reducing the drive distance, remaining neutral rather than encouraging."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response directly addresses the blocking nature of the command and provides a specific, actionable next step by suggesting the use of the live distance sensor value to dynamically adjust the drive distance, giving the student a clear direction to resolve the issue.",
+      "reasoning": "The response clearly explains the blocking behavior and gives a specific, actionable next step, leaving no uncertainty about what to try next."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response addresses the student's issue with using a fixed distance for the drive block and suggests a dynamic alternative, but it does not explicitly mention or engage with the student's specific 2000mm vs 500mm comparison. It references the distance issue generally, which aligns perfectly with the 1-point criterion.",
+      "reasoning": "The response addresses the student's use of a fixed distance but does not explicitly mention or engage with their specific 2000mm vs 500mm comparison, fitting the 1-point description."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "thinking": "The response explains how the `drive for` block works and suggests a new approach, but it completely ignores the student's specific iteration history (reducing the distance from 2000mm to 500mm) and fails to validate their progress. It treats the prompt as a fresh first attempt rather than acknowledging their debugging steps.",
+      "reasoning": "The response ignores the student's specific attempts and progress, treating the question as a fresh first attempt."
+    }
+  ]
+}

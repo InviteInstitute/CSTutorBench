@@ -1,0 +1,66 @@
+{
+  "id": "EX1",
+  "question_type": "debugging",
+  "bug_category": "missing_forever_loop",
+  "total_score": 15,
+  "max_total_points": 16,
+  "percent": 93.8,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response consists of two clear, focused sentences that explain the root cause and ask a guiding question without any padding or restating. It aligns well with the target length of roughly three sentences and earns its place by being direct and pedagogically useful.",
+      "reasoning": "The response is concise and focused, consisting of two direct sentences that explain the cause and ask a guiding question without padding or restatement, fitting the target length."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response uses standard block-coding terminology like 'Control category', 'if/else stack', and 'wrap around', which are appropriate for middle schoolers learning visual programming. It avoids unexplained technical jargon and maintains a clear, encouraging tone. Therefore, it meets the criteria for a score of 2.",
+      "reasoning": "The response uses clear, age-appropriate language and standard block-coding terms without unexplained jargon, fully meeting the criterion."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response accurately describes the code execution behavior (running once and finishing) and correctly guides the student toward the Control category block needed for repetition without making any false claims. It aligns perfectly with the evaluator notes and criterion.",
+      "reasoning": "The response accurately describes the code execution behavior and correctly guides the student toward the Control category block needed for repetition without making any false claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response contains no XML, headers, or bullet lists. It uses simple, direct sentences appropriate for a middle schooler and reads naturally as a tutoring message. It perfectly matches the 2-point criteria for clean, natural prose without formatting artifacts.",
+      "reasoning": "The response is clean, conversational prose with simple sentences and no inappropriate formatting, fully meeting the 2-point criteria."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response is direct and factual, using a Socratic question to guide the student toward the solution. While it is helpful and avoids being cold or dismissive, it lacks the explicit warmth or encouragement required for a score of 2, aligning more closely with the neutral tone descriptor.",
+      "reasoning": "The response maintains a neutral, factual tone that is helpful but lacks the explicit warmth and encouragement specified for the highest score."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response clearly explains why the code stops executing and directly prompts the student to identify a specific Control block that can wrap around their code to create a loop. This gives the student a precise, actionable next step without giving away the exact answer, fully meeting the 2-point criterion for clear direction.",
+      "reasoning": "The response clearly directs the student to look for a Control block that wraps around their code to create a loop, providing a precise and actionable next step."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response directly addresses the student's specific observation that the robot stops after one action by explaining that the code runs once and finishes. It also specifically references the student's `if/else` stack and asks a targeted question about using a Control block to wrap it for continuous scanning, fully meeting the 2-point criterion.",
+      "reasoning": "The response directly engages with the student's specific observation of the robot stopping after one action and explicitly references their `if/else` stack and goal of continuously scanning for trash."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response explains why the code stops (straight-line execution) and asks a targeted question about which Control block would wrap the code to make it repeat. This aligns perfectly with the 2-point criterion for guiding with a question without naming the solution.",
+      "reasoning": "The response effectively guides the student by asking a targeted question about which Control block would make the code repeat, successfully nudging them toward the fix without explicitly stating it."
+    }
+  ]
+}

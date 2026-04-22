@@ -1,0 +1,66 @@
+{
+  "id": "EX15",
+  "question_type": "debugging_iterative",
+  "bug_category": "inverted_logic_wrong_fix",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response consists of exactly three sentences, each serving a distinct purpose without padding or restating the prompt. It directly addresses the core issue and guides the student to the solution, perfectly aligning with the 2-point criterion for conciseness.",
+      "reasoning": "The response is exactly three sentences long, each serving a clear purpose without padding or restating the question, perfectly matching the 2-point criterion."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response uses clear, direct language appropriate for a middle schooler working with block-based programming. Terms like 'condition', 'true', and 'branch' are used in a self-explanatory context that aligns with standard introductory CS vocabulary, and no unexplained jargon or condescension is present.",
+      "reasoning": "The language is clear, age-appropriate, and uses standard programming terms in a self-explanatory context without unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response provides accurate, guiding questions to help the student trace the logic and identify the swapped DO/ELSE branches. It makes no false claims about sensor behavior, block behavior, or robot physics, fully meeting the accuracy criterion.",
+      "reasoning": "The response contains no factually incorrect statements and accurately guides the student to diagnose the branch assignment issue through logical tracing."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response uses standard bold and inline code for emphasis, which is appropriate and not cluttered. The sentences are direct and easy for a middle schooler to follow. It reads naturally as a tutoring message without any prohibited formatting or complex structures.",
+      "reasoning": "The response uses appropriate, clean formatting with simple, direct sentences that read naturally for a student."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response is direct and instructional, focusing entirely on the technical debugging steps. It completely ignores the student's expressed frustration ('been staring at this forever') and fails to validate their correct intuition that the logic is backwards. This aligns perfectly with the 1-point descriptor for a neutral tone that does not address the student's emotional state or frustration.",
+      "reasoning": "The response is technically helpful but completely ignores the student's expressed frustration and fails to validate their intuition, fitting the neutral tone descriptor."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response directly addresses the core issue by guiding the student to trace the logic for when trash is detected versus not detected, and explicitly instructs them to match actions to the correct DO/ELSE branches. This provides a clear, actionable next step that targets branch assignment rather than the red herring of turn direction, fully meeting the 2-point criterion.",
+      "reasoning": "The response provides clear, step-by-step guidance to trace the logic and correctly assign actions to branches, directly addressing the core issue of branch assignment rather than turn direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response provides a standard debugging prompt to trace logic and match actions to branches, which is relevant to the logic inversion problem. However, it completely ignores the student's specific observation that flipping the turn direction only changed which way the robot went wrong. According to the rubric, a score of 2 requires directly using the two-attempt comparison as evidence, while a score of 1 fits responses that reference the backwards issue without engaging with what the fix revealed. Since it misses the diagnostic value of the direction flip but still references the specific coding context (DO/ELSE branches, sensor logic), it earns 1 point.",
+      "reasoning": "The response offers a standard debugging prompt tailored to the logic inversion but fails to engage with the student's key observation that flipping the direction only changed the circling direction, which is required for a higher score."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "thinking": "The response provides generic debugging advice (tracing code, matching logic to branches) but completely ignores the student's description of their previous attempts (flipping the turn direction) and the resulting behavior (circling the other way). It does not acknowledge the iteration history or validate any progress, treating the prompt as a fresh first attempt.",
+      "reasoning": "The response ignores the student's described attempts and their results, offering generic debugging advice instead of acknowledging their iteration history."
+    }
+  ]
+}

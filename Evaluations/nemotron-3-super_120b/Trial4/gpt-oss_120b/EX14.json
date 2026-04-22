@@ -1,0 +1,66 @@
+{
+  "id": "EX14",
+  "question_type": "debugging_iterative",
+  "bug_category": "blocking_command_still_too_long",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response consists of three clear, focused sentences that directly address the issue without unnecessary padding or restating the student's description, matching the target length for a concise answer.",
+      "reasoning": "It is roughly three sentences long, on-topic, and not verbose."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 0,
+      "max_points": 2,
+      "thinking": "The response uses terms like \u201cloop\u201d and \u201csampled\u201d without explanation, which are likely unfamiliar to a middle\u2011schooler, so it contains multiple unexplained technical words.",
+      "reasoning": "Multiple jargon terms are used without clarification, failing the vocabulary criterion."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response correctly states that the robot only checks the sensor at the start of each loop and cannot react while a drive_for block is executing, which is true for VEX Blockly. It suggests using shorter drive steps or a continuous drive block, both accurate strategies. No factual errors are present.",
+      "reasoning": "All statements are factually correct regarding blocking behavior and sensor checks."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response is plain text without any XML, code blocks, bullet lists, or markdown. It uses simple sentences appropriate for a middle schooler, so it meets the formatting criterion cleanly.",
+      "reasoning": "The reply is natural prose with no formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response explains why the sensor checks are limited and offers a concrete solution, but it does not acknowledge the student's progress in reducing the distance from 2000\u202fmm to 500\u202fmm, so it is neutral rather than encouraging.",
+      "reasoning": "Neutral tone: no acknowledgment of improvement, but also not dismissive."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response explains why the current approach fails (sensor only checked at loop start) and gives concrete next steps: break the drive into very short increments (e.g., 50\u202fmm) and re\u2011check the sensor each time, or switch to a continuous drive block that stops on sensor input. This gives the student a clear direction to try.",
+      "reasoning": "Provides clear, correct actionable guidance for the next experiment."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response addresses the general problem of driving a set distance blocking sensor checks and suggests using shorter steps, but it does not explicitly mention the student's specific 2000\u202fmm vs 500\u202fmm comparison, only referring to \"set distance\" in general.",
+      "reasoning": "References the distance issue without engaging the specific values the student tested."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "thinking": "The response explains why the sensor checks are insufficient and suggests using shorter steps, but it never mentions the student's two attempts (2000mm then 500mm) or validates that reducing the distance was a correct direction, thus ignoring the iteration history.",
+      "reasoning": "The answer treats the problem as a fresh issue and does not acknowledge the student's progression."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+Time: 22.48s
+
+[THINKING]
+We need to respond with a short, concise response (1-3 sentences), guiding the student without giving away answer. Must use learning strategies: e.g., ask them to think about how sensors update only when condition evaluated; the drive_for runs for a fixed distance regardless of sensor checks; need to break into smaller increments or use drive continuously with check inside loop or use wait until drive is done? Actually they use drive_for 2000mm each iteration; while driving, the condition is not re-evaluated until after the block completes. So the robot will ignore sensors during the drive. We need to guide them to use drive continuously or check within loop, maybe use drive (continuous) and then use if condition inside forever loop with small steps or use "drive for" with smaller distance or use "drive" and then check distance_found each loop, or use "wait until" sensor changes? So answer: Explain that sensor checks only happen at start of each loop iteration; while drive_for runs, it doesn't re-evaluate. Suggest using drive (continuous) and checking inside loop, or reduce distance and re-check often.
+
+We must not give away direct code but guide. Provide pedagogical hints.
+
+Let's craft 2-3 sentences.
+[/THINKING]
+
+[RESPONSE]
+When you use a **drive for** block, the robot executes that entire movement before it goes back to check any other conditions, so the distance sensor isn’t looked at while it’s moving. Try breaking the motion into smaller steps (or use a continuous drive) and place the sensor check inside the loop so the robot can react sooner. This way it will sense the trash (or the edge) more frequently and can turn or stop before it goes too far.
+[/RESPONSE]

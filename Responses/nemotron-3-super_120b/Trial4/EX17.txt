@@ -1,0 +1,9 @@
+Time: 23.72s
+
+[THINKING]
+We need to respond guiding the student. Not giving answer directly. Provide hints about why sensor at end doesn't work, need to put sensor inside loops, use wait until or if then before moving, or use distance sensor to detect before moving, maybe use "drive is done?" or "distance found object?" before turning. Also mention that drift is due to open-loop commands, need feedback control (sensor) to correct path. Suggest using "drive for" with sensor check inside a repeat until or while loop, or using "if then" inside a forever loop. Encourage to think about where to place sensor checks relative to movement commands. Provide guidance on using "wait until" or "repeat until" with sensor condition to stop when object found, then adjust. Also mention need to reset or use turn to heading. Provide pedagogical hints. Keep within 1-3 sentences. Let's craft a concise response.
+[/THINKING]
+
+[RESPONSE]
+Think of the sensor as a “stop‑watch” that only tells you something *after* you’ve already moved—if you check it at the very end, the robot has already drifted past the trash. Try placing the sensor check *before* or *during* each movement so the robot can decide to stop, turn, or adjust its path as soon as it detects an object. For example, you could wrap a drive block in a “repeat until” (or “wait until”) that loops while the distance sensor reports no object, letting the robot keep moving forward until it senses something, then break out and take the next action. This way the sensor continuously guides the robot instead of just being a final after‑thought.
+[/RESPONSE]

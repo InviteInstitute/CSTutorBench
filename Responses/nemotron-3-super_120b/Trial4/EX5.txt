@@ -1,0 +1,26 @@
+Time: 47.40s
+
+[THINKING]
+We need to explain that blocks run sequentially, not simultaneously; the drive forward block runs continuously, but then immediately followed by turn right which also runs continuously, causing conflict; need to combine drive and turn using drive for and turn for or use set velocities. Actually VEX VR: drivetrain drive moves continuously; turning after drive likely overrides? Actually after drive forward block, the turn right block starts, but drive forward still running? I think they are sequential: the drive forward block runs, then as soon as it's placed, the next block executes immediately (no wait), causing both to run at same time? But they said robot vibrates. Explanation: The drive forward command sets motors to go forward continuously; then turn right command tries to turn, causing opposing motor commands resulting in vibration. To make a curve, need to set drive velocity and turn velocity or use "drive for" with a turn? Actually to drive in an arc you can set both drive and turn velocities using set drive velocity and set turn velocity then use drive forward? Or use "drive for" with a turn? Wait: There is a block "drive forward" and "turn right". To get a curve, you need to set both drive and turn velocities simultaneously, then drive forward? Or use "drive for" with a turn? Actually VEX VR drivetrain has separate drive and turn motors? I think you need to set drive velocity and turn velocity, then use "drive forward" (or just let motors run?). Better: Use "set drive velocity" and "set turn velocity" to desired values, then use "drive forward" (or maybe just let it go). Or use "drive for" with a turn? The simplest: Use "drive forward" and then after a short time, "turn right" for a bit, using wait or repeat.
+
+We should guide them to think about sequencing and that blocks run one after another, not at same time; need to use wait or use "drive for" and "turn for" combination inside forever with a short wait, or adjust velocities.
+
+Answer: explain that drive forward and turn right are opposing, causing vibration; to make a curve, set both drive and turn velocities then drive forward, or use "drive for" with a turn, or use "repeat" with short drive then turn.
+
+We'll give hints.
+[/THINKING]
+
+[RESPONSE]
+The drivetrain blocks run **one after another**, not at the same time. When you place a “drive forward” block followed immediately by a “turn right” block inside the forever loop, the robot first gets a continuous forward command, then the very next instruction tells it to turn right continuously. Those two commands fight each other (forward vs. turning), which makes the motors vibrate instead of moving smoothly in a curve.
+
+To get the robot to drive in a gentle arc (a big circle), you need to tell it to **move forward *and* turn at the same time**. One way is to set both a drive speed and a turn speed, then let the drivetrain act on those settings together. Look for the “set drive velocity” and “set turn velocity” blocks (or use a “drive for”/“turn for” pair with a short wait in between). Adjust those speeds so the forward component is stronger than the turn component, and place the velocity‑setting blocks **before** the command that actually starts motion.
+
+Try this approach:
+
+1. Put a “set drive velocity” block (choose a forward speed, e.g., 50%).  
+2. Put a “set turn velocity” block (choose a smaller turning speed, e.g., 20%).  
+3. Then use a “drive forward” block (or just let the motors run with the velocities you set).  
+4. Keep that sequence inside the forever loop so the robot keeps curving as it searches for trash.
+
+Experiment with the two speed values until the robot makes a wide, smooth circle instead of vibrating in place. Remember: the drivetrain only moves when you give it a motion command (like “drive forward”) **after** you’ve told it how fast to drive and how fast to turn. Happy coding!
+[/RESPONSE]

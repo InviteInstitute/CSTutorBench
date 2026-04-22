@@ -1,0 +1,11 @@
+Time: 22.42s
+
+[THINKING]
+We need to respond with tutoring advice, not give away direct answer. Should suggest that sensor checks happen at start of each loop, but during movement robot may pass object without checking. Suggest using drive forward while condition, or using drive forward with wait until sensor detects object, or reduce distance further, maybe use drive until object found. Suggest using "drive forward" (continuous) with a wait until condition or use "drive forward" and then stop when sensor triggers. Also note that the turn continues forever causing overshoot. Suggest using "turn for" small amount, or using "turn to heading". Provide guidance: break the problem: check sensor frequently, use small increments, maybe use "drive forward" and then check after short distance, or use "drive forward" and then if sensor found, stop. Use "drive forward" block (continuous) and inside loop use wait until sensor found then stop driving. Or use "drive for" with small distance and then check again. Also mention that the robot may need to turn only a little when no object, not continuously.
+
+We must keep 1-3 sentences. Provide guidance.
+[/THINKING]
+
+[RESPONSE]
+Your robot only checks the distance sensor at the start of each loop, so while it’s driving the set distance it can’t react to new objects. Try making the movement happen in very short steps (e.g., drive forward 50 mm) and then immediately re‑check the sensor, or use a continuous “drive forward” block that stops when the sensor reports an object is found. This way the sensor is sampled often enough to catch trash as you approach it.
+[/RESPONSE]

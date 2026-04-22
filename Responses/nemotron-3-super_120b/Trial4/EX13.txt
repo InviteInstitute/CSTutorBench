@@ -1,0 +1,19 @@
+Time: 24.38s
+
+[THINKING]
+We need to respond with short 1-3 sentences, not giving answer directly. We must guide them. They attempted loop: first attempt without loop: only does one if then else then stops. They added forever inside the DO branch causing it to drive forever when trash detected and never turn. Problem: condition only evaluated once at start; need to place if inside forever loop, not forever inside if. So advise to move forever loop outside the if, and put the if inside the loop. Also need to maybe stop driving when not seeing trash? Use drive for distance? But we just guide.
+
+We need to reference reference table? Not necessary but can mention using "repeat forever" block and placing if then else inside.
+
+We must not give away answer: but we can hint: place the forever loop as the outermost block, and put the if-then-else inside it, so condition checks each iteration. Also consider adding a short wait or stop driving after moving? Actually they want to drive forward when sees trash, else turn. The forever loop should contain the if-then-else. So we respond with guidance.
+
+We must keep within 1-3 sentences.
+
+Let's craft: "Try moving the 'repeat forever' block to be the first block after 'when started', then place your 'if-then-else' inside that forever loop so the condition is checked over and over. This way the robot will keep checking for trash and can turn when none is detected."
+
+That's 2 sentences. Good.
+[/THINKING]
+
+[RESPONSE]
+Move the **repeat forever** block to be the outermost block after “when started,” and place your **if‑then‑else** check inside that forever loop so the condition is evaluated each time the loop repeats. This will let the robot keep looking for trash and turn when none is detected instead of getting stuck driving forever.
+[/RESPONSE]

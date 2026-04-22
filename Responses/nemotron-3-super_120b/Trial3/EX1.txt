@@ -1,0 +1,13 @@
+Time: 18.77s
+
+[THINKING]
+We need to respond within 1-3 sentences, give guidance, not answer directly. The problem: they used a single if-then-else block inside when started, no loop; after condition checked once, robot will either drive forward continuously or turn continuously, but then stops reacting because after that block ends, program ends (no further execution). Actually, the if-then-else block runs once; inside it they have drive or turn blocks which are continuous (drive forward continuously, turn continuously). Those blocks will run until stopped, but they never stop, so the program stuck in that block, never loops back to re-evaluate condition. They need to put the condition inside a forever loop or repeat until, so it continuously checks. Also they need to stop previous movement before switching, or use drive for/turn for or use wait until etc. So answer: place the if-then-else inside a forever block, and perhaps add a stop driving before changing direction. Provide guidance.
+
+We must not give direct code, but guide them to think about looping and stopping. Provide 1-3 sentences.
+
+Let's craft: "Your program only checks the sensor once because the if‑then‑else block runs only at the start. To keep checking, wrap that decision inside a forever loop so the condition is evaluated over and over. Also, remember to stop the current movement before switching to the opposite action, otherwise the robot stays stuck in the first behavior."
+[/THINKING]
+
+[RESPONSE]
+Your program only evaluates the sensor once because the if‑then‑else block runs just at the start; place that decision inside a forever loop so the condition is checked repeatedly. Also, be sure to stop the current movement before switching to the opposite action, otherwise the robot stays locked in the first behavior.
+[/RESPONSE]

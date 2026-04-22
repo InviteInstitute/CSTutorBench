@@ -1,0 +1,37 @@
+Time: 46.83s
+
+[THINKING]
+Okay, the user is stuck on Level 2 of Coral Reef Cleanup. They tried measuring each piece of trash and using 'Drive For' blocks, but it drifts and fails after the first few pieces. They're frustrated because it takes too long to measure every single piece.
+
+Looking at their code, I see they're using a sequence of drive and turn blocks with hardcoded distances and angles. The problem is that any small error in movement (like wheel slippage or sensor inaccuracy) compounds over time. After the first few steps, the robot's actual position drifts from where the code thinks it is, so by the fourth piece, it's off by an inch and then veers off course.
+
+The assignment specifies Level 2 must use the Distance Sensor. Their current code doesn't use any sensing blocks—it's all open-loop movement. That's why it's failing. The Distance Sensor can detect objects in real time, so they should use it to adjust movements dynamically instead of relying on pre-measured distances.
+
+I recall the reference table has sensing blocks like "distance in" (to get distance to object) and "distance found object?" (to check if trash is detected). For Level 2, they need to incorporate the Distance Sensor to locate trash and drive toward it without hardcoding every distance.
+
+The example solution in the assignment info shows a loop: if object detected, drive forward for distance to object; else turn. That makes sense because it uses the sensor to adapt to where trash actually is, not where they calculated it should be. 
+
+I should guide them to replace their rigid sequence with a loop that uses the Distance Sensor. Specifically, they need to:
+- Use a "forever" loop (from Control category)
+- Inside, check if distance sensor found an object ("distance found object?")
+- If yes, drive forward for the distance reported by "distance in" (but they'll need to store that distance in a variable first, since "drive for" needs a fixed value)
+- If not, turn (e.g., right) to scan for trash
+
+Wait—they might not know about variables yet. The reference table has variable blocks like "set variable to" and "change variable by". They could use a variable to hold the distance reading. 
+
+But I shouldn't give the exact blocks. Instead, I'll hint at using the sensor to measure distance dynamically and loop until trash is found. Emphasize that hardcoding distances causes drift because errors accumulate, while sensor feedback corrects for that in real time.
+
+Also, note their current code has no loops—it's a straight line of blocks. Once it finishes those moves, it stops. But trash keeps spawning, so they need continuous behavior. That's why the example uses "forever".
+
+Key points to convey without giving answers:
+- Your drift happens because small errors add up (like in dead reckoning)
+- The Distance Sensor gives real-time data to correct position
+- Use a loop to repeatedly check for trash and move toward it
+- Store distance sensor reading in a variable before driving that distance
+
+I'll keep it to 1-3 sentences as instructed, focusing on guiding them to sense and adapt rather than measure everything upfront.
+[/THINKING]
+
+[RESPONSE]
+Your drift happens because small movement errors add up over time when using pre-measured distances (like dead reckoning), causing the robot's actual position to diverge from where your code expects it to be. For Level 2, you must use the Distance Sensor to *dynamically* measure trash location in real time—instead of hardcoding distances, try using the sensor's reading to drive toward trash only when it's detected, and employ a loop (like `forever` or `repeat until`) to continuously search and adjust. This way, errors don't accumulate because each movement is corrected by fresh sensor data. (Hint: Check the "distance found object?" and "distance in" sensing blocks, and consider storing the distance in a variable before driving.)
+[/RESPONSE]

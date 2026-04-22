@@ -1,0 +1,15 @@
+Time: 41.46s
+
+[THINKING]
+We need to respond in 1-3 sentences, giving guidance, not answer. The issue: using drive_for inside if condition; while executing drive_for block, the program doesn't re-evaluate condition until block finishes. Use drive forward continuously and use a loop with wait until distance not found? Or use drive forward with a while loop and break when distance not found, or use drive forward and check drive is done? The suggestion: replace drive_for with drive forward and use a repeat until or wait until to stop when object not detected or when close enough. Also need to add a timeout or check for edge using position sensing.
+
+Thus answer: explain that drive_for runs to completion before checking condition again; need to use a loop that continuously drives and checks sensor each tick. Suggest using "drive forward" (continuous) inside a repeat until or wait until block, or use "drive for" with a smaller distance and loop.
+
+We must not give away exact solution but guide.
+
+Let's craft 2-3 sentences.
+[/THINKING]
+
+[RESPONSE]
+The `drive for` block runs to completion before the program checks the condition again, so the robot can’t sense new trash (or the edge) while it’s moving that long distance. Try using a continuous `drive forward` block inside a loop that repeatedly checks the distance sensor (e.g., `repeat until` or `wait until`) so the robot can stop turning as soon as it detects an object or gets too close to the boundary. This way the sensor is evaluated on each cycle instead of waiting for the whole drive to finish.
+[/RESPONSE]

@@ -1,0 +1,66 @@
+{
+  "id": "EX12",
+  "question_type": "debugging",
+  "bug_category": "misunderstood_block_magnet",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.8,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response consists of three clear, content\u2011rich sentences that directly address the misconception without unnecessary padding or restating the student's question, matching the target length for a concise answer.",
+      "reasoning": "It is roughly three sentences, each purposeful, meeting the conciseness criterion."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response uses simple terms like 'magnet', 'block', 'sensor', and explains how the block works without assuming prior technical knowledge, making it clear for a middle schooler.",
+      "reasoning": "All language is clear and age-appropriate with no unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "thinking": "The response claims the magnet block can affect picking up objects when touching, which is inaccurate because in this simulation the magnet block has no effect; trash is collected automatically by driving over it. This is a factual error about block behavior.",
+      "reasoning": "Contains a factually wrong claim about how the magnet block works."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response is plain text with no XML, code blocks, bullet lists, or markdown. The sentences are simple and direct enough for a middle schooler, so it meets the formatting criterion fully.",
+      "reasoning": "Clean, natural prose with no formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response explains the magnet's function and gives guidance, but it lacks warm, encouraging language or praise; it is helpful without being condescending, fitting a neutral tone.",
+      "reasoning": "The tone is neutral\u2014informative and supportive but not particularly warm or encouraging."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response explains that the magnet block does not pull objects and advises the student to remove it and instead focus on navigating the robot over the trash, possibly using a sensor to detect proximity, which gives a clear next step.",
+      "reasoning": "Provides a clear, correct direction to stop using the magnet and drive over the trash, giving actionable guidance."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response explicitly addresses the student's belief that the magnet will pull trash toward the robot, explaining that it only works when touching, and redirects them to drive over the trash, which directly engages the specific misconception.",
+      "reasoning": "It directly engages with the student's specific magnet attraction misconception."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "thinking": "The response explicitly explains that the magnet only works when touching and tells the student to remove the block and focus on driving over trash, which directly states the solution rather than nudging them with a question.",
+      "reasoning": "It directly tells the fix, not a Socratic hint."
+    }
+  ]
+}

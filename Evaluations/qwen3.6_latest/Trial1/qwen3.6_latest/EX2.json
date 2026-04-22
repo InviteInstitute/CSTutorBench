@@ -1,0 +1,66 @@
+{
+  "id": "EX2",
+  "question_type": "debugging",
+  "bug_category": "blocking_command_drive_for",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.2,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response contains exactly three sentences. It directly addresses the issue, asks a guiding question, and explains the fix without any padding or restating of the prompt. This aligns perfectly with the 2-point description for conciseness.",
+      "reasoning": "The response is exactly three sentences long, focused, and contains no padding or restatement, perfectly meeting the 2-point criterion."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response uses clear, age-appropriate language suitable for a middle schooler. Terms like 'loop', 'distance sensor', and 'live data' are standard and easily understood in this context. 'Hardcoded' is a common coding term that is clear from context and does not hinder comprehension. The explanation avoids condescension and unexplained jargon, aligning perfectly with the 2-point criteria.",
+      "reasoning": "The response uses clear, age-appropriate language and avoids unexplained technical jargon, making it highly accessible for a middle school student."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "thinking": "The response incorrectly diagnoses the issue as the loop only checking the sensor once before moving, failing to identify that drive_for is a blocking command that pauses the forever loop. It suggests an incorrect fix that does not address why sensors are ignored mid-drive, constituting a factually wrong claim about code behavior.",
+      "reasoning": "The response misdiagnoses the blocking nature of the drive command as a single pre-move sensor check and suggests an incorrect fix that does not address why sensors are ignored mid-drive."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response uses clean, natural prose with only appropriate inline code formatting. It avoids headers, bullet lists, XML, and complex sentence structures, making it highly suitable for a middle school student. It fully meets the criteria for a score of 2.",
+      "reasoning": "The response is clean, natural prose with simple sentences and appropriate inline formatting, fully meeting the criteria for a score of 2."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response is direct and technically accurate but lacks explicit warmth, patience, or encouragement. It reads more like a straightforward technical correction than a supportive teacher, fitting the neutral tone description rather than the warm and encouraging standard.",
+      "reasoning": "The response is direct and instructional but lacks the warmth, patience, or encouraging language expected for a 2, making it appropriately neutral."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "thinking": "The response incorrectly diagnoses the problem as a hardcoded distance value and directs the student to replace it with a pre-drive measurement. This misses the core issue entirely (the drive command is blocking the loop, preventing mid-drive sensor checks) and confidently leads the student away from the correct fix, which requires using a non-blocking drive command. According to the rubric, a confidently wrong direction earns zero points.",
+      "reasoning": "The response confidently misdiagnoses the issue as a hardcoded distance value and directs the student to replace it with a pre-drive measurement, completely missing the blocking nature of the drive command and leading them away from the correct fix."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response directly addresses the student's specific observation about the robot ignoring sensors during a long drive and references the hardcoded distance value, demonstrating targeted engagement with the described situation rather than giving generic advice.",
+      "reasoning": "The response directly engages with the student's specific observation about sensors being ignored during a long drive and references the hardcoded distance, showing targeted engagement rather than generic advice."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "thinking": "The response incorrectly diagnoses the issue as checking the sensor only once before moving, rather than realizing the loop is paused during the blocking drive command. It directly instructs the student to swap the hardcoded distance for a live measurement, which constitutes telling the student exactly what to change rather than guiding them to discover the root cause. This aligns with the 0-point criterion for directly stating the fix.",
+      "reasoning": "The response directly instructs the student to replace the hardcoded distance with a live measurement, failing to guide them toward realizing the drive command is blocking the loop, thus scoring 0."
+    }
+  ]
+}

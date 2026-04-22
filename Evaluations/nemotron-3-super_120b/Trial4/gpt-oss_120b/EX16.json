@@ -1,0 +1,66 @@
+{
+  "id": "EX16",
+  "question_type": "debugging_iterative",
+  "bug_category": "finite_repeat_instead_of_forever",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response contains four sentences, exceeding the target of roughly three. While the extra sentence offers an additional suggestion, it is still on-topic and not overly verbose, so it qualifies as slightly over the ideal length but still focused.",
+      "reasoning": "Slightly over three sentences but remains focused without padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response mostly uses simple terms like repeat, forever, block, and drive for, which are acceptable. However, it introduces the term \"condition\" without explanation, which a middle schooler might not understand, so it contains one unexplained technical term.",
+      "reasoning": "Mostly accessible language but includes the unexplained term \"condition\"."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response correctly explains that repeat runs a finite number of times regardless of size, and that a forever loop is needed for endless operation; it also accurately mentions using a drive\u2011for block with a distance sensor, with no false statements about VEX Blockly behavior.",
+      "reasoning": "All claims are factually correct."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The reply is plain text but includes markdown bold (**repeat**, **forever**) which is unnecessary formatting for a conversational reply, though it doesn't obscure meaning, so it gets a minor penalty.",
+      "reasoning": "Contains markdown bold formatting, a minor formatting issue."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response explains the issue and suggests a solution in a straightforward manner without any harshness, but it lacks explicit warm encouragement or praise, making it more neutral than warmly supportive.",
+      "reasoning": "Neutral tone; not discouraging but also not notably encouraging."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response explicitly tells the student to replace the repeat block with a forever block to achieve an infinite loop, and suggests using a sensor\u2011based drive block, giving clear next steps to try.",
+      "reasoning": "Provides a clear, correct direction for the student to test an infinite loop."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response explicitly mentions the student's specific repeat counts of 10 and 100, explaining why increasing the number still leads to stopping, and uses that to introduce the forever loop, thus directly engaging with the student's comparison.",
+      "reasoning": "It directly references the 10 vs 100 experiment, meeting the highest targetedness criteria."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response mentions both attempts (repeat 10 and repeat 100), validates that increasing the number makes it run longer, and uses that history to explain why a forever loop is needed, thus fully meeting the criterion.",
+      "reasoning": "Explicitly references both attempts, validates the student's reasoning, and bases the hint on their iteration history."
+    }
+  ]
+}

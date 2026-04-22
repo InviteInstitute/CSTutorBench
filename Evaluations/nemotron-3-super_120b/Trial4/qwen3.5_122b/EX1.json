@@ -1,0 +1,66 @@
+{
+  "id": "EX1",
+  "question_type": "debugging",
+  "bug_category": "missing_forever_loop",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response consists of four grammatical sentences, exceeding the target of three. The final sentence is an encouragement that adds length without instructional value, and the third sentence provides extra technical nuance that borders on over-explaining. While focused and not rambling, the inclusion of the closing platitude and the extra sentence count pushes it from a 2 to a 1.",
+      "reasoning": "The response contains four sentences including a closing encouragement, which slightly exceeds the three-sentence target and includes minor padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response uses standard block-coding terminology such as 'loop', 'block', and 'sensor' which are explicitly allowed without explanation. It avoids technical terms like 'iteration' or 'execution flow' that would require a gloss. The tone is supportive and the language is clear for a middle school audience.",
+      "reasoning": "The response uses only accessible terminology without unexplained jargon, satisfying the vocabulary criterion for full points."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response correctly identifies the root cause of the issue (missing forever loop) which aligns perfectly with the evaluator notes. It provides the correct solution (wrapping the logic in a Forever loop). The additional commentary about the drive block behavior is consistent with standard VEX Blockly motor power blocks and offers valid implementation advice without contradicting the core diagnosis. There are no factually incorrect statements regarding the program flow or robot behavior that would mislead the student.",
+      "reasoning": "The response accurately diagnoses the missing loop and provides factually correct advice without any misleading claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response avoids major formatting errors like XML or bullet lists, so it is not a 0. However, it uses bold markdown which counts as formatting artifacts under the 'no unnecessary markdown' rule for a 2. Additionally, the second paragraph contains a long, complex sentence with a semicolon and conditional clauses that might be hard for a middle schooler to follow, fitting the 1-point criteria for complex sentence structures.",
+      "reasoning": "The response uses bold markdown and contains a complex sentence structure in the second paragraph that may be difficult for a middle schooler to parse."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response explains the error without blaming the student, using phrases like 'It looks like' instead of 'You forgot.' It provides clear steps and ends with an encouraging call to action ('Give that a try'), which fosters a growth mindset. It avoids empty praise while remaining supportive, fitting the 'helpful teacher' persona required for a 2-point score.",
+      "reasoning": "The tone is supportive and instructional, ending with encouragement that motivates the student to try again without offering unearned praise."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response correctly identifies the root cause (code running once instead of repeating) and provides a specific, actionable solution (wrapping the if/else in a Forever loop). It directly aligns with the evaluator notes regarding the missing pg_control_forever wrapper. The student is given a clear path to fix the issue without ambiguity.",
+      "reasoning": "The response explicitly identifies the missing loop structure and instructs the student to wrap the logic in a Forever block, directly addressing the root cause and providing a clear next step."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response explicitly acknowledges the student's description of the robot running once and stopping, linking it to the missing loop around their specific if/else logic. It also addresses the specific interaction between the drive block and sensor checking mentioned in the prompt. This demonstrates direct engagement with the specific situation rather than generic troubleshooting.",
+      "reasoning": "The response directly references the student's specific observation of the robot stopping after one action and the specific code structure involved."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "thinking": "The response explicitly identifies the missing Forever loop and instructs the student to wrap their code in it, which violates the criterion's requirement to guide discovery without stating the fix.",
+      "reasoning": "The response directly tells the student to add a Forever loop instead of using a Socratic question to guide them toward the solution."
+    }
+  ]
+}
