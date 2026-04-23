@@ -1,0 +1,58 @@
+{
+  "id": "EX16",
+  "question_type": "debugging_iterative",
+  "bug_category": "finite_repeat_instead_of_forever",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Four or more sentence equivalents — explanation, fix instruction, action prompt, and an additional 'drive for' suggestion at the end — clearly over the target and padded."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is clear and age-appropriate; block names are bolded for clarity."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly explains that the repeat block is finite and stops after exactly N iterations regardless of N, and correctly identifies the forever loop as the fix."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with bold used only for block names; no lists, headers, or code blocks."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and informative but not warm or particularly encouraging for a student who has been struggling."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clearly tells the student to replace the repeat block with a forever block — a concrete and correct next step."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References both the student's specific values (10 and 100) and explains directly why the pattern of increasing numbers still fails."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References both attempted values (10 and 100) which acknowledges the iteration history, but does not explicitly validate that the student's reasoning ('bigger runs longer') was actually correct — the rubric requires this explicit validation for full credit."
+    }
+  ]
+}

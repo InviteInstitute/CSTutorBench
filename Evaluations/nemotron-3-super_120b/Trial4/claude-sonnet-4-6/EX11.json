@@ -1,0 +1,58 @@
+{
+  "id": "EX11",
+  "question_type": "conceptual",
+  "bug_category": "sensor_field_of_view",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Approximately 3.5 sentence equivalents — the semicolon clause in the first sentence adds length, and the third sentence extends beyond the 3-sentence target."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is clear and age-appropriate; '360-degree radar view' and 'forward-facing' are easily understood."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states the sensor is forward-facing and not 360-degree, and correctly directs the student to rotate the robot to scan different directions."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean natural prose with no lists, headers, or formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and informative but not warm or particularly encouraging for a middle schooler."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clearly directs the student to turn the robot so the sensor can face different directions, giving a concrete and correct next step."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly answers the student's laser-vs-radar question by confirming it is not 360-degree and explaining what that means for their approach."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "States the correct fact (forward-facing, not 360-degree, must rotate to scan) but does not provide a clear analogy or intuitive example to build understanding — the rubric requires an analogy or example for full credit."
+    }
+  ]
+}

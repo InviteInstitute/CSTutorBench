@@ -1,0 +1,58 @@
+{
+  "id": "EX4",
+  "question_type": "debugging",
+  "bug_category": "inverted_logic",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two focused sentences — a guiding question followed by a concrete suggestion — no padding or restatement."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible to a middle schooler; 'if,' 'else,' 'branches,' and 'sections' are self-explanatory in context."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the DO and ELSE branches are swapped, matching the actual root cause."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean conversational prose; italics on 'does' and 'doesn't' are a negligible emphasis that does not clutter the message."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Encouraging and constructive — starts with a guiding question that respects the student's own instinct that something is swapped."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student knows exactly what to check and try next: read each branch against the intended goal, then swap the blocks."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly engages with the student's observation that the robot spins when trash is seen and drives when it isn't, which is the exact inverted-logic behavior they described."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Frames the fix as a suggestion ('try swapping the blocks') after a guiding question, but the student already suspects a swap and this confirms it directly — hints strongly without fully Socratic delivery."
+    }
+  ]
+}

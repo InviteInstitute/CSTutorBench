@@ -1,0 +1,58 @@
+{
+  "id": "EX12",
+  "question_type": "debugging",
+  "bug_category": "misunderstood_block_magnet",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three focused sentence equivalents — how trash collection works, what the magnet does, and a guiding question — with no padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is clear and age-appropriate with no unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Correctly states trash is collected when the robot drives into it and correctly says the magnet is not needed, but also explains what the magnet block is for ('grab magnetic objects') which the rubric asks the tutor to avoid — minor inaccuracy that does not mislead the student toward the wrong fix."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean natural prose with quotes around block names; no lists, headers, or markdown artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Ends with an exclamation — neutral positive closing but not genuinely warm throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clearly directs the student to remove the magnet block and focus on driving movements — a correct and concrete next step."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly addresses the magnet block the student was focused on and redirects toward navigation."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Explicitly states 'the simulation collects trash when your robot physically drives into it,' which is equivalent to 'just drive over the trash' — the rubric counts this as directly stating the fix."
+    }
+  ]
+}

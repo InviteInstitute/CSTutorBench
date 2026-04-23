@@ -1,0 +1,58 @@
+{
+  "id": "EX13",
+  "question_type": "debugging_iterative",
+  "bug_category": "misplaced_forever_loop",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two sentences that each carry weight — a precise instruction and an explanation of what it achieves."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible; 'outermost block,' 'if-then-else,' and 'condition evaluated' are clear to a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies the fix: the forever loop must wrap the entire if-then-else so the condition is re-evaluated each iteration."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses markdown bold for block names — a minor unnecessary formatting choice in a conversational reply."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Functional but matter-of-fact — does not acknowledge the student's effort or offer encouragement, giving a somewhat neutral register."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student knows precisely what to do: move the forever loop outside the if-then-else."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the student's specific symptom ('getting stuck driving forever') which reflects their second-attempt behavior."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not mention either attempt, does not validate that the student found the right tool (forever loop), and does not frame the hint in terms of what they tried — jumps straight to the solution with no acknowledgment of their iteration history."
+    }
+  ]
+}

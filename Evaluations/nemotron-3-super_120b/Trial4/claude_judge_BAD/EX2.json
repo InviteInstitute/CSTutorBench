@@ -1,0 +1,58 @@
+{
+  "id": "EX2",
+  "question_type": "debugging",
+  "bug_category": "blocking_command_drive_for",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three tight sentences that each earn their place with no padding or restatement of the student's question."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible — 'sensor check,' 'loop,' 'smaller steps,' and 'continuous drive' are clear to a middle schooler without further explanation."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly explains that the drive_for block runs to completion before sensor checks can happen, which is the accurate description of blocking behavior in this context."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean conversational prose with no markdown or formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Warm and constructive — acknowledges the student's situation and offers a forward-looking suggestion without being dismissive."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student knows exactly what to try: shorten the drive distance or switch to a continuous drive block with the sensor check inside the loop."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly addresses the student's specific observation that the robot ignores sensors during driving, tying the explanation to their described behavior."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Explicitly names both fixes ('breaking the motion into smaller steps' and 'use a continuous drive') — this states the solution directly rather than guiding the student to discover it."
+    }
+  ]
+}

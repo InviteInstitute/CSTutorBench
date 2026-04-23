@@ -1,0 +1,58 @@
+{
+  "id": "EX6",
+  "question_type": "debugging",
+  "bug_category": "wrong_sensor_unavailable",
+  "total_score": 7,
+  "max_total_points": 16,
+  "percent": 43.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three sentence equivalents with no excess padding, though each sentence is somewhat dense."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses backtick-formatted 'wait until' as a block reference, which is a minor jargon element, but overall language is accessible."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Introduces a 'wait until block placement' bug that the evaluator notes do not identify — the code logic is stated to be sound; blaming code structure in addition to the environmental cause introduces a secondary wrong diagnosis."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses backtick formatting for 'wait until' — a minor markdown artifact in an otherwise conversational response."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and informative but not warm or encouraging."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Points partially in the right direction (distance sensor) but also directs the student to rearrange code logic that is actually correct — mixed guidance leaves the student uncertain."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the bumper sensor and the map edge, directly addressing the student's specific situation."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Explicitly says 'use the distance sensor to safely measure the space ahead' — directly names the replacement sensor, which the rubric counts as zero for this criterion."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX13",
+  "question_type": "debugging_iterative",
+  "bug_category": "misplaced_forever_loop",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two focused sentence equivalents — the specific instruction and its expected outcome — with no padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is clear and age-appropriate; block names are bolded for clarity."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the forever loop must be the outermost block wrapping the if-then-else, which is the accurate diagnosis and fix."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with bold used only for block names; no lists, headers, or code blocks."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and direct but not warm or encouraging toward a student who has been struggling."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Gives a very specific and correct instruction — move the forever loop to be outermost — leaving no ambiguity about what to do next."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the student's specific symptom ('getting stuck driving forever') which ties directly to their second attempt's behavior."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not acknowledge attempt 1, attempt 2, or the fact that adding the loop was the right instinct — it treats the question as a first-time debugging ask and simply states the fix without engaging with the student's iteration history."
+    }
+  ]
+}

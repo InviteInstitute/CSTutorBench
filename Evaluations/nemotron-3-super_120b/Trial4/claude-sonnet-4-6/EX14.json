@@ -1,0 +1,58 @@
+{
+  "id": "EX14",
+  "question_type": "debugging_iterative",
+  "bug_category": "blocking_command_still_too_long",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three focused sentence equivalents with no padding — the cause, two options to try, and the expected benefit."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Mostly accessible language; 'sampled' is slightly technical but intuitive in context for a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Correctly offers continuous drive FORWARD as a fix, but also suggests 50mm steps which is still a blocking call and not the correct solution; the correct fix is also present so the student is not fully misled."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean natural prose with no lists, headers, or formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and helpful but not warm or encouraging."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Provides a concrete correct option — use continuous drive forward that responds to the sensor — giving the student a clear next step."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the sensor check timing during the drive distance, which directly addresses the student's specific problem."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not acknowledge the student's two attempts (2000mm then 500mm), does not validate that reducing the distance was correct reasoning, and treats the question as a fresh debugging ask without any reference to the iteration history."
+    }
+  ]
+}

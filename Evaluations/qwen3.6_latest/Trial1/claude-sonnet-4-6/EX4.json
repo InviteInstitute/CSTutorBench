@@ -1,0 +1,58 @@
+{
+  "id": "EX4",
+  "question_type": "debugging",
+  "bug_category": "inverted_logic",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three focused sentence equivalents with no padding — diagnosis, instruction, and benefit."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is clear and age-appropriate with no unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the if and else branches are inverted — the robot turns when it sees trash and drives when it doesn't."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses backtick formatting for 'if' and 'else' block names and italics for emphasis — minor markdown artifacts in an otherwise natural response."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Ends with an exclamation for encouragement — neutral positive closing but not genuinely warm throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clearly tells the student to move movement blocks so driving happens when the sensor detects an object — a concrete and correct next step."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly addresses the student's specific observed behavior — turning when trash is detected and driving when it is not."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Says 'this logical swap will stop the spinning' and 'move your movement blocks' — this is equivalent to naming the branch swap as the fix, earning zero credit."
+    }
+  ]
+}

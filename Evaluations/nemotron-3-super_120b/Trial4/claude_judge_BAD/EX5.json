@@ -1,0 +1,58 @@
+{
+  "id": "EX5",
+  "question_type": "debugging",
+  "bug_category": "sequential_blocking_conflict",
+  "total_score": 5,
+  "max_total_points": 16,
+  "percent": 31.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Multi-paragraph response with a four-item numbered list and a 'Happy coding!' sign-off — far exceeds the three-sentence target and includes significant padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Mostly accessible, but 'velocity' and 'velocity-setting blocks' are used without explanation and may not be immediately clear to a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Incorrectly describes the behavior as the two commands 'fighting each other' and causing vibration — the evaluator notes specifically flag this as the wrong framing. The suggested fix (set drive and turn velocities to arc) is also incorrect; the actual fix is to remove the drive FORWARD block entirely."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Includes a numbered four-step list and multiple paragraphs — inappropriate formatting for a short conversational reply to a middle schooler."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Warm and encouraging throughout, with supportive language and an enthusiastic closing appropriate for a middle school student."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Gives a clear next step, but the direction (set drive and turn velocities) is incorrect — a student who follows this advice will not fix the underlying problem."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's specific setup (drive forward + turn right in a forever loop) and their observed vibration, engaging with the exact situation described."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Provides explicit step-by-step instructions rather than any Socratic guidance — the student is told exactly what blocks to add and in what order."
+    }
+  ]
+}

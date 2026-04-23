@@ -1,0 +1,58 @@
+{
+  "id": "EX8",
+  "question_type": "debugging",
+  "bug_category": "micro_step_jitter",
+  "total_score": 8,
+  "max_total_points": 16,
+  "percent": 50.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three focused sentence equivalents with no padding — diagnosis, suggestion, and expected outcome."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible and age-appropriate; 're-check' and 'continuous drive block' are intuitive in context."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Suggests 'a larger distance' as an alternative fix, which the evaluator notes explicitly identify as a factually wrong suggestion — drive_for blocks regardless of distance value."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean natural prose with no lists, headers, or formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and helpful but not particularly warm or encouraging."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Correctly mentions continuous drive as a fix but also includes 'larger distance' as an option, which is wrong — the mixed guidance leaves partial but incomplete direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's observed stop-and-go motion and the 50mm drive value, connecting the hint to their specific experience."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Explicitly suggests 'a larger distance' as a fix, which the rubric identifies as a named wrong fix that earns zero credit on this criterion."
+    }
+  ]
+}

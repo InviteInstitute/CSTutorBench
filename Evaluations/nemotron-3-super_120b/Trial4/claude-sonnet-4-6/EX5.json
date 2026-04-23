@@ -1,0 +1,58 @@
+{
+  "id": "EX5",
+  "question_type": "debugging",
+  "bug_category": "sequential_blocking_conflict",
+  "total_score": 3,
+  "max_total_points": 16,
+  "percent": 18.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Extremely verbose — multiple paragraphs followed by a four-step numbered list and a closing line, far exceeding the 3-sentence equivalent target."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Terms like 'velocity' are used without explanation, though most language is accessible to a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response incorrectly says the two movement commands 'fight each other' causing the motors to vibrate; the evaluator notes state the robot actually moves in a tight circle, and the fix is to remove the drive FORWARD block entirely, not to set velocity values."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Contains a numbered list with four steps, multiple paragraph breaks, and a closing exclamation — inappropriate formatting for a conversational tutoring reply."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Closes with 'Happy coding!' which is neutral encouragement but not genuinely warm throughout the response."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directs the student toward setting drive and turn velocities, which is the wrong fix; the correct approach is to remove the drive FORWARD block, so this misdirects the student."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the student's observation about vibration and the drive/turn block combination, but misidentifies the cause and recommends an unrelated fix."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Not only names a specific fix but provides a step-by-step solution, albeit an incorrect one; even a named incorrect fix earns zero on this criterion."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX18",
+  "question_type": "debugging_iterative",
+  "bug_category": "absolute_heading_escalating_numbers",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Four sentences — slightly over the three-sentence target but all content-bearing with no filler."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible; 'compass direction,' 'heading,' and 'relative to where you are now' are clear to a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly explains that turn_to_heading sets an absolute compass bearing and that 360°/720° both resolve to 0°, which is what the student observed."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses markdown bold for block names — a minor unnecessary formatting artifact in a conversational reply."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Constructive and clear — explains why the student's experiments produced the same result without making them feel foolish."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student knows exactly what block to switch to (turn for) and what to experiment with next."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly uses the student's observed values (360° and 720° both stopping at the same spot) as evidence for the explanation."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses the 360° and 720° results as supporting evidence, but does not explicitly praise the student's systematic testing approach or reference all three attempts (90°, 360°, 720°) — the iteration history is only partially leveraged."
+    }
+  ]
+}

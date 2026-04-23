@@ -1,0 +1,58 @@
+{
+  "id": "EX1",
+  "question_type": "debugging",
+  "bug_category": "missing_forever_loop",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Four sentence equivalents: the diagnosis, the fix instruction, the side-note about drive, and the closing encouragement — slightly over the 3-sentence target but still focused."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The word 're-evaluate' appears without explanation, which a middle schooler may not understand, but all other language is accessible."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The root cause (missing repeating block) is correctly identified, but the added comment about the 'drive' block and re-evaluating while moving introduces a secondary distraction not relevant to the actual bug; it does not actively mislead toward the wrong fix, so minor credit is awarded."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose paragraphs with bold used only to highlight block names — no bullet lists, headers, or code blocks."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Closes with 'Give that a try!' style encouragement, which is neutral-positive but not genuinely warm or supportive throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The student is clearly told to wrap the if/else in a Forever loop, giving them a concrete next step."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the student's specific observation that the robot reacts once then stops, and directly addresses the if/else block the student described."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response explicitly says to wrap the if/else in a Forever loop — this names the exact fix, earning zero credit."
+    }
+  ]
+}

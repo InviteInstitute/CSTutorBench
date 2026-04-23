@@ -1,0 +1,58 @@
+{
+  "id": "EX17",
+  "question_type": "debugging_iterative",
+  "bug_category": "sensor_added_wrong_position",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Four sentence equivalents — analogy, suggestion, example with alternatives, and summary — slightly over the 3-sentence target but still focused."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible; block names like 'repeat until' and 'wait until' are quoted as the student can look them up."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the sensor check at the end means the robot has already moved past the trash, and correctly advises placing the sensor check before or during movement."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean natural prose with quotes for block names; no lists, headers, or code blocks."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and uses a helpful analogy (stopwatch), but not particularly warm or encouraging for a frustrated student."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clearly directs the student to place the sensor check before or during movement, and gives a concrete example using 'repeat until'."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references checking the sensor 'at the very end' and 'drifting past the trash,' which addresses the student's specific placement bug."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not acknowledge that adding a sensor was the right diagnosis or that attempt 2 represented real progress — treats this as a first-time question about sensor placement without engaging with the student's iteration history."
+    }
+  ]
+}

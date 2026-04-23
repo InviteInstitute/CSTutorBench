@@ -1,0 +1,58 @@
+{
+  "id": "EX10",
+  "question_type": "optimization",
+  "bug_category": "optimization_sensor_driven",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three focused sentences with a brief closing encouragement — on the edge of slightly long but not padded."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible to a middle schooler — 'drive velocity,' 'fixed-angle turn,' and 'battery' are clear in context."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Suggests speed increases as an available optimization, but the robot already operates at maximum speed by default — there is no drive velocity setting to raise. The suggestions offered (higher drive velocity, fixed-angle turn) are not meaningful improvements for this already-optimal solution."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean conversational prose with no formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens with genuine praise ('Great job getting Level 3 working reliably!') and maintains an encouraging register throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directs the student toward speed and velocity adjustments that do not exist or would not help — a student following this advice would find no improvement and be confused."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the student's specific achievement (Level 3, sensor-driven searching, battery constraint) rather than giving generic optimization advice."
+    },
+    {
+      "criterion": "builds_on_success",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Acknowledges the student's working solution before suggesting improvements, but the improvements suggested are incorrect — partial credit for the structural acknowledgment without the accurate follow-through."
+    }
+  ]
+}

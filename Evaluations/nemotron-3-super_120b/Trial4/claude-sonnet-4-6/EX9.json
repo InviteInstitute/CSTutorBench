@@ -1,0 +1,58 @@
+{
+  "id": "EX9",
+  "question_type": "debugging",
+  "bug_category": "dead_reckoning_no_sensing",
+  "total_score": 7,
+  "max_total_points": 16,
+  "percent": 43.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Four or more sentence equivalents including a parenthetical hint at the end naming specific blocks — clearly over the 3-sentence target and padded with a bonus hint section."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Uses 'dead reckoning' without explanation, which is an unexplained technical term a middle schooler would not know; 'dynamically' also goes unexplained."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Correctly directs the student to use sensor-driven navigation, but framing the problem as physical drift accumulation is slightly off — the simulator has no mechanical drift, the issue is that hardcoded distances are fundamentally the wrong approach; does not actively mislead toward the wrong fix."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses backtick code formatting for block names (a minor markdown artifact) and ends with a parenthetical hint block, but the main body is readable prose."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral in tone — informative but not warm or supportive for a middle schooler."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clearly directs the student to use the Distance Sensor, a forever loop, and specific sensing blocks — the student has a concrete path forward."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References Level 2, the student's hardcoded distances, and the drift problem they described."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Explicitly says 'you must use the Distance Sensor' and names specific blocks ('distance found object?' and 'distance in'), which directly states the fix."
+    }
+  ]
+}

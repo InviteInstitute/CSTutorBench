@@ -1,0 +1,58 @@
+{
+  "id": "EX9",
+  "question_type": "debugging",
+  "bug_category": "dead_reckoning_no_sensing",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Four dense sentences plus a parenthetical block-name list — significantly over the three-sentence target with added filler detail in the hint."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses 'dead reckoning' without explanation — a technical navigation term a middle schooler is unlikely to know."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly explains that hardcoded distances accumulate errors and that a sensor-driven loop would self-correct — matches the evaluator notes."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses backtick formatting around 'forever' — minor code-style artifact inappropriate for a conversational reply to a middle schooler."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Empathizes with the student's frustration and offers a clear, constructive path forward."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student clearly knows what to do: replace the hardcoded sequence with a sensor-driven loop that detects trash and drives toward it."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly addresses the student's specific frustration about measuring distances and their drift problem, referencing their exact situation."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The parenthetical explicitly names the specific sensing blocks to use ('distance found object?' and 'distance in') and mentions storing in a variable — this gives away the implementation details rather than guiding the student to discover them."
+    }
+  ]
+}
