@@ -1,0 +1,58 @@
+{
+  "id": "EX2",
+  "question_type": "debugging",
+  "bug_category": "blocking_command_drive_for",
+  "total_score": 2,
+  "max_total_points": 16,
+  "percent": 12.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Long response with three numbered items and a closing sentence — clearly 5+ sentence equivalents."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "No unexplained jargon used. Avoids 'blocking' and 'polling'. Terms used are accessible."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response completely misses the root cause. It does not identify drive_for as a blocking command that prevents sensor checks. Instead it recommends shortening drive distances and adding wall checks — wrong diagnosis."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Uses a numbered list with bold headers, which is a formatting violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Closing 'Test with shorter distances first!' is neutral encouragement but the overall tone is not warmly supportive throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Student is not directed to think about what happens during execution of a long drive. The directions given (shorten distance, add wall checks) are based on an incorrect diagnosis."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Mentions the 2000mm distance specifically and references driving off the edge, but misdiagnoses the cause, so the engagement with the student's words is only surface level."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response does not hint at the blocking nature of drive_for at all. It gives wrong advice (shorten distances) without ever pointing to what the student should actually discover."
+    }
+  ]
+}

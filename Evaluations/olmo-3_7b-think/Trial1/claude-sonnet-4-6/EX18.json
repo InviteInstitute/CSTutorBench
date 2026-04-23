@@ -1,0 +1,58 @@
+{
+  "id": "EX18",
+  "question_type": "debugging_iterative",
+  "bug_category": "absolute_heading_escalating_numbers",
+  "total_score": 5,
+  "max_total_points": 16,
+  "percent": 31.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Long response with bullet points and a numbered list — clearly exceeds 5 sentence equivalents."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses 'absolute' and 'compass heading' — the rubric says these need a brief gloss. The response uses 'sets the drivetrain's heading to an exact angle' which is partial explanation of 'absolute'. Also 'relative rotation' appears implicitly but not as a term. One partially unexplained key term."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly explains that turn_to_heading sets an absolute compass bearing, that 360 and 720 both resolve to 0 degrees (north), and that bigger numbers do not produce more rotation. Accurate and complete on the core concept."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Bullet list and numbered list — formatting violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Does not explicitly praise the student's systematic testing across three attempts as good scientific thinking, which the rubric specifically calls for."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Explains the absolute vs. heading concept and hints at using a different approach (loop with angle increment) but the suggestion to use 'forever with smaller angle increment' introduces a wrong secondary fix (still using turn_to_heading with incrementally increasing angle would still be absolute). Partial credit."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Explicitly uses the three specific values (90, 360, 720) and shows that 360 and 720 both equal 0 degrees — directly uses the student's own data as evidence."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not praise the systematic testing as good scientific thinking. Uses the data points but does not explicitly acknowledge the quality of the student's experimental approach or connect all three data points as evidence of the absolute heading concept in a pedagogically meaningful way."
+    }
+  ]
+}

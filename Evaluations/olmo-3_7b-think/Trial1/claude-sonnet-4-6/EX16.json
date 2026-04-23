@@ -1,0 +1,58 @@
+{
+  "id": "EX16",
+  "question_type": "debugging_iterative",
+  "bug_category": "finite_repeat_instead_of_forever",
+  "total_score": 2,
+  "max_total_points": 16,
+  "percent": 12.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Long response with four numbered items plus a 'Next steps' section with more bullet points — far exceeds 5 sentence equivalents."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Uses repeat, loop, forever, count — all acceptable without explanation per rubric."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Completely wrong diagnosis. Says the robot might be 'entering an infinite loop' — when the problem is the opposite: the repeat loop is finite. Blames sensor reliability, movement logic, battery timing, trash detection range — none of these are the root cause. Never identifies that repeat N stops after N iterations."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Multiple numbered lists, bold headers, and a second bulleted section — multiple formatting violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral helpful tone. No particular warmth."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not prompt the student to think about what number they would use if they never wanted it to stop. Wrong diagnosis leads to wrong direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not reference the student's specific experiment (10 then 100) at all, and the 'infinite loop' framing contradicts the actual iteration history described."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not validate that the student's reasoning (bigger number runs longer) is correct, nor uses both attempts as evidence for introducing forever vs. finite loops. Completely ignores the iterative nature."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX12",
+  "question_type": "debugging",
+  "bug_category": "misunderstood_block_magnet",
+  "total_score": 3,
+  "max_total_points": 16,
+  "percent": 18.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Long response with three numbered items plus a closing paragraph — far exceeds 5 sentence equivalents."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "No specialized jargon. All terms are accessible."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response says 'the energize magnet block might not work as expected because it activates the magnet briefly' — this implies a correct magnet setting exists, which the rubric says is wrong. Also says 'Adjust Timing: Ensure the robot stops or slows near the trash before moving, so the magnet (if still needed) has time to engage' — explicitly suggesting magnet settings matter. The rubric says do not explain how the magnet works or suggest a correct magnet setting."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Numbered list with bold headers — formatting violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and helpful but no particular warmth."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Partially redirects toward navigation (Use the Distance Sensor, Plan Movement) but still keeps the magnet in play as potentially relevant — mixed signal."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the magnet and driving behavior but does not clearly address the student's specific belief that the magnet pulls trash toward the robot."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Tells the student to 'Use the Distance Sensor' and 'drive forward for distance to object' — names the solution steps explicitly, and also implies the magnet has a correct setting."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX14",
+  "question_type": "debugging_iterative",
+  "bug_category": "blocking_command_still_too_long",
+  "total_score": 2,
+  "max_total_points": 16,
+  "percent": 12.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Long response with four numbered items — far exceeds 5 sentence equivalents."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Does not use 'blocking' or 'polling'. All terms accessible."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Item 1 explicitly says 'Shorten the drive distance further (e.g., try 100mm or 200mm)' — the rubric says do not say 500mm is fine or suggest a specific correct distance. drive_for is blocking regardless of distance. This is a wrong and misleading claim."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Numbered list with bold headers — formatting violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Does not validate the student's progress of reducing from 2000mm to 500mm as the rubric requires before redirecting. Neutral tone."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The correct direction — thinking about whether the robot can check anything while drive_for runs — is never given. Instead the student gets wrong advice about shorter distances."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Does not reference the specific 2000mm vs 500mm experiment and use it to draw out the concept. Only generic references to the problem."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not validate that reducing distance was correct reasoning. Does not use both attempts to introduce the concept that distance isn't the root issue. Completely ignores the iterative nature."
+    }
+  ]
+}

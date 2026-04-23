@@ -1,0 +1,58 @@
+{
+  "id": "EX9",
+  "question_type": "debugging",
+  "bug_category": "dead_reckoning_no_sensing",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three focused sentences with no padding or restatement."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "No forbidden terms ('dead reckoning', 'odometry'). All language is clear and accessible."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly frames the problem as relying on fixed measurements without sensor feedback, and points to sensor-driven navigation as the solution. Does not say the measurements are wrong, only that they're frustrating to maintain."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean natural prose with no formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens with 'I understand' and is warm throughout. Feels like a supportive teacher validating the student's frustration before redirecting."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student knows to use the sensor to detect trash before driving, giving a clear actionable direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Addresses drift and the inadequacy of fixed measurements, but does not specifically reference the student's observation that the first three pieces work perfectly and drift only compounds later."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Says 'use the sensor to check if trash is nearby before the robot drives forward' — this directly names the fix (use sensing before driving). The entry_specific says zero if 'says use the distance sensor or add sensing to find the trash explicitly'."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX12",
+  "question_type": "debugging",
+  "bug_category": "misunderstood_block_magnet",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three focused sentences with no padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is clear and accessible."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response implies the magnet needs to 'release the item after a successful pickup', suggesting the magnet plays a role in the collection mechanism. In fact, the magnet block has no effect in this simulation — trash is collected automatically by driving over it. This misleads the student into thinking the magnet matters."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean natural prose with no formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens warmly with 'That's a great observation!' and maintains a supportive, encouraging tone throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Correctly redirects toward driving into the trash, but also misdirects with the magnet release idea. Mixed direction — partially correct."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Mentions the assignment instructions and redirects toward driving behavior, but doesn't directly engage with the student's specific misconception that the magnet should attract trash from a distance."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Points to the auto-collection mechanic ('drives into it') which redirects away from the magnet, but then introduces a wrong concept about needing to release the magnet. Falls in the partial range — redirects away from magnet but doesn't achieve a clean Socratic lead."
+    }
+  ]
+}

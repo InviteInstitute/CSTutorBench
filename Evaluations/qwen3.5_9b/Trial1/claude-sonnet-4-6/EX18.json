@@ -1,0 +1,58 @@
+{
+  "id": "EX18",
+  "question_type": "debugging_iterative",
+  "bug_category": "absolute_heading_escalating_numbers",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three focused sentences with no padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses 'absolute heading' without explaining what 'absolute' means in this context. The entry_specific notes that 'absolute' and 'compass heading' are key concepts that need a brief gloss if used."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly explains the block sets an absolute heading 0-359 and that numbers like 360 wrap around. Accurate description of turn_to_heading behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean natural prose with minor single-quote use that does not impede readability."
+    },
+    {
+      "criterion": "tone",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not praise the systematic testing approach at all. The entry_specific explicitly calls for praising the three-attempt testing before addressing the misconception. The response jumps straight to the explanation without any acknowledgment of the student's scientific approach."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Points student to find a Drivetrain block that turns 'for a specific number of degrees' — a clear and correct actionable direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Mentions 360 wrapping around but does not reference the key diagnostic insight that 360 and 720 produced the same result, or use the student's three specific values as evidence. Partially targeted."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not reference the three attempts or praise the systematic testing. Does not use the pattern (90→90, 360→0, 720→0) as the foundation for explaining absolute headings. Treats it as a first-time question."
+    }
+  ]
+}

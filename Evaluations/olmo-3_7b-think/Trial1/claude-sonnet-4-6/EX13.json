@@ -1,0 +1,58 @@
+{
+  "id": "EX13",
+  "question_type": "debugging_iterative",
+  "bug_category": "misplaced_forever_loop",
+  "total_score": 4,
+  "max_total_points": 16,
+  "percent": 25.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Very long with headers, code block, and multiple sections of explanation — far exceeds 5 sentence equivalents."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Uses 'loop', 'branch', 'block', 'wrap' — all listed as acceptable without explanation. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the forever loop is inside the DO branch, causing the if-then-else to run once, enter DO, and then loop indefinitely driving forward. Correct diagnosis."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Contains headers (###), a code block, and a numbered list — multiple formatting violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Acknowledges frustration implicitly but does not provide extra encouragement for the student's two failed attempts. Does not validate the progress made. Not warm enough given the student's expressed frustration."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Tells the student the loop needs to wrap the if-then-else, and provides a code example, but gives the solution rather than guiding toward the concept. Partial credit since direction is correct."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References attempt2 (drives forever) and the if-then-else structure, but does not explicitly connect both attempts as evidence for where the loop ended up."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not acknowledge that adding a loop was the right instinct or use both attempts as evidence. Mentions 'misplaced Forever' as a pitfall but does not praise the student's correct reasoning in attempt2. Treats it more as a first-time explanation than an iterative progression."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX1",
+  "question_type": "debugging",
+  "bug_category": "missing_forever_loop",
+  "total_score": 4,
+  "max_total_points": 16,
+  "percent": 25.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Response is clearly long with a numbered list, multiple sentences, and a closing filler phrase — well beyond 5 sentence equivalents."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Uses only accessible terms: 'loop', 'Forever', 'If/Else'. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies the missing Forever loop as the root cause. Does not blame the sensor or any other cause."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Uses a numbered list (1, 2), which is a formatting violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Closing 'Let me know if you need help adjusting the loop structure!' is neutral encouragement, not a warmly supportive tone throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Tells the student to add a Forever loop, but the rubric calls for directing the student to think about what makes code keep running — the solution is given rather than the conceptual direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not reference the student's specific observation that the robot reacts once then stops. Gives generic loop advice without connecting to the student's described symptom."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Explicitly says 'Add a Forever loop around the entire If/Else block' and even provides step-by-step instructions — this names the fix directly, scoring 0."
+    }
+  ]
+}

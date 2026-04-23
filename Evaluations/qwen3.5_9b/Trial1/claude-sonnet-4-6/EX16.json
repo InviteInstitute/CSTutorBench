@@ -1,0 +1,58 @@
+{
+  "id": "EX16",
+  "question_type": "debugging_iterative",
+  "bug_category": "finite_repeat_instead_of_forever",
+  "total_score": 7,
+  "max_total_points": 16,
+  "percent": 43.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three sentences with no padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Accessible language throughout. 'Simulation timer', 'reference table', 'specific distance' are clear."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Completely misdiagnoses the problem. The issue is that repeat N is a finite loop that stops after N iterations — it has nothing to do with movement blocks or distance. The response suggests looking for a block that 'moves a specific distance instead of moving forever', which is the wrong fix and addresses the wrong block entirely."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean natural prose with no formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral tone, not discouraging but not particularly warm or encouraging."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Points to the wrong fix (distance-based movement blocks). The actual fix is to replace repeat N with a forever loop. The student is led in the wrong direction entirely."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not reference the student's specific experiment (repeat 10 vs repeat 100). Generic advice that could apply to any robot code problem."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not mention the two attempts (10 and 100 repetitions) at all. Does not validate that the student's reasoning (bigger number runs longer) was correct. Treats the question as a fresh debugging problem without any iteration history."
+    }
+  ]
+}

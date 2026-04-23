@@ -1,0 +1,58 @@
+{
+  "id": "EX17",
+  "question_type": "debugging_iterative",
+  "bug_category": "sensor_added_wrong_position",
+  "total_score": 4,
+  "max_total_points": 16,
+  "percent": 25.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Long response with four numbered items plus an example and closing — far exceeds 5 sentence equivalents."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Uses 'sensor', 'check', 'end' — all acceptable. No specialized jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Item 2 correctly says 'Place sensor-based conditions earlier in your loop' which is directionally correct. However the response frames it as needing to 'Replace fixed distances with dynamic distances' (item 1) which implies the hardcoded sequence is fixable by distance alone — slightly misleading. The core issue (sensor runs after the whole sequence) is partially captured but not clearly stated."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Numbered list with bold headers — formatting violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Does not warmly validate that identifying the need for a sensor was the right diagnosis before redirecting, as the rubric requires."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Partially directs toward placing the check earlier, but does not explicitly prompt thinking about when the sensor check runs relative to movement blocks."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Does not explicitly reference the student's observation that the sensor check 'never seems to matter' as the key clue for placement. Generic guidance about placing checks earlier."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not validate that identifying the need for a sensor was real progress. Does not use the placement (at the end) as the pivot for the hint. Treats it essentially as a first-time question."
+    }
+  ]
+}

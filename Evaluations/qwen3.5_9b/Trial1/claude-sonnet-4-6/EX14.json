@@ -1,0 +1,58 @@
+{
+  "id": "EX14",
+  "question_type": "debugging_iterative",
+  "bug_category": "blocking_command_still_too_long",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three sentences total across two short paragraphs, focused with no padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Blocking command' not used. 'Moving too fast to stop', 'fixed distance' are accessible language."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response implies the problem is the robot moving too fast to stop after detecting trash. In reality, drive_for is a blocking call — the robot cannot check sensors at all during execution regardless of speed or distance. Suggesting blocks to 'pause or slow down' is wrong guidance. drive_for blocks execution whether the distance is 2mm or 2000mm."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Contains a blank line paragraph break, which is a minor structural issue for a conversational response."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens with 'which is great!' validating the student's experimentation, and is warm and encouraging throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Points toward blocks to 'pause or slow down once trash is found' — a wrong direction. The actual fix is to stop using drive_for (blocking) and use non-blocking drive. Slowing down does not fix the blocking behavior."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly engages with the 2000mm vs 500mm experiment the student describes, referencing the world size and the specific values."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Validates experimenting with different values ('which is great!') but does not use the 500mm-still-misses pattern as evidence that distance isn't the root issue. Acknowledges the student tried something without connecting to the key conceptual insight."
+    }
+  ]
+}

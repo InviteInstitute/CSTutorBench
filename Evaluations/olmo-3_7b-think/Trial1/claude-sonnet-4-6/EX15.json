@@ -1,0 +1,58 @@
+{
+  "id": "EX15",
+  "question_type": "debugging_iterative",
+  "bug_category": "inverted_logic_wrong_fix",
+  "total_score": 4,
+  "max_total_points": 16,
+  "percent": 25.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Multiple sentences plus bullet points — exceeds 5 sentence equivalents."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Uses 'condition', 'branch' implicitly, TRUE/FALSE clearly — all accessible."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that when sensor detects trash (TRUE) the code has a turn block, and ELSE (FALSE) drives forward — swapped branches. Correctly says to swap the actions. Does not blame sensor or loop."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses two bullet points — minor formatting issue."
+    },
+    {
+      "criterion": "tone",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The student says 'I've been staring at this forever' — the rubric requires especially empathetic and validating tone. The response jumps directly to diagnosis without any acknowledgment of the student's frustration."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Tells the student to look at which branch fires when trash is detected vs. not — partially correct direction, but names the fix rather than guiding discovery."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the swapped behavior but does not use attempt2 result (still circles, just the other way) as concrete evidence that direction is not the issue — missing the key diagnostic use of the iteration."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not reference attempt1 or attempt2 at all. Treats the problem as if the student is asking for the first time without acknowledging the flip-direction fix they tried."
+    }
+  ]
+}

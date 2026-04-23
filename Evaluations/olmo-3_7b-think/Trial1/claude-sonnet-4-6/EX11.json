@@ -1,0 +1,58 @@
+{
+  "id": "EX11",
+  "question_type": "conceptual",
+  "bug_category": "sensor_field_of_view",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "About 3-4 sentence equivalents. Focused but slightly on the longer side. Acceptable as score 1."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "No unexplained terms. 'Straight ahead' and '360 degrees' used correctly and clearly."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states the sensor detects objects in front of the robot only (not 360 degrees) and that the robot must rotate to scan other areas."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. No lists, headers, or code blocks."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and helpful but not particularly warm throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly answers whether the student needs to spin the robot — yes they do — and explains how. Student leaves knowing they need to rotate to scan."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly addresses the radar vs. laser-pointer distinction the student raised. Does not give a generic sensor overview."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "States it's not 360-degree and detects in front, and says to use turning to scan. Does not explicitly confirm it's forward-facing like a flashlight/laser-pointer in a memorable way, and uses 'likely' which introduces uncertainty where none should exist. Partial credit."
+    }
+  ]
+}

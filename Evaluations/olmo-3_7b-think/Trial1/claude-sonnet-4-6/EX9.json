@@ -1,0 +1,58 @@
+{
+  "id": "EX9",
+  "question_type": "debugging",
+  "bug_category": "dead_reckoning_no_sensing",
+  "total_score": 3,
+  "max_total_points": 16,
+  "percent": 18.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Multiple sentences strung together covering several topics — exceeds 5 sentence equivalents."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Does not use 'dead reckoning' or 'odometry' as the rubric requires avoiding. Terms are accessible."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The general direction (add sensor feedback instead of hardcoded distances) is correct. However, the response suggests 'Replace hardcoded distances in Drive For blocks with values obtained from the sensor' which implies measurements were wrong — the rubric says do not say the measurements are wrong. Minor inaccuracy but potentially misleading framing."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no lists, headers, or code blocks."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral helpful tone but not particularly warm or encouraging."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Directs student toward sensor-based approach but does not address the key concept: whether the robot has any way to notice and correct drift. Partially actionable."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Implicitly references the drift issue but does not explicitly call out that the first few pieces working fine while drift compounds is the key clue."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Explicitly says 'Use the Distance Sensor to measure the exact distance to each trash piece before driving' and 'Replace hardcoded distances... with values obtained from the sensor' — names the fix directly."
+    }
+  ]
+}

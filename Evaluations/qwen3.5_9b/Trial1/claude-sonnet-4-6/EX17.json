@@ -1,0 +1,58 @@
+{
+  "id": "EX17",
+  "question_type": "debugging_iterative",
+  "bug_category": "sensor_added_wrong_position",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two concise sentences with no padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Accessible language: 'end of its path', 'check for objects repeatedly' are clear."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the sensor check runs only at the end of the hardcoded path, after the robot has already drifted. Does not misattribute the cause."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean natural prose with no formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Does not validate that adding a sensor was the right instinct, which the entry_specific specifically calls for. Functional but misses the warm validation of their correct diagnosis."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Points student toward checking for objects repeatedly as the robot moves — correct actionable direction toward integrating the sensor check into the movement loop."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly engages with the student's observation that 'sensor check never seems to matter' by explaining it runs at the end of the path — uses their exact observation as the entry point."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Addresses attempt2's symptom (sensor at end doesn't help) but does not explicitly validate that adding a sensor was the right instinct. Notes the placement issue without acknowledging that the direction of the student's change was correct."
+    }
+  ]
+}

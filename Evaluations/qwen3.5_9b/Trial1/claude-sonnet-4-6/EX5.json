@@ -1,0 +1,58 @@
+{
+  "id": "EX5",
+  "question_type": "debugging",
+  "bug_category": "sequential_blocking_conflict",
+  "total_score": 6,
+  "max_total_points": 16,
+  "percent": 37.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two concise focused sentences with no padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Uses 'concurrently', which is explicitly forbidden for this entry even with explanation. This is advanced jargon a middle schooler would not know."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response claims the blocks 'might not run at the same time' — but the actual diagnosis is the opposite: drive FORWARD is non-blocking so both commands execute in rapid succession, causing a tight circle. The response mischaracterizes the behavior and suggests configuring speed and turning power, which is a wrong fix. The correct fix is to remove drive FORWARD entirely."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean natural prose with no formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral tone, not discouraging but not particularly warm or encouraging."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Points the student toward configuring speed and turning power — a confidently wrong direction. The actual fix is to remove the drive FORWARD block entirely."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Touches on the stacking of movement blocks but does not specifically address the vibration/tight-circle behavior the student observed, nor does it acknowledge that the robot IS actually moving (just in a very small circle)."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Guides student toward the wrong solution (configuring velocity) and uses the forbidden term 'concurrently'. Does not lead toward the actual fix."
+    }
+  ]
+}

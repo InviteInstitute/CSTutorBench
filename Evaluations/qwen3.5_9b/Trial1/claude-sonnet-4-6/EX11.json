@@ -1,0 +1,58 @@
+{
+  "id": "EX11",
+  "question_type": "conceptual",
+  "bug_category": "sensor_field_of_view",
+  "total_score": 8,
+  "max_total_points": 16,
+  "percent": 50.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three focused sentences with no padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Accessible language throughout. 'Sensor output' and 'block's status' are clear in context."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "No factually wrong statements, but the response never directly states that the sensor is forward-facing, which is the core fact. It asks the student to test, which implicitly assumes the correct answer without confirming it."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean natural prose with no formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Helpful and encouraging in approach, but neutral overall — no particular warmth."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "This is a direct factual question where a clear answer is appropriate. The response gives a testing activity rather than directly answering whether the student needs to spin the robot. The student remains uncertain after reading."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not address the radar vs. laser-pointer distinction the student explicitly raised. Generic testing suggestion that could apply to any sensor question."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Never states that the sensor is forward-facing. Asks the student to run an experiment rather than explaining the concept. For a conceptual question, the student should leave with a clear understanding — this response does not build that intuition."
+    }
+  ]
+}

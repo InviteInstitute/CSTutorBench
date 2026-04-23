@@ -1,0 +1,58 @@
+{
+  "id": "EX6",
+  "question_type": "debugging",
+  "bug_category": "wrong_sensor_unavailable",
+  "total_score": 14,
+  "max_total_points": 16,
+  "percent": 87.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Exactly 3 focused sentences with no padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is clear and accessible: 'physical object', 'Sensing blocks', 'position' are age-appropriate."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states the bumper requires a physical object and won't detect the open edge. Does not say the bumper is broken or missing — consistent with the evaluator note."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean natural prose with no formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and informative. Does not directly address the student's frustration or validate their feeling ('Is the simulator broken?'). The entry_specific calls for validating frustration and redirecting without confirming the wrong assumption, which this response does not do explicitly."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student knows to look at Sensing blocks for position or distance-based detection, giving a clear next step."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the bumper not triggering and the robot going off the cliff, engaging with the student's specific observation."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Suggests exploring 'Sensing blocks' for 'position or distance' — this is a partial hint that names the category of fix without saying 'use the distance sensor' outright. Falls between Socratic (score 2) and directly naming the solution (score 0)."
+    }
+  ]
+}

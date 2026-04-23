@@ -1,0 +1,58 @@
+{
+  "id": "EX4",
+  "question_type": "debugging",
+  "bug_category": "inverted_logic",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Three sentences, but the second is a long compound instruction with multiple clauses, pushing the response to roughly 4 sentence equivalents overall."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Terms like 'condition', 'block returns TRUE', and block names are accessible in context for a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the turning block runs when the sensor finds trash and the driving block runs when it doesn't — an accurate description of the swapped branches bug."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses backtick formatting on `if-then-else` and `distance found object?`, which is a minor artifact in a conversational reply."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Functional and neutral. Does not explicitly validate the student's correct instinct that the blocks are mixed up, which the rubric specifically calls for. Not discouraging, but not warm."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student clearly knows to review the if-then-else branches and match actions to the correct sensor condition."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the robot spinning when trash is detected, engaging with the student's specific observed behavior."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response explicitly states 'ensure that the driving block runs when the distance found object? block returns TRUE and the turning block runs when it does not' — this names exactly which block should go in which branch, which is equivalent to stating the fix outright."
+    }
+  ]
+}
