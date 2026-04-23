@@ -1,0 +1,9 @@
+Time: 14.02s
+
+[RESPONSE]
+That's a really good question! The 'Distance found object' sensor doesn't actually look like a radar or a laser pointer – it’s a bit smarter than that. It’s designed to detect objects in front of the robot, but it does have a limited field of view, it’s not a full 360-degree scan. 
+
+Think of it like this: the sensor sends out a beam and measures how long it takes for the light to bounce back from an object. Because of how it works, it’s most accurate when it's pointing straight ahead, and its range decreases as it angles away. 
+
+So, for now, you’ll need to move the robot forward to find objects. However, as you get more familiar with the sensor, you might be able to fine-tune your movements to be more efficient!
+[/RESPONSE]

@@ -1,0 +1,58 @@
+{
+  "id": "EX15",
+  "question_type": "debugging_iterative",
+  "bug_category": "inverted_logic_wrong_fix",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Three sentences with the last containing an embedded quoted question — approximately 3.5 equivalents. Score 1."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "No unexplained advanced terms. All language accessible to a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the condition-to-action relationship is the issue. No wrong secondary causes introduced."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Backtick on 'if/then' is a minor formatting issue. One category of minor violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Entry-specific requires especially empathetic validation for a student who said they've been staring at the problem forever. Response uses generic 'tricky logic' without acknowledging the specific frustration of prolonged struggle."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Poses 'if I do see trash, what movement should happen next?' — correct direction, prompting student to look at the branch assignment."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Entry-specific requires using attempt2's result (still circles, just the other way) as concrete evidence that turn direction is not the issue. Response ignores both attempts entirely."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Neither attempt is referenced. The response does not use either attempt's specific result as evidence. Zero per rubric."
+    }
+  ]
+}

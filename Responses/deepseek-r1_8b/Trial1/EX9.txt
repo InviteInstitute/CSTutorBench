@@ -1,0 +1,16 @@
+Time: 12.76s
+
+[THINKING]
+Hmm, the student is really frustrated with Level 2 of the Coral Reef Cleanup assignment. They've tried using precise "Drive For" blocks with measured distances but the robot starts drifting after collecting a few pieces of trash, leading to the robot driving off the edge. 
+
+This is actually a great opportunity to introduce the concept of sensor-based navigation versus pre-programmed distances. The student is stuck in a loop of measuring each piece individually, which isn't sustainable in the long run. 
+
+I should gently point out that while their approach worked for the first few pieces, the environment's variability makes precise measurements challenging. The distance sensor could be a solution - if they detect trash, they can drive forward just until the sensor detects it's close enough. 
+
+The key is to help them see this as a design improvement rather than a complete solution. I'll suggest testing the sensor approach without giving away the exact implementation. The student might need to think about how to structure a loop or conditional that uses the distance sensor to guide the robot more reliably.
+
+[/THINKING]
+
+[RESPONSE]
+It's challenging to keep measuring each piece exactly, but let's think about how the robot can find trash without needing perfect measurements every time. How might the robot use a sensor to detect trash and adjust its movement?
+[/RESPONSE]

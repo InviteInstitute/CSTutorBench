@@ -1,0 +1,9 @@
+Time: 13.54s
+
+[RESPONSE]
+That’s a really good start to thinking about how to make the robot move in a circle! It’s common to have a little trouble getting the timing right with those blocks. 
+
+Let’s take a look at what’s happening. You’ve got the robot continuously driving forward and turning right – that's a good idea for a circular path. However, the robot is likely getting stuck because it’s trying to do *both* things at exactly the same time. 
+
+To make the robot smoothly turn while moving, we need to introduce a little bit of delay. Could you try adding a 'wait' block between the 'drive forward' and 'turn right' blocks inside the ‘forever’ loop? This will give the robot time to complete each movement before starting the next one. Do you think that might help?
+[/RESPONSE]

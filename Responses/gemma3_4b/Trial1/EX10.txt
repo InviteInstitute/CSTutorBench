@@ -1,0 +1,9 @@
+Time: 13.39s
+
+[RESPONSE]
+That’s fantastic! It’s great you got a solid solution for Level 3 – it’s a really tricky challenge.
+
+Let’s think about how we can make it even *more* efficient. You’ve got the robot driving forward when it finds trash, which is excellent.
+
+Could you try adding a small delay after it drives forward? This might help the sensor get a more accurate reading of the trash’s distance before the robot starts moving again, preventing it from missing some of the new trash that spawns in. You can use the “wait” block for this – perhaps try a wait for 0.5 seconds after the drive forward block. Do you think that might help?
+[/RESPONSE]

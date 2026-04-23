@@ -1,0 +1,9 @@
+Time: 14.07s
+
+[RESPONSE]
+Okay, that's a really good observation! It seems like your robot stopped turning after the first 'turn to heading' block. Let’s think about what might be happening. 
+
+The 'turn to heading' block is designed to rotate the robot to a specific angle, but it doesn't automatically keep rotating. To keep it spinning, you need to tell it *how often* to repeat that turn. 
+
+Could you add a block to the 'ELSE' statement – the part that runs when the robot *doesn't* find an object – to repeat the 'turn to heading' block? Perhaps a 'repeat' block, or a 'forever' block would be a good starting point.  Try adding a "repeat [number] times" block after the "turn to heading" block, and see if that helps the robot keep scanning!
+[/RESPONSE]

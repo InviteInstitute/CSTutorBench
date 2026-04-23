@@ -1,0 +1,58 @@
+{
+  "id": "EX10",
+  "question_type": "optimization",
+  "bug_category": "optimization_sensor_driven",
+  "total_score": 6,
+  "max_total_points": 16,
+  "percent": 37.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three sentence-equivalents, focused."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All terms accessible to a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The evaluator notes say the code is already optimal — the robot moves at maximum speed by default and there are no valid improvements. The response suggests 'changing the turn angle' or 'fine-tune the drive distance for better efficiency,' implying improvements exist when they do not. This is factually wrong for this entry."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose, no markdown issues."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Great job on completing Level 3 and optimizing your code!' warmly acknowledges the achievement before offering suggestions."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Per entry_specific, the student should leave knowing there are no valid improvements — the code is already optimal. Instead the response suggests changing turn angle and drive distance, which are invalid directions."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Generic optimization advice (turn angle, drive distance) that does not engage with the student's specific working sensor-driven solution and does not affirm it is already complete."
+    },
+    {
+      "criterion": "builds_on_success",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Suggests specific improvements (turn angle, drive distance) that are not valid — fails to communicate that the solution is already optimal. Per entry_specific this earns zero."
+    }
+  ]
+}

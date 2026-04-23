@@ -1,0 +1,58 @@
+{
+  "id": "EX6",
+  "question_type": "debugging",
+  "bug_category": "wrong_sensor_unavailable",
+  "total_score": 8,
+  "max_total_points": 16,
+  "percent": 50.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three sentences at approximately 3 equivalents with no filler. Clean and focused."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "No unexplained jargon. All language is fully accessible to a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The root cause is that this level has no walls for the bumper to press against. The response instead explains that bumpers need physical contact — implying the approach would work with walls — and redirects to a distance sensor. This introduces a wrong secondary cause that misleads the student about why the bumper failed."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose, no bullet lists, headers, or code blocks."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Opens positively but does not address the student's frustration or the broken-simulator assumption as required by the entry-specific note. Partially warm but misses the empathy redirect."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Points toward using a different sensor, which is a direction — but the correct direction is to check whether any sensor is actually available in this level, not to switch to a distance sensor."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the bumper not triggering, addressing the surface observation, but misdiagnoses the cause as contact mechanics rather than the absence of walls."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Explicitly says 'consider which sensor measures the distance to the nearest surface' — this names the fix outright (use distance sensor). Zero for naming the solution."
+    }
+  ]
+}

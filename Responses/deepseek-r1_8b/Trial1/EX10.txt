@@ -1,0 +1,50 @@
+Time: 23.49s
+
+[THINKING]
+First, the user is excited about beating Level 3, which is great! They're looking to improve their score by collecting trash faster. The key is to optimize the code without giving away answers, so I need to guide them using pedagogical strategies.
+
+The assignment is about collecting trash in a coral reef environment, and the goal is to maximize trash collection before the battery runs out. The user's code uses a distance sensor to detect trash and drive forward for a specific distance, then turn right if no trash is found.
+
+To help them collect trash faster, I should suggest ideas that encourage efficient movement and detection. Since the battery is a timer, faster collection means more trash gathered in less time.
+
+Possible strategies from the reference table:
+- Use loops or conditionals to optimize movement.
+- Incorporate the distance sensor more effectively.
+- Perhaps use the magnet or other sensors, but in this case, the trash is collected automatically by driving into it.
+- In Level 3, the example solution might have specific behaviors.
+
+The user's code already has a "forever" loop with an "if" condition to drive forward if trash is found, else turn right. To make it faster, they could:
+- Reduce the turning angle or make turns quicker.
+- Use the distance to optimize the drive distance.
+- Perhaps add a condition to drive closer or adjust the speed.
+
+But I shouldn't give direct answers. Instead, I can:
+- Ask probing questions to encourage them to think.
+- Suggest experimenting with variables or operators.
+- Remind them about the environment and constraints.
+
+Pedagogical strategies:
+- Use formative feedback: Praise their effort and ask for improvement ideas.
+- Scaffolding: Provide hints without solving.
+- Growth mindset: Encourage experimentation.
+
+Response guidelines:
+- Keep it to 1-3 sentences.
+- Short and concise.
+- Do not give away answers.
+
+Craft a response:
+- Acknowledge their success.
+- Hint at ways to improve speed or efficiency.
+- Guide them to think about the code structure.
+
+Example response:
+"Great job on completing Level 3! To collect trash faster, think about how you can make your robot move more efficiently around the coral reef. Try experimenting with changing the turn angle or using the distance sensor to drive closer to objects."
+
+This is concise and guides them without spoiling the fun.
+
+[/THINKING]
+
+[RESPONSE]
+Great job on completing Level 3 and optimizing your code! To collect trash faster, think about how you can adjust the robot's movement to cover more ground quickly. Try experimenting with changing the turn angle or using the distance sensor to fine-tune the drive distance for better efficiency.
+[/RESPONSE]

@@ -1,0 +1,9 @@
+Time: 15.95s
+
+[RESPONSE]
+Okay, it sounds like you're really trying to get this working, and that’s fantastic! It’s great that you’re experimenting with different distances to see what helps. 
+
+Let’s think about what's happening here. You're using the distance sensor to tell the robot how far away an object is, and then you’re telling the robot to drive forward based on that distance. The fact that it's still missing things while moving suggests the robot might be reacting too slowly to changes in the sensor reading. 
+
+Since 500mm didn’t fully solve the problem, it might be a good idea to try a shorter distance, perhaps 100mm or 200mm.  Could you try reducing the ‘DISTANCE’ field to 100mm in the drive for block and then run the simulation to see if it improves?  Let me know what happens!
+[/RESPONSE]

@@ -1,0 +1,9 @@
+Time: 14.19s
+
+[RESPONSE]
+Okay, let's take a look at your code! It seems like you've got a really good start on building a system to collect the trash, but it's understandable why it's driving off the edge – the code is running the 'drive forward' block *every* time the distance sensor detects something, regardless of whether that 'something' is the trash.
+
+Think about what you want the robot to do. You want it to drive *towards* the trash, not just drive forward continuously.  
+
+Could you add a check to see if the distance sensor actually *found* something before the robot starts driving?  We can use the `pg_sensing_distance_found` block to see if the sensor is detecting something and then only trigger the `drive_for` block if it is.  Let me know if you’d like to walk through how to add that condition!
+[/RESPONSE]

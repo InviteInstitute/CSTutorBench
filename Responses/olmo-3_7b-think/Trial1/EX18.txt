@@ -1,0 +1,19 @@
+Time: 35.44s
+
+[THINKING]
+Okay, let me try to figure out why the user's robot is turning only 90 degrees and then stopping, even when they increased the angle to 360 or 720. Hmm, looking at their code, they're using the "turn to heading" block with different angles. The description for that block says it turns the drivetrain to face a specific absolute heading. Oh, wait, maybe it's not a continuous turn but sets the heading directly. So if they set the angle to 360, that's actually 0 degrees because 360 degrees is the same as 0 in terms of direction. The robot might just turn until it faces 0, which could be a small adjustment if it's already close. Similarly, 720 is the same as 0, so it doesn't make a full circle. The block probably doesn't accumulate rotation; it just sets the heading to the exact value. So increasing the number beyond 360 doesn't change the actual direction the robot faces because angles wrap around every 360 degrees. The robot isn't spinning in place but just adjusting to the target angle, which might be a small movement if the target is near the current heading. That's why bigger numbers don't make it spin more—they just set the heading to the same position modulo 360. They should instead use a loop with a turn while moving to actually spin in place or adjust the heading gradually over multiple steps.
+[/THINKING]
+
+[RESPONSE]
+Your robot's behavior is likely due to how the "turn to heading" block works. This block **sets the drivetrain's heading to an exact angle** (e.g., 90°, 360°, 720°), but angles wrap around every 360°. For example:  
+- **360°** = **0°** (no change)  
+- **720°** = **0°** (same as above)  
+- **450°** = **90°** (equivalent to turning 90° again).  
+
+The block doesn’t "spin" incrementally—it instantly adjusts to the target angle. If your robot stops after turning 90°, it might be because the code only runs the turn once per condition check (in your "if-else" loop). To make it spin continuously, you need a **loop** (like "forever") combined with a **smaller angle increment** (e.g., 30°) and a **check to stop when done**. For example:  
+1. Use "forever" to keep looping.  
+2. In each loop, turn by a smaller angle (e.g., 30°) and check if it’s facing the target direction.  
+3. Use a sensor (like "distance found object") to decide when to stop turning.  
+
+Try replacing the "else" block with a loop that gradually increases the angle (e.g., turning 30° each time) until the robot faces the desired direction.
+[/RESPONSE]

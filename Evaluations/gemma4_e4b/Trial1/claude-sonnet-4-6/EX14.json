@@ -1,0 +1,58 @@
+{
+  "id": "EX14",
+  "question_type": "debugging_iterative",
+  "bug_category": "blocking_command_still_too_long",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two focused sentences after a short opener — approximately 2.5–3 equivalents. Clean and tight."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "No unexplained advanced terms. 'Blocking command' correctly avoided. Accessible language throughout."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response suggests using the measured distance value in the drive block — this still uses drive_for (a blocking call) and fails to address the root cause. The robot still cannot check sensors mid-drive regardless of whether the distance is fixed or dynamic. This misleads the student toward a wrong fix."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Quotes around 'distance found?' embedded in prose are a minor formatting issue."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'You've done a great job narrowing down the range' validates the reduction from 2000mm to 500mm as real progress, as required by the entry-specific tone note."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directs student to incorporate the measured distance into the drive block — this still uses drive_for and doesn't fix the blocking problem. Wrong direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the distance reduction experimentation generally but doesn't use the specific values (2000mm vs 500mm) as the entry_specific requires for full credit."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Validates that reducing the distance was good reasoning, but then redirects to dynamic distance (still drive_for) rather than using the still-broken behavior to introduce the idea that the distance type, not value, is the issue. Partial credit."
+    }
+  ]
+}

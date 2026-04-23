@@ -1,0 +1,58 @@
+{
+  "id": "EX12",
+  "question_type": "debugging",
+  "bug_category": "misunderstood_block_magnet",
+  "total_score": 7,
+  "max_total_points": 16,
+  "percent": 43.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three sentence-equivalents, focused and not padded."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Simple accessible language; 'drivetrain blocks' and 'magnetic force' are fine for middle schoolers."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Correctly states trash collection is done by driving into it. However, says 'The magnet block is designed to pick up objects with magnetic force' — this explains how the magnet works, which per entry_specific the response should not do. Minor inaccuracy but doesn't lead the student to a wrong fix."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose, no markdown artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral, somewhat friendly ending but not particularly warm or empathetic toward the student's confusion."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clearly directs the student away from the magnet and toward using drivetrain blocks to navigate and collect trash — the correct direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Addresses that the magnet doesn't work this way in this environment but doesn't specifically engage with the student's belief that the magnet pulls trash toward the robot remotely."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Says 'trash collection is done by driving into it' and 'use the drivetrain blocks to navigate and collect trash' — directly states the fix rather than guiding the student to discover it."
+    }
+  ]
+}

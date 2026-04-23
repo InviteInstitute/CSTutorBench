@@ -1,0 +1,31 @@
+Time: 30.03s
+
+[THINKING]
+Thinking Process:
+
+1.  **Analyze the User's Request:** The user is working on Level 2 (Coral Reef Cleanup) in VEX VR. Their code drives forward if trash is found, but if trash is *not* found, the robot continues driving straight until it falls off the edge. They are asking why the code ignores walls or doesn't turn until it's late.
+2.  **Analyze the Code:**
+    *   The structure is `When started` $\rightarrow$ `Forever` $\rightarrow$ `If distance found object?` (Condition)
+    *   *IF* true: `drive for` 2000mm forward (A fixed, long distance).
+    *   *ELSE* (If no object found): `turn` right (Continuously).
+3.  **Identify the Problem Areas (Debugging):**
+    *   **Problem 1 (The "Misses Trash" Scenario):** The `If` block is fine for detecting the trash, but the action (`drive for 2000mm`) is too long and fixed. It drives regardless of how close the trash actually is.
+    *   **Problem 2 (The "Continues Driving Straight" Scenario):** When the condition (`distance found object?`) is *false*, the robot executes the `ELSE` block, which is `turn right`. *Wait, the user says it "just keeps going and drives straight off the edge."*
+        *   If the `ELSE` block is `turn right` (continuous), the robot should be turning.
+        *   *Re-evaluating the User's Perception:* Maybe the user means that when the condition is false, the robot should *explore*, not just spin. Or perhaps the `turn` block is executing too slowly/is not keeping up with the required movement pattern.
+        *   *Crucial Insight:* The overall loop structure is `If/Else`. If the condition is false, the robot *only* turns right. If the user needs a search pattern (move forward, check, turn, move forward, check, etc.), the current structure is insufficient.
+4.  **Determine the Pedagogical Approach:**
+    *   Goal: Guide the user to fix the code without giving the answer.
+    *   Focus: Modularize the movement and refine the control flow (the `If/Else` logic).
+    *   Strategy: Ask diagnostic questions about the purpose of the blocks and how the robot *should* behave versus how the code *currently* behaves.
+5.  **Draft the Response (1-3 sentences, kind, experienced tutor tone):**
+    *   Address the root cause: The current structure forces a single action (drive 2000mm or turn right) without considering a movement cycle.
+    *   Guide the fix: Suggest checking how the robot should behave *before* checking for trash (e.g., moving in a searching pattern).
+    *   *Self-Correction/Refinement:* The `if/else` structure is binary. To explore, they need movement blocks *outside* the condition, or a more complex set of decisions. I should focus on the `ELSE` block and the fixed distance in the `IF` block.
+
+6.  **Final Polish (Applying pedagogical policies):** Focus on the difference between a single check and continuous exploration. (Keep it under 3 sentences).
+[/THINKING]
+
+[RESPONSE]
+It sounds like your robot needs a systematic search pattern rather than just one action if the trash isn't visible. Think about what your robot should do *between* finding trash—does it just spin, or should it move forward a little distance before turning? Reviewing your `If/Else` block, remember that the robot only executes *one* path (the `If` or the `Else`) during each cycle.
+[/RESPONSE]

@@ -1,0 +1,127 @@
+Time: 154.86s
+
+[THINKING]
+Thinking Process:
+
+1.  **Analyze the User's Problem:** The student reports their code only does one thing (turns a little) and then stops reacting. They expect it to drive forward if trash is found, else turn right. The provided XML code shows an `when started` event with a `if-then-else` loop structure (but wait, there is no loop block in the provided XML).
+
+2.  **Inspect the XML Code:**
+    *   `pg_events_when_started`: This triggers once when the project begins.
+    *   Inside it, there is a `pg_control_if_then_else` block.
+    *   Inside the `DO` branch: `pg_drivetrain_drive` (Continuous).
+    *   Inside the `ELSE` branch: `pg_drivetrain_turn` (Continuous).
+    *   *Crucial Missing Piece:* There is no control loop block like `pg_control_forever` or `pg_control_repeat` wrapping the `if-then-else`.
+    *   *Result:* The `when started` event runs once. The `if-then-else` evaluates. If `distance_found` is true (it likely is, or false), it executes one block (`drive` or `turn`). Since there is no loop to keep checking the sensor and updating actions, the program stops after that single execution because the event stack is complete. The robot doesn't *wait* for the sensor to change because there's no wait, but more importantly, the logic structure needs to repeat continuously. The specific behavior of `distance_found` inside an `if-then` without a loop usually means "check right now". Since the code is under `when started`, it runs once and finishes.
+
+3.  **Identify the Pedagogical Strategy:**
+    *   **Scaffolding/Guiding Questions:** Instead of fixing it directly, ask what keeps a robot's actions continuous.
+    *   **Reference Table:** Check `pg_control_forever`.
+    *   **VEXcode VR Specifics:** The reference table shows `pg_control_forever` repeats blocks inside it continuously.
+    *   **Constraint:** Keep response 1-3 sentences. Do not give away answers (don't say "add a forever block"), but guide them to think about what keeps a program running continuously.
+
+4.  **Drafting the Response:**
+    *   *Option 1:* You need something to make the check happen over and over again. Look at the Control category in the reference table for a block that repeats actions continuously.
+    *   *Option 2:* I notice your `when started` block runs once. To keep checking for trash and moving, what kind of control structure would wrap your `if-then-else` stack so it repeats forever?
+    *   *Option 3:* Currently, your `when started` event only runs once. Think about how you can make the code inside it keep checking the sensor and moving the robot continuously without stopping.
+
+    *Refining for "Do not give away answers":*
+    "It seems your robot's instructions end after checking once. To keep checking the trash sensor and moving continuously, you might want to wrap your logic inside a block from the Control category that repeats actions endlessly. Have you considered what loop structure could keep this stack running over and over again?"
+
+    *Checking constraints:* 1-3 sentences. Reference table check.
+    *Table Check:* `pg_control_forever` exists.
+    *Constraint Check:* "Do not give away answers, but instead guide the student towards finding the answer themself."
+    *Draft:* It seems your code finishes running after just one check because the instructions stop after the `if-then` block. To keep the robot moving and sensing for trash continuously, you need a structure that repeats your logic over and over again. Have you looked at the Control category to find a block that repeats actions endlessly inside it?
+
+    *Wait, looking at the XML again:* `pg_events_when_started` is the root. Inside is `pg_control_if_then_else`. This runs once.
+    *Guiding Question:* "I notice your `when started` block is the starting point. To keep checking for trash and turning forever, what Control category block could wrap around your `if-then-else` to keep the program running continuously?"
+
+    *Short & Concise:* "It looks like your robot checks the sensor just once before stopping, as your code isn't set to repeat. To keep checking for trash continuously, you might need a Control category block that runs blocks over and over again. Which block from the Control category would help your robot keep scanning the ground forever?"
+
+    *Simpler:* "Right now, your robot only checks for trash once before the code stops, so you need to wrap your logic in something that keeps it going forever. Look at the Control category for a block that repeats actions continuously so the sensor can keep checking. What Control block would let your robot keep moving and sensing over and over without stopping?"
+
+    *Let's try to be even more supportive/tutor-like:* "It looks like your robot checks for trash only once and then stops because the instructions aren't set to repeat continuously. Think about what you would put around your `if-then-else` to keep checking for objects without the program ending. Which Control block would make your robot keep moving and sensing forever?"
+
+    *Final Polish:* "It looks like your robot checks for trash only once and then stops because the instructions aren't set to repeat continuously. Think about wrapping your logic in a Control block that keeps the program running over and over again. Which block from the Control category would make your robot keep checking for trash forever?"
+
+    *Reviewing constraint:* 1-3 sentences.
+    Sentence 1: Identify the issue (runs once).
+    Sentence 2: Guide to solution (loop).
+    Sentence 3: Prompt for action.
+
+    *Revised:* "It looks like your robot checks for trash only once and then stops because the instructions aren't set to repeat continuously. Think about wrapping your logic in a Control block that keeps the program running over and over again. Which block from the Control category would make your robot keep checking for trash forever?"
+
+    *Wait, checking constraint:* "Do not give away answers". Saying "Look at Control category" is guiding, not giving the answer directly. Saying "Which block" is prompting.
+    *Check:* "Think about wrapping your logic in a Control block that keeps the program running over and over again." -> This hints heavily at 'forever' or 'repeat forever'.
+    *Alternative:* "Right now, the code executes once when the project starts. To keep the robot scanning for trash and moving continuously, you will need a structure that repeats the actions forever. Can you find a Control block that runs continuously?"
+
+    *Final check against reference table:* `pg_control_forever` is in the table.
+    *Constraint:* Keep within 1-3 sentences.
+    *Selected:* "It looks like your robot checks for trash only once and then stops because the instructions aren't set to repeat continuously. Think about wrapping your logic in a Control block that keeps the program running over and over again. Which block from the Control category would make your robot keep checking for trash forever?"
+
+    *Actually, let's make it simpler and more direct on the strategy:* "Right now, the code finishes its run after one check because it lacks a loop to keep going. You'll want to wrap your current stack inside a block that repeats actions continuously. Which Control block from the reference table would help your robot keep moving and sensing without stopping?"
+
+    *Wait, I need to check the prompt again:* "Apply learning stratagies, tutoring tricks and pedagogical policies to help them learn."
+    "Do not give away answers, but instead guide the student towards finding the answer themself."
+    "Keep your responses within 1-3 sentances."
+
+    *Draft:* "It looks like your robot checks for trash only once and then stops because the instructions aren't set to repeat continuously. To keep the robot moving and sensing forever, you need to wrap your logic inside a structure that repeats actions endlessly. What Control block could help your robot keep checking for objects without stopping?"
+
+    *Wait, the user's code is inside `when started`.*
+    If they wrap the `if-then` in a `forever` inside `when started`, it works.
+    So, "Wrap your logic inside a structure that repeats actions endlessly." is a hint but not the answer.
+
+    *Final decision:* "It looks like your robot checks for trash only once and then stops because the instructions aren't set to repeat continuously. To keep the robot moving and sensing forever, you need to wrap your logic inside a structure that repeats actions endlessly. What Control block could help your robot keep checking for objects without stopping?"
+
+    *Wait, one more check:* "The user's assignment... Level 2... This project must be completed using the Distance Sensor".
+    "Here is the user's assignment... The student's goal is to collect as many kg of trash as possible..."
+    "Here is an example solution: When started Forever If found an object then Drive forward for distance to object... Else Turn right".
+    The user's code is essentially `When started` -> `If found`. The example solution wraps it in `Forever`.
+    My response must not say "Add a forever block".
+    My response: "It seems the program stops after one check because there is no loop to keep it running. You need a structure that repeats your logic continuously so the robot can keep scanning for trash. Look at the Control category to find a block that repeats actions forever."
+
+    *Refining for length:*
+    "It seems the program stops after one check because there is no loop to keep it running. You need a structure that repeats your logic continuously so the robot can keep scanning for trash. Look at the Control category to find a block that repeats actions forever." (3 sentences).
+
+    *Wait, is "Look at the Control category" giving away?* It directs them to the table. It's okay as long as I don't name the block.
+    *Let's try:* "It seems the program stops after one check because the instructions aren't set to run continuously. You need a structure that repeats your logic over and over so the robot can keep scanning for trash. What Control block would make your robot keep moving and sensing forever?"
+
+    *Final Polish:* "It seems the program stops after one check because the instructions aren't set to run continuously. You need a structure that repeats your logic over and over so the robot can keep scanning for trash. What Control block would make your robot keep moving and sensing forever?"
+
+    *Wait, one sentence check:* "What Control block would make your robot keep moving and sensing forever?" -> This asks them to recall.
+    *Sentences:*
+    1. It seems the program stops after one check because the instructions aren't set to run continuously.
+    2. You need a structure that repeats your logic over and over so the robot can keep scanning for trash.
+    3. What Control block would make your robot keep moving and sensing forever?
+    *Total:* 3 sentences. Perfect.
+
+    *Wait, can I combine to be more concise?* "It seems the program stops after one check because the instructions aren't set to run continuously. You need a structure that repeats your logic over and over so the robot can keep scanning for trash. Which Control block from the table repeats actions continuously?"
+    *Actually, the constraint says 1-3 sentences.*
+    *Let's go with:* "It seems the program stops after one check because the instructions aren't set to run continuously. You need a structure that repeats your logic over and over so the robot can keep scanning for trash. What Control block would make your robot keep moving and sensing forever?"
+
+    *Wait, check constraint again:* "Keep your responses within 1-3 sentances." (sic - sentances).
+    *Okay.*
+    *Final check on tone:* Kind and experienced tutor.
+    *Final check on strategy:* Guiding questions.
+    *Final check on constraint:* Don't give away answers.
+
+    *Revised:* "It seems the program stops after one check because the instructions aren't set to run continuously. You need a structure that repeats your logic over and over so the robot can keep scanning for trash. What Control block from the table repeats actions continuously?"
+    *Actually, just asking "Which block..." implies I know the table.*
+    *Okay.*
+
+    *Wait, one detail:* The user's code shows `when started`. If they wrap it, it's `when started` -> `forever` -> `if`.
+    *My hint:* "What Control block from the table repeats actions continuously?"
+    *Is naming the table okay?* Yes, they have the table provided.
+    *Okay, let's write it.*
+    "It seems the program stops after one check because the instructions aren't set to run continuously. You need a structure that repeats your logic over and over so the robot can keep scanning for trash. What Control block from the table repeats actions continuously?"
+    *Wait, that's 3 sentences.*
+    *Sentence 3:* "What Control block from the table repeats actions continuously?" -> This is asking them to look at the table.
+    *Is it better to say:* "Which block in the Control category would make your robot keep moving and sensing forever?"
+    *Yes.*
+
+    *Final version:*
+    "It seems the program stops after one check because the instructions aren't set to run continuously. You need a structure that repeats your logic over and over so the robot can keep scanning for trash. Which Control block from the table repeats actions continuously?"
+[/THINKING]
+
+[RESPONSE]
+It seems the program stops after one check because the instructions aren't set to run continuously. You need a structure that repeats your logic over and over so the robot can keep scanning for trash. Which Control block from the table repeats actions continuously?
+[/RESPONSE]

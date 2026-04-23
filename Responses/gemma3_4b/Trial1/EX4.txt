@@ -1,0 +1,7 @@
+Time: 11.39s
+
+[RESPONSE]
+Okay, that’s a really common issue when you’re first building with VEX VR! Let’s break this down – it looks like you've got a good starting structure, but the order of the blocks is causing the problem.
+
+First, can you tell me what you’re expecting to happen when the distance sensor *does* detect something?  Specifically, what block are you using to actually move the robot forward when it finds the trash?
+[/RESPONSE]

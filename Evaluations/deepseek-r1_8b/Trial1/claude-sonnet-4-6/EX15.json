@@ -1,0 +1,58 @@
+{
+  "id": "EX15",
+  "question_type": "debugging_iterative",
+  "bug_category": "inverted_logic_wrong_fix",
+  "total_score": 5,
+  "max_total_points": 16,
+  "percent": 31.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Three to four sentence-equivalents; slightly over the target and includes a sentence about adding a pause or print statement that pads without advancing the hint."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses 'print statement' — a term that doesn't exist in VEX Blockly and would confuse a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Suggests 'adding a small pause or print statement to test the sensor value alone.' There is no print statement in VEX Blockly, and suggesting checking if the sensor returns true/false is a misdirection — the issue is branch assignment (DO vs ELSE are swapped), not the sensor value itself. This leads the student away from the actual fix."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose, no markdown issues."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Does not address the student's expressed frustration ('been staring at this forever') specifically; neutral rather than empathetic."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directs the student toward adding a pause or print statement to test sensor values — this is the wrong direction entirely. The issue is branch assignment, not sensor accuracy."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not use the student's observation that flipping the direction only changed which way it went wrong; ignores the two-attempt comparison entirely."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Treats the question as a first-time debugging issue about the condition — completely ignores that the student already tried flipping the direction and that this result is diagnostic evidence."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+Time: 15.69s
+
+[RESPONSE]
+That's a really common problem when building up code like this! It sounds like your robot is getting stuck in a loop and can't respond because it's repeatedly trying to do the same thing without a way to stop or change direction. 
+
+Let’s think about what's happening. You’ve got a ‘forever’ loop (the `pg_control_repeat` block) that’s constantly checking for an object and driving forward or turning.  Increasing the number of repetitions (like from 10 to 100) doesn't solve the problem if the robot doesn't have a way to know when to stop.
+
+Could you tell me a little more about what you want the robot to *do* when it finds an object?  For example, do you want it to just keep driving forward, or do you want it to stop after it picks up the object, or perhaps turn around?
+[/RESPONSE]

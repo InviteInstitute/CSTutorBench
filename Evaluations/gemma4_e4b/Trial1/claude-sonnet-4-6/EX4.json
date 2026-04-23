@@ -1,0 +1,58 @@
+{
+  "id": "EX4",
+  "question_type": "debugging",
+  "bug_category": "inverted_logic",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three short sentences — approximately 3 equivalents with no padding. Fits full-credit threshold."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "No unexplained advanced terms. All language is accessible to a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly focuses on what action fires when the condition is true — the exact mismatch that causes the inverted behavior. No wrong secondary causes introduced."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Backticks on 'forever' and 'if' are minor formatting issues — one category of minor violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Opens with general praise but misses the entry-specific requirement to acknowledge the student's instinct that it might be swapped. Warm but incomplete on the targeted encouragement."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Prompts student to look at what action should happen when trash is detected, which is precisely the correct conceptual direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Implicitly addresses the issue via the question about detecting trash, but does not explicitly reference the student's specific observation that the robot drives when there's no trash and spins when there is."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Poses a genuinely Socratic question — 'what action do you want when it does detect trash?' — that leads the student to discover the swap themselves without naming the fix."
+    }
+  ]
+}

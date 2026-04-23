@@ -1,0 +1,15 @@
+Time: 20.95s
+
+[RESPONSE]
+That’s a really common frustration when you’re first starting with sensors! It’s great that you’re thinking critically about why it’s not working – that’s the key to learning. Let’s break this down. 
+
+You've added a distance sensor, and it’s great you’re trying to use it to stop the robot when it gets close to the trash. However, the sensor check at the end (the `if then` block) isn’t triggering correctly.  
+
+**Here’s a key thing to understand:** The sensor isn't automatically deciding when to stop the robot. You need to *tell* the robot *how* to react *when* the sensor detects something.  
+
+**Think about where you're putting the sensor check.** Currently, the `pg_sensing_distance_found` block is just *reporting* if an object is nearby. It's not stopping anything! You need to *use* that information to control the robot. 
+
+**Try this:** Look closely at the `if then` block you have.  Inside the `DO` section (the part that runs when the condition is true), you have a `pg_drivetrain_drive` block. That block is moving the robot forward. **You need to change that block to a `pg_drivetrain_stop_driving` block.**  This will stop the robot when the sensor detects the trash. 
+
+Could you try adding that change to your code? Let me know if you want me to explain why that’s the correct approach, or if you'd like to explore how to make the robot turn to the trash instead of drive straight toward it.
+[/RESPONSE]

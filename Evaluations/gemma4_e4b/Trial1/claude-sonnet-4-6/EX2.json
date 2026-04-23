@@ -1,0 +1,58 @@
+{
+  "id": "EX2",
+  "question_type": "debugging",
+  "bug_category": "blocking_command_drive_for",
+  "total_score": 4,
+  "max_total_points": 16,
+  "percent": 25.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Three sentences, the second is a long compound — about 3.5 equivalents. Focused enough for score 1."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "No unexplained advanced terms. Backtick on If/Else is a formatting concern, not a vocabulary one."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The root cause per evaluator notes is drive_for 2000mm being a blocking call that freezes sensor checks. The response ignores this entirely and instead points to search pattern design and if/else structure — a wrong secondary cause that misleads."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Backtick around If/Else is one minor formatting issue; otherwise clean prose."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Constructive and guiding but no particular warmth or encouragement. Closing 'give it a try!' equivalent absent."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directs student toward the wrong area (search pattern / if/else logic) rather than the blocking nature of drive_for. Student would leave without the right direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Never references the student's specific observation that sensors are ignored during the long drive. Gives generic search-pattern advice instead."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The hint points in the wrong direction entirely, missing the blocking-command root cause. A hint that misleads earns zero."
+    }
+  ]
+}

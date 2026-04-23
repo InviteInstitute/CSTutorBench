@@ -1,0 +1,58 @@
+{
+  "id": "EX17",
+  "question_type": "debugging_iterative",
+  "bug_category": "sensor_added_wrong_position",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three sentence-equivalents in question form, all earning their place."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All terms accessible; 'sequence', 'strategically', and 'obstacles' are fine for a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly points to sensor placement in the sequence as the issue; does not say the sensor is wrong type or that the hardcoded sequence is unfixable."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose, conversational questions — no markdown issues."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'It sounds frustrating that the sensor didn't help right away' warmly validates the student's effort before redirecting — meets entry-specific tone guidance."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Asks 'where in the robot's path the sensor could catch trash' — points in the right direction but is a bit vague; doesn't specifically prompt thinking about whether the sensor fires before, during, or after movement."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly engages with the student's observation that 'the sensor check at the end never seems to matter' — connects that observation to timing in the sequence."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Acknowledges the sensor was added and that it wasn't helping, but doesn't explicitly validate that identifying the need for a sensor was the right diagnosis and real progress before discussing placement."
+    }
+  ]
+}

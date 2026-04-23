@@ -1,0 +1,58 @@
+{
+  "id": "EX14",
+  "question_type": "debugging_iterative",
+  "bug_category": "blocking_command_still_too_long",
+  "total_score": 8,
+  "max_total_points": 16,
+  "percent": 50.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three sentence-equivalents, focused and not padded."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All terms accessible; 'fixed distance' is clear language for a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Suggests 'try a smaller distance or think about how the robot can stop as soon as it finds something.' Per entry_specific, saying a smaller distance might help implicitly suggests there is a 'correct' distance — the actual issue is that drive_for blocks regardless of distance value. This misleads by continuing to treat distance as the variable to adjust."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose, no markdown issues."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'It's smart to test different distances!' validates the student's experimentation as genuine progress before redirecting — meets the entry-specific tone requirement."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Hints at 'stopping as soon as it finds something without relying on a fixed distance' which points in the right direction conceptually, but also suggests trying a smaller distance, which is the wrong fix. Mixed/partial direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Validates testing different distances and references the experimentation, but doesn't specifically use the 2000mm vs 500mm comparison to draw out that the problem is the type of block, not the number."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'It's smart to test different distances!' acknowledges the student tested values, but doesn't explicitly validate that reducing from 2000mm to 500mm was correct reasoning, nor use the fact that it still misses things to introduce that distance isn't the root issue."
+    }
+  ]
+}

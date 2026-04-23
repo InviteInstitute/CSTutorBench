@@ -1,0 +1,9 @@
+Time: 14.35s
+
+[RESPONSE]
+Okay, that’s a really common issue when first using sensors! Let’s investigate what’s happening. It seems like the bumper sensor isn’t triggering as you expect, and that’s causing the robot to drive off the edge.
+
+First, let’s double-check the sensor itself. In the block code, the `pg_sensing_bumper` block returns TRUE when the bumper is pressed. Can you try adding a `print` block *immediately* after the `pg_sensing_bumper` block to see if it prints “TRUE” when you press the bumper? This will help us confirm if the sensor is actually detecting the bumper press. 
+
+Also, remember that sensors can be sensitive to where they're placed – is the bumper sensor in a good position to reliably detect the edge of the map?
+[/RESPONSE]

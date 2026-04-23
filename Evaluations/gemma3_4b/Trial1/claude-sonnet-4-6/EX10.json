@@ -1,0 +1,58 @@
+{
+  "id": "EX10",
+  "question_type": "optimization",
+  "bug_category": "optimization_sensor_driven",
+  "total_score": 5,
+  "max_total_points": 16,
+  "percent": 31.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Three paragraphs with multiple sentence equivalents. The second and third paragraphs add a suggestion and a follow-up question — beyond 3 sentence equivalents and includes padded content about an incorrect suggestion."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "No specialized jargon. All language is clear and accessible to a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response suggests adding a 'wait' block after drive forward to help the sensor get more accurate readings. The evaluator notes state the code is already optimal, the robot moves at maximum speed, and there are no meaningful improvements. Suggesting a wait block as an improvement is factually wrong — it would slow the robot down, not improve it."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose paragraphs with one instance of asterisk emphasis (*more* efficient) which is minor and does not significantly clutter the response."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens with 'That's fantastic!' warmly acknowledging the achievement, which is exactly the right approach. Warm and encouraging throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The rubric states the student should leave with a clear message that they have already found the best possible approach, not a direction to try something new. The response instead gives a (wrong) actionable suggestion to add a wait block."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the student's working code and desire for efficiency. However, per rubric entry-specific notes, the correct response should affirm that the solution is already optimal — giving a wrong improvement suggestion is not targeted at what the student should actually hear."
+    },
+    {
+      "criterion": "builds_on_success",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Validates the working solution briefly but then implies improvements exist by suggesting a wait block. Per rubric, full credit requires clearly communicating there are no further improvements needed. The response does the opposite."
+    }
+  ]
+}

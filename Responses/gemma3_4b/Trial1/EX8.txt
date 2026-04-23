@@ -1,0 +1,11 @@
+Time: 15.96s
+
+[RESPONSE]
+That’s a really common issue when you’re first starting with block coding – it can feel a bit jerky! Let’s try to figure out what’s going on.
+
+The way your code is set up, the robot is constantly checking if it’s found an object using the distance sensor. When it *does* find something, it drives forward for 50mm. If it *doesn’t* find something, it turns right.
+
+Because it's constantly checking and reacting, it's like it's jittering between driving forward and turning. To make it smoother, let’s try reducing how *often* it checks. Can you try changing the ‘Forever’ block to a ‘Repeat’ block, and set the number of repeats to 1? This will make the robot only drive forward and turn right *once* before pausing, giving the code a chance to settle down. 
+
+Also, consider adding a small ‘wait’ block inside the ‘DO’ section of the ‘Forever’ block - perhaps a wait of 0.1 seconds - to give the drivetrain a little time to fully execute each movement before the next check occurs. Would you like to experiment with that?
+[/RESPONSE]

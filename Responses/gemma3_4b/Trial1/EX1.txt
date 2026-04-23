@@ -1,0 +1,11 @@
+Time: 17.43s
+
+[RESPONSE]
+Okay, that’s a really common issue when you’re building more complex behaviors! It sounds like the ‘forever’ block isn’t running continuously, and that’s why the robot is only doing the initial turn.
+
+Let’s break this down. You've got a great start with the ‘if then else’ block – that’s exactly what we need to make the robot check for trash and react accordingly. 
+
+To make sure it's running correctly, double-check that the ‘when started’ block is directly connected to the ‘if then else’ block.  Also, it’s worth checking that the 'distance found object?' sensor is actually detecting the trash and that the code is correctly reading the distance.  
+
+Could you tell me a little bit about what you see when the robot runs?  Are you seeing the sensor detecting the trash at all, or does it seem like the sensor isn't working?
+[/RESPONSE]

@@ -1,0 +1,34 @@
+Time: 23.50s
+
+[THINKING]
+Here's a thinking process to arrive at the suggested response:
+
+1.  **Analyze the User's Request:**
+    *   **Goal:** The user wants the robot to continuously spin/scan for trash if no trash is detected.
+    *   **Current Code:** The user used `if (distance found) { drive forward } else { turn to heading 90 degrees }`.
+    *   **Problem:** When they run it, the robot turns once and freezes. They want it to *keep spinning*.
+
+2.  **Analyze the Code/Problematic Block:**
+    *   The `else` block contains `pg_drivetrain_turn_to_heading`.
+    *   `turn to heading` is a *discrete action* block. It tells the robot to turn *to* a specific final angle (in this case, 90 degrees). Once it reaches 90 degrees, the block executes its action and completes, allowing the main loop to check the condition again. It does not *sustain* motion or spinning.
+    *   To *keep spinning* (continuously turning), the user needs a block that executes a continuous action inside a loop.
+
+3.  **Determine the Necessary Pedagogy/Strategy:**
+    *   **Identify the mistake (without telling the answer):** The user is confusing a "set position/turn *to*" block with a continuous "turn/spin" block.
+    *   **Reinforce Concepts:** Remind them about continuous motion vs. discrete actions.
+    *   **Provide a structural hint:** If they want something to *keep doing* something, what control structure should they use? (A loop).
+    *   **Guide towards the solution:** They need a block that executes a continuous turn command, and that command itself might need to be placed inside a loop or structure to keep running.
+
+4.  **Draft the Response (Adhering to Constraints):**
+    *   *Tone:* Kind, experienced tutor.
+    *   *Length:* 1-3 sentences.
+    *   *Goal:* Guide, don't answer.
+
+    *Initial thought draft:* You are using `turn to heading`, which just moves the robot *to* that angle and then stops. To make it keep spinning, you need to use a different type of movement block, maybe one that can run continuously, and you should place that inside a loop block.
+
+5.  **Refining and Polishing (Final Polish):** (This becomes the provided answer.) Focus on the *function* of the block they used vs. the *function* they want. (Continuous motion vs. reaching a target).
+[/THINKING]
+
+[RESPONSE]
+That's a tricky concept in coding! Blocks like `turn to heading` are designed to move your robot *to* a specific final angle and then stop, rather than keep moving continuously. If you want the robot to spin or move repeatedly, which control structure might you need to wrap your turning action in?
+[/RESPONSE]

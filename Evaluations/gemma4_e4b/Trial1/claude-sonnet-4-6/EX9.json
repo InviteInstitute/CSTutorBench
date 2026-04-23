@@ -1,0 +1,58 @@
+{
+  "id": "EX9",
+  "question_type": "debugging",
+  "bug_category": "dead_reckoning_no_sensing",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Three sentences with the last being a long compound question — approximately 3.5 equivalents. Score 1."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Does not use the forbidden terms 'dead reckoning' or 'odometry'. 'Sequential' and 'reactive' are used but are understandable in context and not flagged as prohibited."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The entry_specific rubric states 'do not say the measurements are wrong.' The response says the perfect plan 'gets derailed by real-world inconsistencies' — implying physical drift or measurement error, which is factually wrong for a simulation. The errors come from accumulated imprecision in the block sequence, not real-world noise."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose, no bullet lists, code blocks, or headers."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens empathetically with validation of the frustration. Warm throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directs student toward using sensor-based reactive logic with a loop, which is the right conceptual area."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References that the code works for a set route (acknowledging first items collected correctly) and the need for adaptability — directly engages with the drift-over-time observation."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "'Have you considered using a continuous loop and a condition block so the robot can decide what to do based on sensor readings?' effectively says 'add sensing / condition block' — the entry_specific rubric scores zero for explicitly suggesting sensor use."
+    }
+  ]
+}

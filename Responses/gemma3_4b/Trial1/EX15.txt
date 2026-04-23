@@ -1,0 +1,9 @@
+Time: 15.52s
+
+[RESPONSE]
+Okay, that’s a really common issue when you’re first starting with conditional blocks! It seems like you’ve correctly identified that the robot was doing the opposite of what you wanted, but you've now reversed the direction it turns. 
+
+Let's think about what's happening here. You've got an "if...then...else" block that checks if the distance sensor finds an object.  If it *does* find an object, it turns right, and if it *doesn’t*, it drives forward.  
+
+To fix this, you need to ensure that the "turn" block is actually *turning* in the direction you want it to go when an object is found.  Double check the "direction" field in the turn block – it currently says "RIGHT". Try swapping that to "LEFT" to see if that fixes the problem!
+[/RESPONSE]

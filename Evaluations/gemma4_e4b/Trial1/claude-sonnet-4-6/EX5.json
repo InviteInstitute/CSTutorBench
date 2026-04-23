@@ -1,0 +1,58 @@
+{
+  "id": "EX5",
+  "question_type": "debugging",
+  "bug_category": "sequential_blocking_conflict",
+  "total_score": 7,
+  "max_total_points": 16,
+  "percent": 43.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The semicolon in the first sentence counts as 2 equivalents, making the total about 4. Score 1 threshold for focused but slightly longer response."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Does not use any of the forbidden terms (parallel, concurrent, sequential). 'Simultaneously' is acceptable and accessible."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response says blocks execute 'one after the other,' which misrepresents how non-blocking drive works — both fire in rapid succession per loop iteration, not alternately. More critically, it directs the student toward a 'combination block,' but the correct fix is to remove drive FORWARD entirely since turning alone is sufficient. This is a wrong secondary cause."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The semicolon creates a complex first sentence that is slightly hard to parse for a middle schooler — one minor violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens warmly with acknowledgment of the observation and maintains an encouraging, supportive register throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Points student toward finding a 'combination block,' which is the wrong direction. The correct action is to reconsider whether both movement blocks are needed."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the student's intent (curving motion) but does not specifically address their observation that the robot vibrates and stays in one spot, and does not clarify it's actually a tight circle."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Hints at sequential execution and asks about a combination block — this misdirects rather than guiding toward the correct fix (removing drive FORWARD). A hint pointing the wrong direction scores zero."
+    }
+  ]
+}

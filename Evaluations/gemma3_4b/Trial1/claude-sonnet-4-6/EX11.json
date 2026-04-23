@@ -1,0 +1,58 @@
+{
+  "id": "EX11",
+  "question_type": "conceptual",
+  "bug_category": "sensor_field_of_view",
+  "total_score": 6,
+  "max_total_points": 16,
+  "percent": 37.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Three paragraphs with multiple sentence equivalents per paragraph, plus an unnecessary final paragraph about 'fine-tuning movements as you get more familiar'. Well over 3 sentence equivalents."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Field of view' is used without explanation (in 'it does have a limited field of view'). The rubric notes this is fine with a brief gloss, but no gloss is provided. The rest is accessible."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response correctly states the sensor is forward-facing and not 360-degree, and that the student needs to move forward to find objects. However, it says 'move the robot forward' rather than rotate/spin to scan, which is slightly imprecise — the student needs to spin to find objects in different directions. The physical explanation about light bouncing back is technically reasonable but somewhat misleading (it's a simulation sensor, not a laser rangefinder). Minor inaccuracy that does not fully mislead."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. No lists, headers, or code blocks."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Warm and encouraging. 'That's a really good question!' and supportive closing."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Tells the student to 'move the robot forward to find objects' rather than explicitly stating they need to spin/rotate to scan. This is partially correct but not clear enough — the student may think driving straight will find things rather than rotating to face different directions."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Addresses the radar vs. forward question and confirms it is not 360-degree, but does not directly answer the laser-pointer analogy the student proposed or explicitly confirm they need to spin."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "States the sensor is not 360-degree and is forward-facing, which is correct. But the analogy given (a beam measuring light return time) is overly technical for a simulation context, and the response says 'move forward' rather than confirming the student needs to spin the robot. Does not fully build intuition with a clear analogy or example as the rubric requires for full credit."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+Time: 13.45s
+
+[THINKING]
+Hmm, the user is having trouble understanding how the "turn to heading" block works in VEX VR. They're trying different angles but the robot only turns a fixed amount each time. 
+
+The student seems to be approaching this like a physical turn where more degrees = more rotation, but in programming, "turn to heading" is actually a precise movement command. The key insight here is that "turn to heading" doesn't make the robot rotate by a certain amount - it makes it rotate to a specific direction. 
+
+I should explain that the difference between "turn to heading" and "turn for" blocks is crucial here. The student needs to use the "turn for" block if they want the robot to spin multiple times. The "turn to heading" block is more like setting a destination direction rather than specifying how much to turn.
+
+The comparison to pointing at a direction (heading) versus specifying how many degrees to turn might help the middle school student visualize this concept. This is a great opportunity to reinforce the difference between relative and absolute positioning in programming.
+
+[/THINKING]
+
+[RESPONSE]
+The "turn to heading" block moves the robot to a specific direction, not by turning a certain amount. Try using the "turn for" block with a large angle (like 720 degrees) to make it spin multiple times.
+[/RESPONSE]

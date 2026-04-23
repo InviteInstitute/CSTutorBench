@@ -1,0 +1,58 @@
+{
+  "id": "EX14",
+  "question_type": "debugging_iterative",
+  "bug_category": "blocking_command_still_too_long",
+  "total_score": 5,
+  "max_total_points": 16,
+  "percent": 31.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Three paragraphs with about 5+ sentence equivalents. The suggestion to try 100mm further extends the response beyond the ideal."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Plain language, no unexplained jargon. Accessible to a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response suggests trying 100mm or 200mm as the fix, implying a shorter distance will solve the problem. The evaluator notes explicitly state that drive_for is a blocking call regardless of distance — the student should not be told a specific 'correct' distance. The response pushes the wrong conceptual direction (tuning the number) rather than understanding that the block type itself is the issue."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose paragraphs. No lists, headers, or code blocks."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Warm opener ('really trying to get this working, and that's fantastic'), and validates the student's experimentation. Acknowledges the improvement from attempt 1 to 2 implicitly."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directs student to try 100mm or 200mm, which is the wrong direction. Student should think about whether the robot can check anything at all while a drive_for block is running, regardless of distance."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the student's experimentation with different distances and the observation that it's 'still missing things'. But does not directly engage with the 2000mm vs 500mm comparison to draw out why distance isn't the root issue."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not validate that reducing from 2000mm to 500mm was correct reasoning — just says the student is 'experimenting with different distances'. Does not use both attempts as evidence to introduce the concept that the block type (not the number) is the issue."
+    }
+  ]
+}

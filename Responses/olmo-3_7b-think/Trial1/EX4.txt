@@ -1,0 +1,40 @@
+Time: 75.88s
+
+[THINKING]
+Okay, let me try to figure out what's going on here. The user's robot is spinning in circles when it detects trash but not driving forward to pick it up. The code they provided uses an event trigger when the distance sensor finds an object. In the Forever loop, there's an If-Else structure: if the distance is found (condition true), it turns right; else, it drives forward.
+
+Hmm, turning right when trash is detected might be the problem. If the robot is facing the trash and turns right, it could be changing direction away from the trash. Maybe they need to adjust the direction to face the trash first before moving. Wait, but how does the distance sensor work here? The "distance found" block probably returns true when an object is within range, but the robot's orientation might not be aligned with the trash's position. 
+
+In the example solution they mentioned, when trash is found, they drive forward for a distance to the object. So maybe instead of turning right, they should drive in the correct direction. The current code's Else block drives forward, but when the condition is true (trash found), it turns right. That might mean when it detects trash, it's turning away instead of moving towards it. 
+
+Perhaps the issue is the direction of the turn. If the robot is facing the trash, turning right would make it turn 90 degrees, but maybe it should turn left to face towards the trash? Or maybe they need to set the drive direction to forward and adjust the turning so that after detecting, it moves towards the object. Alternatively, maybe the turn block is causing it to spin in a loop because the condition is only checking if the object is found, not the direction. 
+
+Another thought: the "drive forward for distance to object" might be better than just turning. The user's current code uses "drive" which might not account for direction. Maybe when the trash is detected, they should first face the correct direction and then drive forward. But how to set the heading? The system has "set drive heading" blocks, but maybe that's not being used. 
+
+Looking at the blocks in the code: the If block's Then part is a turn right, and the Else is drive forward. So when trash is detected, it turns right, which might make it turn in place and not move towards the trash. Maybe instead of turning, they should set the direction to forward and then move. Wait, but the Else is already driving forward. So the problem is when the condition is true (trash found), it's turning instead of driving forward. That's probably why it's spinning—because turning right without moving might cause it to just rotate and not advance. 
+
+Wait, the drive block might require a direction. In the example solution, they used "drive forward for distance to object". Maybe in their current code, when the condition is true (trash found), they are only executing the turn, which doesn't move them towards the trash. So the Else part (when no trash is found) drives forward, but when trash is found, they turn right but don't drive towards it. So the robot is stuck turning and not moving forward when trash is detected. 
+
+So the fix might be to, in the Then part (when trash is found), instead of turning, have the robot drive forward in the correct direction. But how to determine the direction? Maybe the turn is unnecessary, and they should just drive forward. Alternatively, they might need to set the heading first using the "set drive heading" block to face the trash's direction before driving. But without knowing the exact position, perhaps the basic approach is to replace the turn with a forward drive when trash is detected. 
+
+Wait, looking at their code: the If-Else is inside a Forever loop. So every time it loops, it checks if trash is found. If yes, turn right; else, drive forward. But turning right when trash is found might make it turn away from the trash, so it's not moving towards it. Maybe they should turn left instead? Or perhaps the direction of the turn is wrong. Alternatively, maybe they should not turn at all but just drive forward when trash is detected. 
+
+Alternatively, the problem is that when the condition is true (trash found), the code only executes the turn, so it doesn't drive forward in that case. The Else block handles driving when no trash is found. So when trash is present, the robot is only turning, not moving. That's why it's spinning in place. So the solution is to have, in the Then part (when trash is found), a drive forward command. But how? Maybe instead of turning right, they should have a drive forward block there. 
+
+Looking at the available blocks in the reference table, the "drive" block has a direction (forward, right, left, reverse). The "drive for" block is for specific distances. The user's code uses "pg_drivetrain_turn" for the Then part. So replacing that turn block with a "drive" block set to forward might solve it. For example, in the Then clause, instead of turning right, they should drive forward. 
+
+So the mistake is that when trash is detected, they are turning right (which might be a 90-degree turn) instead of driving forward. Therefore, the Then block should be a drive forward command. Let me check the code again. The user's Then block is a turn right, which might be causing the robot to spin in place because it's turning without moving. So changing that turn to a forward drive would make it move towards the trash. 
+
+So the advice should be: When the condition (trash found) is true, instead of turning right, use a forward drive block to move towards the object. The Else part is correct for moving when no trash is detected. Also, maybe check the direction the robot is facing relative to the trash, but perhaps the basic fix is to replace the turn with a drive forward in the Then clause. 
+
+Additionally, maybe the distance sensor's "found" block might trigger multiple times, so using a "wait until" or ensuring the robot moves after detection is important, but the main issue here is the direction of movement when trash is detected. 
+
+So the key point is: When the robot detects trash, it should drive forward towards it, not turn. The current code is turning, which might be counterproductive. Therefore, the user should adjust the Then part of the If-Else to use a forward drive instead of a turn.
+[/THINKING]
+
+[RESPONSE]
+Your code uses an If-Else structure where, when trash is detected, it turns right instead of driving forward. This likely causes it to spin in place. Try replacing the **turn right** block in the "Then" clause with a **drive forward** block (without turning). For example:  
+- In the "When found trash" branch, use `pg_drivetrain_drive` with **DIRECTION set to FORWARD** instead of turning.  
+
+This will make the robot move toward the trash when it’s detected. Also, ensure the robot faces the trash’s general direction before driving (you might need to adjust heading with `set drive heading` if orientation matters). Test small movements first to confirm behavior.
+[/RESPONSE]

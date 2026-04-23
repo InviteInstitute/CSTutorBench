@@ -1,0 +1,9 @@
+Time: 15.54s
+
+[RESPONSE]
+Okay, that's a really good observation! It can be tricky to understand how those numbers control the turning. The 'turn for' blocks in VEX VR actually control the *amount* of rotation, not just how fast it turns. 
+
+Think of it like this: a bigger number in the ‘turn for’ block tells the robot to rotate a *larger angle* – like turning completely around (360 degrees) or even more!  It's not about making the motor spin faster, it’s about telling it how many degrees to rotate. 
+
+Try changing the `ANGLE` field in your block to `720` and see if that makes the robot turn more. Let me know what happens!
+[/RESPONSE]

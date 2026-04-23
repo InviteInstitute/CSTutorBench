@@ -1,0 +1,58 @@
+{
+  "id": "EX13",
+  "question_type": "debugging_iterative",
+  "bug_category": "misplaced_forever_loop",
+  "total_score": 5,
+  "max_total_points": 16,
+  "percent": 31.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Four paragraphs with multiple sentence equivalents. The suggestion to add a wait block adds further padding beyond the core message. Well over 3 sentence equivalents."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response uses 'scope' implicitly by referencing 'inside' the forever block but the overall language is accessible. Uses backtick-style code formatting for block names (pg_control_forever, pg_drivetrain_drive) which is a minor jargon concern — raw block names may be confusing. One minor issue overall."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response incorrectly diagnoses the issue. It claims the pg_control_forever block is 'always driving forward when the distance sensor finds something' and suggests adding a wait block inside the forever loop. The actual issue is that the forever loop is inside the DO branch of the if-then-else, not wrapping the entire if-then-else. The diagnosis is wrong and the fix (add a wait block) will not resolve the misplaced loop."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses backtick-style inline code formatting for block names (pg_control_forever, pg_drivetrain_drive) which is a minor formatting issue for a middle schooler audience."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Warm and encouraging opener acknowledging this is a common problem, patient throughout. Appropriate for a frustrated student."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Tells the student to add a wait block inside the forever loop, which is wrong. However, the framing of 'needing a way to tell the robot when to stop and when to turn' is partially pointing in the right conceptual direction, even if the specific action is wrong."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the student's second attempt behavior (drives forever without turning), which is one of the two observations. Does not reference both attempts and their contrast."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not acknowledge that adding a loop was the right instinct (attempt 2 showed correct thinking). Does not reference that attempt 1 ran once and stopped. Treats the current state without using both attempts as diagnostic evidence."
+    }
+  ]
+}

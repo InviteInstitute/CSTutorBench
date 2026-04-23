@@ -1,0 +1,58 @@
+{
+  "id": "EX7",
+  "question_type": "debugging",
+  "bug_category": "absolute_vs_relative_heading",
+  "total_score": 8,
+  "max_total_points": 16,
+  "percent": 50.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three sentences at approximately 3 equivalents. Focused and no padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Control structure' is used without explanation — not accessible for middle schoolers without a gloss."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response correctly notes the block moves to a fixed angle and stops, but then implies adding a loop (control structure) would fix spinning. In reality, looping turn_to_heading 90 degrees would not cause spinning — the robot is already at 90 degrees, so it would still freeze. The fix is to use a different block type (turn BY an amount), not wrap the same block in a loop. This misleads the student."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Backtick around 'turn to heading' is one minor formatting issue."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens warmly acknowledging it is a tricky concept. Supportive throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directs student to add a loop around their turning action, which is the wrong fix. The student should be looking for a different turn block that rotates by an amount rather than targeting a heading."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's specific observation that the robot turns once and then stops/freezes."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Asks what control structure to wrap the turning in — this misdirects toward a loop, which would not fix the absolute-vs-relative heading bug. A hint pointing the wrong direction earns zero."
+    }
+  ]
+}

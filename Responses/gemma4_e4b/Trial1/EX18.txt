@@ -1,0 +1,38 @@
+Time: 34.65s
+
+[THINKING]
+Here's a thinking process to arrive at the suggested response:
+
+1.  **Analyze the User's Input:**
+    *   **Goal:** The user is trying to make their robot spin more by increasing the degrees in `turn to heading` blocks (e.g., 90, 360, 720).
+    *   **Problem:** The robot only turns once and stops, regardless of the large number used.
+    *   **Question:** Why doesn't a bigger number make it spin more?
+    *   **Context:** The user is working on the Coral Reef Cleanup challenge, using VEX VR, and manipulating drivetrain movement blocks.
+    *   **Code Analysis (Focus on the relevant block):** The user is using `pg_drivetrain_turn_to_heading`.
+
+2.  **Identify the Root Cause of the Problem (Pedagogical/Technical Diagnosis):**
+    *   The block `turn to heading` requires a specific angle. If the user enters 720, they expect the robot to turn 720 degrees.
+    *   *Crucial Technical Detail:* When using `turn to heading`, the block measures the *absolute* angle (0-359 degrees). The robot will simply turn to the angle provided, and if the angle is large, it will only complete the rotation necessary to *reach* that heading, or it might fail/lock up if the number is excessively large or exceeds the operational limits of the sensor/motor.
+    *   The goal isn't necessarily to turn to a heading of 720 degrees (which is the same angle as 360 degrees) but to *rotate* by 720 degrees.
+
+3.  **Review VEX VR/Block Reference:**
+    *   The reference table lists:
+        *   `turn to heading` (Sets absolute angle, uses `pg_drivetrain_turn_to_heading`).
+        *   `turn for` (Turns for a specific number of degrees, uses `pg_drivetrain_turn_for`).
+
+4.  **Formulate the Guidance Strategy (The Tutor Role):**
+    *   *Do not give the answer.* (Crucial rule).
+    *   *Keep it short and concise* (1-3 sentences).
+    *   *Apply learning strategies.* (Highlight the difference between concepts).
+
+5.  **Drafting the Response (Self-Correction/Refining):**
+    *   *Attempt 1 (Too technical):* You are using the `turn to heading` block, which only sets the target angle (0-359). If you want a large rotation, you need a different block. (A bit blunt).
+    *   *Attempt 2 (Better focus on the *concept*):* The block you chose is designed to set a final *position*, not measure total rotation. Think about the difference between setting a target location and traveling a certain distance. (Good, focuses on concept difference).
+    *   *Attempt 3 (Final Polish, connecting it to the solution):* A heading block sets where the robot *ends up* (a position), which is why large numbers don't seem to work. If you want the robot to physically *move* through many degrees, there is a different block in the Drivetrain category that measures the total amount of turning.
+
+6.  **Final Selection (Matching constraints):** (This leads directly to the final output.)
+[/THINKING]
+
+[RESPONSE]
+The block you are using, "turn to heading," tells the robot *where* to end up, so the numbers must stay within the 0-359 degree range. If your goal is for the robot to *rotate* by a specific amount, look for a different block in the Drivetrain category that measures degrees *over time*.
+[/RESPONSE]

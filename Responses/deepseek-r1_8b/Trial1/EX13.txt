@@ -1,0 +1,108 @@
+Time: 48.50s
+
+[THINKING]
+We are given two attempts by the student. The first attempt uses an if-else block inside the when started event. The second attempt puts the forward driving inside a forever loop, but only when the condition (distance found) is true. The problem in the second attempt is that the forever loop is inside the true branch of the if, so the else branch (turn) is only executed the first time the condition is false, and then the program enters the forever loop and keeps driving forward forever.
+
+ Let's break down the second attempt:
+
+ The structure is:
+
+ when started
+   if (distance found)
+     forever
+        drive forward
+   else
+     turn right
+
+ This means that when the condition is true, we start a forever loop that drives forward. But note that the else branch (turn right) is only executed once because it is a sibling of the forever loop inside the if. So if the condition is true, we never turn again. And if the condition is false, we turn right once and then the program continues to the forever loop (which is inside the true branch, but the condition was false so we don't enter the true branch). Wait, let's reexamine:
+
+ Actually, the structure is:
+
+   if condition
+     forever loop (which contains drive forward)
+   else
+     turn right
+
+ So if the condition is true, we start the forever loop and ignore the else. But note: the if-else block runs once. So if the condition is true, we run the forever loop and never turn. If the condition is false, we run the turn right once and then the program continues. But after the turn right, there is no more code, so the program stops.
+
+ The student wants to continuously check for trash and turn when there isn't any, but drive when there is.
+
+ The correct approach is to use a forever loop that continuously checks for the condition and acts accordingly.
+
+ Here is a corrected version:
+
+ when started
+   forever
+     if (distance found)
+        drive forward
+     else
+        turn right
+
+ This way, the program continuously checks for the condition and either drives or turns.
+
+ Alternatively, we can use a repeat until loop, but in this case, a forever loop with an if-else inside is the way to go.
+
+ Let me write the corrected code in XML:
+
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="pg_events_when_started" id="a!1_b*C]d~@e_?f:!g?2+" x="100" y="100">
+    <next>
+      <block type="pg_control_forever" id="e#8_f%g!h^i_?j:!k?9~">
+        <statement name="DO">
+          <block type="pg_control_if_then_else" id="q$4_r%s!t^u_?v:!w?5-">
+            <value name="CONDITION">
+              <block type="pg_sensing_distance_found" id="x@6_y%z!a^b_?c:!d?7*"></block>
+            </value>
+            <statement name="DO">
+              <block type="pg_drivetrain_drive" id="l$0_m%n!o^p_?q:!r?1(">
+                <field name="DIRECTION">FORWARD</field>
+              </block>
+            </statement>
+            <statement name="ELSE">
+              <block type="pg_drivetrain_turn" id="s*2_t%u!v^w_?x:!y?3)">
+                <field name="DIRECTION">RIGHT</field>
+              </block>
+            </statement>
+          </block>
+        </statement>
+      </block>
+    </next>
+  </block>
+</xml>
+
+ However, note that the student's second attempt had the forever loop inside the true branch of the if, which caused the issue.
+
+ So, the mistake was that the forever loop was nested too deeply. The corrected code puts the if-else inside the forever loop.
+
+ Let me explain the issue in the second attempt again:
+
+ In the second attempt, the structure is:
+
+   when started
+     if (distance found)
+        forever
+           drive forward
+     else
+        turn right
+
+ This means that if the condition is true, we start the forever loop and the program never leaves it. The else branch (turn right) is only executed if the condition is false, but then the program continues to the end of the if-else and stops.
+
+ The corrected version uses a forever loop that contains the if-else, so the condition is checked repeatedly.
+
+ Now, the student should try the corrected version.
+
+ But note: the assignment says that the robot must collect trash by driving into it. The condition "distance found" might be triggered by the trash, so when the robot is close enough to the trash, it will drive forward and collect it. Then, after collecting, the trash might be gone, and the condition might become false again. So the robot will turn and continue.
+
+ However, note that the condition might be true multiple times (if multiple trashes are present). The above code will drive forward every time the condition is true, which might be multiple times in a row if multiple trashes are detected.
+
+ But that is acceptable because the goal is to collect as much trash as possible.
+
+ One more thing: the condition "distance found" is from the distance sensor. The student should make sure that the distance sensor is pointing in the correct direction (forward) and that the trash is within the sensor's range.
+
+ Let me know if you have any other questions.
+
+[/THINKING]
+
+[RESPONSE]
+It looks like your second attempt might have nested the loops incorrectly! The `if` and `else` blocks need to be inside a continuous loop so they keep checking for trash. Try wrapping your logic in a `forever` loop instead of nesting it inside another command. This way, the robot can keep checking for obstacles while moving.
+[/RESPONSE]

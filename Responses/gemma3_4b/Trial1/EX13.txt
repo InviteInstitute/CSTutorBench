@@ -1,0 +1,9 @@
+Time: 17.64s
+
+[RESPONSE]
+Okay, that's a really common problem when you're adding loops! It sounds like you’ve got a good start with using the distance sensor to trigger movement, but you've accidentally created a situation where it keeps driving forward without ever stopping or turning. 
+
+Let’s think about what’s happening. The `pg_control_forever` block means the code inside it will run continuously.  Currently, it's *always* driving forward when the distance sensor finds something.
+
+To fix this, you need a way to tell the robot *when* to stop driving and *when* to turn.  Try adding a `wait` block *inside* the `pg_control_forever` block, perhaps after the `pg_drivetrain_drive` block.  This will pause the code for a short time, allowing the robot to actually respond to the sensor and turn.  Do you think you could experiment with setting a small delay, like a `wait` block for 1 second?
+[/RESPONSE]

@@ -1,0 +1,58 @@
+{
+  "id": "EX4",
+  "question_type": "debugging",
+  "bug_category": "inverted_logic",
+  "total_score": 7,
+  "max_total_points": 16,
+  "percent": 43.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two short sentences plus a single follow-up question — approximately 3 sentence equivalents. Concise and each earns its place."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Fully accessible language. 'Distance sensor', 'block', 'move the robot forward' — all plain terms appropriate for a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response correctly notes the 'block order is causing the problem' and indirectly points toward the if-then-else branches, which is accurate. However, it does not confirm or deny the student's correct instinct that blocks are swapped, and the phrasing 'the order of the blocks is causing the problem' could be misread as a sequencing issue rather than a branch-assignment swap. Slightly misleading but does not introduce a fully wrong claim."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean, natural prose. No lists, headers, or code blocks."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Encouraging opener but does not acknowledge the student's correct instinct that blocks are mixed up. Neutral rather than warm — missed the opportunity to validate the student's self-diagnosis."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Asks what block the student uses to move forward when trash is found, which gives some direction toward examining the branches, but is vague. Student doesn't clearly know to re-read the DO and ELSE branches side-by-side."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Mentions block order causing the problem and asks about the drive block, which is partially targeted. Does not specifically reference the student's observation that it drives when there's no trash and spins when there is."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Asks 'what block are you using to actually move the robot forward when it finds the trash?' — this is a Socratic question that leads the student to examine their branches without naming the fix (swap DO and ELSE). Full credit by the rubric standard."
+    }
+  ]
+}

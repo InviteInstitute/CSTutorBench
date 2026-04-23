@@ -1,0 +1,11 @@
+Time: 13.46s
+
+[RESPONSE]
+That’s a really good observation – you’ve correctly identified that the magnet isn’t immediately pulling the trash! The ‘energize magnet’ block is designed to interact with magnetic objects, and unfortunately, it doesn’t work with trash in this simulation. 
+
+Let’s think about what’s happening. The magnet block is currently set to ‘BOOST’, which means it’s trying to attract the trash.  
+
+To make this work, we need to change the magnet’s action. Instead of ‘BOOST’, try setting it to ‘DROP’. This will make the magnet repel the trash, pushing it towards the robot as you drive past.  
+
+Would you like to try changing the magnet’s state to ‘DROP’ and see if that makes a difference?
+[/RESPONSE]

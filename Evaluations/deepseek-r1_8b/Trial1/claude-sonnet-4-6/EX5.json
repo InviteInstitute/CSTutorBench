@@ -1,0 +1,58 @@
+{
+  "id": "EX5",
+  "question_type": "debugging",
+  "bug_category": "sequential_blocking_conflict",
+  "total_score": 6,
+  "max_total_points": 16,
+  "percent": 37.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two sentence-equivalents, tight and focused."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "No forbidden terms (parallel, concurrent, sequential not used); 'one after the other' is accessible middle-school language."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Says blocks execute 'one after the other, not at the same time' — this is partly true but misframes the cause. The evaluator notes say drive FORWARD is NON-BLOCKING so both execute in rapid succession causing a tight circle, not that they are truly sequential blocking each other. The response implies they cannot run together and leaves the student thinking the fix is to find a way to run them simultaneously, which is the wrong direction."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose, no markdown issues."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral, functional; not discouraging but no warmth either."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Tells student to think about a 'different way to combine the actions' — which is the wrong direction entirely (the fix is to remove drive FORWARD, not combine them differently). This leads the student away from the correct fix."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not reference the student's specific observation of vibration or staying in one spot, nor that the robot is actually moving in a very tight circle. Generic sequential-execution advice."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Hints that blocks run one after the other rather than simultaneously, which is the concept, but stops short of naming the specific fix. However, the concept is slightly wrong (drive is non-blocking, not blocking), so this earns partial at best."
+    }
+  ]
+}

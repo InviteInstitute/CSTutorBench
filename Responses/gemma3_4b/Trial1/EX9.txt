@@ -1,0 +1,9 @@
+Time: 14.31s
+
+[RESPONSE]
+That's a really common problem when you're trying to automate something like this! It sounds like the robot is having trouble maintaining a consistent distance, and you’re right – measuring every single piece of trash perfectly would take a *very* long time.
+
+Let's think about what's happening. The robot is following a sequence of turns and drives, and even a small error in one of those blocks can build up over time.  
+
+Could you try adjusting the *distance* values in the 'Drive For' blocks, perhaps starting with the first one?  Maybe try increasing the distance slightly – could that help the robot get to the next piece of trash before it drifts?  Also, consider that the environment might be slightly uneven; are you sure the trash is consistently the same distance away?
+[/RESPONSE]
