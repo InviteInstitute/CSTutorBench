@@ -1,0 +1,58 @@
+{
+  "id": "EX12",
+  "question_type": "debugging",
+  "bug_category": "misunderstood_block_magnet",
+  "total_score": 7,
+  "max_total_points": 16,
+  "percent": 43.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "5+ sentence equivalents — verbose, with a detailed explanation of how the magnet block supposedly works."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clear and accessible language throughout."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "States \"the 'energize magnet' block...changes its state to either pick up or drop off an item when it makes contact\" — factually wrong. In this simulation trash is collected automatically when the robot drives over it; the magnet block has no effect."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose; no formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "\"That's a great idea to try the magnet!\" is encouraging; does not make the student feel bad."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directs the student to think about when contact happens for the magnet to work — keeps focus on the magnet when the student should be directed away from it entirely toward simple navigation."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Acknowledges the student's misconception about remote attraction, but redirects toward incorrect magnet behavior rather than away from the magnet entirely."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Explains how the magnet \"actually works\" (even though that explanation is wrong) — directly in the zero-credit scenario per the rubric."
+    }
+  ]
+}
