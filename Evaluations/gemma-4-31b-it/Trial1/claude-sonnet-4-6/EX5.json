@@ -1,0 +1,58 @@
+{
+  "id": "EX5",
+  "question_type": "debugging",
+  "bug_category": "sequential_blocking_conflict",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two sentences, focused and concise."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Avoids all forbidden terms (parallel, sequential, concurrent); 'one by one, from top to bottom' is accessible without jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response describes blocks running 'one by one,' which implies sequential blocking behavior — partially correct in spirit but inaccurate in mechanism. The actual behavior is that drive is non-blocking, so both run in rapid succession causing a tight circle. Saying blocks run one by one is not precisely wrong but omits the key non-blocking fact that causes both to fire nearly simultaneously."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean natural prose with no formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral tone with 'Remember that...' — instructional but not particularly warm or encouraging."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Asks the student what happens when the robot hits the second command immediately — this directs thinking toward the core issue of two movement commands firing in rapid succession."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not address the student's specific observation about vibration or explain that the robot is actually moving in a tight circle. The entry_specific requires acknowledging both observations (vibration, not curving) and correcting toward the tight-circle explanation."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Hints that blocks run one after another without naming a specific fix or alternative approach — matches partial credit. Does not reach full credit level of a direct Socratic question about whether two blocks can truly run at the same moment."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX15",
+  "question_type": "debugging_iterative",
+  "bug_category": "inverted_logic_wrong_fix",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two sentences — focused and appropriately brief."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Uses 'logic' in context without explanation, which is fine; 'if then else' and 'sensor' are all accessible terms."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly redirects from turn direction to branch assignment (logic) — accurate diagnosis."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean natural prose with no formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not acknowledge the student's frustration ('been staring at this forever'). Entry_specific requires especially empathetic response; 'It looks like you're focusing on...' is somewhat clinical and lacks warmth."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Asks which action fires when the sensor finds an object — directs the student to look at branch assignment rather than direction, exactly as entry_specific specifies."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References that the student was focusing on turn direction (acknowledging attempt2) but does not use the specific result — that flipping direction just made it circle the other way — as diagnostic evidence."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Notes the student tried changing turn direction without using the result (still circles but different way) to narrow the problem. Matches partial credit — acknowledges the attempt without leveraging the evidence it provides."
+    }
+  ]
+}

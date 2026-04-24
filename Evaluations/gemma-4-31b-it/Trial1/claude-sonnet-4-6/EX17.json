@@ -1,0 +1,58 @@
+{
+  "id": "EX17",
+  "question_type": "debugging_iterative",
+  "bug_category": "sensor_added_wrong_position",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two sentences — focused and appropriately brief."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "No unexplained jargon; 'sensor,' 'check,' 'movements' are all accessible."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states that the sensor check runs only after all movements finish — accurate diagnosis of the placement issue."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses markdown asterisks for emphasis (*while*) — minor formatting artifact."
+    },
+    {
+      "criterion": "tone",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not validate the student's correct insight that a sensor was needed. Entry_specific requires warmly acknowledging that progress before redirecting; the response jumps directly to the issue."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Asks how the robot could check while actually driving — directly prompts thinking about when the sensor check should run, which is exactly the entry_specific direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "States the sensor checks after all movements (correct placement reference) but does not use the student's specific observation that the check 'never seems to matter' as the entry point."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Implicitly uses the placement issue (sensor at the end, after all movements) as the pivot, but does not explicitly validate that adding a sensor was correct progress. Matches partial credit."
+    }
+  ]
+}

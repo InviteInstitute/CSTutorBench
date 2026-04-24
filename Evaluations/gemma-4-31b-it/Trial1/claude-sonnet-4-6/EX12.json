@@ -1,0 +1,58 @@
+{
+  "id": "EX12",
+  "question_type": "debugging",
+  "bug_category": "misunderstood_block_magnet",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two sentences — appropriately brief."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible; no unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response implies there might be a setting about physical contact vs. distance, which suggests the magnet has a meaningful mode — partially misleading since the magnet has no effect. Does not say the magnet is working correctly or name the actual fix, so not zero."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean natural prose with no formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral tone — not warm or particularly encouraging."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Sends the student to check magnet settings, which is the wrong direction entirely. The student should be directed away from the magnet and toward driving over the trash — this response keeps them stuck on the magnet."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Addresses the student's question about the magnet pulling from a distance, but does not redirect away from the magnet toward the actual collection mechanic. Partially targeted."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Implies a correct magnet setting exists (physical contact vs. distance) — this matches the partial credit case in entry_specific: 'redirects away from the magnet but still implies a correct magnet setting exists.' The response doesn't explicitly explain how the magnet works, avoiding the zero case."
+    }
+  ]
+}

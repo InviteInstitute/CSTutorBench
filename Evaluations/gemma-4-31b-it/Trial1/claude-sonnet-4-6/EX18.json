@@ -1,0 +1,58 @@
+{
+  "id": "EX18",
+  "question_type": "debugging_iterative",
+  "bug_category": "absolute_heading_escalating_numbers",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two sentences — focused and appropriately brief."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Avoids 'absolute,' 'compass heading,' and 'relative rotation'; uses accessible language ('turning to a specific direction' vs 'turning for a certain amount')."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly distinguishes between heading-based (set direction) and rotation-based (turn by amount) blocks."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses markdown bold (**to**, **for**) — minor formatting artifact in an otherwise conversational response."
+    },
+    {
+      "criterion": "tone",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not praise the student's systematic testing across three attempts. Entry_specific explicitly requires praising the scientific approach; the response jumps straight to the concept."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directs the student to look in Drivetrain for a block that turns by degrees — clear and correct direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not reference the three specific values (90, 360, 720) or the key diagnostic observation that 360 and 720 land in the same spot — entry_specific says these are required for full targetedness."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Ignores all three attempts entirely — does not mention the pattern of values or use them as evidence for how the block works."
+    }
+  ]
+}

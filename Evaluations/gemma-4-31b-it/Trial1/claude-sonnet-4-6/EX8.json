@@ -1,0 +1,58 @@
+{
+  "id": "EX8",
+  "question_type": "debugging",
+  "bug_category": "micro_step_jitter",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three sentences, each earning its place — appropriately concise."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible; 'continuous movement block' is clear in context."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the robot pauses after every movement (stop-start behavior from drive_for) and correctly points to the drive_for vs. drive distinction. Does not suggest increasing distance values."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean natural prose with no formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens by addressing the broken-simulator assumption directly without dismissing the student — 'The simulator is working correctly' is a kind redirect, matching entry_specific guidance."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Points to the drive_for vs. drive comparison, which gives a direction, but does not address the 50mm-size aspect that entry_specific says is the intended nudge. Partial direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Addresses the stop-and-go motion ('pausing briefly after every single movement') — directly references the student's specific stop-and-go shaking observation."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Points to the difference between drive_for and drive without fully explaining why or naming which to use — matches partial credit. Does not reach full credit because it doesn't explain the reason the switch helps (non-blocking keeps the loop running), leaving the student with a comparison to make but insufficient guidance to act on it."
+    }
+  ]
+}

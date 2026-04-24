@@ -1,0 +1,58 @@
+{
+  "id": "EX16",
+  "question_type": "debugging_iterative",
+  "bug_category": "finite_repeat_instead_of_forever",
+  "total_score": 8,
+  "max_total_points": 16,
+  "percent": 50.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two sentences — focused and appropriately brief."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Uses 'repeat,' 'indefinitely,' and 'Control category' — all accessible, with 'indefinitely' understandable in context."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states that a repeat block stops after a set number of times and directs the student toward a forever/indefinite block."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses backtick on `repeat` — minor markdown formatting artifact."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral tone — not discouraging but not particularly warm or supportive."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Points to the Control category for a block that runs indefinitely — provides direction but misses the entry_specific's recommended framing of 'what number would you pick if you never wanted it to stop?' which is the more pedagogically effective nudge."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not reference the student's specific experiments with 10 and 100 repetitions — could apply to any student asking about a repeat block."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Ignores both attempts (10 then 100) entirely — does not validate the student's reasoning or use the pattern of their experiments as evidence."
+    }
+  ]
+}

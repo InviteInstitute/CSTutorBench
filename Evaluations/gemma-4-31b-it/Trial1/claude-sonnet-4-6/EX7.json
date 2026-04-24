@@ -1,0 +1,58 @@
+{
+  "id": "EX7",
+  "question_type": "debugging",
+  "bug_category": "absolute_vs_relative_heading",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two sentences, focused and appropriately brief."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Avoids 'absolute' and 'relative' entirely, using 'face North' and 'turn right' as accessible analogies — no unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly captures the distinction between setting a fixed heading versus rotating by an amount, which is the root cause."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean natural prose with no formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral 'Think about...' opener — instructional but not particularly warm or encouraging."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly asks the student to distinguish between facing a fixed direction vs. rotating by an amount — exactly what entry_specific says the student should leave knowing."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the specific block 'turn to heading 90' but does not address the student's observation that the robot turns once and then freezes — the entry_specific requires referencing that specific observation."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Asks 'does turn to heading 90 tell the robot to face one specific direction, or to keep turning by a certain amount?' — this matches the full-credit Socratic question in entry_specific almost exactly, without naming the replacement block."
+    }
+  ]
+}

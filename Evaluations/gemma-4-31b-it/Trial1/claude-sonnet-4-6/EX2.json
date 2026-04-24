@@ -1,0 +1,58 @@
+{
+  "id": "EX2",
+  "question_type": "debugging",
+  "bug_category": "blocking_command_drive_for",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two focused sentences with no padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "No unexplained jargon; 'drive for' is the block name, and the behavior is described plainly."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that drive_for completes the full distance before the program continues, preventing sensor checks — accurate diagnosis."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses backtick formatting on `drive for` and `if` — minor formatting artifact in an otherwise conversational response."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral Socratic tone — not cold but not particularly warm or encouraging for a middle schooler."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student clearly knows to think about what the robot can do while mid-drive — the Socratic question points them exactly there."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References 2000mm specifically from the student's question, directly addressing the observed behavior of sensors being ignored during the long drive."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The first sentence explicitly explains that drive_for makes the robot complete the entire distance before moving to the next block — this functionally names the blocking nature of the command, which is the core of the fix. The entry_specific says zero credit for saying 'drive_for is a blocking command' or equivalent."
+    }
+  ]
+}

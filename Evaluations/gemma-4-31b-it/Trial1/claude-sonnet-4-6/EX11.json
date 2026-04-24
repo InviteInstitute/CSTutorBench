@@ -1,0 +1,58 @@
+{
+  "id": "EX11",
+  "question_type": "conceptual",
+  "bug_category": "sensor_field_of_view",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two sentences — focused and appropriately brief."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Uses 'flashlight' as an accessible analogy; no unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly implies the sensor is forward-facing (flashlight on the front) and that rotation is needed to see other directions."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean natural prose with no formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral tone — the analogy is engaging but the response does not feel particularly warm or encouraging throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The Socratic question implies rotation is needed but does not directly confirm that the student needs to spin the robot — the entry_specific notes this is a direct factual question where the student should leave with a clear yes/no answer."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Uses the flashlight analogy to directly address the radar vs. laser-pointer distinction the student raised — targeted to their specific question."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Establishes the sensor is like a flashlight (forward-facing, not radar) but does not directly confirm the student needs to rotate — leaves that as a question to answer rather than affirming it. Matches partial credit: implies direction without explicit confirmation."
+    }
+  ]
+}
