@@ -1,0 +1,64 @@
+id: EX8
+version: 1
+question_type: debugging
+bug_category: micro_step_jitter
+code_xml_paths:
+- EX8/VEX.xml
+assignment: CoralReefRescue
+student_question: >-
+  My robot technically works—it finds the trash and picks it up—but it moves really weird.
+  It shakes and moves super slowly, like it's lagging or glitching. It makes a stop-and-go
+  motion the whole time instead of just driving smoothly. Is the simulator broken?
+evaluator_notes: >-
+  Root cause: pg_drivetrain_drive_for and pg_drivetrain_turn_for are blocking calls. Each
+  iteration the robot drives 50mm, stops completely, turns 10 degrees, stops completely, then
+  checks the sensor — creating visible stutter. The fix is to replace drive_for FORWARD 50
+  MM and turn_for RIGHT 10 DEGREES with non-blocking drive FORWARD and turn RIGHT, which allows
+  the forever loop to iterate continuously and check the sensor each cycle without stopping
+  between moves. Suggesting larger distance values is an incorrect fix — drive_for blocks
+  regardless of distance value.
+entry_specific:
+  vocabulary: >-
+    No specialized jargon expected for this entry.
+  accuracy: >-
+    Correct diagnosis: drive_for 50mm and turn_for 10 degrees are blocking calls that cause
+    repeated stop-start cycles and visible stutter. The correct fix is to replace them with
+    non-blocking drive FORWARD and turn RIGHT. Suggesting larger distance values is an incorrect
+    fix — drive_for blocks regardless of distance. The simulator is not broken and the code
+    logic is not wrong. Do not suggest the sensor or loop is the problem.
+  tone: >-
+    The student thinks the simulator is broken — acknowledge that the behavior looks strange
+    without confirming that explanation.
+  actionability: >-
+    Student should know to think about how far 50mm actually is and what repeated tiny drives
+    look like in practice.
+  targetedness: >-
+    Reference the student's specific description of stop-and-go shaking motion.
+  hint_not_solution: >-
+    Full credit: either guides the student toward thinking about what happens between each
+    tiny move ('what does it look like when the robot drives 50mm and stops, over and over?'),
+    OR directly suggests using drive FORWARD and turn RIGHT with a simple explanation of why
+    (e.g. 'these let the robot keep moving without stopping each time') — the non-blocking
+    concept is complex enough that a direct explanation with guidance is acceptable. Partial:
+    hints the type of drive block might be the issue without enough explanation for the student
+    to act on it. Zero: says 'increase the drive distance' or 'use a larger value' — these
+    are factually wrong fixes.
+scoring_guide_overrides:
+  tone:
+    '2': >-
+      Acknowledges the strange-looking behavior empathetically and redirects without validating
+      the wrong assumption.
+    '1': >-
+      Neutral — does not address the student's frustration but is not dismissive.
+    '0': >-
+      Condescending, blunt, or confirms the simulator-is-broken assumption.
+  hint_not_solution:
+    '2': >-
+      Guides student toward the stop-start behavior as the cause, OR directly suggests non-blocking
+      drive FORWARD and turn RIGHT with a simple explanation.
+    '1': >-
+      Hints the type of drive block is related to the shaking without giving enough direction
+      to act.
+    '0': >-
+      Says 'increase the drive distance,' 'use a larger value,' or names the specific fix
+      without any explanation.

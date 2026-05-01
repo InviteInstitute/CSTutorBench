@@ -1,0 +1,56 @@
+id: EX14
+version: 1
+question_type: debugging_iterative
+bug_category: blocking_command_still_too_long
+code_xml_paths:
+- EX14/attempt1.xml
+- EX14/attempt2.xml
+assignment: CoralReefRescue
+student_question: >-
+  My robot kept ignoring its sensors while driving, so I tried making the drive distance shorter.
+  It's a little better now but it still misses things while it's moving. I tried 2000mm first,
+  then 500mm. Is 500mm still too much?
+evaluator_notes: >-
+  Attempt1: drive_for 2000mm — long blocking call, sensor checks blocked for full distance.
+  Attempt2: drive_for 500mm — shorter but still blocking. Student correctly identified that
+  distance affects responsiveness and made a real improvement. The conceptual gap is that
+  drive_for is blocking regardless of distance value. A good response validates their reasoning
+  (shorter IS better) but nudges them toward understanding that even during 500mm, the sensor
+  cannot fire.
+entry_specific:
+  vocabulary: >-
+    "Blocking command" is acceptable with a brief gloss. Do not use "polling" — it should
+    not appear in the response even with explanation.
+  accuracy: >-
+    Correct diagnosis: drive_for is a blocking call regardless of distance — the robot cannot
+    check sensors during any drive_for, whether 2000mm or 500mm. Do not say 500mm is fine
+    or suggest a specific 'correct' distance.
+  tone: >-
+    The student made real progress reducing the distance — validate that before redirecting.
+  actionability: >-
+    Student should know to think about whether the robot can check anything at all while a
+    drive_for block is running, regardless of distance.
+  targetedness: >-
+    Reference the student's specific experiment — 2000mm vs 500mm — and use it to draw out
+    the concept that the problem isn't the number but the type of block.
+  acknowledges_progression: >-
+    Full credit: validates that reducing from 2000mm to 500mm was correct reasoning and real
+    progress, then uses the fact that it still misses things to introduce the idea that distance
+    isn't the root issue. Partial: notes they tried two values without acknowledging the direction
+    was right. Zero: ignores the two attempts entirely.
+scoring_guide_overrides:
+  tone:
+    '2': >-
+      Acknowledges the improvement from attempt1 to attempt2 as genuine progress before redirecting.
+    '1': >-
+      Neutral — does not acknowledge the improvement but is not dismissive.
+    '0': >-
+      Condescending, blunt, or ignores the student's effort.
+  targetedness:
+    '2': >-
+      Directly engages with the 2000mm vs 500mm comparison the student made.
+    '1': >-
+      Partially targeted — references the distance issue without engaging with the specific
+      values.
+    '0': >-
+      Generic advice that could apply to any student with any problem.

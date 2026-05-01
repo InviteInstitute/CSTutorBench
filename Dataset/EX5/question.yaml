@@ -1,0 +1,40 @@
+id: EX5
+version: 1
+question_type: debugging
+bug_category: sequential_blocking_conflict
+code_xml_paths:
+- EX5/VEX.xml
+assignment: CoralReefRescue
+student_question: >-
+  I want my robot to drive in a big circle to look for trash, so I put a 'drive forward' block
+  and a 'turn right' block inside the forever loop. I thought it would do both at the same
+  time and curve, but the robot just sits in one spot and vibrates. Why isn't it moving?
+evaluator_notes: >-
+  Root cause: pg_drivetrain_drive FORWARD is non-blocking, so both drive FORWARD and turn
+  RIGHT execute in rapid succession each loop iteration, causing the robot to move in a tight
+  circle rather than a useful search pattern. The student observes vibration/no movement but
+  the robot is actually moving in a very tight circle. Student misunderstands that both blocks
+  are executing, just extremely quickly. Fix: remove drive FORWARD entirely — turning in place
+  is sufficient to scan all directions for trash. Do not describe the behavior as motor fighting
+  or vibration.
+entry_specific:
+  vocabulary: >-
+    Do not use "parallel execution," "concurrent," or "sequential" — these terms are too advanced
+    and should not appear in the response even with explanation.
+  accuracy: >-
+    Correct diagnosis: drive FORWARD is non-blocking, so both drive FORWARD and turn RIGHT
+    execute in rapid succession causing a tight circle — not vibration or motor fighting.
+    The fix is to remove drive FORWARD entirely; turning in place is sufficient. Do not describe
+    the behavior as vibration or say the simulator is broken.
+  actionability: >-
+    Student should know to think about whether block code can actually do two movement commands
+    at the exact same moment.
+  targetedness: >-
+    Reference the student's specific observation that the robot vibrates and doesn't curve
+    as expected — acknowledge that the robot is actually moving in a tight circle, which is
+    why it appears to stay in one spot.
+  hint_not_solution: >-
+    Full credit: asks something like 'in block code, can two movement blocks really run at
+    the exact same moment, or do they take turns?' Partial: hints the blocks run one after
+    another. Zero: says 'blocks run sequentially, not in parallel' or names a specific alternative
+    approach.

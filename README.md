@@ -31,6 +31,8 @@ Bug categories covered: `missing_forever_loop`, `blocking_command_drive_for`, `i
 
 **Location:** `Dataset/benchmark.jsonl` — one JSON object per line. See `Dataset/GUIDE.md` for the full schema.
 
+> `benchmark.jsonl` is a generated file. The source of truth is `Dataset/rubric_template.yaml` and `Dataset/EX*/question.yaml`. Run `python Dataset/build.py` to rebuild it after editing any YAML file.
+
 ---
 
 ## Rubric
@@ -87,41 +89,80 @@ Or set `AISTUDIO_API_KEY` in your environment and omit `--api-key`. Rate limit r
 ### Evaluating responses
 
 ```bash
-# --model <model to be evaluated> --trail<N> --judge <model used as a judge>
+# --model <model to be evaluated> --trial <N> --judge <model used as a judge>
 python evaluate.py --model <model_slug> --trial <N> --judge <judge_model>
 ```
 
 Evaluation results are saved to `Evaluations/<model>/Trial<N>/<judge>/EX*.json` and `summary.json`.
-EX*.json contains the individual trial evaluation
-summary.json contains the results of each EX*.json organized into a json report
+`EX*.json` contains the individual question evaluation. `summary.json` aggregates all results into a single report.
+
 ---
+
 ## Human Readable Sheet
+
 ```bash
-# this will create a .xlsx file that can be viewed in sheets/excel
-# this is the human readable version of the benchmark from the state when the phython program was ran
+# Creates an .xlsx file viewable in Excel or Google Sheets
+# Reflects the state of benchmark.jsonl at the time the script is run
 python make_grading_sheet.py
 ```
+
 ---
+
+## Adding New Questions
+
+Use the Question Builder — a local web tool for authoring new benchmark entries with a drag-and-drop Blockly interface.
+
+### Requirements
+
+- Python 3 with PyYAML (`pip install pyyaml`)
+- [Ollama](https://ollama.com) running locally (only needed for the Test feature)
+- Internet access (Blockly loads from CDN)
+
+### Usage
+
+```bash
+python question_builder/server.py
+```
+
+Then open `http://localhost:8765` in a browser.
+
+The tool provides:
+- **Blockly workspace** — drag-and-drop blocks to build the student's code. For `debugging_iterative` questions, add up to 3 attempt tabs.
+- **Question form** — fill in question type, assignment, bug/topic category, student question, and evaluator notes. Entry-specific rubric overrides and scoring guide overrides are optional.
+- **Test panel** — select any locally available Ollama model and send the current question to it to preview how a model responds before saving.
+- **Save** — writes `Dataset/EX{N}/question.yaml` and the XML file(s), then automatically rebuilds `benchmark.jsonl`.
+
+---
+
 ## Repository Structure
 
 ```
 CSTutorBench/
 ├── README.md
 ├── Dataset/
-│   ├── GUIDE.md              # Full schema documentation
-│   ├── benchmark.jsonl       # 17 benchmark entries (one per line)
-│   ├── EX1/VEX.xml           # Student code for each question
-│   ├── EX2/VEX.xml
+│   ├── GUIDE.md                  # Full schema documentation
+│   ├── rubric_template.yaml      # Shared rubric text for all 11 criteria
+│   ├── benchmark.jsonl           # Generated — one JSON object per line
+│   ├── build.py                  # Rebuilds benchmark.jsonl from YAML sources
+│   ├── EX1/
+│   │   ├── VEX.xml               # Student's Blockly code
+│   │   └── question.yaml         # Question metadata and rubric overrides
+│   ├── EX2/
 │   └── ...
 ├── LLMUnifiedConfig/
-│   ├── SystemPrompt.txt      # System prompt template for the tutor LLM
-│   ├── VEXVRReferenceTable.txt
+│   ├── SystemPrompt.txt          # System prompt template for the tutor LLM
+│   ├── VEXVRReferenceTable.txt   # Block reference table injected into the prompt
 │   └── Assignments/
-│       └── CoralReefRescue.txt
-├── run_benchmark.py          # Collect responses from a local Ollama model
-├── run_benchmark_aistudio.py # Collect responses from Google AI Studio
-├── evaluate.py               # Score responses with an LLM judge
-└── make_grading_sheet.py     # Generate an XLSX sheet for human grading
+│       └── CoralReefRescue.txt   # Assignment context injected into the prompt
+├── question_builder/
+│   ├── server.py                 # Local HTTP server for the authoring UI
+│   ├── index.html                # Question Builder web interface
+│   ├── blocks.js                 # Blockly block definitions
+│   └── VEXBlockly.xml            # Blockly toolbox definition
+├── run_benchmark.py              # Collect responses from a local Ollama model
+├── run_benchmark_aistudio.py     # Collect responses from Google AI Studio
+├── evaluate.py                   # Score responses with an LLM judge
+└── make_grading_sheet.py         # Generate an XLSX sheet for human grading
 ```
 
 ---
@@ -129,6 +170,7 @@ CSTutorBench/
 ## Dependencies
 
 - Python 3.8+
-- [Ollama](https://ollama.com) (for `run_benchmark.py`)
+- `pyyaml` — for `Dataset/build.py` and `question_builder/server.py` (`pip install pyyaml`)
+- [Ollama](https://ollama.com) — for `run_benchmark.py` and the Question Builder test feature
 - `openpyxl` — for `make_grading_sheet.py` only (`pip install openpyxl`)
 - No additional dependencies for `run_benchmark_aistudio.py` or `evaluate.py`

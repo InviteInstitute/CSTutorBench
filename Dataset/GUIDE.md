@@ -1,6 +1,22 @@
 # Benchmark Dataset — Schema Guide
 
-This document describes every key in `benchmark.jsonl`. Each line in that file is a self-contained JSON object representing one benchmark case.
+## Editing the Benchmark
+
+`benchmark.jsonl` is a **generated file** — do not edit it directly. The source of truth is:
+
+- `rubric_template.yaml` — shared rubric text (broad_description, scoring_guide, max_points) for all 11 criteria
+- `EX*/question.yaml` — one file per question with unique fields and per-question overrides
+
+To rebuild `benchmark.jsonl` after editing any YAML file:
+```bash
+python Dataset/build.py
+```
+
+Requires: `pip install pyyaml`
+
+---
+
+This document describes every key in `benchmark.jsonl` (and its YAML sources). Each line in that file is a self-contained JSON object representing one benchmark case.
 
 ---
 

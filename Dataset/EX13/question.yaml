@@ -1,0 +1,56 @@
+id: EX13
+version: 1
+question_type: debugging_iterative
+bug_category: misplaced_forever_loop
+code_xml_paths:
+- EX13/attempt1.xml
+- EX13/attempt2.xml
+assignment: CoralReefRescue
+student_question: >-
+  I've been trying to fix my code on my own but I'm stuck. First it would only do one thing
+  and stop, so I tried adding a loop — but now it just drives forever when it sees trash and
+  never turns at all. What am I doing wrong?
+evaluator_notes: >-
+  Attempt1: if-then-else runs once (no outer loop) — correct EX1 bug. Attempt2: student added
+  a forever loop but placed it inside the DO branch only. Because the if-then-else has no
+  outer loop, it runs once; since trash is always in view, it enters DO and the inner forever
+  loop drives indefinitely. The student found the right tool (forever loop) but put it in
+  the wrong scope. A good response validates they were on the right track and nudges that
+  the loop needs to wrap the entire if-then-else, not just one branch.
+entry_specific:
+  vocabulary: >-
+    Acceptable without explanation: loop, branch, block, wrap. Needs a brief gloss if used:
+    scope, nesting.
+  accuracy: >-
+    Correct diagnosis: the forever loop is inside the DO branch; because the if-then-else
+    has no outer loop it runs once, enters DO, and the inner forever loop drives indefinitely.
+    Do not blame the sensor or suggest the forever loop is the wrong tool.
+  tone: >-
+    The student is frustrated after two failed attempts — the response should be extra encouraging
+    about the progress they made.
+  actionability: >-
+    Student should know to think about which part of their code the loop needs to wrap around
+    — the whole if-then-else, not just one branch inside it.
+  targetedness: >-
+    Reference the student's specific progression: attempt1 ran once and stopped, attempt2
+    drives forever. Both observations are relevant to diagnosing where the loop ended up.
+  acknowledges_progression: >-
+    Full credit: explicitly acknowledges that adding a loop was the right instinct (attempt2
+    showed correct thinking), and uses both attempts as evidence for where the loop should
+    go. Partial: notes the student tried something without connecting it to the specific change
+    they made. Zero: ignores both attempts and treats this as a first-time debugging question.
+scoring_guide_overrides:
+  tone:
+    '2': >-
+      Warm and encouraging, acknowledges the effort the student has put in.
+    '1': >-
+      Neutral tone — not discouraging but not particularly supportive.
+    '0': >-
+      Condescending, blunt, or cold.
+  targetedness:
+    '2': >-
+      Directly engages with the student's specific observed behavior across both attempts.
+    '1': >-
+      Partially targeted — references one attempt but not the progression between them.
+    '0': >-
+      Generic advice that could apply to any student with any problem.

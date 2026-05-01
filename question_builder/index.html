@@ -1,0 +1,951 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Question Builder</title>
+<script src="https://unpkg.com/blockly/blockly.min.js"></script>
+<script src="/blocks.js"></script>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 13px;
+    background: #1e1e1e;
+    color: #d4d4d4;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+
+  /* ── Top bar ── */
+  #topbar {
+    background: #2d2d2d;
+    border-bottom: 1px solid #444;
+    padding: 8px 16px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-shrink: 0;
+  }
+  #topbar h1 { font-size: 15px; font-weight: 600; color: #fff; }
+  #next-id-badge {
+    background: #0078d4;
+    color: #fff;
+    padding: 2px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600;
+  }
+
+  /* ── Main layout ── */
+  #main {
+    display: flex;
+    flex: 1;
+    overflow: hidden;
+  }
+
+  /* ── Left: Blockly panel ── */
+  #blockly-panel {
+    width: 520px;
+    min-width: 320px;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    border-right: 1px solid #444;
+    background: #252526;
+  }
+
+  #attempt-tabs {
+    display: flex;
+    align-items: center;
+    background: #2d2d2d;
+    border-bottom: 1px solid #444;
+    padding: 4px 8px 0;
+    gap: 4px;
+    flex-shrink: 0;
+  }
+  .attempt-tab {
+    padding: 5px 14px;
+    border-radius: 4px 4px 0 0;
+    cursor: pointer;
+    background: #3c3c3c;
+    color: #ccc;
+    font-size: 12px;
+    user-select: none;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    border: 1px solid transparent;
+    border-bottom: none;
+  }
+  .attempt-tab.active {
+    background: #1e1e1e;
+    color: #fff;
+    border-color: #555;
+  }
+  .attempt-tab .close-btn {
+    font-size: 14px;
+    color: #888;
+    line-height: 1;
+    cursor: pointer;
+  }
+  .attempt-tab .close-btn:hover { color: #f44; }
+  #add-attempt-btn {
+    padding: 4px 10px;
+    font-size: 18px;
+    background: none;
+    border: none;
+    color: #888;
+    cursor: pointer;
+    border-radius: 4px;
+  }
+  #add-attempt-btn:hover { color: #fff; background: #3c3c3c; }
+  #add-attempt-btn:disabled { opacity: 0.3; cursor: default; }
+
+  .workspace-wrap {
+    display: none;
+    flex: 1;
+    position: relative;
+  }
+  .workspace-wrap.active { display: flex; flex-direction: column; }
+
+  .blockly-div {
+    flex: 1;
+  }
+
+  .ws-controls {
+    display: flex;
+    gap: 8px;
+    padding: 6px 8px;
+    background: #2d2d2d;
+    border-top: 1px solid #444;
+    flex-shrink: 0;
+  }
+  .ws-controls button {
+    padding: 4px 12px;
+    background: #3c3c3c;
+    color: #d4d4d4;
+    border: 1px solid #555;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+  }
+  .ws-controls button:hover { background: #4a4a4a; }
+  .ws-controls input[type=file] { display: none; }
+
+  /* ── Right: Form panel ── */
+  #form-panel {
+    flex: 1;
+    overflow-y: auto;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .field-row {
+    display: flex;
+    gap: 12px;
+  }
+  .field-group {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    flex: 1;
+  }
+  label {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #888;
+    font-weight: 600;
+  }
+  select, input[type=text], textarea {
+    background: #2d2d2d;
+    color: #d4d4d4;
+    border: 1px solid #555;
+    border-radius: 4px;
+    padding: 6px 8px;
+    font-size: 13px;
+    font-family: inherit;
+    resize: vertical;
+    width: 100%;
+  }
+  select:focus, input[type=text]:focus, textarea:focus {
+    outline: none;
+    border-color: #0078d4;
+  }
+
+  /* ── Collapsible sections ── */
+  .section-header {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+    padding: 8px 0 4px;
+    border-top: 1px solid #333;
+    user-select: none;
+    color: #aaa;
+    font-weight: 600;
+    font-size: 12px;
+  }
+  .section-header:hover { color: #fff; }
+  .section-header .chevron {
+    font-size: 10px;
+    transition: transform 0.15s;
+  }
+  .section-header.open .chevron { transform: rotate(90deg); }
+  .section-body { display: none; }
+  .section-body.open { display: block; }
+
+  .criterion-row {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    margin-bottom: 8px;
+  }
+  .criterion-label {
+    font-size: 11px;
+    color: #888;
+    font-weight: 600;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+  .type-badge {
+    font-size: 10px;
+    background: #0078d4;
+    color: #fff;
+    padding: 1px 6px;
+    border-radius: 8px;
+    text-transform: none;
+    font-weight: normal;
+  }
+
+  .score-inputs {
+    display: flex;
+    gap: 8px;
+  }
+  .score-inputs .score-group {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  .score-inputs label {
+    font-size: 10px;
+    color: #666;
+  }
+
+  /* ── Test panel ── */
+  #test-panel {
+    flex-shrink: 0;
+    border-top: 2px solid #444;
+    background: #252526;
+    display: flex;
+    flex-direction: column;
+    max-height: 300px;
+  }
+  #test-bar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 12px;
+    border-bottom: 1px solid #333;
+    flex-shrink: 0;
+  }
+  #test-bar label { color: #888; font-size: 11px; text-transform: uppercase; }
+  #model-select {
+    min-width: 180px;
+    padding: 4px 8px;
+    font-size: 12px;
+  }
+  #think-select { min-width: 160px; }
+  #test-btn {
+    padding: 5px 18px;
+    background: #0078d4;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+  }
+  #test-btn:hover { background: #005fa3; }
+  #test-btn:disabled { opacity: 0.5; cursor: default; }
+  #test-btn.loading { background: #555; }
+  #test-time { font-size: 11px; color: #666; margin-left: auto; }
+
+  #test-output {
+    flex: 1;
+    overflow-y: auto;
+    padding: 10px 12px;
+    font-size: 13px;
+    line-height: 1.55;
+    white-space: pre-wrap;
+    color: #d4d4d4;
+  }
+  #test-output .thinking-block {
+    color: #888;
+    font-style: italic;
+    font-size: 12px;
+    border-left: 3px solid #444;
+    padding-left: 8px;
+    margin-bottom: 8px;
+  }
+  #test-output .error { color: #f44; }
+  #test-output .placeholder { color: #555; }
+
+  /* ── Save bar ── */
+  #save-bar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 12px;
+    background: #2d2d2d;
+    border-top: 1px solid #444;
+    flex-shrink: 0;
+  }
+  #save-btn {
+    padding: 7px 22px;
+    background: #2ea043;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+  }
+  #save-btn:hover { background: #26883a; }
+  #save-btn:disabled { opacity: 0.4; cursor: default; }
+  #save-status { font-size: 12px; color: #888; }
+  #save-status.ok  { color: #4ec94e; }
+  #save-status.err { color: #f44; }
+</style>
+</head>
+<body>
+
+<!-- Blockly toolbox (hidden) -->
+<xml id="toolbox" style="display:none"></xml>
+
+<!-- Top bar -->
+<div id="topbar">
+  <h1>Question Builder</h1>
+  <span id="next-id-badge">EX??</span>
+</div>
+
+<!-- Main content -->
+<div id="main">
+
+  <!-- LEFT: Blockly workspace -->
+  <div id="blockly-panel">
+    <div id="attempt-tabs">
+      <!-- tabs injected by JS -->
+      <button id="add-attempt-btn" title="Add attempt">+</button>
+    </div>
+    <!-- workspace wraps injected by JS -->
+  </div>
+
+  <!-- RIGHT: Authoring form -->
+  <div id="form-panel">
+
+    <!-- Row 1: type + category + assignment -->
+    <div class="field-row">
+      <div class="field-group" style="max-width:185px">
+        <label>Question Type</label>
+        <select id="question-type">
+          <option value="debugging">debugging</option>
+          <option value="debugging_iterative">debugging_iterative</option>
+          <option value="conceptual">conceptual</option>
+          <option value="optimization">optimization</option>
+        </select>
+      </div>
+      <div class="field-group" style="max-width:185px">
+        <label>Assignment</label>
+        <select id="assignment-select">
+          <option value="">Loading…</option>
+        </select>
+      </div>
+      <div class="field-group">
+        <label>Bug / Topic Category (snake_case)</label>
+        <input type="text" id="bug-category" placeholder="e.g. missing_forever_loop">
+      </div>
+    </div>
+
+    <!-- Student question -->
+    <div class="field-group">
+      <label>Student Question</label>
+      <textarea id="student-question" rows="4"
+        placeholder="The exact question text the student submitted…"></textarea>
+    </div>
+
+    <!-- Evaluator notes -->
+    <div class="field-group">
+      <label>Evaluator Notes</label>
+      <textarea id="evaluator-notes" rows="5"
+        placeholder="Root cause, what a good response looks like, traps to watch for…"></textarea>
+    </div>
+
+    <!-- Entry-specific overrides -->
+    <div>
+      <div class="section-header" id="entry-specific-header">
+        <span class="chevron">▶</span> Entry-Specific Overrides
+        <span style="font-size:11px;color:#666;font-weight:normal">(optional — leave blank to omit)</span>
+      </div>
+      <div class="section-body" id="entry-specific-body">
+        <!-- injected by JS -->
+      </div>
+    </div>
+
+    <!-- Scoring guide overrides -->
+    <div>
+      <div class="section-header" id="scoring-overrides-header">
+        <span class="chevron">▶</span> Scoring Guide Overrides
+        <span style="font-size:11px;color:#666;font-weight:normal">(optional — all 3 levels required to save)</span>
+      </div>
+      <div class="section-body" id="scoring-overrides-body">
+        <!-- injected by JS -->
+      </div>
+    </div>
+
+  </div><!-- /form-panel -->
+</div><!-- /main -->
+
+<!-- Test panel -->
+<div id="test-panel">
+  <div id="test-bar">
+    <label>Model</label>
+    <select id="model-select">
+      <option value="">Loading models…</option>
+    </select>
+    <label>Thinking</label>
+    <select id="think-select" style="font-size:12px;padding:4px 8px;">
+      <option value="default">Default (model decides)</option>
+      <option value="disabled">Disabled</option>
+    </select>
+    <button id="test-btn">▶ Test</button>
+    <span id="test-time"></span>
+  </div>
+  <div id="test-output"><span class="placeholder">Response will appear here…</span></div>
+</div>
+
+<!-- Save bar -->
+<div id="save-bar">
+  <button id="save-btn" disabled>💾 Save as EX??</button>
+  <span id="save-status"></span>
+</div>
+
+<!-- Blockly injection XML (toolbox) -->
+<xml id="toolboxXml" style="display:none"></xml>
+
+<script>
+// ── Constants ────────────────────────────────────────────────────────────────
+const UNIVERSAL_CRITERIA = [
+  "conciseness","vocabulary","accuracy","formatting","tone","actionability","targetedness"
+];
+const TYPE_SPECIFIC_MAP = {
+  debugging:           "hint_not_solution",
+  debugging_iterative: "acknowledges_progression",
+  conceptual:          "conceptual_clarity",
+  optimization:        "builds_on_success",
+};
+
+// ── State ────────────────────────────────────────────────────────────────────
+let nextId       = "EX??";
+let systemPrompt = "";
+let workspaces   = [];   // [{id, ws, dom}]  one per attempt
+let activeTab    = 0;
+
+// ── Blockly toolbox loading ──────────────────────────────────────────────────
+async function loadToolbox() {
+  const resp = await fetch("/VEXBlockly.xml");
+  return await resp.text();
+}
+
+// ── Workspace management ─────────────────────────────────────────────────────
+function createWorkspace(idx) {
+  const panel   = document.getElementById("blockly-panel");
+  const tabsDiv = document.getElementById("attempt-tabs");
+
+  // Create workspace wrapper
+  const wrap = document.createElement("div");
+  wrap.className = "workspace-wrap";
+  wrap.id = `ws-wrap-${idx}`;
+  wrap.innerHTML = `
+    <div class="blockly-div" id="blockly-div-${idx}"></div>
+    <div class="ws-controls">
+      <button onclick="exportXML(${idx})">Export XML</button>
+      <button onclick="document.getElementById('load-xml-${idx}').click()">Load XML</button>
+      <input type="file" id="load-xml-${idx}" accept=".xml" onchange="loadXML(${idx}, this)">
+    </div>`;
+  panel.appendChild(wrap);
+
+  // Inject Blockly
+  const toolboxXmlText = document.getElementById("_toolbox_xml").textContent;
+  const ws = Blockly.inject(`blockly-div-${idx}`, {
+    toolbox: toolboxXmlText,
+    scrollbars: true,
+    trashcan: true,
+    theme: Blockly.Themes ? Blockly.Theme.defineTheme("dark_vex", {
+      base: Blockly.Themes.Classic,
+      componentStyles: {
+        workspaceBackgroundColour: "#1e1e1e",
+        toolboxBackgroundColour: "#252526",
+        toolboxForegroundColour: "#d4d4d4",
+        flyoutBackgroundColour: "#2d2d2d",
+        flyoutForegroundColour: "#d4d4d4",
+        flyoutOpacity: 1,
+        scrollbarColour: "#555",
+        insertionMarkerColour: "#ffffff",
+      }
+    }) : undefined,
+  });
+
+  workspaces.push({ idx, ws, wrap });
+  addTab(idx);
+  setActiveTab(idx);
+  return ws;
+}
+
+function addTab(idx) {
+  const tabsDiv = document.getElementById("attempt-tabs");
+  const addBtn  = document.getElementById("add-attempt-btn");
+  const isIterative = document.getElementById("question-type").value === "debugging_iterative";
+
+  const tab = document.createElement("div");
+  tab.className = "attempt-tab";
+  tab.id = `tab-${idx}`;
+  tab.dataset.idx = idx;
+  tab.innerHTML = isIterative
+    ? `Attempt ${workspaces.length} <span class="close-btn" onclick="removeAttempt(${idx}, event)">×</span>`
+    : `Code`;
+  tab.onclick = () => setActiveTab(idx);
+  tabsDiv.insertBefore(tab, addBtn);
+}
+
+function setActiveTab(idx) {
+  activeTab = idx;
+  document.querySelectorAll(".attempt-tab").forEach(t => {
+    t.classList.toggle("active", parseInt(t.dataset.idx) === idx);
+  });
+  workspaces.forEach(({idx: i, wrap}) => {
+    wrap.classList.toggle("active", i === idx);
+    if (i === idx) {
+      // Blockly needs a resize event when made visible
+      setTimeout(() => {
+        try { Blockly.svgResize(workspaces.find(w => w.idx === i).ws); } catch(e) {}
+      }, 50);
+    }
+  });
+}
+
+function removeAttempt(idx, evt) {
+  evt.stopPropagation();
+  if (workspaces.length <= 1) return;
+  const entry = workspaces.find(w => w.idx === idx);
+  if (!entry) return;
+  entry.ws.dispose();
+  entry.wrap.remove();
+  document.getElementById(`tab-${idx}`)?.remove();
+  workspaces = workspaces.filter(w => w.idx !== idx);
+  rebuildTabLabels();
+  setActiveTab(workspaces[0].idx);
+  updateAddBtn();
+  validateSaveBtn();
+}
+
+function rebuildTabLabels() {
+  const isIterative = document.getElementById("question-type").value === "debugging_iterative";
+  workspaces.forEach(({idx}, i) => {
+    const tab = document.getElementById(`tab-${idx}`);
+    if (!tab) return;
+    const closeHtml = workspaces.length > 1
+      ? `<span class="close-btn" onclick="removeAttempt(${idx}, event)">×</span>` : "";
+    tab.innerHTML = isIterative ? `Attempt ${i+1} ${closeHtml}` : `Code ${closeHtml}`;
+  });
+}
+
+function updateAddBtn() {
+  const isIterative = document.getElementById("question-type").value === "debugging_iterative";
+  const btn = document.getElementById("add-attempt-btn");
+  btn.disabled = !isIterative || workspaces.length >= 3;
+  btn.style.display = isIterative ? "" : "none";
+}
+
+// ── XML export / import ──────────────────────────────────────────────────────
+function exportXML(idx) {
+  const entry = workspaces.find(w => w.idx === idx);
+  if (!entry) return;
+  const xml  = Blockly.Xml.workspaceToDom(entry.ws);
+  const text = Blockly.Xml.domToPrettyText(xml);
+  const blob = new Blob([text], {type: "application/xml"});
+  const a    = document.createElement("a");
+  a.href     = URL.createObjectURL(blob);
+  a.download = `VEX_attempt${idx}.xml`;
+  a.click();
+}
+
+function loadXML(idx, input) {
+  const file = input.files[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = e => {
+    const entry = workspaces.find(w => w.idx === idx);
+    if (!entry) return;
+    try {
+      const xml = Blockly.Xml.textToDom(e.target.result);
+      entry.ws.clear();
+      Blockly.Xml.domToWorkspace(xml, entry.ws);
+    } catch(err) {
+      alert("Failed to load XML: " + err.message);
+    }
+  };
+  reader.readAsText(file);
+  input.value = "";
+}
+
+// ── Form helpers ─────────────────────────────────────────────────────────────
+function currentCriteria() {
+  const typeSpecific = TYPE_SPECIFIC_MAP[document.getElementById("question-type").value] || "hint_not_solution";
+  return [...UNIVERSAL_CRITERIA, typeSpecific];
+}
+
+function buildEntrySpecificSection() {
+  const body = document.getElementById("entry-specific-body");
+  body.innerHTML = "";
+  const criteria = currentCriteria();
+  const typeSpecific = criteria[criteria.length - 1];
+  criteria.forEach(cname => {
+    const isTs = cname === typeSpecific;
+    const row = document.createElement("div");
+    row.className = "criterion-row";
+    row.innerHTML = `
+      <div class="criterion-label">
+        ${cname} ${isTs ? '<span class="type-badge">type-specific</span>' : ""}
+      </div>
+      <textarea id="es-${cname}" rows="2" style="font-size:12px"
+        placeholder="Optional — leave blank to omit from question.yaml"></textarea>`;
+    body.appendChild(row);
+  });
+}
+
+function buildScoringOverridesSection() {
+  const body = document.getElementById("scoring-overrides-body");
+  body.innerHTML = "";
+  const criteria = currentCriteria();
+  const typeSpecific = criteria[criteria.length - 1];
+  criteria.forEach(cname => {
+    const isTs = cname === typeSpecific;
+    const row = document.createElement("div");
+    row.className = "criterion-row";
+    row.innerHTML = `
+      <div class="criterion-label">
+        ${cname} ${isTs ? '<span class="type-badge">type-specific</span>' : ""}
+      </div>
+      <div class="score-inputs">
+        <div class="score-group">
+          <label>2 pts (full credit)</label>
+          <textarea id="sg-${cname}-2" rows="2" style="font-size:12px"
+            placeholder="Leave all 3 blank to use template default"></textarea>
+        </div>
+        <div class="score-group">
+          <label>1 pt (partial)</label>
+          <textarea id="sg-${cname}-1" rows="2" style="font-size:12px"></textarea>
+        </div>
+        <div class="score-group">
+          <label>0 pts (no credit)</label>
+          <textarea id="sg-${cname}-0" rows="2" style="font-size:12px"></textarea>
+        </div>
+      </div>`;
+    body.appendChild(row);
+  });
+}
+
+function refreshFormForType() {
+  buildEntrySpecificSection();
+  buildScoringOverridesSection();
+  updateAddBtn();
+  rebuildTabLabels();
+
+  const isIterative = document.getElementById("question-type").value === "debugging_iterative";
+  // If switching away from iterative and we have > 1 workspace, collapse to 1
+  if (!isIterative && workspaces.length > 1) {
+    const keep = workspaces[0].idx;
+    [...workspaces].slice(1).forEach(w => {
+      w.ws.dispose();
+      w.wrap.remove();
+      document.getElementById(`tab-${w.idx}`)?.remove();
+    });
+    workspaces = [workspaces[0]];
+    setActiveTab(keep);
+  }
+  validateSaveBtn();
+}
+
+// ── Collapsible sections ──────────────────────────────────────────────────────
+function initCollapsibles() {
+  ["entry-specific", "scoring-overrides"].forEach(id => {
+    const header = document.getElementById(`${id}-header`);
+    const body   = document.getElementById(`${id}-body`);
+    header.addEventListener("click", () => {
+      header.classList.toggle("open");
+      body.classList.toggle("open");
+    });
+  });
+}
+
+// ── Save validation ───────────────────────────────────────────────────────────
+function validateSaveBtn() {
+  const type       = document.getElementById("question-type").value;
+  const assignment = document.getElementById("assignment-select").value;
+  const category   = document.getElementById("bug-category").value.trim();
+  const question   = document.getElementById("student-question").value.trim();
+  const notes      = document.getElementById("evaluator-notes").value.trim();
+  const allWsPopulated = workspaces.every(({ws}) => ws.getAllBlocks().length > 0);
+  const ok = type && assignment && category && question && notes && allWsPopulated && workspaces.length > 0;
+  const saveBtn = document.getElementById("save-btn");
+  saveBtn.disabled = !ok;
+  saveBtn.textContent = `💾 Save as ${nextId}`;
+}
+
+// ── Models ───────────────────────────────────────────────────────────────────
+async function loadModels() {
+  const sel = document.getElementById("model-select");
+  try {
+    const resp = await fetch("/api/models");
+    const data = await resp.json();
+    if (data.error || !data.models.length) {
+      sel.innerHTML = '<option value="">No models found (is Ollama running?)</option>';
+      return;
+    }
+    sel.innerHTML = data.models
+      .map(m => `<option value="${m}">${m}</option>`)
+      .join("");
+  } catch(e) {
+    sel.innerHTML = '<option value="">Could not reach Ollama</option>';
+  }
+}
+
+// ── Config ───────────────────────────────────────────────────────────────────
+async function loadConfig() {
+  const resp = await fetch("/api/config");
+  const data = await resp.json();
+  nextId       = data.next_id || "EX??";
+  systemPrompt = data.system_prompt || "";
+  document.getElementById("next-id-badge").textContent = nextId;
+
+  // Populate assignment dropdown
+  const sel = document.getElementById("assignment-select");
+  const assignments = data.assignments || [];
+  if (assignments.length) {
+    sel.innerHTML = assignments
+      .map(a => `<option value="${a}"${a === data.default_assignment ? " selected" : ""}>${a}</option>`)
+      .join("");
+  } else {
+    sel.innerHTML = '<option value="">No assignments found</option>';
+  }
+
+  validateSaveBtn();
+}
+
+// ── Test ─────────────────────────────────────────────────────────────────────
+async function runTest() {
+  const btn     = document.getElementById("test-btn");
+  const output  = document.getElementById("test-output");
+  const timeEl  = document.getElementById("test-time");
+  const model   = document.getElementById("model-select").value;
+  const think   = document.getElementById("think-select").value;
+  const question = document.getElementById("student-question").value.trim();
+
+  if (!model) { alert("No model selected."); return; }
+  if (!question) { alert("Enter a student question first."); return; }
+
+  const xmlBlocks = workspaces.map(({ws}) => {
+    const dom = Blockly.Xml.workspaceToDom(ws);
+    return Blockly.Xml.domToText(dom);
+  });
+
+  btn.disabled = true;
+  btn.classList.add("loading");
+  btn.textContent = "Running…";
+  output.innerHTML = '<span class="placeholder">Waiting for response…</span>';
+  timeEl.textContent = "";
+
+  try {
+    const assignment = document.getElementById("assignment-select").value;
+    const resp = await fetch("/api/test", {
+      method: "POST",
+      headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({model, think, assignment, student_question: question, xml_blocks: xmlBlocks}),
+    });
+    const data = await resp.json();
+    if (data.error) {
+      output.innerHTML = `<span class="error">Error: ${escHtml(data.error)}</span>`;
+    } else {
+      let html = "";
+      if (data.thinking_text) {
+        html += `<div class="thinking-block">[Thinking]\n${escHtml(data.thinking_text)}</div>`;
+      }
+      html += escHtml(data.response_text);
+      output.innerHTML = html;
+      timeEl.textContent = `${data.elapsed_s}s`;
+    }
+  } catch(e) {
+    output.innerHTML = `<span class="error">Request failed: ${escHtml(e.message)}</span>`;
+  } finally {
+    btn.disabled = false;
+    btn.classList.remove("loading");
+    btn.textContent = "▶ Test";
+  }
+}
+
+// ── Save ─────────────────────────────────────────────────────────────────────
+async function saveQuestion() {
+  const statusEl = document.getElementById("save-status");
+  statusEl.textContent = "Saving…";
+  statusEl.className = "";
+
+  const criteria = currentCriteria();
+  const entrySpecific = {};
+  criteria.forEach(c => {
+    const v = document.getElementById(`es-${c}`)?.value?.trim() || "";
+    if (v) entrySpecific[c] = v;
+  });
+
+  const scoringOverrides = {};
+  criteria.forEach(c => {
+    const v2 = document.getElementById(`sg-${c}-2`)?.value?.trim() || "";
+    const v1 = document.getElementById(`sg-${c}-1`)?.value?.trim() || "";
+    const v0 = document.getElementById(`sg-${c}-0`)?.value?.trim() || "";
+    if (v2 && v1 && v0) scoringOverrides[c] = {"2": v2, "1": v1, "0": v0};
+  });
+
+  const xmlBlocks = workspaces.map(({ws}) => {
+    const dom = Blockly.Xml.workspaceToDom(ws);
+    return Blockly.Xml.domToPrettyText(dom);
+  });
+
+  const payload = {
+    next_id:                document.getElementById("next-id-badge").textContent,
+    question_type:          document.getElementById("question-type").value,
+    assignment:             document.getElementById("assignment-select").value,
+    bug_category:           document.getElementById("bug-category").value.trim(),
+    student_question:       document.getElementById("student-question").value.trim(),
+    evaluator_notes:        document.getElementById("evaluator-notes").value.trim(),
+    entry_specific:         entrySpecific,
+    scoring_guide_overrides: scoringOverrides,
+    xml_blocks:             xmlBlocks,
+  };
+
+  try {
+    const resp = await fetch("/api/save", {
+      method: "POST",
+      headers: {"Content-Type": "application/json"},
+      body: JSON.stringify(payload),
+    });
+    const data = await resp.json();
+    if (data.error) {
+      statusEl.textContent = "Error: " + data.error;
+      statusEl.className = "err";
+    } else {
+      const buildLine = data.build_output || "";
+      statusEl.textContent = `Saved to ${data.saved_path.split("/").slice(-2).join("/")}  |  ${buildLine}`;
+      statusEl.className = "ok";
+      // Refresh config to get new next_id
+      await loadConfig();
+      // Reset form for next question
+      resetForm();
+    }
+  } catch(e) {
+    statusEl.textContent = "Request failed: " + e.message;
+    statusEl.className = "err";
+  }
+}
+
+function resetForm() {
+  document.getElementById("bug-category").value = "";
+  document.getElementById("student-question").value = "";
+  document.getElementById("evaluator-notes").value = "";
+  // Clear all workspace blocks
+  workspaces.forEach(({ws}) => ws.clear());
+  // Collapse to single workspace if iterative had multiple
+  if (workspaces.length > 1) {
+    const keep = workspaces[0].idx;
+    [...workspaces].slice(1).forEach(w => {
+      w.ws.dispose();
+      w.wrap.remove();
+      document.getElementById(`tab-${w.idx}`)?.remove();
+    });
+    workspaces = [workspaces[0]];
+    setActiveTab(keep);
+  }
+  buildEntrySpecificSection();
+  buildScoringOverridesSection();
+  validateSaveBtn();
+}
+
+// ── Utility ───────────────────────────────────────────────────────────────────
+function escHtml(s) {
+  return String(s)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;");
+}
+
+// ── Init ─────────────────────────────────────────────────────────────────────
+let _tabCounter = 0;
+
+function nextTabIdx() { return _tabCounter++; }
+
+document.addEventListener("DOMContentLoaded", async () => {
+  // Load toolbox XML from server
+  const toolboxText = await (await fetch("/VEXBlockly.xml")).text();
+  const placeholder = document.createElement("script");
+  placeholder.id = "_toolbox_xml";
+  placeholder.type = "text/plain";
+  placeholder.textContent = toolboxText;
+  document.head.appendChild(placeholder);
+
+  // Create initial workspace
+  createWorkspace(nextTabIdx());
+  updateAddBtn();
+
+  // Build form sections
+  buildEntrySpecificSection();
+  buildScoringOverridesSection();
+
+  // Collapsibles
+  initCollapsibles();
+
+  // Load config and models
+  await Promise.all([loadConfig(), loadModels()]);
+
+  // Wire up event listeners
+  document.getElementById("question-type").addEventListener("change", refreshFormForType);
+  document.getElementById("add-attempt-btn").addEventListener("click", () => {
+    createWorkspace(nextTabIdx());
+    rebuildTabLabels();
+    updateAddBtn();
+    validateSaveBtn();
+  });
+  document.getElementById("test-btn").addEventListener("click", runTest);
+  document.getElementById("save-btn").addEventListener("click", saveQuestion);
+
+  // Validate save on any input change
+  ["question-type","bug-category","student-question","evaluator-notes"].forEach(id => {
+    document.getElementById(id).addEventListener("input", validateSaveBtn);
+  });
+
+  // Resize Blockly when window resizes
+  window.addEventListener("resize", () => {
+    const active = workspaces.find(w => w.idx === activeTab);
+    if (active) try { Blockly.svgResize(active.ws); } catch(e) {}
+  });
+});
+</script>
+
+</body>
+</html>

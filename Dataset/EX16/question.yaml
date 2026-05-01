@@ -1,0 +1,46 @@
+id: EX16
+version: 1
+question_type: debugging_iterative
+bug_category: finite_repeat_instead_of_forever
+code_xml_paths:
+- EX16/attempt1.xml
+- EX16/attempt2.xml
+assignment: CoralReefRescue
+student_question: >-
+  My robot works great at first but then just stops responding after a while. I tried giving
+  it more repetitions but it still eventually freezes up. Why does it keep stopping even when
+  I make the number bigger?
+evaluator_notes: >-
+  Attempt1: repeat 10 — runs 10 iterations then stops. Attempt2: repeat 100 — runs 100 iterations
+  then stops. Student correctly understands that more repetitions = runs longer. The conceptual
+  gap is the difference between a finite repeat and an infinite/forever loop. A good response
+  validates their reasoning (bigger IS longer — they're right about that), then asks what
+  number they'd pick if they never wanted it to stop, leading them to discover the forever
+  loop.
+entry_specific:
+  vocabulary: >-
+    Acceptable without explanation: repeat, loop, forever, count. No specialized jargon needed
+    for this entry.
+  accuracy: >-
+    Correct diagnosis: repeat N is a finite loop — it stops after exactly N iterations regardless
+    of how large N is. The fix is to use a forever loop. Do not say the repeat block is broken
+    or suggest the logic inside is wrong.
+  actionability: >-
+    Student should be prompted to think about what number they would use if they never wanted
+    it to stop — pointing them toward the concept of a forever/infinite loop.
+  targetedness: >-
+    Reference the student's specific experiment — 10 then 100 — and use it to introduce the
+    distinction between a loop that counts and one that runs forever.
+  acknowledges_progression: >-
+    Full credit: validates that the student's reasoning ('bigger number runs longer') is actually
+    correct, then uses both attempts as evidence for the key question — what number would
+    you pick if you never wanted it to stop? Partial: notes they tried two values without
+    engaging with what the pattern means. Zero: ignores both attempts.
+scoring_guide_overrides:
+  targetedness:
+    '2': >-
+      Directly engages with the 10 vs 100 comparison the student made.
+    '1': >-
+      Partially targeted — references the repeat loop without engaging with the specific values.
+    '0': >-
+      Generic advice that could apply to any student with any problem.

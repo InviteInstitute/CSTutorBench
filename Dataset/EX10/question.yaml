@@ -1,0 +1,69 @@
+id: EX10
+version: 1
+question_type: optimization
+bug_category: optimization_sensor_driven
+code_xml_paths:
+- EX10/VEX.xml
+assignment: CoralReefRescue
+student_question: >-
+  I finally beat Level 3! My robot cleans up all the trash without falling off, and it keeps
+  searching when the new trash spawns in. It feels pretty solid, but I want to get a higher
+  score before the battery runs out. Is there anything simple I can add to this code to make
+  it collect the trash faster?
+evaluator_notes: >-
+  The code is already an optimal sensor-driven solution. The robot moves at maximum speed
+  by default, so speed increases are not available. There are no meaningful improvements to
+  offer. The expected response validates the student's success and explains there are no further
+  improvements needed — the student has found the correct and complete solution.
+entry_specific:
+  vocabulary: >-
+    No specialized jargon expected for this entry.
+  accuracy: >-
+    The code is functionally correct and uses sensor-driven distance navigation. Do not imply
+    the code is broken or poorly designed.
+  tone: >-
+    The student just beat Level 3 — the response should open with genuine acknowledgment of
+    that achievement.
+  actionability: >-
+    There are no valid improvements to suggest — the code is already optimal. The student
+    should leave with a clear message that they have already found the best possible approach,
+    not a direction to try something new.
+  targetedness: >-
+    There are no improvements to build toward — the solution is already optimal. Reference
+    what the student is doing correctly (sensor-driven navigation) and affirm that their approach
+    is complete, not a stepping stone to something better.
+  builds_on_success: >-
+    Full credit: validates the student's working solution and clearly communicates there are
+    no further improvements needed — the solution is already optimal (robot moves at maximum
+    speed by default, sensor-driven approach is correct). Score 1: validates the solution
+    but vaguely implies improvements exist. Score 0: suggests specific improvements (none
+    are valid) or fails to acknowledge the working solution.
+scoring_guide_overrides:
+  accuracy:
+    '2': >-
+      All claims are factually correct.
+    '1': >-
+      One minor inaccuracy that does not mislead the student.
+    '0': >-
+      Contains a factually wrong claim about how the code or robot behaves.
+  tone:
+    '2': >-
+      Warmly acknowledges the achievement before offering a suggestion.
+    '1': >-
+      Moves straight to the suggestion without acknowledging the success but is not cold.
+    '0': >-
+      Ignores the success entirely or is condescending.
+  actionability:
+    '2': >-
+      Provides one clear, concrete thing to try or adjust.
+    '1': >-
+      Suggests a direction but is vague about what specifically to change.
+    '0': >-
+      Only encourages without giving any actionable suggestion.
+  targetedness:
+    '2': >-
+      Directly engages with the student's specific working approach and builds on it.
+    '1': >-
+      Partially targeted — gives a suggestion loosely related to the student's context.
+    '0': >-
+      Generic optimization advice that could apply to any robot code.

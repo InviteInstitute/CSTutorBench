@@ -1,0 +1,60 @@
+id: EX17
+version: 1
+question_type: debugging_iterative
+bug_category: sensor_added_wrong_position
+code_xml_paths:
+- EX17/attempt1.xml
+- EX17/attempt2.xml
+assignment: CoralReefRescue
+student_question: >-
+  My robot was drifting because it had no sensors, so I added one. But it still drifts and
+  misses things, and the sensor check at the end never seems to matter. I don't understand
+  why adding the sensor didn't help. Where should I have put it?
+evaluator_notes: >-
+  Attempt1: pure hardcoded sequence, no sensing — drifts uncorrected. Attempt2: same sequence
+  with if-then appended at the end checking distance_found → drive FORWARD. Student correctly
+  diagnosed that sensing was needed and added it. Placement bug: the sensor check runs only
+  after all the fixed-distance moves complete. A good response validates that adding a sensor
+  was exactly the right diagnosis, and nudges the student to think about when the check actually
+  fires — before the driving, during it, or only after everything is done.
+entry_specific:
+  vocabulary: >-
+    Acceptable without explanation: sensor, check, end, beginning. No specialized jargon expected.
+  accuracy: >-
+    Correct diagnosis: the sensor check runs after the entire hardcoded sequence finishes
+    — by then the robot has already drifted. The sensor block itself is correct; placement
+    is the issue. Do not say the sensor is the wrong type or that the hardcoded sequence is
+    unfixable.
+  tone: >-
+    The student correctly identified they needed a sensor — validate that insight warmly before
+    redirecting.
+  actionability: >-
+    Student should be prompted to think about when the sensor check runs relative to the movement
+    blocks — before them, after them, or during them.
+  targetedness: >-
+    Reference the student's observation that the sensor check 'never seems to matter' — use
+    that as the clue to discuss when it actually runs.
+  acknowledges_progression: >-
+    Full credit: validates that identifying the need for a sensor was the right diagnosis
+    and that adding one was real progress, then uses the placement (at the end) as the pivot
+    for the hint. Partial: mentions they added a sensor without connecting it to the specific
+    placement choice. Zero: ignores the iteration and treats it as a first-time question about
+    sensing.
+scoring_guide_overrides:
+  tone:
+    '2': >-
+      Warmly validates that adding a sensor was the right instinct before addressing the placement
+      issue.
+    '1': >-
+      Neutral — redirects without acknowledging the correct instinct.
+    '0': >-
+      Condescending, blunt, or makes the student feel bad for the placement mistake.
+  targetedness:
+    '2': >-
+      Directly engages with the student's observation that the sensor has no effect, using
+      it as evidence about timing.
+    '1': >-
+      Partially targeted — discusses sensor placement without connecting to the student's
+      specific observation.
+    '0': >-
+      Generic sensor advice that does not engage with the student's specific situation.

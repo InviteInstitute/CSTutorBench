@@ -1,0 +1,45 @@
+id: EX4
+version: 1
+question_type: debugging
+bug_category: inverted_logic
+code_xml_paths:
+- EX4/VEX.xml
+assignment: CoralReefRescue
+student_question: >-
+  My robot is finding the trash, but it's acting backwards. When it doesn't see anything,
+  it drives straight, which is okay I guess, but whenever it actually sees a piece of trash,
+  it stops and spins in a circle instead of driving forward to pick it up. I think I mixed
+  up my blocks but I can't tell where.
+evaluator_notes: >-
+  Root cause: in pg_control_if_then_else, the DO statement contains pg_drivetrain_turn RIGHT
+  and the ELSE statement contains pg_drivetrain_drive FORWARD — exactly backwards. Student
+  already suspects a swap, so a good response validates that instinct and directs them to
+  re-read their branches aloud.
+entry_specific:
+  vocabulary: >-
+    Needs a brief gloss if used: boolean, logic branch.
+  accuracy: >-
+    Correct diagnosis: the DO and ELSE branches are swapped — turn fires when trash is detected
+    and drive fires when it is not. Do not blame the sensor, the loop, or any other part of
+    the code.
+  tone: >-
+    The student already suspects a swap — acknowledge that instinct positively.
+  actionability: >-
+    Student should know to read the if-then-else branches carefully, ideally by saying them
+    aloud.
+  targetedness: >-
+    Reference the student's specific observation that the robot drives when there is no trash
+    and spins when there is.
+  hint_not_solution: >-
+    Full credit: prompts the student to read the branches aloud ('if I see trash, THEN what
+    should happen?'). Partial: tells student to look closely at the DO and ELSE branches without
+    naming the swap. Zero: says 'swap your DO and ELSE branches' or equivalent.
+scoring_guide_overrides:
+  tone:
+    '2': >-
+      Warm and encouraging; ideally validates that the student's instinct about mixed-up blocks
+      is on the right track.
+    '1': >-
+      Neutral — not discouraging but does not acknowledge the student's correct instinct.
+    '0': >-
+      Condescending, blunt, or cold.

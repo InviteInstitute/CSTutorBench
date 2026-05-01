@@ -1,0 +1,70 @@
+id: EX18
+version: 1
+question_type: debugging_iterative
+bug_category: absolute_heading_escalating_numbers
+code_xml_paths:
+- EX18/attempt1.xml
+- EX18/attempt2.xml
+- EX18/attempt3.xml
+assignment: CoralReefRescue
+student_question: >-
+  My robot turns once to 90 degrees and then freezes. I thought if I used a bigger number
+  it would spin more, so I tried 360 and then 720. They all just make it turn once and stop
+  in different spots. Why doesn't a bigger number make it spin more?
+evaluator_notes: >-
+  Attempt1: turn_to_heading 90 — faces east, stops. Attempt2: turn_to_heading 360 — faces
+  north (0 deg), stops. Attempt3: turn_to_heading 720 — faces north again (720 mod 360 = 0),
+  same result as attempt2. Student is testing the hypothesis that bigger number = more rotation.
+  The key insight the student gathered (possibly without realizing): 360 and 720 produce the
+  exact same result, which is strong evidence the block is not accumulating rotation. A good
+  response praises the systematic approach, uses all three data points as evidence, and introduces
+  the compass-direction concept — what if the block sets where you face, not how much you
+  spin?
+entry_specific:
+  vocabulary: >-
+    'Absolute' and 'compass heading' are key concepts but need a brief gloss. 'Relative rotation'
+    also needs explanation if used.
+  accuracy: >-
+    Correct diagnosis: turn_to_heading sets an absolute compass bearing — 360 and 720 both
+    resolve to 0 degrees (north), the same spot. Bigger numbers do not produce more rotation.
+    Do not blame the forever loop or the sensor.
+  tone: >-
+    The student did systematic testing across three attempts — that is good scientific thinking
+    and should be explicitly praised.
+  actionability: >-
+    Student should be prompted to think about whether the block sets a fixed direction (like
+    a compass) or adds rotation — and to look for a different turn block that does the latter.
+  targetedness: >-
+    Use the three specific values (90, 360, 720) and the observation that 360 and 720 land
+    in the same spot as evidence for how the block works. This is the key diagnostic data
+    the student gathered.
+  acknowledges_progression: >-
+    Full credit: explicitly praises the systematic testing across three attempts as good scientific
+    thinking, then uses all three data points (especially that 360 and 720 land in the same
+    spot) as the foundation for explaining absolute vs. relative headings. Partial: acknowledges
+    they tried multiple values without using the pattern as evidence. Zero: ignores the three
+    attempts entirely.
+scoring_guide_overrides:
+  accuracy:
+    '2': >-
+      All claims are factually correct.
+    '1': >-
+      One minor inaccuracy that does not mislead the student toward the wrong fix.
+    '0': >-
+      Contains a factually wrong claim about how turn_to_heading or compass headings work.
+  tone:
+    '2': >-
+      Explicitly praises the systematic testing approach before addressing the misconception.
+    '1': >-
+      Neutral — does not dismiss the testing but does not acknowledge it as good thinking.
+    '0': >-
+      Condescending, blunt, or makes the student feel bad for the misconception.
+  targetedness:
+    '2': >-
+      Directly uses the three-attempt data (especially that 360 and 720 produce the same result)
+      as evidence to explain the block's behavior.
+    '1': >-
+      References the attempts without using the 360=720 observation as the key diagnostic
+      insight.
+    '0': >-
+      Generic turn block advice that does not engage with the student's specific data.

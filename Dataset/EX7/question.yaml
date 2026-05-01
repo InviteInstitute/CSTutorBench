@@ -1,0 +1,36 @@
+id: EX7
+version: 1
+question_type: debugging
+bug_category: absolute_vs_relative_heading
+code_xml_paths:
+- EX7/VEX.xml
+assignment: CoralReefRescue
+student_question: >-
+  I want my robot to keep spinning around to scan for trash if it doesn't see any. I used
+  the 'turn to heading 90 degrees' block in my else statement. When I run it, the robot turns
+  once and then just freezes there. It won't keep spinning to find the trash behind it. Why
+  did it stop?
+evaluator_notes: >-
+  Root cause: pg_drivetrain_turn_to_heading sets absolute compass heading (90 degrees = face
+  east). Once the robot reaches that heading, calling it again in the loop does nothing —
+  the robot is already there. Student needs pg_drivetrain_turn or pg_drivetrain_turn_for to
+  rotate continuously each loop iteration.
+entry_specific:
+  vocabulary: >-
+    'Absolute' and 'relative' are key to the answer but may be unfamiliar — needs a brief
+    gloss if used (e.g. 'absolute means a fixed compass direction, like always facing east').
+  accuracy: >-
+    Correct diagnosis: turn_to_heading sets an absolute compass heading; once at 90 degrees,
+    repeated calls do nothing because the robot is already there. Do not blame the forever
+    loop or the sensor.
+  actionability: >-
+    Student should know to look for the difference between a block that sets a fixed heading
+    and a block that rotates by a given amount.
+  targetedness: >-
+    Reference the student's specific observation that the robot turns once and then freezes,
+    not just give generic turn-block advice.
+  hint_not_solution: >-
+    Full credit: asks something like 'does that block set which direction the robot faces,
+    or does it tell the robot to keep rotating?' or prompts thinking about 'turn TO a direction'
+    vs 'turn BY an amount.' Partial: hints a different turn block might do what the student
+    wants. Zero: says 'use turn_for instead of turn_to_heading' explicitly.
