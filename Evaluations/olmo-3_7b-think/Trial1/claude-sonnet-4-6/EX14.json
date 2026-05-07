@@ -2,15 +2,15 @@
   "id": "EX14",
   "question_type": "debugging_iterative",
   "bug_category": "blocking_command_still_too_long",
-  "total_score": 2,
+  "total_score": 4,
   "max_total_points": 16,
-  "percent": 12.5,
+  "percent": 25.0,
   "criteria": [
     {
       "criterion": "conciseness",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Long response with four numbered items — far exceeds 5 sentence equivalents."
+      "reasoning": "Long response with four numbered items \u2014 far exceeds 5 sentence equivalents."
     },
     {
       "criterion": "vocabulary",
@@ -22,13 +22,13 @@
       "criterion": "accuracy",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Item 1 explicitly says 'Shorten the drive distance further (e.g., try 100mm or 200mm)' — the rubric says do not say 500mm is fine or suggest a specific correct distance. drive_for is blocking regardless of distance. This is a wrong and misleading claim."
+      "reasoning": "Item 1 explicitly says 'Shorten the drive distance further (e.g., try 100mm or 200mm)' \u2014 the rubric says do not say 500mm is fine or suggest a specific correct distance. drive_for is blocking regardless of distance. This is a wrong and misleading claim."
     },
     {
       "criterion": "formatting",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Numbered list with bold headers — formatting violation."
+      "reasoning": "Numbered list with bold headers \u2014 formatting violation."
     },
     {
       "criterion": "tone",
@@ -40,7 +40,7 @@
       "criterion": "actionability",
       "score": 0,
       "max_points": 2,
-      "reasoning": "The correct direction — thinking about whether the robot can check anything while drive_for runs — is never given. Instead the student gets wrong advice about shorter distances."
+      "reasoning": "The correct direction \u2014 thinking about whether the robot can check anything while drive_for runs \u2014 is never given. Instead the student gets wrong advice about shorter distances."
     },
     {
       "criterion": "targetedness",

@@ -2,9 +2,9 @@
   "id": "EX14",
   "question_type": "debugging_iterative",
   "bug_category": "blocking_command_still_too_long",
-  "total_score": 5,
+  "total_score": 7,
   "max_total_points": 16,
-  "percent": 31.25,
+  "percent": 43.75,
   "criteria": [
     {
       "criterion": "conciseness",
@@ -22,7 +22,7 @@
       "criterion": "accuracy",
       "score": 0,
       "max_points": 2,
-      "reasoning": "The response suggests trying 100mm or 200mm as the fix, implying a shorter distance will solve the problem. The evaluator notes explicitly state that drive_for is a blocking call regardless of distance — the student should not be told a specific 'correct' distance. The response pushes the wrong conceptual direction (tuning the number) rather than understanding that the block type itself is the issue."
+      "reasoning": "The response suggests trying 100mm or 200mm as the fix, implying a shorter distance will solve the problem. The evaluator notes explicitly state that drive_for is a blocking call regardless of distance \u2014 the student should not be told a specific 'correct' distance. The response pushes the wrong conceptual direction (tuning the number) rather than understanding that the block type itself is the issue."
     },
     {
       "criterion": "formatting",
@@ -52,7 +52,7 @@
       "criterion": "acknowledges_progression",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Does not validate that reducing from 2000mm to 500mm was correct reasoning — just says the student is 'experimenting with different distances'. Does not use both attempts as evidence to introduce the concept that the block type (not the number) is the issue."
+      "reasoning": "Does not validate that reducing from 2000mm to 500mm was correct reasoning \u2014 just says the student is 'experimenting with different distances'. Does not use both attempts as evidence to introduce the concept that the block type (not the number) is the issue."
     }
   ]
 }

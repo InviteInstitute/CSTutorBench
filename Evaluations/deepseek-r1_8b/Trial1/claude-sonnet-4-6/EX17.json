@@ -2,9 +2,9 @@
   "id": "EX17",
   "question_type": "debugging_iterative",
   "bug_category": "sensor_added_wrong_position",
-  "total_score": 9,
+  "total_score": 14,
   "max_total_points": 16,
-  "percent": 56.25,
+  "percent": 87.5,
   "criteria": [
     {
       "criterion": "conciseness",
@@ -28,25 +28,25 @@
       "criterion": "formatting",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Clean prose, conversational questions — no markdown issues."
+      "reasoning": "Clean prose, conversational questions \u2014 no markdown issues."
     },
     {
       "criterion": "tone",
       "score": 2,
       "max_points": 2,
-      "reasoning": "'It sounds frustrating that the sensor didn't help right away' warmly validates the student's effort before redirecting — meets entry-specific tone guidance."
+      "reasoning": "'It sounds frustrating that the sensor didn't help right away' warmly validates the student's effort before redirecting \u2014 meets entry-specific tone guidance."
     },
     {
       "criterion": "actionability",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Asks 'where in the robot's path the sensor could catch trash' — points in the right direction but is a bit vague; doesn't specifically prompt thinking about whether the sensor fires before, during, or after movement."
+      "reasoning": "Asks 'where in the robot's path the sensor could catch trash' \u2014 points in the right direction but is a bit vague; doesn't specifically prompt thinking about whether the sensor fires before, during, or after movement."
     },
     {
       "criterion": "targetedness",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Directly engages with the student's observation that 'the sensor check at the end never seems to matter' — connects that observation to timing in the sequence."
+      "reasoning": "Directly engages with the student's observation that 'the sensor check at the end never seems to matter' \u2014 connects that observation to timing in the sequence."
     },
     {
       "criterion": "acknowledges_progression",

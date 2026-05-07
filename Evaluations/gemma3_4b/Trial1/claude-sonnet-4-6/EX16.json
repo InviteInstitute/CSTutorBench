@@ -2,9 +2,9 @@
   "id": "EX16",
   "question_type": "debugging_iterative",
   "bug_category": "finite_repeat_instead_of_forever",
-  "total_score": 6,
+  "total_score": 9,
   "max_total_points": 16,
-  "percent": 37.5,
+  "percent": 56.25,
   "criteria": [
     {
       "criterion": "conciseness",
@@ -22,7 +22,7 @@
       "criterion": "accuracy",
       "score": 1,
       "max_points": 2,
-      "reasoning": "The response references a 'forever loop (the pg_control_repeat block)' — this incorrectly calls the repeat block a 'forever loop'. The pg_control_repeat block is a finite repeat, not a forever loop. This is a factual error in naming, though the overall concept being discussed (the robot stops after finite repetitions) is in the right ballpark. Minor inaccuracy that does not fully mislead."
+      "reasoning": "The response references a 'forever loop (the pg_control_repeat block)' \u2014 this incorrectly calls the repeat block a 'forever loop'. The pg_control_repeat block is a finite repeat, not a forever loop. This is a factual error in naming, though the overall concept being discussed (the robot stops after finite repetitions) is in the right ballpark. Minor inaccuracy that does not fully mislead."
     },
     {
       "criterion": "formatting",

@@ -2,15 +2,15 @@
   "id": "EX13",
   "question_type": "debugging_iterative",
   "bug_category": "misplaced_forever_loop",
-  "total_score": 11,
+  "total_score": 13,
   "max_total_points": 16,
-  "percent": 68.75,
+  "percent": 81.25,
   "criteria": [
     {
       "criterion": "conciseness",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Two focused sentence equivalents — the specific instruction and its expected outcome — with no padding."
+      "reasoning": "Two focused sentence equivalents \u2014 the specific instruction and its expected outcome \u2014 with no padding."
     },
     {
       "criterion": "vocabulary",
@@ -40,7 +40,7 @@
       "criterion": "actionability",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Gives a very specific and correct instruction — move the forever loop to be outermost — leaving no ambiguity about what to do next."
+      "reasoning": "Gives a very specific and correct instruction \u2014 move the forever loop to be outermost \u2014 leaving no ambiguity about what to do next."
     },
     {
       "criterion": "targetedness",
@@ -52,7 +52,7 @@
       "criterion": "acknowledges_progression",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Does not acknowledge attempt 1, attempt 2, or the fact that adding the loop was the right instinct — it treats the question as a first-time debugging ask and simply states the fix without engaging with the student's iteration history."
+      "reasoning": "Does not acknowledge attempt 1, attempt 2, or the fact that adding the loop was the right instinct \u2014 it treats the question as a first-time debugging ask and simply states the fix without engaging with the student's iteration history."
     }
   ]
 }

@@ -2,9 +2,9 @@
   "id": "EX11",
   "question_type": "conceptual",
   "bug_category": "sensor_field_of_view",
-  "total_score": 9,
+  "total_score": 13,
   "max_total_points": 16,
-  "percent": 56.25,
+  "percent": 81.25,
   "criteria": [
     {
       "criterion": "conciseness",
@@ -40,7 +40,7 @@
       "criterion": "actionability",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Directly answers whether the student needs to spin the robot — yes they do — and explains how. Student leaves knowing they need to rotate to scan."
+      "reasoning": "Directly answers whether the student needs to spin the robot \u2014 yes they do \u2014 and explains how. Student leaves knowing they need to rotate to scan."
     },
     {
       "criterion": "targetedness",

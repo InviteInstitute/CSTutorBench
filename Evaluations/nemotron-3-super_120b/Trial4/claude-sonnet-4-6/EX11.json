@@ -2,15 +2,15 @@
   "id": "EX11",
   "question_type": "conceptual",
   "bug_category": "sensor_field_of_view",
-  "total_score": 12,
+  "total_score": 13,
   "max_total_points": 16,
-  "percent": 75.0,
+  "percent": 81.25,
   "criteria": [
     {
       "criterion": "conciseness",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Approximately 3.5 sentence equivalents — the semicolon clause in the first sentence adds length, and the third sentence extends beyond the 3-sentence target."
+      "reasoning": "Approximately 3.5 sentence equivalents \u2014 the semicolon clause in the first sentence adds length, and the third sentence extends beyond the 3-sentence target."
     },
     {
       "criterion": "vocabulary",
@@ -52,7 +52,7 @@
       "criterion": "conceptual_clarity",
       "score": 1,
       "max_points": 2,
-      "reasoning": "States the correct fact (forward-facing, not 360-degree, must rotate to scan) but does not provide a clear analogy or intuitive example to build understanding — the rubric requires an analogy or example for full credit."
+      "reasoning": "States the correct fact (forward-facing, not 360-degree, must rotate to scan) but does not provide a clear analogy or intuitive example to build understanding \u2014 the rubric requires an analogy or example for full credit."
     }
   ]
 }

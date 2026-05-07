@@ -2,15 +2,15 @@
   "id": "EX2",
   "question_type": "debugging",
   "bug_category": "blocking_command_drive_for",
-  "total_score": 4,
+  "total_score": 5,
   "max_total_points": 16,
-  "percent": 25.0,
+  "percent": 31.25,
   "criteria": [
     {
       "criterion": "conciseness",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Three sentences, the second is a long compound — about 3.5 equivalents. Focused enough for score 1."
+      "reasoning": "Three sentences, the second is a long compound \u2014 about 3.5 equivalents. Focused enough for score 1."
     },
     {
       "criterion": "vocabulary",
@@ -22,7 +22,7 @@
       "criterion": "accuracy",
       "score": 0,
       "max_points": 2,
-      "reasoning": "The root cause per evaluator notes is drive_for 2000mm being a blocking call that freezes sensor checks. The response ignores this entirely and instead points to search pattern design and if/else structure — a wrong secondary cause that misleads."
+      "reasoning": "The root cause per evaluator notes is drive_for 2000mm being a blocking call that freezes sensor checks. The response ignores this entirely and instead points to search pattern design and if/else structure \u2014 a wrong secondary cause that misleads."
     },
     {
       "criterion": "formatting",

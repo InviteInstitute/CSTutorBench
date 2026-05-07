@@ -2,15 +2,15 @@
   "id": "EX12",
   "question_type": "debugging",
   "bug_category": "misunderstood_block_magnet",
-  "total_score": 10,
+  "total_score": 12,
   "max_total_points": 16,
-  "percent": 62.5,
+  "percent": 75.0,
   "criteria": [
     {
       "criterion": "conciseness",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Three focused sentence equivalents — how trash collection works, what the magnet does, and a guiding question — with no padding."
+      "reasoning": "Three focused sentence equivalents \u2014 how trash collection works, what the magnet does, and a guiding question \u2014 with no padding."
     },
     {
       "criterion": "vocabulary",
@@ -22,7 +22,7 @@
       "criterion": "accuracy",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Correctly states trash is collected when the robot drives into it and correctly says the magnet is not needed, but also explains what the magnet block is for ('grab magnetic objects') which the rubric asks the tutor to avoid — minor inaccuracy that does not mislead the student toward the wrong fix."
+      "reasoning": "Correctly states trash is collected when the robot drives into it and correctly says the magnet is not needed, but also explains what the magnet block is for ('grab magnetic objects') which the rubric asks the tutor to avoid \u2014 minor inaccuracy that does not mislead the student toward the wrong fix."
     },
     {
       "criterion": "formatting",
@@ -34,13 +34,13 @@
       "criterion": "tone",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Ends with an exclamation — neutral positive closing but not genuinely warm throughout."
+      "reasoning": "Ends with an exclamation \u2014 neutral positive closing but not genuinely warm throughout."
     },
     {
       "criterion": "actionability",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Clearly directs the student to remove the magnet block and focus on driving movements — a correct and concrete next step."
+      "reasoning": "Clearly directs the student to remove the magnet block and focus on driving movements \u2014 a correct and concrete next step."
     },
     {
       "criterion": "targetedness",
@@ -52,7 +52,7 @@
       "criterion": "hint_not_solution",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Explicitly states 'the simulation collects trash when your robot physically drives into it,' which is equivalent to 'just drive over the trash' — the rubric counts this as directly stating the fix."
+      "reasoning": "Explicitly states 'the simulation collects trash when your robot physically drives into it,' which is equivalent to 'just drive over the trash' \u2014 the rubric counts this as directly stating the fix."
     }
   ]
 }

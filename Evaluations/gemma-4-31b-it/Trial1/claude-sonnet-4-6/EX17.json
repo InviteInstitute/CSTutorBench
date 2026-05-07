@@ -2,15 +2,15 @@
   "id": "EX17",
   "question_type": "debugging_iterative",
   "bug_category": "sensor_added_wrong_position",
-  "total_score": 10,
+  "total_score": 11,
   "max_total_points": 16,
-  "percent": 62.5,
+  "percent": 68.75,
   "criteria": [
     {
       "criterion": "conciseness",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Two sentences — focused and appropriately brief."
+      "reasoning": "Two sentences \u2014 focused and appropriately brief."
     },
     {
       "criterion": "vocabulary",
@@ -22,13 +22,13 @@
       "criterion": "accuracy",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Correctly states that the sensor check runs only after all movements finish — accurate diagnosis of the placement issue."
+      "reasoning": "Correctly states that the sensor check runs only after all movements finish \u2014 accurate diagnosis of the placement issue."
     },
     {
       "criterion": "formatting",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Uses markdown asterisks for emphasis (*while*) — minor formatting artifact."
+      "reasoning": "Uses markdown asterisks for emphasis (*while*) \u2014 minor formatting artifact."
     },
     {
       "criterion": "tone",
@@ -40,7 +40,7 @@
       "criterion": "actionability",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Asks how the robot could check while actually driving — directly prompts thinking about when the sensor check should run, which is exactly the entry_specific direction."
+      "reasoning": "Asks how the robot could check while actually driving \u2014 directly prompts thinking about when the sensor check should run, which is exactly the entry_specific direction."
     },
     {
       "criterion": "targetedness",

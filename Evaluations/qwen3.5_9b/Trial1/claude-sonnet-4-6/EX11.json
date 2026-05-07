@@ -2,9 +2,9 @@
   "id": "EX11",
   "question_type": "conceptual",
   "bug_category": "sensor_field_of_view",
-  "total_score": 8,
+  "total_score": 9,
   "max_total_points": 16,
-  "percent": 50.0,
+  "percent": 56.25,
   "criteria": [
     {
       "criterion": "conciseness",
@@ -34,7 +34,7 @@
       "criterion": "tone",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Helpful and encouraging in approach, but neutral overall — no particular warmth."
+      "reasoning": "Helpful and encouraging in approach, but neutral overall \u2014 no particular warmth."
     },
     {
       "criterion": "actionability",
@@ -52,7 +52,7 @@
       "criterion": "conceptual_clarity",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Never states that the sensor is forward-facing. Asks the student to run an experiment rather than explaining the concept. For a conceptual question, the student should leave with a clear understanding — this response does not build that intuition."
+      "reasoning": "Never states that the sensor is forward-facing. Asks the student to run an experiment rather than explaining the concept. For a conceptual question, the student should leave with a clear understanding \u2014 this response does not build that intuition."
     }
   ]
 }

@@ -2,9 +2,9 @@
   "id": "EX8",
   "question_type": "debugging",
   "bug_category": "micro_step_jitter",
-  "total_score": 4,
+  "total_score": 7,
   "max_total_points": 16,
-  "percent": 25.0,
+  "percent": 43.75,
   "criteria": [
     {
       "criterion": "conciseness",
@@ -22,7 +22,7 @@
       "criterion": "accuracy",
       "score": 0,
       "max_points": 2,
-      "reasoning": "The response incorrectly diagnoses the issue as the robot constantly checking and jittering between drive and turn. It recommends changing the Forever loop to Repeat 1, which would make the robot stop after one iteration — the wrong fix. The actual cause is that drive_for 50mm and turn_for 10 degrees are blocking calls creating visible stop-start cycles. The response does not identify the blocking nature of drive_for/turn_for."
+      "reasoning": "The response incorrectly diagnoses the issue as the robot constantly checking and jittering between drive and turn. It recommends changing the Forever loop to Repeat 1, which would make the robot stop after one iteration \u2014 the wrong fix. The actual cause is that drive_for 50mm and turn_for 10 degrees are blocking calls creating visible stop-start cycles. The response does not identify the blocking nature of drive_for/turn_for."
     },
     {
       "criterion": "formatting",

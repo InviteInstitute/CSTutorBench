@@ -1,0 +1,58 @@
+{
+  "id": "EX7",
+  "question_type": "debugging",
+  "bug_category": "absolute_vs_relative_heading",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Four sentence-equivalents, some unnecessary words."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "No advanced vocabulary beyond a middle schoolers understanding was used."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Correctly explains that turn_to_heading sets an absolute angle and stops when reached; correctly identifies that a regular turn block would work, but a large angle turn_for block would not work as that would block the sensor checks."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses backtick inline code markers on block names (`turn to heading`, `turn`, `turn for`), which is a minor formatting issue in a conversational reply to a middle schooler."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral, informative; not warm or encouraging, but not cold either."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Clearly points the student toward using a continuous turn block or turn_for, and suggests combining with a while loop \u2014 student knows exactly what to look for. The mention of a turn_for block is incorrect, turn_for would block the sensor checks, but since it also mentions using a turn block the misdirection is minor."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly addresses why the robot freezes after turning once \u2014 references the specific observation accurately."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Explicitly says 'use a turn block (continuous turn) instead' which is correct, or a turn_for block' which would be incorrect \u2014 directly names the alternative block, which is naming the fix outright."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX12",
+  "question_type": "debugging",
+  "bug_category": "misunderstood_block_magnet",
+  "total_score": 15,
+  "max_total_points": 16,
+  "percent": 93.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three sentence-equivalents, focused and not padded."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Simple accessible language; 'drivetrain blocks' and 'magnetic force' are fine for middle schoolers."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states trash collection is done by driving into it. Briefly states what a magnet does in general, but does it in the context of diverting the user away from using the magnet."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose, no markdown artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Somewhat neutral with a friendly ending."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clearly directs the student away from the magnet and toward using drivetrain blocks to navigate and collect trash \u2014 the correct direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Addresses that the magnet doesn't work this way in this environment and states that trash collection is done by driving into it which adderess the student's belief that the magnet pulls trash toward the robot remotely."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Crorectly clears up the student's misconception about the usage of the magnet and redirects them towards moving the robot to pick up trash instead."
+    }
+  ]
+}

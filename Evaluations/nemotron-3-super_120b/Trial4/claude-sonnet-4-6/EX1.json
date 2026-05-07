@@ -2,15 +2,15 @@
   "id": "EX1",
   "question_type": "debugging",
   "bug_category": "missing_forever_loop",
-  "total_score": 9,
+  "total_score": 10,
   "max_total_points": 16,
-  "percent": 56.25,
+  "percent": 62.5,
   "criteria": [
     {
       "criterion": "conciseness",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Four sentence equivalents: the diagnosis, the fix instruction, the side-note about drive, and the closing encouragement — slightly over the 3-sentence target but still focused."
+      "reasoning": "Four sentence equivalents: the diagnosis, the fix instruction, the side-note about drive, and the closing encouragement \u2014 slightly over the 3-sentence target but still focused."
     },
     {
       "criterion": "vocabulary",
@@ -28,7 +28,7 @@
       "criterion": "formatting",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Clean prose paragraphs with bold used only to highlight block names — no bullet lists, headers, or code blocks."
+      "reasoning": "Clean prose paragraphs with bold used only to highlight block names \u2014 no bullet lists, headers, or code blocks."
     },
     {
       "criterion": "tone",
@@ -52,7 +52,7 @@
       "criterion": "hint_not_solution",
       "score": 0,
       "max_points": 2,
-      "reasoning": "The response explicitly says to wrap the if/else in a Forever loop — this names the exact fix, earning zero credit."
+      "reasoning": "The response explicitly says to wrap the if/else in a Forever loop \u2014 this names the exact fix, earning zero credit."
     }
   ]
 }

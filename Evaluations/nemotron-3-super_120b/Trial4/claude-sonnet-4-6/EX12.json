@@ -2,15 +2,15 @@
   "id": "EX12",
   "question_type": "debugging",
   "bug_category": "misunderstood_block_magnet",
-  "total_score": 8,
+  "total_score": 10,
   "max_total_points": 16,
-  "percent": 50.0,
+  "percent": 62.5,
   "criteria": [
     {
       "criterion": "conciseness",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Approximately 3.5 sentence equivalents — slightly over the target due to the semicolon clause and the third sentence."
+      "reasoning": "Approximately 3.5 sentence equivalents \u2014 slightly over the target due to the semicolon clause and the third sentence."
     },
     {
       "criterion": "vocabulary",
@@ -22,7 +22,7 @@
       "criterion": "accuracy",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Explains how the magnet block works ('only changes whether the magnet can pick up an object when already touching it') and suggests setting it to 'drop,' which the rubric explicitly prohibits — the magnet block has no effect in the simulation and describing its functionality misinforms the student."
+      "reasoning": "Explains how the magnet block works ('only changes whether the magnet can pick up an object when already touching it') and suggests setting it to 'drop,' which the rubric explicitly prohibits \u2014 the magnet block has no effect in the simulation and describing its functionality misinforms the student."
     },
     {
       "criterion": "formatting",
@@ -40,7 +40,7 @@
       "criterion": "actionability",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Clearly directs the student to remove the magnet block and focus on driving into trash — pointing in the right direction even if the accuracy of the explanation is flawed."
+      "reasoning": "Clearly directs the student to remove the magnet block and focus on driving into trash \u2014 pointing in the right direction even if the accuracy of the explanation is flawed."
     },
     {
       "criterion": "targetedness",

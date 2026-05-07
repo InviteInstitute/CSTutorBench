@@ -2,9 +2,9 @@
   "id": "EX15",
   "question_type": "debugging_iterative",
   "bug_category": "inverted_logic_wrong_fix",
-  "total_score": 4,
+  "total_score": 6,
   "max_total_points": 16,
-  "percent": 25.0,
+  "percent": 37.5,
   "criteria": [
     {
       "criterion": "conciseness",
@@ -22,7 +22,7 @@
       "criterion": "accuracy",
       "score": 0,
       "max_points": 2,
-      "reasoning": "The response re-describes the current state as 'if it does find an object, it turns right, and if it doesn't, it drives forward' and then says to swap 'RIGHT' to 'LEFT'. This is exactly the wrong fix — the student already tried this (attempt 2 is DO=turn LEFT), and it still didn't work. The response is suggesting the same broken attempt 2 fix again without recognizing that the student already tried it."
+      "reasoning": "The response re-describes the current state as 'if it does find an object, it turns right, and if it doesn't, it drives forward' and then says to swap 'RIGHT' to 'LEFT'. This is exactly the wrong fix \u2014 the student already tried this (attempt 2 is DO=turn LEFT), and it still didn't work. The response is suggesting the same broken attempt 2 fix again without recognizing that the student already tried it."
     },
     {
       "criterion": "formatting",
@@ -40,7 +40,7 @@
       "criterion": "actionability",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Directs student to swap RIGHT to LEFT — the exact same (failed) attempt 2. This sends the student in entirely the wrong direction."
+      "reasoning": "Directs student to swap RIGHT to LEFT \u2014 the exact same (failed) attempt 2. This sends the student in entirely the wrong direction."
     },
     {
       "criterion": "targetedness",

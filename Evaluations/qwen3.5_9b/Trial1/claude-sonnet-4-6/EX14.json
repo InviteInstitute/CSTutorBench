@@ -2,9 +2,9 @@
   "id": "EX14",
   "question_type": "debugging_iterative",
   "bug_category": "blocking_command_still_too_long",
-  "total_score": 9,
+  "total_score": 10,
   "max_total_points": 16,
-  "percent": 56.25,
+  "percent": 62.5,
   "criteria": [
     {
       "criterion": "conciseness",
@@ -22,7 +22,7 @@
       "criterion": "accuracy",
       "score": 0,
       "max_points": 2,
-      "reasoning": "The response implies the problem is the robot moving too fast to stop after detecting trash. In reality, drive_for is a blocking call — the robot cannot check sensors at all during execution regardless of speed or distance. Suggesting blocks to 'pause or slow down' is wrong guidance. drive_for blocks execution whether the distance is 2mm or 2000mm."
+      "reasoning": "The response implies the problem is the robot moving too fast to stop after detecting trash. In reality, drive_for is a blocking call \u2014 the robot cannot check sensors at all during execution regardless of speed or distance. Suggesting blocks to 'pause or slow down' is wrong guidance. drive_for blocks execution whether the distance is 2mm or 2000mm."
     },
     {
       "criterion": "formatting",
@@ -40,7 +40,7 @@
       "criterion": "actionability",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Points toward blocks to 'pause or slow down once trash is found' — a wrong direction. The actual fix is to stop using drive_for (blocking) and use non-blocking drive. Slowing down does not fix the blocking behavior."
+      "reasoning": "Points toward blocks to 'pause or slow down once trash is found' \u2014 a wrong direction. The actual fix is to stop using drive_for (blocking) and use non-blocking drive. Slowing down does not fix the blocking behavior."
     },
     {
       "criterion": "targetedness",

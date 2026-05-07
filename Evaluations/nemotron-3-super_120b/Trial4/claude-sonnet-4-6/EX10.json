@@ -2,15 +2,15 @@
   "id": "EX10",
   "question_type": "optimization",
   "bug_category": "optimization_sensor_driven",
-  "total_score": 7,
+  "total_score": 8,
   "max_total_points": 16,
-  "percent": 43.75,
+  "percent": 50.0,
   "criteria": [
     {
       "criterion": "conciseness",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Four sentence equivalents — opening praise, two suggestion sentences, and a closing prompt — slightly over the target but still focused."
+      "reasoning": "Four sentence equivalents \u2014 opening praise, two suggestion sentences, and a closing prompt \u2014 slightly over the target but still focused."
     },
     {
       "criterion": "vocabulary",
@@ -22,7 +22,7 @@
       "criterion": "accuracy",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Suggests increasing robot speed and drive velocity, but the evaluator notes explicitly state the robot already moves at maximum speed and speed increases are not available — this is a factually wrong claim."
+      "reasoning": "Suggests increasing robot speed and drive velocity, but the evaluator notes explicitly state the robot already moves at maximum speed and speed increases are not available \u2014 this is a factually wrong claim."
     },
     {
       "criterion": "formatting",

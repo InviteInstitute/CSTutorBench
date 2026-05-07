@@ -2,9 +2,9 @@
   "id": "EX7",
   "question_type": "debugging",
   "bug_category": "absolute_vs_relative_heading",
-  "total_score": 7,
+  "total_score": 11,
   "max_total_points": 16,
-  "percent": 43.75,
+  "percent": 68.75,
   "criteria": [
     {
       "criterion": "conciseness",
@@ -40,19 +40,19 @@
       "criterion": "actionability",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Clearly points the student toward using a continuous turn block or turn_for, and suggests combining with a while loop — student knows exactly what to look for."
+      "reasoning": "Clearly points the student toward using a continuous turn block or turn_for, and suggests combining with a while loop \u2014 student knows exactly what to look for."
     },
     {
       "criterion": "targetedness",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Directly addresses why the robot freezes after turning once — references the specific observation accurately."
+      "reasoning": "Directly addresses why the robot freezes after turning once \u2014 references the specific observation accurately."
     },
     {
       "criterion": "hint_not_solution",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Explicitly says 'use a turn block (continuous turn) instead, or a turn_for block' — directly names the alternative blocks, which is naming the fix outright."
+      "reasoning": "Explicitly says 'use a turn block (continuous turn) instead, or a turn_for block' \u2014 directly names the alternative blocks, which is naming the fix outright."
     }
   ]
 }

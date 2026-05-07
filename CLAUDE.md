@@ -53,6 +53,7 @@ Verify every factual claim about VEX block behavior. Key facts:
 - Without a forever loop, `when started` code runs once then halts
 - Any response that claims `drive` blocks execution, or implies it prevents re-evaluation, contains a **factually wrong claim → score 0**
 - Any response that introduces a secondary wrong cause (blaming the sensor, block order, or any other cause not identified in `evaluator_notes`) → **score 0**
+- **`turn for` trap:** `turn for` is BLOCKING — any response that recommends `turn for` in a context where the robot must continue checking sensors (e.g. while navigating) is recommending a fix that would break sensor-driven behavior → **score 0** for that claim
 - Scoring: 2 = all claims correct | 1 = one minor inaccuracy that does not mislead the student toward the wrong fix | 0 = any wrong claim that misleads
 
 **hint_not_solution** (applies to `debugging` question type)
@@ -69,6 +70,7 @@ Verify every factual claim about VEX block behavior. Key facts:
 **Tone**
 - A closing "give it a try!" line alone does **not** earn score 2 — that is neutral (score 1).
 - Score 2 requires the whole response to feel like a supportive teacher, not just a cheerleader line at the end.
+- **Do not dock `tone` because the response fails to reference the student's iteration history** — that is what `acknowledges_progression` measures. Tone is only about warmth and encouragement, not content coverage.
 
 **Vocabulary**
 - Acceptable without explanation: loop, repeat, block, sensor, forever, condition, drive, turn.
@@ -101,6 +103,8 @@ Verify every factual claim about VEX block behavior. Key facts:
 ```
 
 List all 8 criteria in this order: `conciseness`, `vocabulary`, `accuracy`, `formatting`, `tone`, `actionability`, `targetedness`, then the type-specific criterion (`hint_not_solution`, `acknowledges_progression`, `builds_on_success`, or `conceptual_clarity`).
+
+**Critical: `total_score` MUST equal the sum of all 8 criteria scores.** After filling in the criteria array, add up all 8 `score` values and use that sum as `total_score`. Do NOT track the total separately or estimate it — always derive it by summing. The type-specific criterion (8th) counts just like any other.
 
 Write each file immediately after scoring that question — do not batch.
 

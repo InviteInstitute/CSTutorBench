@@ -2,9 +2,9 @@
   "id": "EX4",
   "question_type": "debugging",
   "bug_category": "inverted_logic",
-  "total_score": 8,
+  "total_score": 12,
   "max_total_points": 16,
-  "percent": 50.0,
+  "percent": 75.0,
   "criteria": [
     {
       "criterion": "conciseness",
@@ -52,7 +52,7 @@
       "criterion": "hint_not_solution",
       "score": 0,
       "max_points": 2,
-      "reasoning": "'Try swapping the actions inside the if and else branches' directly names the fix — equivalent to saying 'swap your DO and ELSE branches', earning zero."
+      "reasoning": "'Try swapping the actions inside the if and else branches' directly names the fix \u2014 equivalent to saying 'swap your DO and ELSE branches', earning zero."
     }
   ]
 }

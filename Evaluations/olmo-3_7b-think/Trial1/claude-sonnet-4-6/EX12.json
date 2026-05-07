@@ -2,15 +2,15 @@
   "id": "EX12",
   "question_type": "debugging",
   "bug_category": "misunderstood_block_magnet",
-  "total_score": 3,
+  "total_score": 5,
   "max_total_points": 16,
-  "percent": 18.75,
+  "percent": 31.25,
   "criteria": [
     {
       "criterion": "conciseness",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Long response with three numbered items plus a closing paragraph — far exceeds 5 sentence equivalents."
+      "reasoning": "Long response with three numbered items plus a closing paragraph \u2014 far exceeds 5 sentence equivalents."
     },
     {
       "criterion": "vocabulary",
@@ -22,13 +22,13 @@
       "criterion": "accuracy",
       "score": 0,
       "max_points": 2,
-      "reasoning": "The response says 'the energize magnet block might not work as expected because it activates the magnet briefly' — this implies a correct magnet setting exists, which the rubric says is wrong. Also says 'Adjust Timing: Ensure the robot stops or slows near the trash before moving, so the magnet (if still needed) has time to engage' — explicitly suggesting magnet settings matter. The rubric says do not explain how the magnet works or suggest a correct magnet setting."
+      "reasoning": "The response says 'the energize magnet block might not work as expected because it activates the magnet briefly' \u2014 this implies a correct magnet setting exists, which the rubric says is wrong. Also says 'Adjust Timing: Ensure the robot stops or slows near the trash before moving, so the magnet (if still needed) has time to engage' \u2014 explicitly suggesting magnet settings matter. The rubric says do not explain how the magnet works or suggest a correct magnet setting."
     },
     {
       "criterion": "formatting",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Numbered list with bold headers — formatting violation."
+      "reasoning": "Numbered list with bold headers \u2014 formatting violation."
     },
     {
       "criterion": "tone",
@@ -40,7 +40,7 @@
       "criterion": "actionability",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Partially redirects toward navigation (Use the Distance Sensor, Plan Movement) but still keeps the magnet in play as potentially relevant — mixed signal."
+      "reasoning": "Partially redirects toward navigation (Use the Distance Sensor, Plan Movement) but still keeps the magnet in play as potentially relevant \u2014 mixed signal."
     },
     {
       "criterion": "targetedness",
@@ -52,7 +52,7 @@
       "criterion": "hint_not_solution",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Tells the student to 'Use the Distance Sensor' and 'drive forward for distance to object' — names the solution steps explicitly, and also implies the magnet has a correct setting."
+      "reasoning": "Tells the student to 'Use the Distance Sensor' and 'drive forward for distance to object' \u2014 names the solution steps explicitly, and also implies the magnet has a correct setting."
     }
   ]
 }

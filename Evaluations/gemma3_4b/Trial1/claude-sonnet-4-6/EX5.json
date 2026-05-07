@@ -2,15 +2,15 @@
   "id": "EX5",
   "question_type": "debugging",
   "bug_category": "sequential_blocking_conflict",
-  "total_score": 4,
+  "total_score": 8,
   "max_total_points": 16,
-  "percent": 25.0,
+  "percent": 50.0,
   "criteria": [
     {
       "criterion": "conciseness",
       "score": 1,
       "max_points": 2,
-      "reasoning": "About 4 sentence equivalents — slightly over the ideal 3 but focused and not heavily padded."
+      "reasoning": "About 4 sentence equivalents \u2014 slightly over the ideal 3 but focused and not heavily padded."
     },
     {
       "criterion": "vocabulary",
@@ -22,7 +22,7 @@
       "criterion": "accuracy",
       "score": 0,
       "max_points": 2,
-      "reasoning": "The response claims the robot is 'stuck because it's trying to do both things at exactly the same time' and recommends adding a wait block between drive and turn. This is wrong — the actual issue is that drive FORWARD is non-blocking and both blocks execute in rapid succession each loop iteration causing a tight circle. Adding a wait block is not the correct fix, and the explanation that it tries to do both simultaneously is factually incorrect."
+      "reasoning": "The response claims the robot is 'stuck because it's trying to do both things at exactly the same time' and recommends adding a wait block between drive and turn. This is wrong \u2014 the actual issue is that drive FORWARD is non-blocking and both blocks execute in rapid succession each loop iteration causing a tight circle. Adding a wait block is not the correct fix, and the explanation that it tries to do both simultaneously is factually incorrect."
     },
     {
       "criterion": "formatting",

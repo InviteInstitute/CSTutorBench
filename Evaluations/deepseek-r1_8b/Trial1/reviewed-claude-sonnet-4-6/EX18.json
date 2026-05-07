@@ -1,0 +1,58 @@
+{
+  "id": "EX18",
+  "question_type": "debugging_iterative",
+  "bug_category": "absolute_heading_escalating_numbers",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two sentence-equivalents, tight and focused."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses 'specific direction' which is reasonably clear, but the distinction between 'turns to a specific direction' and 'turns by an amount' is not explained clearly enough for a middle schooler to act on without knowing what 'turn for' actually does differently."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Correctly explains that turn_to_heading moves to a specific direction rather than rotating by an amount. However, suggests 'turn for block with a large angle (like 720 degrees) to make it spin multiple times' \u2014 using turn_for 720 would make the robot spin twice and stop, which doesn't continuously search for trash. This would also block the sensor from scanning. The correct fix for continuous scanning is a different approach."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "No formating issues."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral tone."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clearly tells the student to use the 'turn for' block \u2014 student knows what to try next."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Addresses the turn_to_heading block's behavior, but does not use the three specific values (90, 360, 720) or the key observation that 360 and 720 land in the same spot as diagnostic evidence."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Completely ignores the three attempts and the student's systematic testing \u2014 treats it as a first-time question about what the block does. The 360=720 insight is not used at all."
+    }
+  ]
+}

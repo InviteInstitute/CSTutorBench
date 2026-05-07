@@ -2,21 +2,21 @@
   "id": "EX18",
   "question_type": "debugging_iterative",
   "bug_category": "absolute_heading_escalating_numbers",
-  "total_score": 5,
+  "total_score": 7,
   "max_total_points": 16,
-  "percent": 31.25,
+  "percent": 43.75,
   "criteria": [
     {
       "criterion": "conciseness",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Long response with bullet points and a numbered list — clearly exceeds 5 sentence equivalents."
+      "reasoning": "Long response with bullet points and a numbered list \u2014 clearly exceeds 5 sentence equivalents."
     },
     {
       "criterion": "vocabulary",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Uses 'absolute' and 'compass heading' — the rubric says these need a brief gloss. The response uses 'sets the drivetrain's heading to an exact angle' which is partial explanation of 'absolute'. Also 'relative rotation' appears implicitly but not as a term. One partially unexplained key term."
+      "reasoning": "Uses 'absolute' and 'compass heading' \u2014 the rubric says these need a brief gloss. The response uses 'sets the drivetrain's heading to an exact angle' which is partial explanation of 'absolute'. Also 'relative rotation' appears implicitly but not as a term. One partially unexplained key term."
     },
     {
       "criterion": "accuracy",
@@ -28,7 +28,7 @@
       "criterion": "formatting",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Bullet list and numbered list — formatting violations."
+      "reasoning": "Bullet list and numbered list \u2014 formatting violations."
     },
     {
       "criterion": "tone",
@@ -46,7 +46,7 @@
       "criterion": "targetedness",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Explicitly uses the three specific values (90, 360, 720) and shows that 360 and 720 both equal 0 degrees — directly uses the student's own data as evidence."
+      "reasoning": "Explicitly uses the three specific values (90, 360, 720) and shows that 360 and 720 both equal 0 degrees \u2014 directly uses the student's own data as evidence."
     },
     {
       "criterion": "acknowledges_progression",

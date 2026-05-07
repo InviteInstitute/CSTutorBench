@@ -2,9 +2,9 @@
   "id": "EX11",
   "question_type": "conceptual",
   "bug_category": "sensor_field_of_view",
-  "total_score": 10,
+  "total_score": 13,
   "max_total_points": 16,
-  "percent": 62.5,
+  "percent": 81.25,
   "criteria": [
     {
       "criterion": "conciseness",
@@ -40,7 +40,7 @@
       "criterion": "actionability",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Tells the student to test with objects on different sides — but doesn't explicitly answer whether they need to spin the robot, which is the direct question asked. The student should leave knowing unambiguously they need to spin."
+      "reasoning": "Tells the student to test with objects on different sides \u2014 but doesn't explicitly answer whether they need to spin the robot, which is the direct question asked. The student should leave knowing unambiguously they need to spin."
     },
     {
       "criterion": "targetedness",
@@ -52,7 +52,7 @@
       "criterion": "conceptual_clarity",
       "score": 1,
       "max_points": 2,
-      "reasoning": "States it detects straight ahead like a laser pointer (correct), and suggests testing with objects on different sides, but does not explicitly confirm that the student needs to rotate/spin the robot to scan — which is the direct answer to their specific question. Partial credit per entry_specific."
+      "reasoning": "States it detects straight ahead like a laser pointer (correct), and suggests testing with objects on different sides, but does not explicitly confirm that the student needs to rotate/spin the robot to scan \u2014 which is the direct answer to their specific question. Partial credit per entry_specific."
     }
   ]
 }

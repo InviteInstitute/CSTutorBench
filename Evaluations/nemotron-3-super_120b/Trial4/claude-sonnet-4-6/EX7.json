@@ -2,15 +2,15 @@
   "id": "EX7",
   "question_type": "debugging",
   "bug_category": "absolute_vs_relative_heading",
-  "total_score": 10,
+  "total_score": 12,
   "max_total_points": 16,
-  "percent": 62.5,
+  "percent": 75.0,
   "criteria": [
     {
       "criterion": "conciseness",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Approximately 3.5 sentence equivalents — the semicolon in the first sentence counts as two, and the third sentence adds additional length — slightly over but still focused."
+      "reasoning": "Approximately 3.5 sentence equivalents \u2014 the semicolon in the first sentence counts as two, and the third sentence adds additional length \u2014 slightly over but still focused."
     },
     {
       "criterion": "vocabulary",

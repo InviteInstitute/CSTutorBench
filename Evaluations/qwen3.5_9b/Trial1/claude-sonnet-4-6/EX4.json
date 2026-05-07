@@ -2,9 +2,9 @@
   "id": "EX4",
   "question_type": "debugging",
   "bug_category": "inverted_logic",
-  "total_score": 10,
+  "total_score": 11,
   "max_total_points": 16,
-  "percent": 62.5,
+  "percent": 68.75,
   "criteria": [
     {
       "criterion": "conciseness",
@@ -22,7 +22,7 @@
       "criterion": "accuracy",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Correctly identifies that the turning block runs when the sensor finds trash and the driving block runs when it doesn't — an accurate description of the swapped branches bug."
+      "reasoning": "Correctly identifies that the turning block runs when the sensor finds trash and the driving block runs when it doesn't \u2014 an accurate description of the swapped branches bug."
     },
     {
       "criterion": "formatting",
@@ -52,7 +52,7 @@
       "criterion": "hint_not_solution",
       "score": 0,
       "max_points": 2,
-      "reasoning": "The response explicitly states 'ensure that the driving block runs when the distance found object? block returns TRUE and the turning block runs when it does not' — this names exactly which block should go in which branch, which is equivalent to stating the fix outright."
+      "reasoning": "The response explicitly states 'ensure that the driving block runs when the distance found object? block returns TRUE and the turning block runs when it does not' \u2014 this names exactly which block should go in which branch, which is equivalent to stating the fix outright."
     }
   ]
 }

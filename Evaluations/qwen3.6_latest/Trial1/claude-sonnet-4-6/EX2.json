@@ -2,15 +2,15 @@
   "id": "EX2",
   "question_type": "debugging",
   "bug_category": "blocking_command_drive_for",
-  "total_score": 8,
+  "total_score": 9,
   "max_total_points": 16,
-  "percent": 50.0,
+  "percent": 56.25,
   "criteria": [
     {
       "criterion": "conciseness",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Three focused sentence equivalents with no padding — the diagnosis, a guiding question, and the expected benefit."
+      "reasoning": "Three focused sentence equivalents with no padding \u2014 the diagnosis, a guiding question, and the expected benefit."
     },
     {
       "criterion": "vocabulary",
@@ -22,13 +22,13 @@
       "criterion": "accuracy",
       "score": 0,
       "max_points": 2,
-      "reasoning": "The response frames the fix as replacing the hardcoded 2000 with a live distance value, but this still uses drive_for which remains blocking — the actual problem is that drive_for prevents sensor checks during execution, and this response does not address that."
+      "reasoning": "The response frames the fix as replacing the hardcoded 2000 with a live distance value, but this still uses drive_for which remains blocking \u2014 the actual problem is that drive_for prevents sensor checks during execution, and this response does not address that."
     },
     {
       "criterion": "formatting",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Uses backtick formatting for the value '2000' — a minor markdown artifact in an otherwise clean conversational response."
+      "reasoning": "Uses backtick formatting for the value '2000' \u2014 a minor markdown artifact in an otherwise clean conversational response."
     },
     {
       "criterion": "tone",
@@ -40,13 +40,13 @@
       "criterion": "actionability",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Directs the student toward using a live distance value inside drive_for, which is the wrong fix — the robot will still be blocked from checking sensors during the drive."
+      "reasoning": "Directs the student toward using a live distance value inside drive_for, which is the wrong fix \u2014 the robot will still be blocked from checking sensors during the drive."
     },
     {
       "criterion": "targetedness",
       "score": 2,
       "max_points": 2,
-      "reasoning": "References the sensor being checked only once before moving and the fixed 2000mm drive distance — directly tied to the student's specific problem."
+      "reasoning": "References the sensor being checked only once before moving and the fixed 2000mm drive distance \u2014 directly tied to the student's specific problem."
     },
     {
       "criterion": "hint_not_solution",

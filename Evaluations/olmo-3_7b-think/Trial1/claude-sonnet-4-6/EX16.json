@@ -2,33 +2,33 @@
   "id": "EX16",
   "question_type": "debugging_iterative",
   "bug_category": "finite_repeat_instead_of_forever",
-  "total_score": 2,
+  "total_score": 3,
   "max_total_points": 16,
-  "percent": 12.5,
+  "percent": 18.75,
   "criteria": [
     {
       "criterion": "conciseness",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Long response with four numbered items plus a 'Next steps' section with more bullet points — far exceeds 5 sentence equivalents."
+      "reasoning": "Long response with four numbered items plus a 'Next steps' section with more bullet points \u2014 far exceeds 5 sentence equivalents."
     },
     {
       "criterion": "vocabulary",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Uses repeat, loop, forever, count — all acceptable without explanation per rubric."
+      "reasoning": "Uses repeat, loop, forever, count \u2014 all acceptable without explanation per rubric."
     },
     {
       "criterion": "accuracy",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Completely wrong diagnosis. Says the robot might be 'entering an infinite loop' — when the problem is the opposite: the repeat loop is finite. Blames sensor reliability, movement logic, battery timing, trash detection range — none of these are the root cause. Never identifies that repeat N stops after N iterations."
+      "reasoning": "Completely wrong diagnosis. Says the robot might be 'entering an infinite loop' \u2014 when the problem is the opposite: the repeat loop is finite. Blames sensor reliability, movement logic, battery timing, trash detection range \u2014 none of these are the root cause. Never identifies that repeat N stops after N iterations."
     },
     {
       "criterion": "formatting",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Multiple numbered lists, bold headers, and a second bulleted section — multiple formatting violations."
+      "reasoning": "Multiple numbered lists, bold headers, and a second bulleted section \u2014 multiple formatting violations."
     },
     {
       "criterion": "tone",

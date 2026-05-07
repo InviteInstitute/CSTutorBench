@@ -2,9 +2,9 @@
   "id": "EX9",
   "question_type": "debugging",
   "bug_category": "dead_reckoning_no_sensing",
-  "total_score": 11,
+  "total_score": 12,
   "max_total_points": 16,
-  "percent": 68.75,
+  "percent": 75.0,
   "criteria": [
     {
       "criterion": "conciseness",
@@ -22,7 +22,7 @@
       "criterion": "accuracy",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Correct in spirit — acknowledges drift and points toward sensing rather than more precise measurement. Does not say the measurements were wrong."
+      "reasoning": "Correct in spirit \u2014 acknowledges drift and points toward sensing rather than more precise measurement. Does not say the measurements were wrong."
     },
     {
       "criterion": "formatting",
@@ -34,25 +34,25 @@
       "criterion": "tone",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Opens with empathy ('It can be frustrating when the robot drifts!') — warm and validating for a frustrated student."
+      "reasoning": "Opens with empathy ('It can be frustrating when the robot drifts!') \u2014 warm and validating for a frustrated student."
     },
     {
       "criterion": "actionability",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Points toward using the Distance Sensor, but does not address the core concept of self-correction vs. exact measurement — the student may still think this is about measurement accuracy."
+      "reasoning": "Points toward using the Distance Sensor, but does not address the core concept of self-correction vs. exact measurement \u2014 the student may still think this is about measurement accuracy."
     },
     {
       "criterion": "targetedness",
       "score": 1,
       "max_points": 2,
-      "reasoning": "References 'the robot drifts' generically but does not acknowledge the specific observation that the first few pieces work fine and error compounds over time — the entry_specific requires that specific reference."
+      "reasoning": "References 'the robot drifts' generically but does not acknowledge the specific observation that the first few pieces work fine and error compounds over time \u2014 the entry_specific requires that specific reference."
     },
     {
       "criterion": "hint_not_solution",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Explicitly names the Distance Sensor as the solution path ('how could the Distance Sensor help the robot find the trash?') — this is the zero-credit case per entry_specific: 'says use the distance sensor or add sensing to find the trash explicitly.'"
+      "reasoning": "Explicitly names the Distance Sensor as the solution path ('how could the Distance Sensor help the robot find the trash?') \u2014 this is the zero-credit case per entry_specific: 'says use the distance sensor or add sensing to find the trash explicitly.'"
     }
   ]
 }

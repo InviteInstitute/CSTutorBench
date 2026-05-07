@@ -2,15 +2,15 @@
   "id": "EX10",
   "question_type": "optimization",
   "bug_category": "optimization_sensor_driven",
-  "total_score": 5,
+  "total_score": 6,
   "max_total_points": 16,
-  "percent": 31.25,
+  "percent": 37.5,
   "criteria": [
     {
       "criterion": "conciseness",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Three sentences but the second contains a dash creating a slightly compound structure — approximately 3.5 equivalents."
+      "reasoning": "Three sentences but the second contains a dash creating a slightly compound structure \u2014 approximately 3.5 equivalents."
     },
     {
       "criterion": "vocabulary",
@@ -22,7 +22,7 @@
       "criterion": "accuracy",
       "score": 0,
       "max_points": 2,
-      "reasoning": "The rubric states the code is already optimal: maximum speed is the default, and the sensor-driven approach is already the best solution. The response incorrectly suggests checking motor speed settings and improving the search pattern — both are wrong secondary suggestions that mislead."
+      "reasoning": "The rubric states the code is already optimal: maximum speed is the default, and the sensor-driven approach is already the best solution. The response incorrectly suggests checking motor speed settings and improving the search pattern \u2014 both are wrong secondary suggestions that mislead."
     },
     {
       "criterion": "formatting",
@@ -40,7 +40,7 @@
       "criterion": "actionability",
       "score": 0,
       "max_points": 2,
-      "reasoning": "The student should leave knowing there are no improvements to make — the code is already optimal. This response wrongly directs the student to investigate speed and search patterns."
+      "reasoning": "The student should leave knowing there are no improvements to make \u2014 the code is already optimal. This response wrongly directs the student to investigate speed and search patterns."
     },
     {
       "criterion": "targetedness",
@@ -52,7 +52,7 @@
       "criterion": "builds_on_success",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Full credit requires clearly communicating there are no further improvements — the solution is already optimal. This response does the opposite by suggesting speed and search pattern improvements that do not exist."
+      "reasoning": "Full credit requires clearly communicating there are no further improvements \u2014 the solution is already optimal. This response does the opposite by suggesting speed and search pattern improvements that do not exist."
     }
   ]
 }

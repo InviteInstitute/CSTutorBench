@@ -2,15 +2,15 @@
   "id": "EX6",
   "question_type": "debugging",
   "bug_category": "wrong_sensor_unavailable",
-  "total_score": 11,
+  "total_score": 13,
   "max_total_points": 16,
-  "percent": 68.75,
+  "percent": 81.25,
   "criteria": [
     {
       "criterion": "conciseness",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Three focused sentence equivalents — why the bumper fails, what to use instead, and the expected outcome — with no padding."
+      "reasoning": "Three focused sentence equivalents \u2014 why the bumper fails, what to use instead, and the expected outcome \u2014 with no padding."
     },
     {
       "criterion": "vocabulary",
@@ -40,7 +40,7 @@
       "criterion": "actionability",
       "score": 2,
       "max_points": 2,
-      "reasoning": "The student is clearly directed to use the distance sensor to detect the edge before the robot falls off — a concrete and correct next step."
+      "reasoning": "The student is clearly directed to use the distance sensor to detect the edge before the robot falls off \u2014 a concrete and correct next step."
     },
     {
       "criterion": "targetedness",
@@ -52,7 +52,7 @@
       "criterion": "hint_not_solution",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Explicitly says 'use the Distance Sensor' by name, which directly names the replacement — the rubric counts this as zero for hint_not_solution."
+      "reasoning": "Explicitly says 'use the Distance Sensor' by name, which directly names the replacement \u2014 the rubric counts this as zero for hint_not_solution."
     }
   ]
 }

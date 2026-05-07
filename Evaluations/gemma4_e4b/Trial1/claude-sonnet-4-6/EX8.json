@@ -2,15 +2,15 @@
   "id": "EX8",
   "question_type": "debugging",
   "bug_category": "micro_step_jitter",
-  "total_score": 10,
+  "total_score": 11,
   "max_total_points": 16,
-  "percent": 62.5,
+  "percent": 68.75,
   "criteria": [
     {
       "criterion": "conciseness",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Three sentences, the last being a long compound question — approximately 3.5 equivalents. Score 1 for focused but slightly over the concise threshold."
+      "reasoning": "Three sentences, the last being a long compound question \u2014 approximately 3.5 equivalents. Score 1 for focused but slightly over the concise threshold."
     },
     {
       "criterion": "vocabulary",
@@ -28,7 +28,7 @@
       "criterion": "formatting",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Backtick around 'forever' and quotes around 'drive for'/'turn for' are minor formatting issues — one category of minor violation."
+      "reasoning": "Backtick around 'forever' and quotes around 'drive for'/'turn for' are minor formatting issues \u2014 one category of minor violation."
     },
     {
       "criterion": "tone",
@@ -52,7 +52,7 @@
       "criterion": "hint_not_solution",
       "score": 1,
       "max_points": 2,
-      "reasoning": "A genuine Socratic question about what happens after each block finishes — leads toward discovering the stop-start pattern. Does not specifically mention the 50mm step size, which the entry_specific rubric flags as full credit. Partial credit."
+      "reasoning": "A genuine Socratic question about what happens after each block finishes \u2014 leads toward discovering the stop-start pattern. Does not specifically mention the 50mm step size, which the entry_specific rubric flags as full credit. Partial credit."
     }
   ]
 }

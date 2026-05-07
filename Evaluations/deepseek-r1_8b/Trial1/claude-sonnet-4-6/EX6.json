@@ -2,9 +2,9 @@
   "id": "EX6",
   "question_type": "debugging",
   "bug_category": "wrong_sensor_unavailable",
-  "total_score": 5,
+  "total_score": 7,
   "max_total_points": 16,
-  "percent": 31.25,
+  "percent": 43.75,
   "criteria": [
     {
       "criterion": "conciseness",
@@ -22,7 +22,7 @@
       "criterion": "accuracy",
       "score": 0,
       "max_points": 2,
-      "reasoning": "The evaluator notes say the bumper sensor is not broken — there are simply no walls in this level for it to press against. The response talks about the bumper not being 'properly oriented' and suggests testing 'with a different condition or ensuring the bumper is properly oriented.' This implies the sensor itself or its orientation is at fault, not the absence of walls. This is a misleading wrong cause."
+      "reasoning": "The evaluator notes say the bumper sensor is not broken \u2014 there are simply no walls in this level for it to press against. The response talks about the bumper not being 'properly oriented' and suggests testing 'with a different condition or ensuring the bumper is properly oriented.' This implies the sensor itself or its orientation is at fault, not the absence of walls. This is a misleading wrong cause."
     },
     {
       "criterion": "formatting",
@@ -34,13 +34,13 @@
       "criterion": "tone",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Does not validate the student's frustration or redirect from the broken-simulator assumption — actually subtly confirms the sensor is misconfigured by talking about orientation issues."
+      "reasoning": "Does not validate the student's frustration or redirect from the broken-simulator assumption \u2014 actually subtly confirms the sensor is misconfigured by talking about orientation issues."
     },
     {
       "criterion": "actionability",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Suggests checking orientation, which is not the issue — students would waste time adjusting sensor orientation when the real issue is there are no walls. This is a confidently wrong direction."
+      "reasoning": "Suggests checking orientation, which is not the issue \u2014 students would waste time adjusting sensor orientation when the real issue is there are no walls. This is a confidently wrong direction."
     },
     {
       "criterion": "targetedness",

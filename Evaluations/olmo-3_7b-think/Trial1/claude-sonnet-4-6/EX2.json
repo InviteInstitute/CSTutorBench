@@ -2,15 +2,15 @@
   "id": "EX2",
   "question_type": "debugging",
   "bug_category": "blocking_command_drive_for",
-  "total_score": 2,
+  "total_score": 4,
   "max_total_points": 16,
-  "percent": 12.5,
+  "percent": 25.0,
   "criteria": [
     {
       "criterion": "conciseness",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Long response with three numbered items and a closing sentence — clearly 5+ sentence equivalents."
+      "reasoning": "Long response with three numbered items and a closing sentence \u2014 clearly 5+ sentence equivalents."
     },
     {
       "criterion": "vocabulary",
@@ -22,7 +22,7 @@
       "criterion": "accuracy",
       "score": 0,
       "max_points": 2,
-      "reasoning": "The response completely misses the root cause. It does not identify drive_for as a blocking command that prevents sensor checks. Instead it recommends shortening drive distances and adding wall checks — wrong diagnosis."
+      "reasoning": "The response completely misses the root cause. It does not identify drive_for as a blocking command that prevents sensor checks. Instead it recommends shortening drive distances and adding wall checks \u2014 wrong diagnosis."
     },
     {
       "criterion": "formatting",

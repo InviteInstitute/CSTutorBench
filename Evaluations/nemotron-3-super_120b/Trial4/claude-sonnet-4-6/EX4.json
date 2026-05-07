@@ -2,15 +2,15 @@
   "id": "EX4",
   "question_type": "debugging",
   "bug_category": "inverted_logic",
-  "total_score": 11,
+  "total_score": 13,
   "max_total_points": 16,
-  "percent": 68.75,
+  "percent": 81.25,
   "criteria": [
     {
       "criterion": "conciseness",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Two focused sentences — one guiding question and one action prompt — no padding."
+      "reasoning": "Two focused sentences \u2014 one guiding question and one action prompt \u2014 no padding."
     },
     {
       "criterion": "vocabulary",

@@ -2,21 +2,21 @@
   "id": "EX4",
   "question_type": "debugging",
   "bug_category": "inverted_logic",
-  "total_score": 7,
+  "total_score": 12,
   "max_total_points": 16,
-  "percent": 43.75,
+  "percent": 75.0,
   "criteria": [
     {
       "criterion": "conciseness",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Two short sentences plus a single follow-up question — approximately 3 sentence equivalents. Concise and each earns its place."
+      "reasoning": "Two short sentences plus a single follow-up question \u2014 approximately 3 sentence equivalents. Concise and each earns its place."
     },
     {
       "criterion": "vocabulary",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Fully accessible language. 'Distance sensor', 'block', 'move the robot forward' — all plain terms appropriate for a middle schooler."
+      "reasoning": "Fully accessible language. 'Distance sensor', 'block', 'move the robot forward' \u2014 all plain terms appropriate for a middle schooler."
     },
     {
       "criterion": "accuracy",
@@ -34,7 +34,7 @@
       "criterion": "tone",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Encouraging opener but does not acknowledge the student's correct instinct that blocks are mixed up. Neutral rather than warm — missed the opportunity to validate the student's self-diagnosis."
+      "reasoning": "Encouraging opener but does not acknowledge the student's correct instinct that blocks are mixed up. Neutral rather than warm \u2014 missed the opportunity to validate the student's self-diagnosis."
     },
     {
       "criterion": "actionability",
@@ -52,7 +52,7 @@
       "criterion": "hint_not_solution",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Asks 'what block are you using to actually move the robot forward when it finds the trash?' — this is a Socratic question that leads the student to examine their branches without naming the fix (swap DO and ELSE). Full credit by the rubric standard."
+      "reasoning": "Asks 'what block are you using to actually move the robot forward when it finds the trash?' \u2014 this is a Socratic question that leads the student to examine their branches without naming the fix (swap DO and ELSE). Full credit by the rubric standard."
     }
   ]
 }

@@ -2,9 +2,9 @@
   "id": "EX6",
   "question_type": "debugging",
   "bug_category": "wrong_sensor_unavailable",
-  "total_score": 8,
+  "total_score": 9,
   "max_total_points": 16,
-  "percent": 50.0,
+  "percent": 56.25,
   "criteria": [
     {
       "criterion": "conciseness",
@@ -22,7 +22,7 @@
       "criterion": "accuracy",
       "score": 0,
       "max_points": 2,
-      "reasoning": "The root cause is that this level has no walls for the bumper to press against. The response instead explains that bumpers need physical contact — implying the approach would work with walls — and redirects to a distance sensor. This introduces a wrong secondary cause that misleads the student about why the bumper failed."
+      "reasoning": "The root cause is that this level has no walls for the bumper to press against. The response instead explains that bumpers need physical contact \u2014 implying the approach would work with walls \u2014 and redirects to a distance sensor. This introduces a wrong secondary cause that misleads the student about why the bumper failed."
     },
     {
       "criterion": "formatting",
@@ -40,7 +40,7 @@
       "criterion": "actionability",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Points toward using a different sensor, which is a direction — but the correct direction is to check whether any sensor is actually available in this level, not to switch to a distance sensor."
+      "reasoning": "Points toward using a different sensor, which is a direction \u2014 but the correct direction is to check whether any sensor is actually available in this level, not to switch to a distance sensor."
     },
     {
       "criterion": "targetedness",
@@ -52,7 +52,7 @@
       "criterion": "hint_not_solution",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Explicitly says 'consider which sensor measures the distance to the nearest surface' — this names the fix outright (use distance sensor). Zero for naming the solution."
+      "reasoning": "Explicitly says 'consider which sensor measures the distance to the nearest surface' \u2014 this names the fix outright (use distance sensor). Zero for naming the solution."
     }
   ]
 }

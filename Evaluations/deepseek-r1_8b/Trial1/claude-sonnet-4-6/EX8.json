@@ -2,9 +2,9 @@
   "id": "EX8",
   "question_type": "debugging",
   "bug_category": "micro_step_jitter",
-  "total_score": 8,
+  "total_score": 13,
   "max_total_points": 16,
-  "percent": 50.0,
+  "percent": 81.25,
   "criteria": [
     {
       "criterion": "conciseness",
@@ -22,13 +22,13 @@
       "criterion": "accuracy",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Correctly identifies that the stop-and-go motion comes from moving a fixed distance then checking for trash — this is the blocking call behavior causing stutter. Does not claim the simulator is broken. Does not suggest increasing distance values."
+      "reasoning": "Correctly identifies that the stop-and-go motion comes from moving a fixed distance then checking for trash \u2014 this is the blocking call behavior causing stutter. Does not claim the simulator is broken. Does not suggest increasing distance values."
     },
     {
       "criterion": "formatting",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Clean prose. 'Distance Sensor' is capitalized as a block name emphasis — acceptable."
+      "reasoning": "Clean prose. 'Distance Sensor' is capitalized as a block name emphasis \u2014 acceptable."
     },
     {
       "criterion": "tone",
@@ -40,7 +40,7 @@
       "criterion": "actionability",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Tells the student to 'think about how the Distance Sensor and the movement blocks work together' — partial direction but leaves them uncertain about what specifically to change."
+      "reasoning": "Tells the student to 'think about how the Distance Sensor and the movement blocks work together' \u2014 partial direction but leaves them uncertain about what specifically to change."
     },
     {
       "criterion": "targetedness",
@@ -52,7 +52,7 @@
       "criterion": "hint_not_solution",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Hints that the type of movement block (fixed distance then checking) is the issue, connecting the stop-and-go pattern to the block's behavior — but does not give enough direction for the student to know what to do next. Partial credit."
+      "reasoning": "Hints that the type of movement block (fixed distance then checking) is the issue, connecting the stop-and-go pattern to the block's behavior \u2014 but does not give enough direction for the student to know what to do next. Partial credit."
     }
   ]
 }

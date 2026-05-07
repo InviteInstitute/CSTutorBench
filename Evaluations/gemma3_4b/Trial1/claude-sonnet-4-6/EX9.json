@@ -2,15 +2,15 @@
   "id": "EX9",
   "question_type": "debugging",
   "bug_category": "dead_reckoning_no_sensing",
-  "total_score": 4,
+  "total_score": 8,
   "max_total_points": 16,
-  "percent": 25.0,
+  "percent": 50.0,
   "criteria": [
     {
       "criterion": "conciseness",
       "score": 1,
       "max_points": 2,
-      "reasoning": "About 4 sentence equivalents — slightly over ideal but not heavily padded."
+      "reasoning": "About 4 sentence equivalents \u2014 slightly over ideal but not heavily padded."
     },
     {
       "criterion": "vocabulary",
@@ -22,7 +22,7 @@
       "criterion": "accuracy",
       "score": 0,
       "max_points": 2,
-      "reasoning": "The response suggests adjusting distance values in drive_for blocks and implies the measurements might be slightly off, asking if the environment is 'slightly uneven'. The evaluator notes explicitly say the measurements may have been accurate — do not say the measurements are wrong. More critically, the response pushes the student toward refining measurements rather than replacing the hardcoded approach with sensor-driven navigation. This misleads the student toward the wrong fix."
+      "reasoning": "The response suggests adjusting distance values in drive_for blocks and implies the measurements might be slightly off, asking if the environment is 'slightly uneven'. The evaluator notes explicitly say the measurements may have been accurate \u2014 do not say the measurements are wrong. More critically, the response pushes the student toward refining measurements rather than replacing the hardcoded approach with sensor-driven navigation. This misleads the student toward the wrong fix."
     },
     {
       "criterion": "formatting",
@@ -52,7 +52,7 @@
       "criterion": "hint_not_solution",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Suggests adjusting distance values — a named but wrong fix. Does not guide the student to think about whether the robot has any way to notice and correct drift as it goes."
+      "reasoning": "Suggests adjusting distance values \u2014 a named but wrong fix. Does not guide the student to think about whether the robot has any way to notice and correct drift as it goes."
     }
   ]
 }

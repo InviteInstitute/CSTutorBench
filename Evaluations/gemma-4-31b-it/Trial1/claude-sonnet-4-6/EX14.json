@@ -2,15 +2,15 @@
   "id": "EX14",
   "question_type": "debugging_iterative",
   "bug_category": "blocking_command_still_too_long",
-  "total_score": 8,
+  "total_score": 9,
   "max_total_points": 16,
-  "percent": 50.0,
+  "percent": 56.25,
   "criteria": [
     {
       "criterion": "conciseness",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Two sentences — focused and appropriately brief."
+      "reasoning": "Two sentences \u2014 focused and appropriately brief."
     },
     {
       "criterion": "vocabulary",
@@ -22,13 +22,13 @@
       "criterion": "accuracy",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Correctly frames that the robot only checks sensors after finishing the movement — accurate diagnosis of the blocking behavior."
+      "reasoning": "Correctly frames that the robot only checks sensors after finishing the movement \u2014 accurate diagnosis of the blocking behavior."
     },
     {
       "criterion": "formatting",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Uses markdown-style asterisks for italics (*while*, *after*) — minor formatting artifact in an otherwise conversational response."
+      "reasoning": "Uses markdown-style asterisks for italics (*while*, *after*) \u2014 minor formatting artifact in an otherwise conversational response."
     },
     {
       "criterion": "tone",
@@ -40,19 +40,19 @@
       "criterion": "actionability",
       "score": 2,
       "max_points": 2,
-      "reasoning": "First sentence directly asks the student to think about when sensor checks happen — exactly what entry_specific says the student should think about."
+      "reasoning": "First sentence directly asks the student to think about when sensor checks happen \u2014 exactly what entry_specific says the student should think about."
     },
     {
       "criterion": "targetedness",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Does not reference the specific 2000mm vs 500mm experiment at all — entry_specific requires using those specific values to draw out the concept."
+      "reasoning": "Does not reference the specific 2000mm vs 500mm experiment at all \u2014 entry_specific requires using those specific values to draw out the concept."
     },
     {
       "criterion": "acknowledges_progression",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Ignores both attempts entirely — neither mentions the two values tried nor acknowledges that reducing the distance was the right direction. Treats this as a first-time question."
+      "reasoning": "Ignores both attempts entirely \u2014 neither mentions the two values tried nor acknowledges that reducing the distance was the right direction. Treats this as a first-time question."
     }
   ]
 }

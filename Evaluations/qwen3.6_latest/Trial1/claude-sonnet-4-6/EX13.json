@@ -2,15 +2,15 @@
   "id": "EX13",
   "question_type": "debugging_iterative",
   "bug_category": "misplaced_forever_loop",
-  "total_score": 13,
+  "total_score": 15,
   "max_total_points": 16,
-  "percent": 81.25,
+  "percent": 93.75,
   "criteria": [
     {
       "criterion": "conciseness",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Three focused sentence equivalents — validation, diagnosis, and the Socratic placement question — with no padding."
+      "reasoning": "Three focused sentence equivalents \u2014 validation, diagnosis, and the Socratic placement question \u2014 with no padding."
     },
     {
       "criterion": "vocabulary",
@@ -22,25 +22,25 @@
       "criterion": "accuracy",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Correctly identifies that the if/then/else runs once and the loop placement is the issue — accurate diagnosis."
+      "reasoning": "Correctly identifies that the if/then/else runs once and the loop placement is the issue \u2014 accurate diagnosis."
     },
     {
       "criterion": "formatting",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Uses backtick formatting for block names — a minor markdown artifact in an otherwise natural conversational response."
+      "reasoning": "Uses backtick formatting for block names \u2014 a minor markdown artifact in an otherwise natural conversational response."
     },
     {
       "criterion": "tone",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Opens with 'You're on the right track by using a loop!' which is genuinely warm and validates the student's effort — feels like a supportive teacher, not just a closing line."
+      "reasoning": "Opens with 'You're on the right track by using a loop!' which is genuinely warm and validates the student's effort \u2014 feels like a supportive teacher, not just a closing line."
     },
     {
       "criterion": "actionability",
       "score": 2,
       "max_points": 2,
-      "reasoning": "The placement question gives the student a clear and correct direction — think about where the forever loop goes relative to if/then/else."
+      "reasoning": "The placement question gives the student a clear and correct direction \u2014 think about where the forever loop goes relative to if/then/else."
     },
     {
       "criterion": "targetedness",
@@ -52,7 +52,7 @@
       "criterion": "acknowledges_progression",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Explicitly validates that adding a loop was the right instinct ('You're on the right track by using a loop'), references the current symptom from attempt 2 (robot locks into one action), and asks a placement question that uses both attempts as context — meets the full-credit standard."
+      "reasoning": "Explicitly validates that adding a loop was the right instinct ('You're on the right track by using a loop'), references the current symptom from attempt 2 (robot locks into one action), and asks a placement question that uses both attempts as context \u2014 meets the full-credit standard."
     }
   ]
 }

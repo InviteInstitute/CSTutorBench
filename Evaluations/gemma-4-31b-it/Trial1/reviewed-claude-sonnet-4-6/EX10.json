@@ -1,0 +1,58 @@
+{
+  "id": "EX10",
+  "question_type": "optimization",
+  "bug_category": "optimization_sensor_driven",
+  "total_score": 8,
+  "max_total_points": 16,
+  "percent": 50.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two sentences — appropriately brief."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible; 'Drivetrain category' refers to the UI."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response suggests looking for speed-changing blocks, but the robot already moves at maximum speed by default — no such improvement is available. This is factually wrong and misleads the student toward a non-existent fix."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean natural prose with no formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens with 'Great job beating Level 3!' — genuine acknowledgment of the achievement as required."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Sends the student to look for speed blocks — a direction that does not exist. The correct action is to tell the student there are no further improvements. This is the wrong direction entirely."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not reference the student's sensor-driven approach or affirm that their solution is already optimal. Treats this as a question with valid improvements rather than recognizing the solution is complete."
+    },
+    {
+      "criterion": "builds_on_success",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Suggests specific improvements (speed blocks in Drivetrain) that are not valid — the robot already runs at maximum speed. Entry_specific explicitly says score 0 for suggesting specific improvements that don't exist."
+    }
+  ]
+}

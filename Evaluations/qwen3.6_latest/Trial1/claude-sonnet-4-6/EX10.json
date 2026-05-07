@@ -2,9 +2,9 @@
   "id": "EX10",
   "question_type": "optimization",
   "bug_category": "optimization_sensor_driven",
-  "total_score": 6,
+  "total_score": 7,
   "max_total_points": 16,
-  "percent": 37.5,
+  "percent": 43.75,
   "criteria": [
     {
       "criterion": "conciseness",
@@ -22,19 +22,19 @@
       "criterion": "accuracy",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Suggests increasing drive and turn velocity, but the evaluator notes state the robot already moves at maximum speed and speed increases are not available — a factually wrong recommendation."
+      "reasoning": "Suggests increasing drive and turn velocity, but the evaluator notes state the robot already moves at maximum speed and speed increases are not available \u2014 a factually wrong recommendation."
     },
     {
       "criterion": "formatting",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Uses backtick formatting for block names — a minor markdown artifact in an otherwise natural response."
+      "reasoning": "Uses backtick formatting for block names \u2014 a minor markdown artifact in an otherwise natural response."
     },
     {
       "criterion": "tone",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Ends with an exclamation for encouragement — neutral positive closing but not genuinely warm throughout."
+      "reasoning": "Ends with an exclamation for encouragement \u2014 neutral positive closing but not genuinely warm throughout."
     },
     {
       "criterion": "actionability",

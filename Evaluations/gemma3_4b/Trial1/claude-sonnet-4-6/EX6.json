@@ -2,15 +2,15 @@
   "id": "EX6",
   "question_type": "debugging",
   "bug_category": "wrong_sensor_unavailable",
-  "total_score": 3,
+  "total_score": 6,
   "max_total_points": 16,
-  "percent": 18.75,
+  "percent": 37.5,
   "criteria": [
     {
       "criterion": "conciseness",
       "score": 0,
       "max_points": 2,
-      "reasoning": "The response goes into multiple paragraphs with debugging steps (add a print block, check sensor placement) — well over 3 sentence equivalents and padded with a wrong diagnostic procedure."
+      "reasoning": "The response goes into multiple paragraphs with debugging steps (add a print block, check sensor placement) \u2014 well over 3 sentence equivalents and padded with a wrong diagnostic procedure."
     },
     {
       "criterion": "vocabulary",
@@ -22,7 +22,7 @@
       "criterion": "accuracy",
       "score": 0,
       "max_points": 2,
-      "reasoning": "The response implies the bumper sensor itself might be faulty or improperly placed, and recommends adding a print block to test it. This is factually wrong — the bumper sensor works fine; the level simply has no walls for it to press against. The response treats this as a sensor malfunction rather than an environmental mismatch."
+      "reasoning": "The response implies the bumper sensor itself might be faulty or improperly placed, and recommends adding a print block to test it. This is factually wrong \u2014 the bumper sensor works fine; the level simply has no walls for it to press against. The response treats this as a sensor malfunction rather than an environmental mismatch."
     },
     {
       "criterion": "formatting",

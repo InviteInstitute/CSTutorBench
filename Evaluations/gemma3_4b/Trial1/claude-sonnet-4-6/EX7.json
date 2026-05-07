@@ -2,15 +2,15 @@
   "id": "EX7",
   "question_type": "debugging",
   "bug_category": "absolute_vs_relative_heading",
-  "total_score": 5,
+  "total_score": 7,
   "max_total_points": 16,
-  "percent": 31.25,
+  "percent": 43.75,
   "criteria": [
     {
       "criterion": "conciseness",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Four sentences plus a closing suggestion — over 3 sentence equivalents and the final recommendation to add a repeat block adds unnecessary padding with a wrong suggestion."
+      "reasoning": "Four sentences plus a closing suggestion \u2014 over 3 sentence equivalents and the final recommendation to add a repeat block adds unnecessary padding with a wrong suggestion."
     },
     {
       "criterion": "vocabulary",
@@ -52,7 +52,7 @@
       "criterion": "hint_not_solution",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Suggests adding a repeat block — a named fix (even if wrong). Does not guide the student to discover the difference between a block that sets a fixed heading versus one that rotates by an amount."
+      "reasoning": "Suggests adding a repeat block \u2014 a named fix (even if wrong). Does not guide the student to discover the difference between a block that sets a fixed heading versus one that rotates by an amount."
     }
   ]
 }

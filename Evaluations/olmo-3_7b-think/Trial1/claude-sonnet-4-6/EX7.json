@@ -2,15 +2,15 @@
   "id": "EX7",
   "question_type": "debugging",
   "bug_category": "absolute_vs_relative_heading",
-  "total_score": 3,
+  "total_score": 7,
   "max_total_points": 16,
-  "percent": 18.75,
+  "percent": 43.75,
   "criteria": [
     {
       "criterion": "conciseness",
       "score": 1,
       "max_points": 2,
-      "reasoning": "About 3-4 sentence equivalents. Focused but on the longer side of acceptable — borderline. Gives as a score of 1."
+      "reasoning": "About 3-4 sentence equivalents. Focused but on the longer side of acceptable \u2014 borderline. Gives as a score of 1."
     },
     {
       "criterion": "vocabulary",
@@ -22,7 +22,7 @@
       "criterion": "accuracy",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Completely wrong diagnosis. The response says the 'turn to heading' block 'only changes orientation but doesn't make it move' and suggests adding a forward drive after the turn to create circular motion. This is incorrect — the actual issue is that turn_to_heading sets an absolute compass heading, so once at 90 degrees, repeated calls do nothing. The response introduces a wrong secondary cause."
+      "reasoning": "Completely wrong diagnosis. The response says the 'turn to heading' block 'only changes orientation but doesn't make it move' and suggests adding a forward drive after the turn to create circular motion. This is incorrect \u2014 the actual issue is that turn_to_heading sets an absolute compass heading, so once at 90 degrees, repeated calls do nothing. The response introduces a wrong secondary cause."
     },
     {
       "criterion": "formatting",
@@ -52,7 +52,7 @@
       "criterion": "hint_not_solution",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Explicitly names the fix: 'Try adding a drive forward for distance block (e.g., 50mm) right after the turn in your else block' — and the fix is wrong anyway."
+      "reasoning": "Explicitly names the fix: 'Try adding a drive forward for distance block (e.g., 50mm) right after the turn in your else block' \u2014 and the fix is wrong anyway."
     }
   ]
 }

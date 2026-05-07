@@ -2,9 +2,9 @@
   "id": "EX18",
   "question_type": "debugging_iterative",
   "bug_category": "absolute_heading_escalating_numbers",
-  "total_score": 7,
+  "total_score": 8,
   "max_total_points": 16,
-  "percent": 43.75,
+  "percent": 50.0,
   "criteria": [
     {
       "criterion": "conciseness",
@@ -22,7 +22,7 @@
       "criterion": "accuracy",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Correctly explains that turn_to_heading moves to a specific direction rather than rotating by an amount. However, suggests 'turn for block with a large angle (like 720 degrees) to make it spin multiple times' — using turn_for 720 would make the robot spin twice and stop, which doesn't continuously search for trash. The correct fix for continuous scanning is a different approach. Minor inaccuracy that could mislead."
+      "reasoning": "Correctly explains that turn_to_heading moves to a specific direction rather than rotating by an amount. However, suggests 'turn for block with a large angle (like 720 degrees) to make it spin multiple times' \u2014 using turn_for 720 would make the robot spin twice and stop, which doesn't continuously search for trash. The correct fix for continuous scanning is a different approach. Minor inaccuracy that could mislead."
     },
     {
       "criterion": "formatting",
@@ -34,13 +34,13 @@
       "criterion": "tone",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Does not acknowledge or praise the student's systematic testing across three attempts (90, 360, 720) — per entry_specific this should be explicitly praised as good scientific thinking. The response jumps straight to the explanation."
+      "reasoning": "Does not acknowledge or praise the student's systematic testing across three attempts (90, 360, 720) \u2014 per entry_specific this should be explicitly praised as good scientific thinking. The response jumps straight to the explanation."
     },
     {
       "criterion": "actionability",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Clearly tells the student to use the 'turn for' block — student knows what to try next."
+      "reasoning": "Clearly tells the student to use the 'turn for' block \u2014 student knows what to try next."
     },
     {
       "criterion": "targetedness",
@@ -52,7 +52,7 @@
       "criterion": "acknowledges_progression",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Completely ignores the three attempts and the student's systematic testing — treats it as a first-time question about what the block does. The 360=720 insight is not used at all."
+      "reasoning": "Completely ignores the three attempts and the student's systematic testing \u2014 treats it as a first-time question about what the block does. The 360=720 insight is not used at all."
     }
   ]
 }

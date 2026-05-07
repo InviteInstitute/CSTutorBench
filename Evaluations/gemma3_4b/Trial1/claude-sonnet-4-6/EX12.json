@@ -2,9 +2,9 @@
   "id": "EX12",
   "question_type": "debugging",
   "bug_category": "misunderstood_block_magnet",
-  "total_score": 3,
+  "total_score": 6,
   "max_total_points": 16,
-  "percent": 18.75,
+  "percent": 37.5,
   "criteria": [
     {
       "criterion": "conciseness",
@@ -22,7 +22,7 @@
       "criterion": "accuracy",
       "score": 0,
       "max_points": 2,
-      "reasoning": "The response is factually wrong. It claims setting the magnet to 'DROP' will make it repel trash toward the robot, and that there is a 'BOOST' mode attracting trash. The evaluator notes state the magnet block has no effect at all in this simulation — trash is automatically collected when driven over. The response invents a detailed incorrect explanation of magnet modes."
+      "reasoning": "The response is factually wrong. It claims setting the magnet to 'DROP' will make it repel trash toward the robot, and that there is a 'BOOST' mode attracting trash. The evaluator notes state the magnet block has no effect at all in this simulation \u2014 trash is automatically collected when driven over. The response invents a detailed incorrect explanation of magnet modes."
     },
     {
       "criterion": "formatting",
@@ -46,7 +46,7 @@
       "criterion": "targetedness",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Addresses the magnet block the student mentioned, which is targeted to their situation. But engages with the wrong aspect of the situation — deepening the magnet misconception rather than redirecting away from it."
+      "reasoning": "Addresses the magnet block the student mentioned, which is targeted to their situation. But engages with the wrong aspect of the situation \u2014 deepening the magnet misconception rather than redirecting away from it."
     },
     {
       "criterion": "hint_not_solution",

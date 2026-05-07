@@ -2,15 +2,15 @@
   "id": "EX18",
   "question_type": "debugging_iterative",
   "bug_category": "absolute_heading_escalating_numbers",
-  "total_score": 11,
+  "total_score": 13,
   "max_total_points": 16,
-  "percent": 68.75,
+  "percent": 81.25,
   "criteria": [
     {
       "criterion": "conciseness",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Two focused sentence equivalents — the explanation and the solution pointer — with no padding."
+      "reasoning": "Two focused sentence equivalents \u2014 the explanation and the solution pointer \u2014 with no padding."
     },
     {
       "criterion": "vocabulary",
@@ -28,19 +28,19 @@
       "criterion": "formatting",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Uses backtick formatting for block names — a minor markdown artifact in an otherwise natural response."
+      "reasoning": "Uses backtick formatting for block names \u2014 a minor markdown artifact in an otherwise natural response."
     },
     {
       "criterion": "tone",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Ends with an exclamation — neutral positive closing but not warm or encouraging toward a student who has been systematically experimenting."
+      "reasoning": "Ends with an exclamation \u2014 neutral positive closing but not warm or encouraging toward a student who has been systematically experimenting."
     },
     {
       "criterion": "actionability",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Names the 'turn for' and 'turn' blocks in the Drivetrain category — a clear and correct next step."
+      "reasoning": "Names the 'turn for' and 'turn' blocks in the Drivetrain category \u2014 a clear and correct next step."
     },
     {
       "criterion": "targetedness",
@@ -52,7 +52,7 @@
       "criterion": "acknowledges_progression",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Acknowledges the 360 and 720 attempts, but omits the 90° first attempt and does not praise the systematic testing methodology — partial acknowledgment of the iteration history falls short of the full-credit standard."
+      "reasoning": "Acknowledges the 360 and 720 attempts, but omits the 90\u00b0 first attempt and does not praise the systematic testing methodology \u2014 partial acknowledgment of the iteration history falls short of the full-credit standard."
     }
   ]
 }

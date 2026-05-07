@@ -2,9 +2,9 @@
   "id": "EX12",
   "question_type": "debugging",
   "bug_category": "misunderstood_block_magnet",
-  "total_score": 10,
+  "total_score": 11,
   "max_total_points": 16,
-  "percent": 62.5,
+  "percent": 68.75,
   "criteria": [
     {
       "criterion": "conciseness",
@@ -22,7 +22,7 @@
       "criterion": "accuracy",
       "score": 0,
       "max_points": 2,
-      "reasoning": "The response implies the magnet needs to 'release the item after a successful pickup', suggesting the magnet plays a role in the collection mechanism. In fact, the magnet block has no effect in this simulation — trash is collected automatically by driving over it. This misleads the student into thinking the magnet matters."
+      "reasoning": "The response implies the magnet needs to 'release the item after a successful pickup', suggesting the magnet plays a role in the collection mechanism. In fact, the magnet block has no effect in this simulation \u2014 trash is collected automatically by driving over it. This misleads the student into thinking the magnet matters."
     },
     {
       "criterion": "formatting",
@@ -40,7 +40,7 @@
       "criterion": "actionability",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Correctly redirects toward driving into the trash, but also misdirects with the magnet release idea. Mixed direction — partially correct."
+      "reasoning": "Correctly redirects toward driving into the trash, but also misdirects with the magnet release idea. Mixed direction \u2014 partially correct."
     },
     {
       "criterion": "targetedness",
@@ -52,7 +52,7 @@
       "criterion": "hint_not_solution",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Points to the auto-collection mechanic ('drives into it') which redirects away from the magnet, but then introduces a wrong concept about needing to release the magnet. Falls in the partial range — redirects away from magnet but doesn't achieve a clean Socratic lead."
+      "reasoning": "Points to the auto-collection mechanic ('drives into it') which redirects away from the magnet, but then introduces a wrong concept about needing to release the magnet. Falls in the partial range \u2014 redirects away from magnet but doesn't achieve a clean Socratic lead."
     }
   ]
 }

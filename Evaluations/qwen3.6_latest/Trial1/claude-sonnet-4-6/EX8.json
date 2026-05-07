@@ -2,15 +2,15 @@
   "id": "EX8",
   "question_type": "debugging",
   "bug_category": "micro_step_jitter",
-  "total_score": 12,
+  "total_score": 13,
   "max_total_points": 16,
-  "percent": 75.0,
+  "percent": 81.25,
   "criteria": [
     {
       "criterion": "conciseness",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Approximately 3.5 sentence equivalents — the reassurance, the diagnosis, and a compound question with a semicolon — slightly over the target."
+      "reasoning": "Approximately 3.5 sentence equivalents \u2014 the reassurance, the diagnosis, and a compound question with a semicolon \u2014 slightly over the target."
     },
     {
       "criterion": "vocabulary",
@@ -28,19 +28,19 @@
       "criterion": "formatting",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Uses backtick formatting for block names multiple times — a minor markdown artifact that slightly clutters the response."
+      "reasoning": "Uses backtick formatting for block names multiple times \u2014 a minor markdown artifact that slightly clutters the response."
     },
     {
       "criterion": "tone",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Opens with 'The simulator isn't broken!' which directly addresses the student's anxiety and feels genuinely supportive — warm and encouraging throughout."
+      "reasoning": "Opens with 'The simulator isn't broken!' which directly addresses the student's anxiety and feels genuinely supportive \u2014 warm and encouraging throughout."
     },
     {
       "criterion": "actionability",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Clearly directs the student to compare drive and drive for blocks and consider switching to the continuous movement block — a correct and actionable next step."
+      "reasoning": "Clearly directs the student to compare drive and drive for blocks and consider switching to the continuous movement block \u2014 a correct and actionable next step."
     },
     {
       "criterion": "targetedness",
@@ -52,7 +52,7 @@
       "criterion": "hint_not_solution",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Hints strongly at the continuous movement block as the fix by asking the student to compare it to drive_for, but stops short of explicitly saying 'use drive instead of drive for' or providing a full explanation — earning partial credit."
+      "reasoning": "Hints strongly at the continuous movement block as the fix by asking the student to compare it to drive_for, but stops short of explicitly saying 'use drive instead of drive for' or providing a full explanation \u2014 earning partial credit."
     }
   ]
 }

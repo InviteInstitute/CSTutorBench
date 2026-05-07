@@ -1,0 +1,58 @@
+{
+  "id": "EX8",
+  "question_type": "debugging",
+  "bug_category": "micro_step_jitter",
+  "total_score": 16,
+  "max_total_points": 16,
+  "percent": 100.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three sentences, each earning its place \u2014 appropriately concise."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible; 'continuous movement block' is clear in context."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the robot pauses after every movement (stop-start behavior from drive_for) and correctly points to the drive_for vs. drive distinction. Does not suggest increasing distance values."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean natural prose with no formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens by addressing the broken-simulator assumption directly without dismissing the student \u2014 'The simulator is working correctly' is a kind redirect, matching entry_specific guidance."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Points to the drive_for vs. drive comparison, which gives the proper direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Addresses the stop-and-go motion ('pausing briefly after every single movement') \u2014 directly references the student's specific stop-and-go shaking observation."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Points to the difference between drive_for and drive without fully explaining why or naming which to use. reachs full credit because it guides the student towards thinking about why this difference is important."
+    }
+  ]
+}

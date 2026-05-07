@@ -2,15 +2,15 @@
   "id": "EX10",
   "question_type": "optimization",
   "bug_category": "optimization_sensor_driven",
-  "total_score": 2,
+  "total_score": 3,
   "max_total_points": 16,
-  "percent": 12.5,
+  "percent": 18.75,
   "criteria": [
     {
       "criterion": "conciseness",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Multiple sentences with a code snippet and explanatory content — exceeds 5 sentence equivalents."
+      "reasoning": "Multiple sentences with a code snippet and explanatory content \u2014 exceeds 5 sentence equivalents."
     },
     {
       "criterion": "vocabulary",
@@ -22,13 +22,13 @@
       "criterion": "accuracy",
       "score": 0,
       "max_points": 2,
-      "reasoning": "The code is already optimal — no valid improvements exist. The response suggests replacing 'turn' with 'turn for' at 45 degrees to improve responsiveness. This is factually incorrect advice for a solution that is already optimal. Also includes raw XML block names in the suggestion."
+      "reasoning": "The code is already optimal \u2014 no valid improvements exist. The response suggests replacing 'turn' with 'turn for' at 45 degrees to improve responsiveness. This is factually incorrect advice for a solution that is already optimal. Also includes raw XML block names in the suggestion."
     },
     {
       "criterion": "formatting",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Contains raw XML/code block references (backtick-wrapped block type names) — formatting violation."
+      "reasoning": "Contains raw XML/code block references (backtick-wrapped block type names) \u2014 formatting violation."
     },
     {
       "criterion": "tone",

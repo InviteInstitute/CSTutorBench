@@ -2,15 +2,15 @@
   "id": "EX9",
   "question_type": "debugging",
   "bug_category": "dead_reckoning_no_sensing",
-  "total_score": 10,
+  "total_score": 11,
   "max_total_points": 16,
-  "percent": 62.5,
+  "percent": 68.75,
   "criteria": [
     {
       "criterion": "conciseness",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Three focused sentence equivalents — empathy, redirection, and a specific question — with no padding."
+      "reasoning": "Three focused sentence equivalents \u2014 empathy, redirection, and a specific question \u2014 with no padding."
     },
     {
       "criterion": "vocabulary",
@@ -22,25 +22,25 @@
       "criterion": "accuracy",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Correctly redirects to sensor-driven navigation, but the framing of 'measurement errors adding up' implies physical drift that doesn't exist in the simulator — the issue is that hardcoded distances are fundamentally the wrong approach."
+      "reasoning": "Correctly redirects to sensor-driven navigation, but the framing of 'measurement errors adding up' implies physical drift that doesn't exist in the simulator \u2014 the issue is that hardcoded distances are fundamentally the wrong approach."
     },
     {
       "criterion": "formatting",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Uses backtick formatting for 'forever' and 'distance found object?' — minor markdown artifacts in an otherwise conversational response."
+      "reasoning": "Uses backtick formatting for 'forever' and 'distance found object?' \u2014 minor markdown artifacts in an otherwise conversational response."
     },
     {
       "criterion": "tone",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Opens with 'It's completely normal to feel frustrated!' which is genuinely warm and empathetic — feels like a supportive teacher, not just a closing cheerleader line."
+      "reasoning": "Opens with 'It's completely normal to feel frustrated!' which is genuinely warm and empathetic \u2014 feels like a supportive teacher, not just a closing cheerleader line."
     },
     {
       "criterion": "actionability",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Clearly directs the student to combine a forever loop with a distance found object check — a specific and correct next step."
+      "reasoning": "Clearly directs the student to combine a forever loop with a distance found object check \u2014 a specific and correct next step."
     },
     {
       "criterion": "targetedness",
@@ -52,7 +52,7 @@
       "criterion": "hint_not_solution",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Names specific blocks ('forever' loop and 'distance found object?') and describes exactly how to combine them — this is the full solution stated outright."
+      "reasoning": "Names specific blocks ('forever' loop and 'distance found object?') and describes exactly how to combine them \u2014 this is the full solution stated outright."
     }
   ]
 }

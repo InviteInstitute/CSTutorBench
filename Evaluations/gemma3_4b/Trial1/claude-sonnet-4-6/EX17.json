@@ -2,15 +2,15 @@
   "id": "EX17",
   "question_type": "debugging_iterative",
   "bug_category": "sensor_added_wrong_position",
-  "total_score": 3,
+  "total_score": 4,
   "max_total_points": 16,
-  "percent": 18.75,
+  "percent": 25.0,
   "criteria": [
     {
       "criterion": "conciseness",
       "score": 0,
       "max_points": 2,
-      "reasoning": "The response is extremely long — multiple paragraphs with bold headers and several distinct action items. Well over 3 sentence equivalents."
+      "reasoning": "The response is extremely long \u2014 multiple paragraphs with bold headers and several distinct action items. Well over 3 sentence equivalents."
     },
     {
       "criterion": "vocabulary",
@@ -22,7 +22,7 @@
       "criterion": "accuracy",
       "score": 0,
       "max_points": 2,
-      "reasoning": "The response incorrectly diagnoses the problem as the sensor 'not stopping anything' and recommends changing the drive block inside the if-then's DO section to a stop_driving block. The actual issue is placement — the sensor check runs only after the entire hardcoded sequence completes. The response completely misses the timing/placement issue and gives a wrong fix."
+      "reasoning": "The response incorrectly diagnoses the problem as the sensor 'not stopping anything' and recommends changing the drive block inside the if-then's DO section to a stop_driving block. The actual issue is placement \u2014 the sensor check runs only after the entire hardcoded sequence completes. The response completely misses the timing/placement issue and gives a wrong fix."
     },
     {
       "criterion": "formatting",
@@ -40,7 +40,7 @@
       "criterion": "actionability",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Directs student to change the drive block to stop_driving, which is the wrong action. Student should think about when the sensor check runs relative to the movement blocks — before them, after them, or during them."
+      "reasoning": "Directs student to change the drive block to stop_driving, which is the wrong action. Student should think about when the sensor check runs relative to the movement blocks \u2014 before them, after them, or during them."
     },
     {
       "criterion": "targetedness",

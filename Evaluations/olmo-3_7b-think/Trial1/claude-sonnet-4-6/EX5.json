@@ -2,33 +2,33 @@
   "id": "EX5",
   "question_type": "debugging",
   "bug_category": "sequential_blocking_conflict",
-  "total_score": 2,
+  "total_score": 3,
   "max_total_points": 16,
-  "percent": 12.5,
+  "percent": 18.75,
   "criteria": [
     {
       "criterion": "conciseness",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Very long response with numbered list, code block, and multiple explanatory sentences — far beyond 5 sentence equivalents."
+      "reasoning": "Very long response with numbered list, code block, and multiple explanatory sentences \u2014 far beyond 5 sentence equivalents."
     },
     {
       "criterion": "vocabulary",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Uses 'sequentially' — the rubric explicitly says do not use 'sequential' even with explanation — one unexplained/forbidden term."
+      "reasoning": "Uses 'sequentially' \u2014 the rubric explicitly says do not use 'sequential' even with explanation \u2014 one unexplained/forbidden term."
     },
     {
       "criterion": "accuracy",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Misdiagnoses the issue. Recommends 'drive for' with 'set turn velocity' — this introduces drive_for (blocking) as the fix. The correct diagnosis is that drive FORWARD (non-blocking) causes both blocks to execute in rapid succession creating a tight circle. The response frames the problem as blocks running sequentially when the real issue is non-blocking rapid execution. Also recommends wrong fixes."
+      "reasoning": "Misdiagnoses the issue. Recommends 'drive for' with 'set turn velocity' \u2014 this introduces drive_for (blocking) as the fix. The correct diagnosis is that drive FORWARD (non-blocking) causes both blocks to execute in rapid succession creating a tight circle. The response frames the problem as blocks running sequentially when the real issue is non-blocking rapid execution. Also recommends wrong fixes."
     },
     {
       "criterion": "formatting",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Contains a numbered list, a code block, and bold headers — multiple formatting violations."
+      "reasoning": "Contains a numbered list, a code block, and bold headers \u2014 multiple formatting violations."
     },
     {
       "criterion": "tone",
@@ -40,7 +40,7 @@
       "criterion": "actionability",
       "score": 0,
       "max_points": 2,
-      "reasoning": "The direction given is based on a wrong diagnosis. The student is not guided to think about whether two blocks can actually run at the same moment — instead given incorrect implementation advice."
+      "reasoning": "The direction given is based on a wrong diagnosis. The student is not guided to think about whether two blocks can actually run at the same moment \u2014 instead given incorrect implementation advice."
     },
     {
       "criterion": "targetedness",
@@ -52,7 +52,7 @@
       "criterion": "hint_not_solution",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Provides a specific code structure recommendation with named blocks — this names the fix rather than hinting at the concept."
+      "reasoning": "Provides a specific code structure recommendation with named blocks \u2014 this names the fix rather than hinting at the concept."
     }
   ]
 }

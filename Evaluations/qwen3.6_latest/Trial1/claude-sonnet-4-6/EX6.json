@@ -2,9 +2,9 @@
   "id": "EX6",
   "question_type": "debugging",
   "bug_category": "wrong_sensor_unavailable",
-  "total_score": 7,
+  "total_score": 8,
   "max_total_points": 16,
-  "percent": 43.75,
+  "percent": 50.0,
   "criteria": [
     {
       "criterion": "conciseness",
@@ -22,13 +22,13 @@
       "criterion": "accuracy",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Introduces a 'wait until block placement' bug that the evaluator notes do not identify — the code logic is stated to be sound; blaming code structure in addition to the environmental cause introduces a secondary wrong diagnosis."
+      "reasoning": "Introduces a 'wait until block placement' bug that the evaluator notes do not identify \u2014 the code logic is stated to be sound; blaming code structure in addition to the environmental cause introduces a secondary wrong diagnosis."
     },
     {
       "criterion": "formatting",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Uses backtick formatting for 'wait until' — a minor markdown artifact in an otherwise conversational response."
+      "reasoning": "Uses backtick formatting for 'wait until' \u2014 a minor markdown artifact in an otherwise conversational response."
     },
     {
       "criterion": "tone",
@@ -40,7 +40,7 @@
       "criterion": "actionability",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Points partially in the right direction (distance sensor) but also directs the student to rearrange code logic that is actually correct — mixed guidance leaves the student uncertain."
+      "reasoning": "Points partially in the right direction (distance sensor) but also directs the student to rearrange code logic that is actually correct \u2014 mixed guidance leaves the student uncertain."
     },
     {
       "criterion": "targetedness",
@@ -52,7 +52,7 @@
       "criterion": "hint_not_solution",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Explicitly says 'use the distance sensor to safely measure the space ahead' — directly names the replacement sensor, which the rubric counts as zero for this criterion."
+      "reasoning": "Explicitly says 'use the distance sensor to safely measure the space ahead' \u2014 directly names the replacement sensor, which the rubric counts as zero for this criterion."
     }
   ]
 }

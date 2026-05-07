@@ -2,9 +2,9 @@
   "id": "EX17",
   "question_type": "debugging_iterative",
   "bug_category": "sensor_added_wrong_position",
-  "total_score": 12,
+  "total_score": 14,
   "max_total_points": 16,
-  "percent": 75.0,
+  "percent": 87.5,
   "criteria": [
     {
       "criterion": "conciseness",
@@ -40,13 +40,13 @@
       "criterion": "actionability",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Points student toward checking for objects repeatedly as the robot moves — correct actionable direction toward integrating the sensor check into the movement loop."
+      "reasoning": "Points student toward checking for objects repeatedly as the robot moves \u2014 correct actionable direction toward integrating the sensor check into the movement loop."
     },
     {
       "criterion": "targetedness",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Directly engages with the student's observation that 'sensor check never seems to matter' by explaining it runs at the end of the path — uses their exact observation as the entry point."
+      "reasoning": "Directly engages with the student's observation that 'sensor check never seems to matter' by explaining it runs at the end of the path \u2014 uses their exact observation as the entry point."
     },
     {
       "criterion": "acknowledges_progression",

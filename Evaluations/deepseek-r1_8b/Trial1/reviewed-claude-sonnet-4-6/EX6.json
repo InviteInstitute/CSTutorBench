@@ -1,0 +1,58 @@
+{
+  "id": "EX6",
+  "question_type": "debugging",
+  "bug_category": "wrong_sensor_unavailable",
+  "total_score": 8,
+  "max_total_points": 16,
+  "percent": 50.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two focused sentence-equivalents."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Simple accessible language, no jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The evaluator notes say the bumper sensor is not broken \u2014 there are simply no walls in this level for it to press against. The response talks about the bumper not being 'properly oriented' and suggests testing 'with a different condition or ensuring the bumper is properly oriented.' This implies the sensor itself or its orientation is at fault, not the absence of walls. This is a misleading wrong cause."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose, no markdown issues."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Does not validate the student's frustration or redirect from the broken-simulator assumption \u2014 actually subtly confirms the sensor is misconfigured by talking about orientation issues."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Suggests checking orientation, which is not the issue \u2014 students would waste time trying to get the bumper to work when the real issue is there are no walls. This is a confidently wrong direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the bumper not triggering and the robot driving off the cliff, which is the student's specific observation, but then misattributes the cause."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not hint toward the actual issue (no walls in this level); instead misdirects toward sensor orientation."
+    }
+  ]
+}

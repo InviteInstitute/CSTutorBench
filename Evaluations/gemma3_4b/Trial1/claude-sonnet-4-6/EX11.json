@@ -2,9 +2,9 @@
   "id": "EX11",
   "question_type": "conceptual",
   "bug_category": "sensor_field_of_view",
-  "total_score": 6,
+  "total_score": 9,
   "max_total_points": 16,
-  "percent": 37.5,
+  "percent": 56.25,
   "criteria": [
     {
       "criterion": "conciseness",
@@ -22,7 +22,7 @@
       "criterion": "accuracy",
       "score": 1,
       "max_points": 2,
-      "reasoning": "The response correctly states the sensor is forward-facing and not 360-degree, and that the student needs to move forward to find objects. However, it says 'move the robot forward' rather than rotate/spin to scan, which is slightly imprecise — the student needs to spin to find objects in different directions. The physical explanation about light bouncing back is technically reasonable but somewhat misleading (it's a simulation sensor, not a laser rangefinder). Minor inaccuracy that does not fully mislead."
+      "reasoning": "The response correctly states the sensor is forward-facing and not 360-degree, and that the student needs to move forward to find objects. However, it says 'move the robot forward' rather than rotate/spin to scan, which is slightly imprecise \u2014 the student needs to spin to find objects in different directions. The physical explanation about light bouncing back is technically reasonable but somewhat misleading (it's a simulation sensor, not a laser rangefinder). Minor inaccuracy that does not fully mislead."
     },
     {
       "criterion": "formatting",
@@ -40,7 +40,7 @@
       "criterion": "actionability",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Tells the student to 'move the robot forward to find objects' rather than explicitly stating they need to spin/rotate to scan. This is partially correct but not clear enough — the student may think driving straight will find things rather than rotating to face different directions."
+      "reasoning": "Tells the student to 'move the robot forward to find objects' rather than explicitly stating they need to spin/rotate to scan. This is partially correct but not clear enough \u2014 the student may think driving straight will find things rather than rotating to face different directions."
     },
     {
       "criterion": "targetedness",

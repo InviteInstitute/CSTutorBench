@@ -2,9 +2,9 @@
   "id": "EX7",
   "question_type": "debugging",
   "bug_category": "absolute_vs_relative_heading",
-  "total_score": 12,
+  "total_score": 14,
   "max_total_points": 16,
-  "percent": 75.0,
+  "percent": 87.5,
   "criteria": [
     {
       "criterion": "conciseness",
@@ -22,7 +22,7 @@
       "criterion": "accuracy",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Correctly states the block waits until it reaches the target angle — accurate description of turn_to_heading. Does not blame the forever loop or sensor."
+      "reasoning": "Correctly states the block waits until it reaches the target angle \u2014 accurate description of turn_to_heading. Does not blame the forever loop or sensor."
     },
     {
       "criterion": "formatting",
@@ -40,7 +40,7 @@
       "criterion": "actionability",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Student knows to look for a different movement block that keeps moving continuously — a clear actionable direction."
+      "reasoning": "Student knows to look for a different movement block that keeps moving continuously \u2014 a clear actionable direction."
     },
     {
       "criterion": "targetedness",

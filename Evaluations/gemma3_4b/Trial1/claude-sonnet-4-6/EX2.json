@@ -2,9 +2,9 @@
   "id": "EX2",
   "question_type": "debugging",
   "bug_category": "blocking_command_drive_for",
-  "total_score": 3,
+  "total_score": 8,
   "max_total_points": 16,
-  "percent": 18.75,
+  "percent": 50.0,
   "criteria": [
     {
       "criterion": "conciseness",
@@ -16,7 +16,7 @@
       "criterion": "vocabulary",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Language is accessible. No unexplained jargon — terms used are plain and understandable to a middle schooler."
+      "reasoning": "Language is accessible. No unexplained jargon \u2014 terms used are plain and understandable to a middle schooler."
     },
     {
       "criterion": "accuracy",

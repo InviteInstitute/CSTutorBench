@@ -1,0 +1,58 @@
+{
+  "id": "EX5",
+  "question_type": "debugging",
+  "bug_category": "sequential_blocking_conflict",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two sentences, focused and concise."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Avoids all forbidden terms (parallel, sequential, concurrent); 'one by one, from top to bottom' is accessible without jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response describes blocks running 'one by one,' which implies sequential blocking behavior \u2014 it also implies that something happens to the first command when the robot 'immediately' goes to the second one which accurately implies that blocks are swapping instantly."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean natural prose with no formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral tone with 'Remember that...' \u2014 instructional but not particularly warm or encouraging."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Asks the student what happens when the robot hits the second command immediately \u2014 this directs thinking toward the core issue of two movement commands firing in rapid succession."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not address the student's specific observation about vibration or explain that the robot is actually moving in a tight circle. The entry_specific requires acknowledging both observations (vibration, not curving) and correcting toward the tight-circle explanation."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Hints that blocks run one after another without naming a specific fix or alternative approach. The question it asks the student meets the direct socratic question about whether two blocks can run at the same time because it makes them think about what happens with blocks when one terminates immediately."
+    }
+  ]
+}

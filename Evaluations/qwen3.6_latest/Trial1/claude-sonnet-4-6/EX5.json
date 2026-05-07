@@ -2,9 +2,9 @@
   "id": "EX5",
   "question_type": "debugging",
   "bug_category": "sequential_blocking_conflict",
-  "total_score": 8,
+  "total_score": 9,
   "max_total_points": 16,
-  "percent": 50.0,
+  "percent": 56.25,
   "criteria": [
     {
       "criterion": "conciseness",
@@ -28,7 +28,7 @@
       "criterion": "formatting",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Uses backtick formatting for 'forever' — a minor markdown artifact in an otherwise natural response."
+      "reasoning": "Uses backtick formatting for 'forever' \u2014 a minor markdown artifact in an otherwise natural response."
     },
     {
       "criterion": "tone",

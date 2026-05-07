@@ -2,15 +2,15 @@
   "id": "EX8",
   "question_type": "debugging",
   "bug_category": "micro_step_jitter",
-  "total_score": 8,
+  "total_score": 10,
   "max_total_points": 16,
-  "percent": 50.0,
+  "percent": 62.5,
   "criteria": [
     {
       "criterion": "conciseness",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Three focused sentence equivalents with no padding — diagnosis, suggestion, and expected outcome."
+      "reasoning": "Three focused sentence equivalents with no padding \u2014 diagnosis, suggestion, and expected outcome."
     },
     {
       "criterion": "vocabulary",
@@ -22,7 +22,7 @@
       "criterion": "accuracy",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Suggests 'a larger distance' as an alternative fix, which the evaluator notes explicitly identify as a factually wrong suggestion — drive_for blocks regardless of distance value."
+      "reasoning": "Suggests 'a larger distance' as an alternative fix, which the evaluator notes explicitly identify as a factually wrong suggestion \u2014 drive_for blocks regardless of distance value."
     },
     {
       "criterion": "formatting",
@@ -40,7 +40,7 @@
       "criterion": "actionability",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Correctly mentions continuous drive as a fix but also includes 'larger distance' as an option, which is wrong — the mixed guidance leaves partial but incomplete direction."
+      "reasoning": "Correctly mentions continuous drive as a fix but also includes 'larger distance' as an option, which is wrong \u2014 the mixed guidance leaves partial but incomplete direction."
     },
     {
       "criterion": "targetedness",

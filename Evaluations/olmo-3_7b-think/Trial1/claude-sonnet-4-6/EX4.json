@@ -2,15 +2,15 @@
   "id": "EX4",
   "question_type": "debugging",
   "bug_category": "inverted_logic",
-  "total_score": 3,
+  "total_score": 7,
   "max_total_points": 16,
-  "percent": 18.75,
+  "percent": 43.75,
   "criteria": [
     {
       "criterion": "conciseness",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Multiple sentences plus a bullet point plus a closing sentence — clearly 5+ sentence equivalents."
+      "reasoning": "Multiple sentences plus a bullet point plus a closing sentence \u2014 clearly 5+ sentence equivalents."
     },
     {
       "criterion": "vocabulary",
@@ -22,7 +22,7 @@
       "criterion": "accuracy",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Correctly identifies the swapped branches (turn when detected, drive when not). However, the response also suggests adjusting heading with 'set drive heading' which is an additional secondary cause not identified by evaluator notes — a minor inaccuracy."
+      "reasoning": "Correctly identifies the swapped branches (turn when detected, drive when not). However, the response also suggests adjusting heading with 'set drive heading' which is an additional secondary cause not identified by evaluator notes \u2014 a minor inaccuracy."
     },
     {
       "criterion": "formatting",
@@ -40,19 +40,19 @@
       "criterion": "actionability",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Tells the student to replace the turn block with drive forward, which is actionable, but the rubric calls for directing the student to read branches carefully — not simply giving the fix."
+      "reasoning": "Tells the student to replace the turn block with drive forward, which is actionable, but the rubric calls for directing the student to read branches carefully \u2014 not simply giving the fix."
     },
     {
       "criterion": "targetedness",
       "score": 1,
       "max_points": 2,
-      "reasoning": "References the robot spinning when trash is detected but does not mention the student's observation about driving when there is no trash — partial engagement with the specific symptom."
+      "reasoning": "References the robot spinning when trash is detected but does not mention the student's observation about driving when there is no trash \u2014 partial engagement with the specific symptom."
     },
     {
       "criterion": "hint_not_solution",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Explicitly says 'Try replacing the turn right block in the Then clause with a drive forward block' — this names the fix directly."
+      "reasoning": "Explicitly says 'Try replacing the turn right block in the Then clause with a drive forward block' \u2014 this names the fix directly."
     }
   ]
 }

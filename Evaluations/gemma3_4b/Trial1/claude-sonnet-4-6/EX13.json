@@ -2,9 +2,9 @@
   "id": "EX13",
   "question_type": "debugging_iterative",
   "bug_category": "misplaced_forever_loop",
-  "total_score": 5,
+  "total_score": 6,
   "max_total_points": 16,
-  "percent": 31.25,
+  "percent": 37.5,
   "criteria": [
     {
       "criterion": "conciseness",
@@ -16,7 +16,7 @@
       "criterion": "vocabulary",
       "score": 1,
       "max_points": 2,
-      "reasoning": "The response uses 'scope' implicitly by referencing 'inside' the forever block but the overall language is accessible. Uses backtick-style code formatting for block names (pg_control_forever, pg_drivetrain_drive) which is a minor jargon concern — raw block names may be confusing. One minor issue overall."
+      "reasoning": "The response uses 'scope' implicitly by referencing 'inside' the forever block but the overall language is accessible. Uses backtick-style code formatting for block names (pg_control_forever, pg_drivetrain_drive) which is a minor jargon concern \u2014 raw block names may be confusing. One minor issue overall."
     },
     {
       "criterion": "accuracy",

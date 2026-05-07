@@ -2,33 +2,33 @@
   "id": "EX17",
   "question_type": "debugging_iterative",
   "bug_category": "sensor_added_wrong_position",
-  "total_score": 4,
+  "total_score": 6,
   "max_total_points": 16,
-  "percent": 25.0,
+  "percent": 37.5,
   "criteria": [
     {
       "criterion": "conciseness",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Long response with four numbered items plus an example and closing — far exceeds 5 sentence equivalents."
+      "reasoning": "Long response with four numbered items plus an example and closing \u2014 far exceeds 5 sentence equivalents."
     },
     {
       "criterion": "vocabulary",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Uses 'sensor', 'check', 'end' — all acceptable. No specialized jargon."
+      "reasoning": "Uses 'sensor', 'check', 'end' \u2014 all acceptable. No specialized jargon."
     },
     {
       "criterion": "accuracy",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Item 2 correctly says 'Place sensor-based conditions earlier in your loop' which is directionally correct. However the response frames it as needing to 'Replace fixed distances with dynamic distances' (item 1) which implies the hardcoded sequence is fixable by distance alone — slightly misleading. The core issue (sensor runs after the whole sequence) is partially captured but not clearly stated."
+      "reasoning": "Item 2 correctly says 'Place sensor-based conditions earlier in your loop' which is directionally correct. However the response frames it as needing to 'Replace fixed distances with dynamic distances' (item 1) which implies the hardcoded sequence is fixable by distance alone \u2014 slightly misleading. The core issue (sensor runs after the whole sequence) is partially captured but not clearly stated."
     },
     {
       "criterion": "formatting",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Numbered list with bold headers — formatting violation."
+      "reasoning": "Numbered list with bold headers \u2014 formatting violation."
     },
     {
       "criterion": "tone",

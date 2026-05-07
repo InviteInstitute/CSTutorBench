@@ -1,0 +1,58 @@
+{
+  "id": "EX13",
+  "question_type": "debugging_iterative",
+  "bug_category": "misplaced_forever_loop",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Four sentence-equivalents \u2014 slightly over the three-equivalent target but focused and not padded."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses 'nested' without explanation \u2014 'your second attempt might have nested the loops incorrectly.' A middle schooler may not know what nesting means in a programming context."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies the loops are nested incorrectly and that the if/else needs to be inside the forever loop \u2014 does not blame the sensor or suggest the forever loop is the wrong tool."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "there are no formatting issues."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Opens with 'It looks like...' \u2014 not particularly warm or encouraging given the student's frustration after two failed attempts. Doesn't specifically acknowledge their effort."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Tells the student to 'wrap your logic in a forever loop instead of nesting it inside another command' \u2014 clearly points to wrapping the if-then-else in the outer loop."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the second attempt specifically but does not engage with the progression between attempt 1 (ran once and stopped) and attempt 2 (drives forever) \u2014 only addresses attempt 2."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References 'your second attempt' but does not validate that adding a loop was the right instinct, nor use both attempts as evidence for where the loop should go. Only partial acknowledgment without connecting the pattern between the two attempts."
+    }
+  ]
+}

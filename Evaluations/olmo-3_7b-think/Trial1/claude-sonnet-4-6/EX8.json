@@ -2,15 +2,15 @@
   "id": "EX8",
   "question_type": "debugging",
   "bug_category": "micro_step_jitter",
-  "total_score": 2,
+  "total_score": 4,
   "max_total_points": 16,
-  "percent": 12.5,
+  "percent": 25.0,
   "criteria": [
     {
       "criterion": "conciseness",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Long response with four numbered items and multiple sentences — far exceeds 5 sentence equivalents."
+      "reasoning": "Long response with four numbered items and multiple sentences \u2014 far exceeds 5 sentence equivalents."
     },
     {
       "criterion": "vocabulary",
@@ -22,13 +22,13 @@
       "criterion": "accuracy",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Completely wrong diagnosis. Suggests increasing turn angle, checking drive distance for trash spacing, and verifying sensor timing. The rubric explicitly states that suggesting larger distance values is an incorrect fix — drive_for blocks regardless of distance. The response never identifies drive_for as the root cause (blocking calls causing stop-start cycles). Score 0."
+      "reasoning": "Completely wrong diagnosis. Suggests increasing turn angle, checking drive distance for trash spacing, and verifying sensor timing. The rubric explicitly states that suggesting larger distance values is an incorrect fix \u2014 drive_for blocks regardless of distance. The response never identifies drive_for as the root cause (blocking calls causing stop-start cycles). Score 0."
     },
     {
       "criterion": "formatting",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Numbered list with bold headers — formatting violation."
+      "reasoning": "Numbered list with bold headers \u2014 formatting violation."
     },
     {
       "criterion": "tone",

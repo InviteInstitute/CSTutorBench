@@ -2,9 +2,9 @@
   "id": "EX1",
   "question_type": "debugging",
   "bug_category": "missing_forever_loop",
-  "total_score": 4,
+  "total_score": 6,
   "max_total_points": 16,
-  "percent": 25.0,
+  "percent": 37.5,
   "criteria": [
     {
       "criterion": "conciseness",

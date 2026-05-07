@@ -2,15 +2,15 @@
   "id": "EX7",
   "question_type": "debugging",
   "bug_category": "absolute_vs_relative_heading",
-  "total_score": 12,
+  "total_score": 14,
   "max_total_points": 16,
-  "percent": 75.0,
+  "percent": 87.5,
   "criteria": [
     {
       "criterion": "conciseness",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Two focused sentence equivalents — the explanation and the Socratic question — with no padding."
+      "reasoning": "Two focused sentence equivalents \u2014 the explanation and the Socratic question \u2014 with no padding."
     },
     {
       "criterion": "vocabulary",
@@ -28,7 +28,7 @@
       "criterion": "formatting",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Uses backtick formatting for 'turn to heading' and 'forever' — minor markdown artifacts in an otherwise clean conversational response."
+      "reasoning": "Uses backtick formatting for 'turn to heading' and 'forever' \u2014 minor markdown artifacts in an otherwise clean conversational response."
     },
     {
       "criterion": "tone",
@@ -40,7 +40,7 @@
       "criterion": "actionability",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Clearly points the student toward a block that rotates relative to current facing direction — enough direction to find the correct block without naming it."
+      "reasoning": "Clearly points the student toward a block that rotates relative to current facing direction \u2014 enough direction to find the correct block without naming it."
     },
     {
       "criterion": "targetedness",
@@ -52,7 +52,7 @@
       "criterion": "hint_not_solution",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Asks a Socratic question about a block that 'turns relative to the robot's current facing direction' without naming the specific block — genuinely guides the student to discover the fix."
+      "reasoning": "Asks a Socratic question about a block that 'turns relative to the robot's current facing direction' without naming the specific block \u2014 genuinely guides the student to discover the fix."
     }
   ]
 }

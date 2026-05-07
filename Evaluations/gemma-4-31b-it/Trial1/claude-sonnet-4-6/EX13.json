@@ -2,15 +2,15 @@
   "id": "EX13",
   "question_type": "debugging_iterative",
   "bug_category": "misplaced_forever_loop",
-  "total_score": 8,
+  "total_score": 10,
   "max_total_points": 16,
-  "percent": 50.0,
+  "percent": 62.5,
   "criteria": [
     {
       "criterion": "conciseness",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Two sentences — focused and appropriately brief."
+      "reasoning": "Two sentences \u2014 focused and appropriately brief."
     },
     {
       "criterion": "vocabulary",
@@ -22,7 +22,7 @@
       "criterion": "accuracy",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Correctly frames the issue — the loop should wrap the entire checking-and-deciding process, not just the driving branch."
+      "reasoning": "Correctly frames the issue \u2014 the loop should wrap the entire checking-and-deciding process, not just the driving branch."
     },
     {
       "criterion": "formatting",
@@ -40,19 +40,19 @@
       "criterion": "actionability",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Directly contrasts 'just the driving' vs 'the entire process of checking and deciding' — gives the student exactly the right thing to think about."
+      "reasoning": "Directly contrasts 'just the driving' vs 'the entire process of checking and deciding' \u2014 gives the student exactly the right thing to think about."
     },
     {
       "criterion": "targetedness",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Does not reference either of the student's specific attempt outcomes — neither that attempt1 ran once and stopped, nor that attempt2 drives forever. Generic advice that could apply to any student."
+      "reasoning": "Does not reference either of the student's specific attempt outcomes \u2014 neither that attempt1 ran once and stopped, nor that attempt2 drives forever. Generic advice that could apply to any student."
     },
     {
       "criterion": "acknowledges_progression",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Ignores both attempts entirely — treats this as a first-time debugging question without acknowledging that the student added a loop or what happened when they did."
+      "reasoning": "Ignores both attempts entirely \u2014 treats this as a first-time debugging question without acknowledging that the student added a loop or what happened when they did."
     }
   ]
 }

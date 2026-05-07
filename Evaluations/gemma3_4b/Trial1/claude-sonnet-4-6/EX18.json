@@ -2,15 +2,15 @@
   "id": "EX18",
   "question_type": "debugging_iterative",
   "bug_category": "absolute_heading_escalating_numbers",
-  "total_score": 4,
+  "total_score": 6,
   "max_total_points": 16,
-  "percent": 25.0,
+  "percent": 37.5,
   "criteria": [
     {
       "criterion": "conciseness",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Three short paragraphs, about 4 sentence equivalents — slightly over the ideal but focused."
+      "reasoning": "Three short paragraphs, about 4 sentence equivalents \u2014 slightly over the ideal but focused."
     },
     {
       "criterion": "vocabulary",
@@ -22,7 +22,7 @@
       "criterion": "accuracy",
       "score": 0,
       "max_points": 2,
-      "reasoning": "The response fundamentally misidentifies the block. The student is using 'turn to heading' (absolute compass bearing), but the response says 'the turn for blocks control the amount of rotation' and suggests changing the ANGLE field to 720. This is wrong — the turn_to_heading block does not have an ANGLE field that works as rotation amount. The response treats turn_to_heading as turn_for. This completely misleads the student."
+      "reasoning": "The response fundamentally misidentifies the block. The student is using 'turn to heading' (absolute compass bearing), but the response says 'the turn for blocks control the amount of rotation' and suggests changing the ANGLE field to 720. This is wrong \u2014 the turn_to_heading block does not have an ANGLE field that works as rotation amount. The response treats turn_to_heading as turn_for. This completely misleads the student."
     },
     {
       "criterion": "formatting",

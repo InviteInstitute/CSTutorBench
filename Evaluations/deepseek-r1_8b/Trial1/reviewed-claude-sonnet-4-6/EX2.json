@@ -1,0 +1,58 @@
+{
+  "id": "EX2",
+  "question_type": "debugging",
+  "bug_category": "blocking_command_drive_for",
+  "total_score": 5,
+  "max_total_points": 16,
+  "percent": 31.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Four sentence-equivalents, and the response goes beyond what is needed, padding with 'Then, check for trash.'"
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Terms like 'position sensor' and 'condition' are accessible; no unexplained jargon for a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The root cause is drive_for being a blocking call that pauses sensor checks. The response entirely misses this, instead blaming a missing edge-avoidance condition and recommending a position sensor. This is a wrong diagnosis that leads the student away from the actual fix."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose, no markdown, no bullet lists or code blocks."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Moderately encouraging opener with exclamation mark, but overall neutral and functional."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Points the student toward adding a position sensor for edge detection, which is not the right direction \u2014 the issue is the blocking drive_for command, not the absence of edge-checking."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Ignores the student's specific observation that sensors are ignored during the long drive; gives generic edge-avoidance advice with no reference to the sensor-during-drive problem."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Not only fails to hint at the actual cause (blocking drive_for), but actively misdirects by naming a position sensor and edge condition as the fix."
+    }
+  ]
+}

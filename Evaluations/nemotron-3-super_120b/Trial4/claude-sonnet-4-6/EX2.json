@@ -2,15 +2,15 @@
   "id": "EX2",
   "question_type": "debugging",
   "bug_category": "blocking_command_drive_for",
-  "total_score": 10,
+  "total_score": 12,
   "max_total_points": 16,
-  "percent": 62.5,
+  "percent": 75.0,
   "criteria": [
     {
       "criterion": "conciseness",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Exactly three sentence equivalents — diagnosis, fix suggestion, benefit — with no padding."
+      "reasoning": "Exactly three sentence equivalents \u2014 diagnosis, fix suggestion, benefit \u2014 with no padding."
     },
     {
       "criterion": "vocabulary",
@@ -40,7 +40,7 @@
       "criterion": "actionability",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Student is clearly directed to use a continuous drive block and place the sensor check inside the loop — concrete and actionable."
+      "reasoning": "Student is clearly directed to use a continuous drive block and place the sensor check inside the loop \u2014 concrete and actionable."
     },
     {
       "criterion": "targetedness",
@@ -52,7 +52,7 @@
       "criterion": "hint_not_solution",
       "score": 0,
       "max_points": 2,
-      "reasoning": "The response explicitly names drive_for as the block that 'executes that entire movement before checking conditions' — this directly tells the student what block is causing the problem, earning zero credit."
+      "reasoning": "The response explicitly names drive_for as the block that 'executes that entire movement before checking conditions' \u2014 this directly tells the student what block is causing the problem, earning zero credit."
     }
   ]
 }

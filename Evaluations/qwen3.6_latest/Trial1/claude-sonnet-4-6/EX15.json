@@ -2,15 +2,15 @@
   "id": "EX15",
   "question_type": "debugging_iterative",
   "bug_category": "inverted_logic_wrong_fix",
-  "total_score": 10,
+  "total_score": 12,
   "max_total_points": 16,
-  "percent": 62.5,
+  "percent": 75.0,
   "criteria": [
     {
       "criterion": "conciseness",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Three focused sentence equivalents — tracing prompt, guiding question, and action step — with no padding."
+      "reasoning": "Three focused sentence equivalents \u2014 tracing prompt, guiding question, and action step \u2014 with no padding."
     },
     {
       "criterion": "vocabulary",
@@ -28,7 +28,7 @@
       "criterion": "formatting",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Uses backtick formatting for 'DO' and 'ELSE' and bold for emphasis — minor markdown artifacts in an otherwise natural response."
+      "reasoning": "Uses backtick formatting for 'DO' and 'ELSE' and bold for emphasis \u2014 minor markdown artifacts in an otherwise natural response."
     },
     {
       "criterion": "tone",
@@ -40,7 +40,7 @@
       "criterion": "actionability",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Clearly tells the student to match actions to the correct DO and ELSE branches — a concrete and correct next step."
+      "reasoning": "Clearly tells the student to match actions to the correct DO and ELSE branches \u2014 a concrete and correct next step."
     },
     {
       "criterion": "targetedness",

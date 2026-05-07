@@ -2,15 +2,15 @@
   "id": "EX8",
   "question_type": "debugging",
   "bug_category": "micro_step_jitter",
-  "total_score": 13,
+  "total_score": 14,
   "max_total_points": 16,
-  "percent": 81.25,
+  "percent": 87.5,
   "criteria": [
     {
       "criterion": "conciseness",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Three sentences, each earning its place — appropriately concise."
+      "reasoning": "Three sentences, each earning its place \u2014 appropriately concise."
     },
     {
       "criterion": "vocabulary",
@@ -34,7 +34,7 @@
       "criterion": "tone",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Opens by addressing the broken-simulator assumption directly without dismissing the student — 'The simulator is working correctly' is a kind redirect, matching entry_specific guidance."
+      "reasoning": "Opens by addressing the broken-simulator assumption directly without dismissing the student \u2014 'The simulator is working correctly' is a kind redirect, matching entry_specific guidance."
     },
     {
       "criterion": "actionability",
@@ -46,13 +46,13 @@
       "criterion": "targetedness",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Addresses the stop-and-go motion ('pausing briefly after every single movement') — directly references the student's specific stop-and-go shaking observation."
+      "reasoning": "Addresses the stop-and-go motion ('pausing briefly after every single movement') \u2014 directly references the student's specific stop-and-go shaking observation."
     },
     {
       "criterion": "hint_not_solution",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Points to the difference between drive_for and drive without fully explaining why or naming which to use — matches partial credit. Does not reach full credit because it doesn't explain the reason the switch helps (non-blocking keeps the loop running), leaving the student with a comparison to make but insufficient guidance to act on it."
+      "reasoning": "Points to the difference between drive_for and drive without fully explaining why or naming which to use \u2014 matches partial credit. Does not reach full credit because it doesn't explain the reason the switch helps (non-blocking keeps the loop running), leaving the student with a comparison to make but insufficient guidance to act on it."
     }
   ]
 }

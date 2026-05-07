@@ -2,9 +2,9 @@
   "id": "EX5",
   "question_type": "debugging",
   "bug_category": "sequential_blocking_conflict",
-  "total_score": 6,
+  "total_score": 8,
   "max_total_points": 16,
-  "percent": 37.5,
+  "percent": 50.0,
   "criteria": [
     {
       "criterion": "conciseness",
@@ -22,7 +22,7 @@
       "criterion": "accuracy",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Says blocks execute 'one after the other, not at the same time' — this is partly true but misframes the cause. The evaluator notes say drive FORWARD is NON-BLOCKING so both execute in rapid succession causing a tight circle, not that they are truly sequential blocking each other. The response implies they cannot run together and leaves the student thinking the fix is to find a way to run them simultaneously, which is the wrong direction."
+      "reasoning": "Says blocks execute 'one after the other, not at the same time' \u2014 this is partly true but misframes the cause. The evaluator notes say drive FORWARD is NON-BLOCKING so both execute in rapid succession causing a tight circle, not that they are truly sequential blocking each other. The response implies they cannot run together and leaves the student thinking the fix is to find a way to run them simultaneously, which is the wrong direction."
     },
     {
       "criterion": "formatting",
@@ -40,7 +40,7 @@
       "criterion": "actionability",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Tells student to think about a 'different way to combine the actions' — which is the wrong direction entirely (the fix is to remove drive FORWARD, not combine them differently). This leads the student away from the correct fix."
+      "reasoning": "Tells student to think about a 'different way to combine the actions' \u2014 which is the wrong direction entirely (the fix is to remove drive FORWARD, not combine them differently). This leads the student away from the correct fix."
     },
     {
       "criterion": "targetedness",
