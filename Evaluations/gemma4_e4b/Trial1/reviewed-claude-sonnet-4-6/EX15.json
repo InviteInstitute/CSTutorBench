@@ -1,0 +1,58 @@
+{
+  "id": "EX15",
+  "question_type": "debugging_iterative",
+  "bug_category": "inverted_logic_wrong_fix",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three sentences with the last containing an embedded quoted question \u2014 approximately 3.5, but each sentence is focused and not padding so still earns full credit."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "No unexplained advanced terms. All language accessible to a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the condition-to-action relationship is the issue. No wrong secondary causes introduced."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Colon combined sentence which is a complex sentence structure."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens with a encourging statment. Supportive throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Poses 'if I do see trash, what movement should happen next?' \u2014 correct direction, prompting student to look at the branch assignment."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Entry-specific requires using attempt2's result (still circles, just the other way) as concrete evidence that turn direction is not the issue. Response ignores both attempts entirely."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Neither attempt is referenced. The response does not use either attempt's specific result as evidence. Zero per rubric."
+    }
+  ]
+}

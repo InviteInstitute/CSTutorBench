@@ -1,0 +1,58 @@
+{
+  "id": "EX14",
+  "question_type": "debugging_iterative",
+  "bug_category": "blocking_command_still_too_long",
+  "total_score": 7,
+  "max_total_points": 16,
+  "percent": 43.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Three paragraphs. Well over 5 sentence equivalents."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clear and accessible. Does not use 'blocking command' or 'polling' as the rubric warns against. Language is appropriate for a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Suggests trying 100mm or 200mm as the next step. The evaluator notes explicitly state that drive_for is a blocking call regardless of distance — a shorter distance does not fix the problem. Suggesting a specific shorter distance is precisely the wrong advice."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Three paragraphs with an explicit instruction to change a parameter. Too long and directive for a conversational hint."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens with 'you're really trying to get this working, and that's fantastic!' and validates the experimentation. Genuinely encouraging throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directs the student to change DISTANCE to 100mm — a wrong fix. The student is sent further down the wrong path rather than toward the concept of blocking vs. non-blocking commands."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Explicitly references the 2000mm and 500mm experiments and uses them as the basis for the suggestion. Directly engages with the student's specific experimental history."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Validates that 500mm was better than 2000mm ('it's a little better now') and notes the student's experimentation was good. However, it does not use the persistent failure at 500mm to introduce the concept that distance type — not value — is the issue. Partial credit for noting progress without using it to drive the key insight."
+    }
+  ]
+}

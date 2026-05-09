@@ -1,0 +1,58 @@
+{
+  "id": "EX10",
+  "question_type": "optimization",
+  "bug_category": "optimization_sensor_driven",
+  "total_score": 4,
+  "max_total_points": 16,
+  "percent": 25.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Three paragraphs. Well over 5 sentence equivalents."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clear and accessible language throughout. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Suggests adding a 0.5-second wait block after drive forward to improve sensor accuracy. This is factually wrong — adding delays would slow the robot down and reduce score. The evaluator notes confirm the code is already optimal and the robot moves at maximum speed by default; no improvements are available."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Three paragraphs. Too long and broken up for a conversational reply."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Opens with 'That's fantastic!' which is a genuine acknowledgment. However, the response quickly pivots to suggesting unneeded improvements rather than sustaining a fully supportive tone. The closing is a question about trying something wrong. Neutral overall — not discouraging but not fully warm and supportive."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directs the student to add a wait block, which would reduce performance. There are no valid improvements — the student should be told their solution is already optimal."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Mentions sensor-driven navigation and driving forward toward trash, which engages with what the student is doing. However, misses that this situation calls for validation, not optimization suggestions."
+    },
+    {
+      "criterion": "builds_on_success",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Rather than clearly communicating the solution is already optimal, the response suggests an invalid improvement (wait block). This contradicts the rubric requirement that the student leave knowing their approach is complete and cannot be improved further."
+    }
+  ]
+}

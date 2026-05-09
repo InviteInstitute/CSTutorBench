@@ -1,0 +1,58 @@
+{
+  "id": "EX14",
+  "question_type": "debugging_iterative",
+  "bug_category": "blocking_command_still_too_long",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Three sentence equivalents but uses an em-dash connector creating a slightly compound structure. Roughly ~3.5 equivalents, still focused."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Simple, accessible language. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "'Maybe try a smaller distance' implies the problem is the distance value — this is exactly what the student already tried and what the rubric says not to suggest. The correct diagnosis is that drive_for is blocking regardless of distance. Factually wrong framing."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "One em-dash connector ('stop as soon as it finds something—without relying on a fixed distance') is a minor structural issue. Otherwise clean prose."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'It's smart to test different distances!' validates the student's experimental approach warmly before redirecting. Feels supportive."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Think about how the robot can stop as soon as it finds something—without relying on a fixed distance' hints at a non-blocking approach. Partial direction — points toward the right concept area but also suggests 'a smaller distance' which is wrong."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the student's experimentation with different distances, directly engaging with their approach."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Acknowledges that testing different distances was smart, but does not use the specific 2000mm vs 500mm experiments as evidence. Does not draw out that the problem isn't the number but the type of block. Notes the experiment without engaging with what the pattern means."
+    }
+  ]
+}

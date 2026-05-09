@@ -1,0 +1,58 @@
+{
+  "id": "EX16",
+  "question_type": "debugging_iterative",
+  "bug_category": "finite_repeat_instead_of_forever",
+  "total_score": 7,
+  "max_total_points": 16,
+  "percent": 43.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Three paragraphs. Well over 5 sentence equivalents."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clear and accessible. Terms like 'repetitions,' 'forever loop,' and 'repeat block' used without unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Calls the pg_control_repeat block a 'forever loop' — this is factually wrong. pg_control_repeat is a finite loop, which is precisely the bug. Misidentifying the repeat block as a forever loop directly contradicts the correct diagnosis."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Three paragraphs with backtick code references. Structurally inappropriate for a conversational reply."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Warm and engaged. 'That's a really common problem' and 'that's fantastic!' are encouraging and supportive."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Ends with a question about what the student wants the robot to do when it finds an object — this is off-topic and doesn't help the student understand the repeat vs. forever distinction. The student is left without any direction on the actual problem."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Explicitly references the 10 and 100 repetition experiments and the robot stopping in both cases. Directly engages with the student's specific described situation."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References both the 10 and 100 repetition attempts. However, does not validate that the student's reasoning (bigger number = runs longer) was actually correct, nor uses the pattern to ask what number you'd pick if you never wanted it to stop. Partial credit."
+    }
+  ]
+}

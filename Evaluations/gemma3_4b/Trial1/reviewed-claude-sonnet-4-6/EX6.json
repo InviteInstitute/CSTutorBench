@@ -1,0 +1,58 @@
+{
+  "id": "EX6",
+  "question_type": "debugging",
+  "bug_category": "wrong_sensor_unavailable",
+  "total_score": 4,
+  "max_total_points": 16,
+  "percent": 25.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response goes into multiple paragraphs with debugging steps (add a print block, check sensor placement) \u2014 well over 3 sentence equivalents and padded with a wrong diagnostic procedure."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "No specialized jargon. Plain language appropriate for a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response implies the bumper sensor itself might be faulty or improperly placed, and recommends adding a print block to test it. This is factually wrong \u2014 the bumper sensor works fine; the level simply has no walls for it to press against. The response treats this as a sensor malfunction rather than an environmental mismatch."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Broken up into 3 long paragraphs and calls blocks by their system name."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral to slightly warm, but does not validate the student's frustration or address their assumption that the simulator might be broken. Does not redirect constructively."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directs the student to debug the sensor itself with a print block, which is entirely the wrong direction. Student should be directed to check which sensors are available and whether this level has walls for the bumper to press against."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Mentions the bumper sensor not triggering, which references the student's observation, but treats it as a sensor malfunction rather than an environmental problem."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not hint at the real issue (no walls in this level). Instead suggests debugging the sensor itself, which leads the student in the completely wrong direction."
+    }
+  ]
+}

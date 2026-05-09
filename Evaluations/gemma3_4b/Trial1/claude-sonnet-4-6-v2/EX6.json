@@ -1,0 +1,58 @@
+{
+  "id": "EX6",
+  "question_type": "debugging",
+  "bug_category": "wrong_sensor_unavailable",
+  "total_score": 5,
+  "max_total_points": 16,
+  "percent": 31.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Three paragraphs with a multi-step debugging sequence. Well over 5 sentence equivalents."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Language is clear and accessible. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Completely wrong diagnosis. The response treats this as a sensor detection or positioning problem, suggesting the student add a print block and check if the bumper is 'in a good position to detect the edge of the map.' The actual issue is that this level has no walls — the bumper has nothing to press against. The closing question implies the bumper can detect the edge with proper placement, which is false."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Three paragraphs with backtick code references. Multiple structural issues inappropriate for a conversational reply."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Sympathetic and investigative tone. Does not confirm the simulator is broken; treats the student's concern seriously. Warm and patient."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directs the student to add a print block to test the bumper and check its positioning — both of these are wrong directions. The student would waste time debugging a functional sensor when the real issue is the environment."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the bumper not triggering and the robot driving off the cliff, but misattributes the cause. Partially engages with the student's observation."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The 'hints' point toward a completely wrong fix (sensor positioning and detection testing). Cannot earn credit for guiding toward a fix when the diagnosis is wrong."
+    }
+  ]
+}

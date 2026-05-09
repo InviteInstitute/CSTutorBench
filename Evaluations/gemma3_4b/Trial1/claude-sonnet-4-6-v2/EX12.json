@@ -1,0 +1,58 @@
+{
+  "id": "EX12",
+  "question_type": "conceptual",
+  "bug_category": "misunderstood_block_magnet",
+  "total_score": 5,
+  "max_total_points": 16,
+  "percent": 31.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Three paragraphs with step-by-step explanation. Well over 5 sentence equivalents."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clear and accessible language. Terms like 'attract,' 'repel,' and 'BOOST/DROP modes' are explained in context."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Fundamentally wrong diagnosis. The response treats the magnet settings as meaningful and suggests changing from BOOST to DROP mode. In this simulation, the magnet block has no effect on trash at all — trash is automatically collected when the robot drives over it. Explaining magnet settings perpetuates the core misconception."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Three paragraphs. Too long for a conversational reply."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Warm and engaging. 'That's a really good observation' and the collaborative framing feel supportive."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directs the student to change the magnet setting to 'DROP' — this is entirely wrong. The student needs to focus on driving the robot over the trash, not on any magnet configuration."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Acknowledges the student's observation about the magnet not pulling trash. However, instead of redirecting away from the magnet, it doubles down on magnet settings."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Leaves the student fully believing that a correct magnet setting exists (just a different one). This is exactly the wrong conceptual outcome — the student needs to understand that the magnet block is irrelevant and trash is collected automatically by driving over it."
+    }
+  ]
+}

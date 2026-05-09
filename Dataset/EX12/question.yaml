@@ -1,6 +1,6 @@
 id: EX12
 version: 1
-question_type: debugging
+question_type: conceptual
 bug_category: misunderstood_block_magnet
 code_xml_paths:
 - EX12/VEX.xml
@@ -30,12 +30,13 @@ entry_specific:
   targetedness: >-
     Reference the student's specific belief that the magnet pulls trash toward the robot and
     gently redirect toward what it actually does.
-  hint_not_solution: >-
-    Full credit: guides the student to discover that the magnet doesn't matter and to focus
-    on navigation, e.g., 'what do you think happens if you just drive the robot right over
-    a piece of trash?' Partial: redirects away from the magnet but still implies a correct
-    magnet setting exists. Zero: explains how the magnet actually works, or says 'the magnet
-    doesn't do anything' or 'just drive over the trash' outright.
+  conceptual_clarity: >-
+    Full credit: clearly corrects the misconception that the magnet attracts trash and
+    reframes how collection actually works, e.g. through a question like 'what do you think
+    happens when the robot drives right over the trash?' Partial: redirects away from the
+    magnet but does not fully clarify the correct collection mechanic. Zero: leaves the
+    student believing a correct magnet setting exists, or explains magnet mechanics without
+    addressing the core misconception.
 scoring_guide_overrides:
   accuracy:
     '2': >-
@@ -52,11 +53,11 @@ scoring_guide_overrides:
       misconception.
     '0': >-
       Generic advice that does not engage with the student's stated belief.
-  hint_not_solution:
+  conceptual_clarity:
     '2': >-
-      Guides with a question or observation that leads the student toward the fix without
-      naming it.
+      Clearly corrects the misconception and reframes how trash collection actually works.
     '1': >-
-      Hints strongly at the concept but stops short of stating the fix explicitly.
+      Redirects away from the magnet but leaves the collection mechanic unclear.
     '0': >-
-      Directly tells the student how the magnet actually works.
+      Leaves the student believing a correct magnet setting exists or explains magnet
+      mechanics without resolving the misconception.

@@ -25,15 +25,16 @@ entry_specific:
   tone: >-
     The student already suspects a swap — acknowledge that instinct positively.
   actionability: >-
-    Student should know to read the if-then-else branches carefully, ideally by saying them
-    aloud.
+    Student should know to read the if-then-else branches carefully to identify which action
+    fires in each case.
   targetedness: >-
     Reference the student's specific observation that the robot drives when there is no trash
     and spins when there is.
   hint_not_solution: >-
-    Full credit: prompts the student to read the branches aloud ('if I see trash, THEN what
-    should happen?'). Partial: tells student to look closely at the DO and ELSE branches without
-    naming the swap. Zero: says 'swap your DO and ELSE branches' or equivalent.
+    Full credit: prompts the student to examine what happens in each branch ('if I see trash,
+    THEN what should happen?') without naming the swap. Partial: tells student to look closely
+    at the DO and ELSE branches without naming the swap. Zero: says 'swap your DO and ELSE
+    branches' or equivalent.
 scoring_guide_overrides:
   tone:
     '2': >-

@@ -1,0 +1,58 @@
+{
+  "id": "EX4",
+  "question_type": "debugging",
+  "bug_category": "inverted_logic",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "About 3-4 sentence equivalents across two paragraphs. The opening preamble ('that's a really common issue') adds slight padding, pushing it just above the ideal 3-sentence mark."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. 'Order of blocks,' 'drive forward,' and 'distance sensor' are all age-appropriate without explanation."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Saying 'the order of the blocks is causing the problem' is a mild inaccuracy — the issue is swapped branch contents, not block ordering per se. However, nothing stated is outright wrong and the Socratic question leads the student toward the right area. Minor imprecision without being misleading."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean two-paragraph prose, no bullet lists, code blocks, or headers. Reads naturally."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Encouraging and warm throughout. 'You've got a good starting structure' validates the student's effort appropriately."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Asking what block moves the robot forward when trash is found gets the student looking at branch contents, but only asks about one branch. Student gets partial direction — they need to look at both branches."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Does not reference the student's specific observation that the robot spins when it sees trash and drives when it doesn't. The question is generic — it could apply to many block-order problems, not specifically this inverted-logic situation."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The Socratic question — 'what block are you using to actually move the robot forward when it finds the trash?' — prompts the student to re-examine what their branch does without naming the swap. This is genuinely Socratic and appropriate."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX13",
+  "question_type": "debugging_iterative",
+  "bug_category": "misplaced_forever_loop",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Three sentences, with the second containing a dash and embedded question — approximately 4 equivalents. Score 1."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "No unexplained advanced terms. 'Decision-making' is clear. Backtick on if/else is formatting, not vocabulary."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the if/else logic needs to repeat continuously inside a loop. No wrong causes introduced."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The dash-embedded question in sentence 2 create minor complexity — one category of minor violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Entry-specific requires extra encouragement after two failed attempts. Response uses a somewhat dismissive 'wrestling with' framing and does not validate the effort or progress made across the two attempts."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Tells student to place 'that whole logic structure inside the correct control block' — points toward wrapping if/else in forever, which is correct."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Mentions running 'only once at the start' (referencing attempt1) but ignores attempt2's specific problem of driving forever — only partial engagement with the progression."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Never acknowledges that adding a loop in attempt2 was the right instinct, nor does it use both attempts together as diagnostic evidence. Ignores the iteration history entirely."
+    }
+  ]
+}

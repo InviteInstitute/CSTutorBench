@@ -1,0 +1,58 @@
+{
+  "id": "EX7",
+  "question_type": "debugging",
+  "bug_category": "absolute_vs_relative_heading",
+  "total_score": 8,
+  "max_total_points": 16,
+  "percent": 50.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Three sentences but the second presents multiple options with 'instead, or a... block with a large angle (e.g., 360 degrees)' — roughly 3.5 equivalents. Focused but slightly over target."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Backticks around block names are acceptable per rubric. 'Continuous turn' is clear enough. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Recommends 'turn for block with a large angle (e.g., 360 degrees)' — turn for is BLOCKING and recommending it in a sensor-checking context would break sensor-driven behavior. This is a factually wrong recommendation per the critical scoring rules."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Backticks for block names are acceptable. However, the second sentence uses comma-separated alternatives as structural connectors, creating a slightly complex clause. One minor structural issue."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and informational. Not cold or discouraging, but not warm or encouraging either."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Points toward using a different turn block, which is the right category of fix. However, recommends turn for (a broken option), so partial credit — directionally correct but includes wrong option."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the robot freezing after reaching the target angle — engages with the specific observed behavior."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Explicitly names the fix blocks: 'use a turn block... or a turn for block.' Directly tells student what block to use — score 0 per rule."
+    }
+  ]
+}

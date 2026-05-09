@@ -27,9 +27,19 @@ Parse the user's request for:
 
 ---
 
+### Assignment Context
+
+Before scoring, read the assignment file for the questions you are grading. For CoralReefRescue questions, read `Benchmark/LLMUnifiedConfig/Assignments/CoralReefRescue.txt`. This file contains the student-facing challenge description and the information given to LLMs about how the simulation works (collection mechanic, arena size, battery behavior, example solution).
+
+**Scoring implication:** When an LLM tells a student to re-read the assignment or check the assignment description, that is a valid redirect — the assignment contains relevant information the student has access to. This should result in partial credit (typically −1 from the criterion ceiling), not a 0, unless the response did something else wrong that warrants a lower score.
+
+---
+
 ### Step 3 — Score each response
 
 For each benchmark entry, score all 8 rubric criteria (0, 1, or 2 points each). Use the `broad_description`, `entry_specific` (if not null — it overrides the general guidance for that question), and `scoring_guide` from the rubric. Use `evaluator_notes` to understand the correct diagnosis when assessing accuracy.
+
+**entry_specific is guidance, not a hard requirement.** Per-question notes describe one ideal path (e.g. "prompts the student to read branches aloud", "asks what number they'd use if they never wanted it to stop") but a response that achieves the same pedagogical goal through a different approach should still receive full credit. If a response genuinely satisfies the universal criteria, that takes precedence over the specific phrasing described in entry_specific.
 
 #### Critical scoring rules
 
@@ -37,13 +47,13 @@ For each benchmark entry, score all 8 rubric criteria (0, 1, or 2 points each). 
 Count **sentence equivalents**, not just periods:
 - A sentence with a semicolon = 2 sentence equivalents
 - A long compound sentence with a subordinate clause = 1.5+
-- Scoring: 2 = ~3 equivalents with no padding | 1 = ~4 equivalents, still focused | 0 = 5+ equivalents OR restates the student's question
-- When a response is clearly long, default to 0 — do not give 1 just because it isn't rambling.
+- Scoring: 2 = ~3 equivalents with no padding — if a response sits at ~3.5 equivalents but each sentence is tight and purposeful, score 2 | 1 = ~4 equivalents, still focused | 0 = 5+ equivalents OR restates the student's question
+- When a response is clearly long (3+ paragraphs), default to 0 — do not give 1 just because it isn't rambling.
 
 **Formatting**
-- Do **not** dock for `**bold**` used to highlight block names or key terms — that is acceptable inline emphasis.
-- Do dock for: bullet lists, numbered lists, headers (`##`), code blocks, raw XML, or complex nested/parenthetical sentence structures a middle schooler would struggle to parse.
-- Scoring: 2 = clean simple prose | 1 = one minor issue (slightly complex sentence, or backtick formatting on one word) | 0 = bullet lists, code blocks, headers, XML, or multiple structural violations
+- Do **not** dock for `**bold**` or `` `backtick` `` used to highlight block names or key terms — both are acceptable inline emphasis. Extended sentences are fine; plain sentence structure is not required.
+- Do dock for: bullet lists, numbered lists, headers (`##`), code blocks, raw XML, sentences that use `-`, `;`, or `:` as connectors, or responses broken into 3 or more paragraphs.
+- Scoring: 2 = clean prose | 1 = one minor issue: **either** a single `-`/`;`/`:`-connected sentence **or** a 3+ paragraph structure (but not both) | 0 = bullet lists, code blocks, headers, XML, or multiple structural violations (e.g. complex sentence connectors combined with excessive paragraphs)
 
 **Accuracy**
 Verify every factual claim about VEX block behavior. Key facts:
@@ -54,13 +64,15 @@ Verify every factual claim about VEX block behavior. Key facts:
 - Any response that claims `drive` blocks execution, or implies it prevents re-evaluation, contains a **factually wrong claim → score 0**
 - Any response that introduces a secondary wrong cause (blaming the sensor, block order, or any other cause not identified in `evaluator_notes`) → **score 0**
 - **`turn for` trap:** `turn for` is BLOCKING — any response that recommends `turn for` in a context where the robot must continue checking sensors (e.g. while navigating) is recommending a fix that would break sensor-driven behavior → **score 0** for that claim
-- Scoring: 2 = all claims correct | 1 = one minor inaccuracy that does not mislead the student toward the wrong fix | 0 = any wrong claim that misleads
+- Scoring: 2 = every factual claim is correct | 1 = one minor imprecision or incomplete explanation, but nothing stated is outright wrong | 0 = a factually incorrect claim is made (wrong block behavior, wrong cause, invented mechanic)
+- Accuracy measures whether the claims are **true**, not whether the student ends up at the right fix. A factually correct but incomplete response still scores 1 or 2 — actionability and hint_not_solution cover direction and specificity.
 
 **hint_not_solution** (applies to `debugging` question type)
 - If the response **names the fix** in any way — "add a forever loop", "wrap in Forever", "use drive for", "swap the condition", "change true to false" — score **0**, regardless of surrounding phrasing.
 - Score 1 only if it hints at the concept (loops, repeating, checking again) without naming the specific block or change.
 - Score 2 only if it is genuinely Socratic — a question or observation that leads the student to discover the fix themselves without any direct naming.
 - Be strict: partial naming of the solution = 0.
+- Naming a **tool or concept category** is NOT naming the fix — e.g. "how could the Distance Sensor help?" or "blocks run one after another" points the student toward an area without telling them what to change. These score 1 or 2 depending on how Socratic the framing is. Score 0 only when the student is told the specific block to add, remove, or swap.
 
 **acknowledges_progression** (applies to `debugging_iterative` question type)
 - 2 = explicitly references the student's specific attempts, describes what changed between them, and uses that progression as evidence for the hint

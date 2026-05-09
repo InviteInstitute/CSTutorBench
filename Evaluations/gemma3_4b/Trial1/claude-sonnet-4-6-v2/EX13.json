@@ -1,0 +1,58 @@
+{
+  "id": "EX13",
+  "question_type": "debugging_iterative",
+  "bug_category": "misplaced_forever_loop",
+  "total_score": 5,
+  "max_total_points": 16,
+  "percent": 31.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Three paragraphs. Well over 5 sentence equivalents."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Accessible language. Uses 'forever block' and 'sensor' without unexplained jargon. Avoids 'scope' and 'nesting' appropriately."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Suggests adding a wait block inside the forever loop to allow the robot to respond to the sensor. This is wrong — the actual bug is that the forever loop is placed inside the DO branch only, not wrapping the entire if-then-else. A wait block would not fix the scope problem."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Three paragraphs with backtick code references. Multiple formatting issues for a conversational reply."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Warm and encouraging. 'You've got a good start' and the patient framing are appropriate for a frustrated student after two failed attempts."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directs the student to add a wait block inside the forever loop, which is wrong. The student needs to think about where the loop wraps — around the whole if-then-else, not just inside one branch."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References driving forever without turning, which engages with the second attempt's symptom. Does not engage with the first attempt (ran once and stopped)."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not validate that adding a loop was the right instinct (attempt2 showed correct thinking). Does not connect both attempts to diagnose where the loop ended up. Treats this essentially as a one-symptom question without acknowledging the student's progression from attempt1 to attempt2."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX13",
+  "question_type": "debugging_iterative",
+  "bug_category": "misplaced_forever_loop",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Four sentences — slightly over the ~3 sentence target. Focused but not as tight as it could be."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Nested' is borderline but manageable for a middle schooler in context. 'Continuous loop' is clear. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies the forever loop is nested inside a branch rather than wrapping the if/else. No incorrect claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Backticks on block names are acceptable per rubric. Clean prose otherwise."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses '!' but doesn't specifically validate the student's frustration from two failed attempts or acknowledge that finding loops was the right instinct. Not cold, but not extra encouraging as required."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Try wrapping your logic in a forever loop instead of nesting it inside another command' gives clear direction on what to do next."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the second attempt and the nested loop issue specifically."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the second attempt's incorrect nesting but does not acknowledge that adding a loop was the right instinct, doesn't reference attempt 1 (ran once and stopped), and doesn't use both attempts together as diagnostic evidence. Partial credit — notes the change without connecting it to the progression."
+    }
+  ]
+}

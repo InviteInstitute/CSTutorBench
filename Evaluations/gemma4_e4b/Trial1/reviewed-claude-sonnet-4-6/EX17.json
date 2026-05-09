@@ -1,0 +1,58 @@
+{
+  "id": "EX17",
+  "question_type": "debugging_iterative",
+  "bug_category": "sensor_added_wrong_position",
+  "total_score": 6,
+  "max_total_points": 16,
+  "percent": 37.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Three sentences with a long middle question — approximately 3.5 equivalents. Score 1."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "No unexplained advanced terms. Accessible language."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Root cause is the sensor check is placed at the end of the sequence, after all movement has already executed. Response instead redirects to wrapping code in a forever loop — completely wrong secondary cause that misses the placement issue."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose, no bullet lists, code blocks, or headers."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Entry-specific requires warmly validating that the student correctly identified the need for a sensor. 'Making great progress' is too generic — does not call out the sensor insight specifically."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Points student toward wrapping code in a loop, which is the wrong direction. Student needs to think about when the sensor check runs relative to movement."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Entry-specific requires using the student's observation that the sensor check 'never seems to matter' as the pivotal clue. Response does not engage with this observation at all."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not validate the sensor-adding attempt specifically, nor use the end-placement as the diagnostic pivot. Generic 'great progress' without engaging the specific change made between attempts."
+    }
+  ]
+}

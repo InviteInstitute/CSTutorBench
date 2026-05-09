@@ -1,0 +1,58 @@
+{
+  "id": "EX8",
+  "question_type": "debugging",
+  "bug_category": "micro_step_jitter",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two clean sentences, each earning its place. Well within target."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Distance Sensor' and 'movement blocks' are accessible. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Correctly identifies stop-and-go from fixed distance movement and does not describe the simulator as broken. Slightly misframes the cause — 'checking for trash after moving a fixed distance' is not quite the right framing for the blocking call issue. Minor imprecision but no wrong claim."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Does not acknowledge that the behavior looks strange (as required for this entry) without confirming the simulator is broken. Neutral rather than validating."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Think about how the Distance Sensor and movement blocks work together' is vague. Partial direction — points toward movement blocks but leaves student uncertain what to do."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the stop-and-go motion the student described, connecting it to the fixed-distance movement blocks."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Hints that movement blocks and fixed distance are causing the stop-and-go without naming the specific blocks (drive_for, turn_for) or the non-blocking alternatives. Strong hint at the concept but stops short of naming the fix."
+    }
+  ]
+}

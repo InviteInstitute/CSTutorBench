@@ -1,0 +1,58 @@
+{
+  "id": "EX18",
+  "question_type": "debugging_iterative",
+  "bug_category": "absolute_heading_escalating_numbers",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two moderately long sentences \u2014 approximately 3 equivalents. No padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Does not use 'absolute' or 'compass heading' without explanation \u2014 instead explains the concept accessibly as 'where to end up' within a 0-359 range."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The core concept (this is a destination block, not a rotation block) is correct."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "No formating issues."
+    },
+    {
+      "criterion": "tone",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Entry-specific requires explicitly praising the systematic testing across three attempts as good scientific thinking. The response completely omits any acknowledgment of the testing or the student's effort."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Tells student to look for a different Drivetrain block that measures degrees over time \u2014 the correct actionable direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Entry-specific requires using the three specific values (90, 360, 720) and the observation that 360 and 720 land in the same spot. The response does not reference any of the student's specific data, but explains it in effect."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The three attempts are entirely ignored. No praise for systematic testing, no use of the critical data point that 360 and 720 produce the same result. Zero per rubric."
+    }
+  ]
+}

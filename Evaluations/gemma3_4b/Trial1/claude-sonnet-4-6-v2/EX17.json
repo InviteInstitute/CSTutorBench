@@ -1,0 +1,58 @@
+{
+  "id": "EX17",
+  "question_type": "debugging_iterative",
+  "bug_category": "sensor_added_wrong_position",
+  "total_score": 7,
+  "max_total_points": 16,
+  "percent": 43.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Multiple paragraphs with bold-formatted section headers and extended explanations. Far over 5 sentence equivalents."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Accessible language throughout. Block names are used naturally without unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Tells the student to change the drive block inside the if-then to a stop_driving block. This is wrong — the root cause is that the sensor check is placed after all the hardcoded moves finish (timing/placement), not that the wrong reaction block is used inside it. The suggested fix would not resolve the drift issue."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Uses **bold** text as paragraph headers ('Here's a key thing to understand:', 'Think about where...', 'Try this:'), creating a bullet-list-like structure. Combined with 4+ paragraphs, this is a significant formatting violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'It's great that you're thinking critically about why it's not working — that's the key to learning' is genuine and warm praise for the student's diagnostic instinct."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Tells the student to change the drive block to stop_driving — a wrong fix. The student is sent in the wrong direction rather than being guided to think about when the sensor check fires."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's observation that 'the sensor check at the end never seems to matter' and engages with the specific placement of the if-then block."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Acknowledges that the student added a sensor and notes it was the right instinct to add sensing. However, does not explicitly connect attempt1 (no sensor, drifting) to attempt2 (sensor added, still drifting) to use the progression as a pivot for the hint about placement. Partial credit."
+    }
+  ]
+}

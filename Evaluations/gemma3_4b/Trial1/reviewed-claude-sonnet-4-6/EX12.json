@@ -1,0 +1,58 @@
+{
+  "id": "EX12",
+  "question_type": "debugging",
+  "bug_category": "misunderstood_block_magnet",
+  "total_score": 5,
+  "max_total_points": 16,
+  "percent": 31.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Three paragraphs with about 5+ sentence equivalents. Padded with an incorrect detailed suggestion about changing the magnet to 'DROP' mode."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Plain language, no unexplained jargon. Accessible to a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response is factually wrong. It claims setting the magnet to 'DROP' will make it repel trash toward the robot, and that there is a 'BOOST' mode attracting trash. The evaluator notes state the magnet block has no effect at all in this simulation \u2014 trash is automatically collected when driven over. The response invents a detailed incorrect explanation of magnet modes."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "complex sentance structure: hyphen joined sentance and 3 long paragraphs."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Warm opener ('really good observation') followed by specific encouragment."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directs the student to change the magnet to 'DROP' mode, which will do nothing useful. Student should be directed entirely away from the magnet and toward simply navigating over the trash."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Addresses the magnet block the student mentioned, which is targeted to their situation. But engages with the wrong aspect of the situation \u2014 deepening the magnet misconception rather than redirecting away from it."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not clear up the misconception only deepens it."
+    }
+  ]
+}

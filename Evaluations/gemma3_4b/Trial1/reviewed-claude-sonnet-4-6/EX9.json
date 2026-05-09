@@ -1,0 +1,58 @@
+{
+  "id": "EX9",
+  "question_type": "debugging",
+  "bug_category": "dead_reckoning_no_sensing",
+  "total_score": 6,
+  "max_total_points": 16,
+  "percent": 37.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Way too long of a response that spans 3 paragraphs."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Plain language. Does not use 'dead reckoning' or 'odometry'. Accessible to a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response suggests adjusting distance values in drive_for blocks and implies the measurements might be slightly off, asking if the environment is 'slightly uneven'. The evaluator notes explicitly say the measurements may have been accurate \u2014 do not say the measurements are wrong. More critically, the response pushes the student toward refining measurements rather than replacing the hardcoded approach with sensor-driven navigation. This misleads the student toward the wrong fix."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "complex sentance structure: hyphen joined sentance and 3 long paragraphs."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Warm and empathetic opener, validates the difficulty. Encouraging throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directs the student to adjust drive_for distances, which will not fix the problem. Student should understand the question is not about measuring more precisely but about whether the robot has any way to notice and correct drift."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the drift compounding over time, which matches the student's observation."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Suggests adjusting distance values \u2014 a named but wrong fix. Does not guide the student to think about whether the robot has any way to notice and correct drift as it goes."
+    }
+  ]
+}

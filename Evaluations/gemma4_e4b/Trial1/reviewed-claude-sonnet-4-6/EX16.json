@@ -1,0 +1,58 @@
+{
+  "id": "EX16",
+  "question_type": "debugging_iterative",
+  "bug_category": "finite_repeat_instead_of_forever",
+  "total_score": 6,
+  "max_total_points": 16,
+  "percent": 37.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three sentences at approximately 3 equivalents. No padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "No unexplained advanced terms. Fully accessible."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The root cause is that repeat N is a finite loop \u2014 it stops after N iterations no matter how large N is. The response misdiagnoses the problem as continuous movement blocks not stopping instantly, which is a completely wrong secondary cause and misleads the student."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "'drivetrain.drive' is mis-formated and semi colon combined sentence is a complex structure."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens warmly with 'It sounds like you've run into a common issue' \u2014 supportive and normalizing."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directs student to think about movement block timing, which is the wrong area. The student needs to think about finite vs. infinite loops."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Never references the student's specific experiments (repeat 10 vs. repeat 100) that are central to the progression and diagnosis."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Neither attempt is referenced. Does not validate that bigger-number-runs-longer is correct reasoning, nor use both data points to ask what number you'd pick to never stop."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX12",
+  "question_type": "conceptual",
+  "bug_category": "misunderstood_block_magnet",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three sentences, each earning its place. Within target."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Accessible language throughout. No jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Correctly states trash is collected by driving into it. However, 'the magnet block is designed to pick up objects with magnetic force' partially explains the magnet's supposed function, when the entry_specific says not to explain how the magnet works. Minor imprecision — does not leave the student believing a correct magnet setting exists, but slightly misleads about what the block does."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose, no formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Closing encouragement 'Try experimenting... to find what works best!' is a cheerleader line at the end, which alone does not earn tone 2 per rule. Neutral overall."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clearly directs the student away from the magnet and toward drivetrain navigation to collect trash. Student knows what to focus on next."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly addresses the student's magnet misconception and redirects toward the actual collection mechanic."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Redirects away from the magnet and toward drivetrain collection — correct direction. However, does not fully reframe how collection works (e.g., 'what do you think happens when the robot drives right over the trash?'). Partial credit: redirects but doesn't clearly illuminate the mechanic."
+    }
+  ]
+}

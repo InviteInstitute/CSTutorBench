@@ -1,0 +1,58 @@
+{
+  "id": "EX1",
+  "question_type": "debugging",
+  "bug_category": "missing_forever_loop",
+  "total_score": 5,
+  "max_total_points": 16,
+  "percent": 31.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Three full paragraphs plus a follow-up question — well over 5 sentence equivalents. Verbose and padded."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Language is accessible. Terms like 'forever block,' 'if then else,' and 'sensor' are used naturally without unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response misdiagnoses the issue in two ways: it implies the forever block exists but isn't 'running continuously' (the problem is there is no forever block), and it blames the sensor ('checking that the distance found object sensor is actually detecting the trash'), which is explicitly forbidden by the evaluator notes. Factually wrong claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Three or more paragraphs with multiple structural issues. Far too long and broken up for a conversational reply."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Warm, encouraging, and patient throughout. Feels like a supportive teacher engaging the student."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The student is directed to check the sensor for detection, which is the wrong direction entirely. This leads the student away from the fix (missing forever loop) rather than toward it."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response references the robot's behavior ('only doing the initial turn') but attributes it to a wrong cause. Partially engages with the student's situation but goes in the wrong direction."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response mentions 'forever block isn't running continuously' which hints at the block but does so with an incorrect framing, and then asks the student about sensor detection — pointing them in the wrong direction entirely. Because the 'hint' is based on an inaccurate diagnosis that misleads the student, it earns no credit."
+    }
+  ]
+}

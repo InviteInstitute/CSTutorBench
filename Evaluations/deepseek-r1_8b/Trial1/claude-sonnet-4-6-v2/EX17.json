@@ -1,0 +1,58 @@
+{
+  "id": "EX17",
+  "question_type": "debugging_iterative",
+  "bug_category": "sensor_added_wrong_position",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Three sentences but the first uses an em-dash connector, making it roughly 3.5 equivalents. Slightly over target."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Strategically' is slightly advanced but understandable in context. No other unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that sensor placement is the issue — the sensor needs to be at a different point in the sequence. No incorrect claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "One em-dash connector is a minor structural issue. Otherwise clean prose."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'It sounds frustrating that the sensor didn't help right away' directly validates the student's frustration before redirecting — warm and empathetic as required."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Where in the robot's path the sensor could catch trash' and 'what might happen if you move the sensor check' give clear direction toward reconsidering sensor placement timing."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the sensor not helping and asks about sensor check placement — directly engages with the student's situation."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Acknowledges that sensors need strategic placement but does not explicitly validate that adding a sensor was the right diagnosis or that it was real progress. Does not use the specific placement-at-the-end as the pivot for the hint. Notes the sensor without fully connecting it to what the student did right."
+    }
+  ]
+}

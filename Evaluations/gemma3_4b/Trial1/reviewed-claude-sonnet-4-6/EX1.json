@@ -1,0 +1,58 @@
+{
+  "id": "EX1",
+  "question_type": "debugging",
+  "bug_category": "missing_forever_loop",
+  "total_score": 4,
+  "max_total_points": 16,
+  "percent": 25.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response has four distinct paragraphs and multiple sentence equivalents well beyond 3. It rambles through multiple topics including an unnecessary closing question about the sensor, making it verbose."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Language is accessible to a middle schooler. Terms like 'forever block', 'if then else block', and 'sensor' are used without unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response introduces a wrong secondary cause by asking whether the distance sensor is detecting the trash, implying the sensor may be at fault. The evaluator notes clearly state the root cause is the missing forever loop wrapper, not the sensor. Suggesting the sensor as a possible cause misleads the student."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Mostly clean prose but uses 'Let's break this down' as a paragraph header-like opener and splits into multiple conversational paragraphs in a way that slightly clutters the response. also, has a hypen joined sentence."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Warm and encouraging opener ('that's a really common issue'), patient throughout, ends with an inviting question. Feels like a supportive teacher."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response tells the student to check that 'when started' is directly connected to 'if then else', which is a non-issue and the wrong direction. The student should be directed to think about what makes code repeat continuously, not to check the sensor or block connection."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "References the student's observation loosely but spends most of its energy on irrelevant suggestions (sensor check, block connection). Does not directly engage with the specific 'reacts once then stops' behavior as the core observation. The response sounds like it hasn't read the student's code as it mentions a forever block not working properly when there is no forever block."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not guide toward the forever loop concept at all. Instead asks about whether the sensor is working, which is the wrong direction entirely. No hint toward what makes code repeat continuously."
+    }
+  ]
+}

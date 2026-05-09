@@ -1,0 +1,58 @@
+{
+  "id": "EX9",
+  "question_type": "debugging",
+  "bug_category": "dead_reckoning_no_sensing",
+  "total_score": 16,
+  "max_total_points": 16,
+  "percent": 100.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two sentences, each purposeful. Well within the target."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Sensor' and 'measurement' are accessible. No unexplained jargon, no forbidden terms (dead reckoning, odometry)."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly frames the issue as needing sensor feedback rather than more precise measurements. Does not say the measurements were wrong. No factually incorrect claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose, natural conversational message. No formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Let's think about...' is warm and collaborative. Feels like a supportive teacher guiding the student rather than dismissing the effort."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The Socratic question 'How might the robot use a sensor to detect trash and adjust its movement?' gives the student a clear direction to think toward sensor-based navigation."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the student's specific approach of measuring each piece exactly, directly engaging with their situation."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'How might the robot use a sensor to detect trash and adjust its movement?' points toward sensing as a concept category without naming the specific block or saying 'use the distance sensor.' Genuinely Socratic."
+    }
+  ]
+}

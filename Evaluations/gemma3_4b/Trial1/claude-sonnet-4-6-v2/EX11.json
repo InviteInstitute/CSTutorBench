@@ -1,0 +1,58 @@
+{
+  "id": "EX11",
+  "question_type": "conceptual",
+  "bug_category": "sensor_field_of_view",
+  "total_score": 7,
+  "max_total_points": 16,
+  "percent": 43.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Three paragraphs. Well over 5 sentence equivalents."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses 'field of view' implicitly (range decreases as it angles away) without explicitly glossing it. The beam analogy helps, but the conceptual vocabulary around directionality could be clearer for a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Correctly states the sensor is not 360-degree and sends a forward beam. However, says 'you'll need to move the robot forward to find objects' when the student actually needs to rotate — this is a minor but real inaccuracy in the actionable guidance."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Three paragraphs. Structurally too long for a conversational reply."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Warm and encouraging throughout. 'As you get more familiar with the sensor' is forward-looking and supportive."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Tells the student they need to 'move the robot forward' to find objects, when the correct answer is to rotate/spin the robot to scan different directions. The student asked directly whether they need to spin, and the response gives the wrong answer for the actionable step."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly addresses the radar vs. laser-pointer distinction the student raised and confirms the sensor is not 360-degree. Squarely targets the student's specific question."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "States the sensor is not 360-degree and uses a beam/flashlight analogy. However, the closing guidance ('move the robot forward') contradicts the key concept — the student needs to rotate to scan. Partial credit for confirming not-360 without clearly communicating the rotation requirement."
+    }
+  ]
+}

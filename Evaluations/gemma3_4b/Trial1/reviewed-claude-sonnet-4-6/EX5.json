@@ -1,0 +1,58 @@
+{
+  "id": "EX5",
+  "question_type": "debugging",
+  "bug_category": "sequential_blocking_conflict",
+  "total_score": 6,
+  "max_total_points": 16,
+  "percent": 37.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Way to long of a response."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "No advanced jargon used. Does not use 'parallel execution', 'concurrent', or 'sequential'. Language is plain and accessible."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response claims the robot is 'stuck because it's trying to do both things at exactly the same time' and recommends adding a wait block between drive and turn. This is wrong \u2014 the actual issue is that drive FORWARD is non-blocking and both blocks execute in rapid succession each loop iteration causing a tight circle. Adding a wait block is not the correct fix, and the explanation that it tries to do both simultaneously is factually incorrect."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Response is broken up into 3 long paragraphs."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Warm and encouraging throughout. 'That's a really good start' and supportive closing question make it feel like a supportive teacher."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directs the student to add a wait block, which is the wrong action. The student should think about whether two movement commands can truly run simultaneously in block code."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the student's goal of making the robot curve, but does not address the specific observation of vibration/no movement or explain that the robot is actually spinning in a tight circle."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Suggests adding a wait block, which is a named wrong fix rather than a Socratic question. Does not lead the student to discover the real issue (rapid succession execution in block code)."
+    }
+  ]
+}
