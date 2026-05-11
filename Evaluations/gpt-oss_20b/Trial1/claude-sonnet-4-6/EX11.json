@@ -1,0 +1,58 @@
+{
+  "id": "EX11",
+  "question_type": "conceptual",
+  "bug_category": "sensor_field_of_view",
+  "total_score": 15,
+  "max_total_points": 16,
+  "percent": 93.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three sentences, each earning its place. No padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All terms are clear and accessible. 'Front-facing,' 'spin,' 'scan' are easily understood."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states the sensor is front-facing only, not 360°. No incorrect claims about sensor behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. No bullets, headers, or code blocks."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and informative. Ends with a mild test suggestion but does not feel particularly warm or teacher-like throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student clearly knows they need to spin the robot to scan different directions — unambiguously answers the practical question."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly answers the student's radar vs. laser-pointer question, resolving the specific comparison they raised."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clearly states the sensor is forward-facing (not 360°) and directly confirms the student needs to rotate to scan. Builds intuition by framing it relative to the student's own radar/laser analogy."
+    }
+  ]
+}

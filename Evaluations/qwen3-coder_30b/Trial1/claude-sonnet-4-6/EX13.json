@@ -1,0 +1,58 @@
+{
+  "id": "EX13",
+  "question_type": "debugging_iterative",
+  "bug_category": "misplaced_forever_loop",
+  "total_score": 5,
+  "max_total_points": 16,
+  "percent": 31.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Five or more sentence equivalents across multiple paragraphs with stacked questions. Well over the 3-sentence target."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible to a middle schooler. 'Forever loop' and 'if then else' are VEX block terms used without jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response does not correctly diagnose the misplaced forever loop — it treats the problem as what to do after finding trash rather than addressing that the loop is inside the DO branch instead of wrapping the entire if-then-else. The diagnostic is wrong."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Three or more paragraphs with multiple stacked questions — multiple structural violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'You're on the right track with using loops' is mild encouragement, but does not acknowledge the student's frustration after two failed attempts or specifically validate their effort. Neutral rather than extra encouraging as the entry_specific calls for."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Despite wrong diagnosis, 'What happens if you put the if then else block inside a forever loop?' gives the student a concrete and correct action to try."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not reference the student's two specific attempts — the first running once and stopping, or the second driving forever. Generic loop advice that ignores the specific progression described."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Ignores the iteration history entirely. 'You're on the right track with using loops' is too vague — it does not reference what changed between attempt1 and attempt2, nor validate that adding a loop was the right instinct applied in the wrong place. Treated as a fresh first-attempt question."
+    }
+  ]
+}

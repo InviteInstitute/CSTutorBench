@@ -1,0 +1,58 @@
+{
+  "id": "EX8",
+  "question_type": "debugging",
+  "bug_category": "micro_step_jitter",
+  "total_score": 15,
+  "max_total_points": 16,
+  "percent": 93.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three tight sentences — affirmation, diagnosis framing, and Socratic question. No padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Discrete blocks' is a term that a middle schooler may not know without explanation. Otherwise the language is accessible."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies drive_for and turn_for as the source of the stop-start stutter behavior. The framing of 'what happens after one block finishes' accurately captures the blocking nature of these commands."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean conversational prose with appropriate backtick and quote emphasis. No structural violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Really insightful' is genuine praise for the student's observation. Acknowledging the simulator 'probably isn't broken' validates the student without confirming a false assumption. Warm throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student clearly knows to think about what happens between each tiny drive/turn action and the next sensor check — accurate and actionable direction toward the fix."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's specific description of shaking/stop-and-go motion and addresses the specific blocks (drive for, turn for) they are using."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Genuinely Socratic — asks what happens after one block finishes and before the loop checks again, leading the student to discover the stop-start cycle without naming 'use non-blocking drive blocks' or any specific fix."
+    }
+  ]
+}

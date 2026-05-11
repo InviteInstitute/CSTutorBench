@@ -1,0 +1,58 @@
+{
+  "id": "EX16",
+  "question_type": "debugging_iterative",
+  "bug_category": "finite_repeat_instead_of_forever",
+  "total_score": 5,
+  "max_total_points": 16,
+  "percent": 31.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three clean sentences. No padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Executing' and 'continuous movement blocks' are slightly advanced terms for a middle schooler without explanation."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The correct diagnosis is that repeat N is a finite loop that stops after exactly N iterations. The response instead blames continuous movement blocks not stopping instantly — completely wrong cause. The robot stops because the loop runs out of iterations, not because of movement block behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response contains a semicolon used as a sentence connector: 'blocks like `drivetrain.drive` don't stop instantly; they keep going until the block finishes executing' — one connector violation reduces the score to 1."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and not discouraging, but not particularly warm or encouraging. Calls it a 'common issue' without validating the student's systematic effort."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directs the student to think about movement blocks during sensor reads — the wrong area entirely. A student following this guidance would not find or fix the finite loop issue."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not reference the student's specific experiment of 10 vs 100 repetitions, and does not engage with the observation that the robot eventually stops — it treats this as a movement block timing issue rather than a loop count issue."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not acknowledge either of the student's attempts or validate that increasing the count was reasonable reasoning. Treats this as a first-time debugging question with no reference to the iterative history."
+    }
+  ]
+}

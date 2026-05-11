@@ -1,0 +1,58 @@
+{
+  "id": "EX18",
+  "question_type": "debugging_iterative",
+  "bug_category": "absolute_heading_escalating_numbers",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three sentences, each purposeful. No padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Absolute gyro heading' uses two unexplained technical terms ('absolute' and 'gyro') — per the rubric, 'absolute' and 'compass heading' need a brief gloss if used. No explanation is provided."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly explains that turn_to_heading sets an absolute heading, that headings wrap at 360°, and that 360 and 720 both resolve to 0°. All factual claims are correct."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. No bullets, headers, or code blocks."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral. Does not explicitly praise the student's systematic testing across three values (90, 360, 720), which the rubric entry_specific identifies as good scientific thinking that should be acknowledged."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student knows to look for a relative-turn block. Clear and correct direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Uses all three data points (especially that 360 and 720 produce the same result) as evidence to explain the block's behavior — directly engages with the student's specific experiment."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the pattern in the three attempts (360 and 720 wrap to the same heading) as evidence, but does not explicitly praise the systematic testing approach or validate it as good scientific thinking. Partial credit for using the data without fully acknowledging the progression."
+    }
+  ]
+}

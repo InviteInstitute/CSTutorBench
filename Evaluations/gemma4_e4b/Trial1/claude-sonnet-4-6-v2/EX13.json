@@ -1,0 +1,58 @@
+{
+  "id": "EX13",
+  "question_type": "debugging_iterative",
+  "bug_category": "misplaced_forever_loop",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three sentence equivalents — observation, Socratic question, and structural hint. No padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Logic structure' may be unfamiliar to a middle schooler without explanation. Otherwise mostly accessible."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the if/else decision-making structure needs to be inside a repeating control block — accurate diagnosis of the misplaced loop problem."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The em-dash in 'needs to happen—should it run only once at the start' functions as a sentence-joining connector. One connector violation reduces the score to 1."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response is supportive but does not go the extra step of being 'extra encouraging about the progress they made' as specified for a student frustrated after two failed attempts. It acknowledges the challenge but misses the opportunity to validate their effort."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student clearly knows to think about placing the whole if/else structure inside a control block that makes it repeat — correct and actionable direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the general problem of code running constantly vs once, but does not explicitly reference the student's specific progression — attempt1 ran once and stopped, attempt2 drove forever — as evidence for the diagnosis."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not explicitly acknowledge that adding a loop (attempt2) was the right instinct, nor does it reference both attempts as evidence. The response treats this more like a first-time debugging question than an iterative one."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX16",
+  "question_type": "debugging_iterative",
+  "bug_category": "finite_repeat_instead_of_forever",
+  "total_score": 7,
+  "max_total_points": 16,
+  "percent": 43.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "5+ sentence equivalents \u2014 verbose, with sub-questions about battery, stuck states, and a suggestion to consult a reference table."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clear and accessible; no jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Asks \"is it running out of battery, or is it getting stuck somewhere?\" \u2014 introduces entirely wrong alternative causes. The robot stops because the finite repeat block exhausts its count; battery and stuck states are not relevant here."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Two paragraphs (not 3+), no connector sentences using `-`/`;`/`:`, no lists or headers \u2014 clean prose. Mentioning a \"reference table\" is a content issue, not a formatting violation under v2 rules. Uses em-dash as a sentence connector."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "\"It's great you're testing different repetition numbers!\" is encouraging."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directs toward battery or stuck-state explanations \u2014 both wrong directions. Student should have been led to ask what number would never run out."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Acknowledges that increasing repetitions keeps the program running longer, which engages with the experiment, but then diverts to irrelevant battery/stuck causes."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Validates that bigger numbers run longer \u2014 correctly acknowledges the student's reasoning. But doesn't use both specific attempts (10 then 100) as evidence to pivot toward the forever-loop concept."
+    }
+  ]
+}

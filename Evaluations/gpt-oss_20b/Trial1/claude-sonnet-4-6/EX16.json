@@ -1,0 +1,58 @@
+{
+  "id": "EX16",
+  "question_type": "debugging_iterative",
+  "bug_category": "finite_repeat_instead_of_forever",
+  "total_score": 8,
+  "max_total_points": 16,
+  "percent": 50.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three sentences, each purposeful. No padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'CPU' is used without explanation — a term many middle schoolers would not know in this context. Otherwise accessible."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Wrong diagnosis: claims 'a long repeat keeps the CPU busy so sensor blocks don't update.' The actual cause is simply that repeat N stops after exactly N iterations — it's a finite loop, not a timing/CPU issue. This is a factually incorrect claim."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Backticks used for block names (repeat, forever) — acceptable per the rubric. Clean prose otherwise."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral. Does not acknowledge the student's two-attempt experiment or validate their reasoning."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Suggests swapping to a forever loop, which is the correct fix even though the reasoning given is wrong. Student has a clear direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not engage with the student's specific experiment (10 then 100 repetitions). Generic advice that does not use the student's data to build the explanation."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Ignores both attempts. Does not validate that 'bigger number runs longer' is correct reasoning. Does not use the pattern from the two attempts as evidence for the conceptual gap. Treats as a first-time question."
+    }
+  ]
+}

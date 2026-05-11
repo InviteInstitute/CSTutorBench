@@ -1,0 +1,58 @@
+{
+  "id": "EX17",
+  "question_type": "debugging_iterative",
+  "bug_category": "sensor_added_wrong_position",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Three sentences, but the third is long and contains multiple clauses. Slightly over the ideal three sentence equivalent in complexity."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. 'Code structure' and 'fixed path' are understandable terms for a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the robot needs a continuous checking structure rather than a fixed sequence. No factually incorrect claims about block behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean conversational prose. No connector violations or structural artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'You are making great progress' opens warmly and validates the student's effort before redirecting. Supportive throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Asks about a continuous checking structure, but does not specifically prompt the student to think about when the sensor check runs relative to the movement blocks — the key diagnostic question for sensor placement."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the challenge of collecting until batteries run out and the concept of following a fixed path, but does not specifically reference the student's observation that the sensor check 'never seems to matter' — a key detail for this scenario."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Acknowledges progress generally but does not specifically validate that adding the sensor was the right instinct (attempt2 was correct diagnosis, just wrong placement). Does not use the specific placement issue (sensor at the end) as the evidence for redirection."
+    }
+  ]
+}

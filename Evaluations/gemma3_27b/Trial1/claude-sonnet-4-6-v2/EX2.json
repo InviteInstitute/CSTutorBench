@@ -1,0 +1,58 @@
+{
+  "id": "EX2",
+  "question_type": "debugging",
+  "bug_category": "blocking_command_drive_for",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "About 4 sentence equivalents \u2014 slightly over 3 but focused and not padded."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "No unexplained jargon; language is clear and accessible throughout."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Correctly frames the sensor-check-during-drive problem, but hints at a \"control block to interrupt the driving\" which is misleading \u2014 drive_for cannot be interrupted mid-execution; the fix is to replace it with non-blocking drive. One inaccuracy that does not name a completely wrong fix."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Clean prose; backtick on `drive for` is acceptable for a block name. Uses em-dash as a sentence connector."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral \u2014 not cold, but no particular warmth or encouragement."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Asks whether the sensor check happens during the drive, and suggests restructuring to enable checking while moving \u2014 correct direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's observation that the robot ignores sensors while driving the long distance."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Asks \"is it during the drive, or only before and after?\" \u2014 equivalent to the full-credit example of asking whether the robot can check anything while driving."
+    }
+  ]
+}

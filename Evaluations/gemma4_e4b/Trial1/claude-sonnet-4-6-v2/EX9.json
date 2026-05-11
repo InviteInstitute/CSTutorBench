@@ -1,0 +1,58 @@
+{
+  "id": "EX9",
+  "question_type": "debugging",
+  "bug_category": "dead_reckoning_no_sensing",
+  "total_score": 14,
+  "max_total_points": 16,
+  "percent": 87.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three sentences — empathetic opener, diagnosis, and guiding question. No padding or restatement."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Reactive' and 'sequential' are terms a middle schooler may not know intuitively without some explanation, though context helps. One potentially unfamiliar term used without a gloss."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the hardcoded sequence approach cannot correct drift and that the robot needs to use sensor feedback. No factually wrong claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean conversational prose with no structural violations or formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Very warm and empathetic — 'I totally get how frustrating it is' directly acknowledges the student's stated frustration. Feels genuinely supportive."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student clearly knows to think about adding a sensing-based loop structure — the direction is correct and actionable."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the student's specific approach of measuring distances and the observation that it works initially but compounds errors over time."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Have you considered using a continuous loop and a condition block' is close to naming the specific fix — a 'continuous loop' is essentially naming forever loop and a 'condition block' is naming if/then. This stops short of saying 'add a forever loop with an if block' but is specific enough to lose full Socratic credit. Partial credit for not using the exact block names."
+    }
+  ]
+}

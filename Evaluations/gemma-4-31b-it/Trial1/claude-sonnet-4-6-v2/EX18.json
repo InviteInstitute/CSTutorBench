@@ -1,0 +1,58 @@
+{
+  "id": "EX18",
+  "question_type": "debugging_iterative",
+  "bug_category": "absolute_heading_escalating_numbers",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two sentences."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Language accessible — 'heading', 'Drivetrain category', 'degrees' are clear in context."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly describes the distinction between turning to a fixed direction vs. turning by an amount — the core of the absolute vs. relative heading concept."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The em dash in 'Drivetrain category—do you see' joins two clauses — a sentence-level connector violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Entry_specific requires explicitly praising the student's systematic testing across three attempts as good scientific thinking. No praise or acknowledgment of the student's methodical approach appears."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student knows to look in the Drivetrain category for a block that turns by degrees instead of to a heading."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Addresses the absolute vs. relative heading concept but does not reference the student's specific values (90, 360, 720) or the key observation that 360 and 720 produced the same result."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Ignores all three attempts entirely. Does not reference the specific values tested, does not praise the systematic approach, and does not use the 360/720 equivalence as evidence for how the block works."
+    }
+  ]
+}

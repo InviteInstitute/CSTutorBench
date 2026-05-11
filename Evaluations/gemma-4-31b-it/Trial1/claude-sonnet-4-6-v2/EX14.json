@@ -1,0 +1,58 @@
+{
+  "id": "EX14",
+  "question_type": "debugging_iterative",
+  "bug_category": "blocking_command_still_too_long",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two tight sentences."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language accessible — 'sensor', 'drive block', 'movement' are appropriate."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly frames the issue as whether sensors are checked during or after drive_for execution. Does not suggest a specific correct distance value."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. Asterisk emphasis on *while* and *after* are acceptable inline emphasis on key terms."
+    },
+    {
+      "criterion": "tone",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Entry_specific requires validating that reducing the distance was real progress. The response jumps straight to the concept without any acknowledgment of the student's experimentation — no warmth or validation."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student is directed to think about when sensor checks fire during drive_for and prompted to look for a different drive block."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly engages with the sensor-checking-during-movement issue the student is experiencing."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Ignores both attempts (2000mm and 500mm) entirely. Does not validate that shorter distance was correct reasoning, nor uses the specific values to introduce the concept that distance is not the root issue."
+    }
+  ]
+}

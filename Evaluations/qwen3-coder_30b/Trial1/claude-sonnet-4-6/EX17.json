@@ -1,0 +1,58 @@
+{
+  "id": "EX17",
+  "question_type": "debugging_iterative",
+  "bug_category": "sensor_added_wrong_position",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "About 4 sentence equivalents \u2014 slightly over the 3-sentence target but focused and not padded."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. 'Code flow' is slightly technical but understandable in context."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Look at your code flow: you drive, turn, drive again, then check for trash' correctly identifies that the sensor check runs at the end after all movement completes \u2014 accurate diagnosis of the placement bug."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "'Look at your code flow:' uses a colon as a connector to introduce the code sequence \u2014 a minor formatting issue. Otherwise clean prose. Uses multiple dash connectors and 3 paragraphs \u2014 multiple structural violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'You're on the right track by adding a sensor check' validates the student's instinct, but is followed immediately by the diagnostic without specific warmth. Neutral overall rather than warmly validating as the entry_specific calls for."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Points the student toward thinking about when the sensor check runs relative to movement blocks \u2014 gives a correct and clear next step."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the code flow order (drive, turn, drive, then check) which implicitly addresses the placement issue. However, does not directly engage with the student's specific observation that 'the sensor check at the end never seems to matter' as the key clue. Partially targeted."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'You're on the right track by adding a sensor check' acknowledges the student added a sensor (the key change between attempts). However, it does not validate the specific placement choice or explicitly connect the code flow description to where the sensor ended up. Partial credit."
+    }
+  ]
+}

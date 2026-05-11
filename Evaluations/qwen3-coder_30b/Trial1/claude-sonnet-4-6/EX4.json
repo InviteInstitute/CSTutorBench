@@ -1,0 +1,58 @@
+{
+  "id": "EX4",
+  "question_type": "debugging",
+  "bug_category": "inverted_logic",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Five sentence equivalents across three short paragraphs. Exceeds the ~3-sentence target, crossing into the 5+ zone."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. No unexplained jargon. 'DO' and 'ELSE' are VEX block labels used appropriately."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the blocks are in the wrong places in the DO and ELSE sections — accurate diagnosis."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Three short paragraphs is a minor structural issue. No bullet lists, headers, or code blocks. Bold emphasis on 'does' and 'doesn't' is acceptable per guidelines."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Does not acknowledge the student's correct instinct that they mixed up their blocks — the entry_specific guidance says to validate that instinct positively. Neutral tone overall."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student is clearly directed to look at the if/else branches and consider what should happen in each case."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Asks what happens when trash is found vs not found, but does not specifically reference the student's observation that the robot drives when there's no trash and spins when there is. Partially targeted."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "'Try swapping the blocks inside the DO and ELSE sections' directly names the fix. This is equivalent to 'swap your DO and ELSE branches', which the scoring guide marks as zero credit."
+    }
+  ]
+}

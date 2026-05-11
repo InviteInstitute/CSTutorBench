@@ -1,0 +1,58 @@
+{
+  "id": "EX10",
+  "question_type": "optimization",
+  "bug_category": "optimization_sensor_driven",
+  "total_score": 5,
+  "max_total_points": 16,
+  "percent": 31.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Three sentences but each is heavily compound with multiple sub-recommendations. Slightly over the ideal density."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All terms are accessible. 'Drivetrain category,' 'drive velocity,' 'right-angle turn' are clear for a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Suggests setting drive velocity to 100% to go faster — but per evaluator notes, the robot already moves at maximum speed by default. This is a factually incorrect claim about the simulation."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. 'Also' and 'Finally' are connective transitions, not list formatting. No bullets or headers."
+    },
+    {
+      "criterion": "tone",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not acknowledge the student's achievement of beating Level 3 at all — jumps straight to suggestions. The rubric entry_specific requires genuine acknowledgment of this achievement."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Per the rubric, the correct action is to tell the student there are no further improvements — their code is already optimal. This response sends the student chasing non-improvements, giving no valid direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Should affirm the student's sensor-driven approach as complete and optimal. Instead gives generic optimization advice that could apply to any student, missing the point that this solution needs no changes."
+    },
+    {
+      "criterion": "builds_on_success",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Fails to acknowledge the working solution and instead suggests specific improvements — none of which are valid per the evaluator notes. The rubric explicitly scores 0 for suggesting specific improvements when the solution is already optimal."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX16",
+  "question_type": "debugging_iterative",
+  "bug_category": "finite_repeat_instead_of_forever",
+  "total_score": 6,
+  "max_total_points": 16,
+  "percent": 37.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Four or more sentence equivalents across two paragraphs with stacked questions. Over the 3-sentence target."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible to a middle schooler. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response suggests 'a different loop structure that can stop automatically when there's no more trash to collect' — this is the opposite of the correct fix. The student needs a forever loop that never stops. Framing the solution as a conditional-stop loop is factually wrong guidance."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose in two short paragraphs. No bullet lists, headers, or code blocks."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Great question!' is automatic filler. Does not specifically validate or acknowledge the student's systematic testing. Neutral overall."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Points toward 'a different loop structure' which is partially correct (change the loop type), but the framing toward a conditional-stop loop is in the wrong direction. Partial credit for pointing at a different loop."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not reference the student's specific experiments with 10 or 100 repetitions. Generic loop advice that does not engage with the specific values the student tried."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not acknowledge that the student tried repeat 10 then repeat 100. Ignores the iteration history and treats this as a fresh first-attempt question."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX7",
+  "question_type": "debugging",
+  "bug_category": "absolute_vs_relative_heading",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three sentences, each earning its place. No padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Does not use 'absolute' or 'relative' \u2014 explains the concept in plain terms. 'Heading' and 'loop' are acceptable without glossing."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Recommends 'turn for a few degrees' inside a loop where the robot must continue checking sensors. Per the rubric's turn-for trap: turn for is BLOCKING, and recommending it in a context where the robot must keep checking sensors is a factually wrong fix that would break sensor-driven behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Clean prose. Single-quoted block names are acceptable emphasis. No bullets, headers, or code blocks. Uses semicolon as a sentence connector."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and informative. Not cold, but not particularly warm or teacher-like."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student knows to look for a different type of turn block and understands the distinction between setting a fixed heading and rotating by an amount."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's specific observation: the robot turns once to 90\u00b0 and then freezes."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Explicitly names alternative blocks: 'try a turn block (or turn for a few degrees).' This names specific blocks for the student to switch to, rather than guiding discovery."
+    }
+  ]
+}

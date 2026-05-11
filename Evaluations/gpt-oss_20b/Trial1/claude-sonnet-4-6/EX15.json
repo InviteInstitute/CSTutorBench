@@ -1,0 +1,58 @@
+{
+  "id": "EX15",
+  "question_type": "debugging_iterative",
+  "bug_category": "inverted_logic_wrong_fix",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Three sentences but each is heavily compound with parentheticals and multiple sub-options. Slightly over the ideal density."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All terms are accessible. 'Logic,' 'if-then-else,' 'swap' are clear for a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the DO and ELSE branches are swapped. No false claims about block behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The first sentence uses a colon as a connector ('is flipped: the block that runs...'), which is a minor formatting issue per the rubric. Otherwise clean prose."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral. Does not acknowledge the student's expressed frustration ('been staring at this forever') or validate the effort they put into trying to fix it. Not cold, but not empathetic."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student knows to swap the DO and ELSE blocks. Clear and correct direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Addresses the inverted logic but does not use attempt2's specific result (still circles, just the other way) as diagnostic evidence — misses the opportunity to explain why flipping the direction was not the fix."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Ignores both attempts entirely. Does not reference that attempt2 (flipping the turn direction) still circles the other way — this result is key diagnostic data showing direction was never the issue. Treats as a fresh first-attempt debugging question."
+    }
+  ]
+}

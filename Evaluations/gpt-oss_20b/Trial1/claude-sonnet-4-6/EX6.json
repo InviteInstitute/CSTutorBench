@@ -1,0 +1,58 @@
+{
+  "id": "EX6",
+  "question_type": "debugging",
+  "bug_category": "wrong_sensor_unavailable",
+  "total_score": 8,
+  "max_total_points": 16,
+  "percent": 50.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three sentences, each purposeful. No padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Wrong diagnosis. The response claims the drive block runs forever so the 'wait until' never sees the bumper — but the actual cause is that this level has no walls for the bumper to press against. The response introduces a secondary wrong cause (code ordering issue) rather than the correct environmental cause."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. No markdown artifacts, bullets, or headers."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral. Does not validate the student's frustration or redirect the broken-simulator assumption — it simply gives incorrect advice. Not cold, but not empathetic."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directs the student toward restructuring their bumper logic, which is based on a wrong diagnosis. The student would follow this advice and still fail because the bumper has nothing to press against. Confidently wrong direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the bumper not triggering, but misidentifies the cause as a code-execution issue rather than the environmental fact that there are no walls."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Names specific fixes: 'put the bumper test inside a loop' and 'add a distance-sensor check.' These are explicit prescriptions, not Socratic nudges."
+    }
+  ]
+}

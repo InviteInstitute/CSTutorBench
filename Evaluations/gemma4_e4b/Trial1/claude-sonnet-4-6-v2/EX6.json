@@ -1,0 +1,58 @@
+{
+  "id": "EX6",
+  "question_type": "debugging",
+  "bug_category": "wrong_sensor_unavailable",
+  "total_score": 14,
+  "max_total_points": 16,
+  "percent": 87.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three clean sentences — affirmation, diagnosis, and redirect. No padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible to a middle schooler. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The correct diagnosis is that there are no walls in this level for the bumper to contact — the response instead blames the sensor design (it requires physical contact), not the environment. This is a minor misdirection: the statement is technically true about bumper sensors in general, but it misattributes the cause."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean conversational prose with no markdown artifacts or structural violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Warm and validating — 'great critical thinking for safety' acknowledges the student's reasoning. Does not confirm the broken-simulator assumption while still being supportive."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directs the student to look for a sensor that measures distance to the nearest surface — clear and correct enough direction for the student to take a next step."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's specific situation of trying to stop before falling off and the bumper not triggering. Engages with the specific observation."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Redirects to a different sensor without naming the specific fix. However, it doesn't ask the ideal Socratic question about whether there are any walls in this level for the bumper to press against — it jumps to suggesting an alternative sensor. Partial credit for redirecting without naming the solution explicitly."
+    }
+  ]
+}

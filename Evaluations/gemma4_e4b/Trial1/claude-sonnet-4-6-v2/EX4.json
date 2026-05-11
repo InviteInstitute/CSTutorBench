@@ -1,0 +1,58 @@
+{
+  "id": "EX4",
+  "question_type": "debugging",
+  "bug_category": "inverted_logic",
+  "total_score": 15,
+  "max_total_points": 16,
+  "percent": 93.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three tight sentences — affirmation, key concept reminder, and Socratic question. No padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is clear and age-appropriate. 'Condition' and 'detect' are accessible terms for middle schoolers."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states that the if block fires when the condition is true, pointing the student to examine which action should fire when trash is detected — accurate and on-target for the inverted logic bug."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean conversational prose with appropriate backtick emphasis on block names. No bullet lists, headers, or structural issues."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Warm and encouraging — 'You're doing great with the structure' is genuine praise for the correct structural elements. Feels supportive throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student clearly knows to examine what action is assigned to the if branch when trash is detected — direct and correct guidance toward the fix."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the forever loop structure and if condition, but does not explicitly cite the student's observation that the robot drives when no trash is seen and spins when trash is detected, which would have been more targeted."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Genuinely Socratic — asks the student to look at what action should happen when trash is detected without naming 'swap the branches' or any specific fix."
+    }
+  ]
+}

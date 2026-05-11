@@ -1,0 +1,58 @@
+{
+  "id": "EX5",
+  "question_type": "debugging",
+  "bug_category": "sequential_blocking_conflict",
+  "total_score": 14,
+  "max_total_points": 16,
+  "percent": 87.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two sentences, no padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "No forbidden terms. 'Continuously' in quotes is accessible. Language is age-appropriate."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Says blocks execute 'one by one' which is not outright wrong, but implies a blocking-override model rather than the correct diagnosis: drive FORWARD is non-blocking, so both commands fire in rapid succession each loop iteration causing a tight circle. The response does not accurately frame that the robot IS moving (in a tiny circle) rather than truly vibrating. Minor imprecision but nothing stated is outright factually wrong."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose, no lists, no headers, no connector violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and instructive but no warmth or encouragement."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student is prompted to think about whether two movement commands can run at the same moment — correct direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the student's specific use of continuous movement blocks and their observed behavior, engaging with the particular situation."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Asks what happens to the first command when the second is reached — hints at the concept without naming a specific fix."
+    }
+  ]
+}

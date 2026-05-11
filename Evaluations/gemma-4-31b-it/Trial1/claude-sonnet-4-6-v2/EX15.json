@@ -1,0 +1,58 @@
+{
+  "id": "EX15",
+  "question_type": "debugging_iterative",
+  "bug_category": "inverted_logic_wrong_fix",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two sentences — tight and purposeful despite the em dash."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language accessible — 'if then else', 'logic', 'action' are appropriate."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies the issue as branch assignment (if-then-else logic) rather than turn direction. Does not blame sensor or loop."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The em dash in 'block—which action is currently happening' joins two clauses — a sentence-level connector violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Entry_specific requires extra empathy for a student who has been stuck a long time ('been staring at this forever'). The response is direct and cold — no acknowledgment of frustration or effort."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student knows to examine the if-then-else block and identify which action fires when the sensor finds an object."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the student's specific focus on turn direction and redirects to the branch assignment issue."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Acknowledges that the student was focused on turn direction (attempt2) but does not use the result — that it still circles the other way — as evidence that direction is not the issue. Partial credit."
+    }
+  ]
+}

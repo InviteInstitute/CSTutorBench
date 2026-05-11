@@ -1,0 +1,58 @@
+{
+  "id": "EX11",
+  "question_type": "conceptual",
+  "bug_category": "sensor_field_of_view",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "About 3-4 sentence equivalents including the filler opener. Slightly over the 3-sentence target but focused and not padded."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. The flashlight analogy is clear and age-appropriate. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states that the sensor 'only sees things directly in front of it, not everything around the robot' \u2014 accurate description of forward-facing detection."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "'Try this:' uses a colon as a connector, which is a minor formatting issue. Otherwise clean prose in two short paragraphs. Uses multiple dash connectors and 3 paragraphs \u2014 multiple structural violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Great question about how your robot's distance sensor works!' is mild filler. The rest of the response is friendly but not particularly warm or encouraging \u2014 neutral overall."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The flashlight analogy followed by 'would you need to turn around to find it?' clearly answers the student's question about whether they need to spin \u2014 the student leaves knowing they need to rotate."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly addresses the student's radar vs. laser-pointer distinction with the flashlight analogy \u2014 exactly the comparison the student raised."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "States the sensor is like a flashlight (forward-facing, not 360-degree), and the Socratic question 'would you need to turn around to find it' builds intuition for why the robot must rotate to scan. Directly confirms the student needs to spin."
+    }
+  ]
+}

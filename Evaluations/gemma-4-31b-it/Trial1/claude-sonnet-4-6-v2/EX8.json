@@ -1,0 +1,58 @@
+{
+  "id": "EX8",
+  "question_type": "debugging",
+  "bug_category": "micro_step_jitter",
+  "total_score": 16,
+  "max_total_points": 16,
+  "percent": 100.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three tight sentences, each earning its place."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language accessible — 'drive for', 'drive', 'Drivetrain category', 'continuous movement block' are clear in context."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies the pausing as caused by drive_for blocking behavior. Directs student to compare drive_for vs drive — the non-blocking alternative. Does not suggest larger distance values or blame the sensor."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose, no formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens by validating the student's concern ('the simulator is working correctly') and maintains an encouraging tone throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student knows exactly where to look: the difference between 'drive for' and 'drive' in the Drivetrain category."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the student's specific stop-and-go pausing behavior and addresses their incorrect assumption that the simulator is broken."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Per entry_specific, full credit applies when the response directly suggests comparing drive_for vs drive with an explanation. The response asks how a continuous movement block would change behavior — guiding toward the fix with a question rather than commanding it."
+    }
+  ]
+}

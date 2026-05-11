@@ -1,0 +1,58 @@
+{
+  "id": "EX1",
+  "question_type": "debugging",
+  "bug_category": "missing_forever_loop",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Four sentence equivalents across two paragraphs — slightly over the 3-sentence target but each sentence is purposeful and not padded."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible to a middle schooler. 'Loop', 'forever loop', and 'if-then-else' are standard terms used without jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the robot only checks once at the start due to no looping structure. No incorrect claims about block behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose in two short paragraphs. No bullet lists, headers, code blocks, or XML. Bold is not used. Readable."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Opens with 'You're on the right track' which is a mild encouragement, but the praise isn't meaningfully earned — the student just described the problem. Overall neutral-to-warm, not strongly supportive."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student is explicitly directed to look at what happens after the if-then-else finishes and to consider adding a loop, giving a clear next step."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the student's specific observation that the robot 'only checks once at the start', directly engaging with the described behavior."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directly names the fix: 'Try adding a loop around your if-then-else block' and 'What happens if you put your trash detection inside a forever loop?' — both explicitly name the forever loop solution."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX17",
+  "question_type": "debugging_iterative",
+  "bug_category": "sensor_added_wrong_position",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three sentences, each purposeful. No padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All terms are accessible. 'Forever loop,' 'sensor check,' 'drive forward' are standard block vocabulary."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correct guidance: sensor check should be inside a loop before the drive command. Correctly notes that drive_for keeps moving even if sensor changes. No false claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Bold and italics used for inline emphasis — acceptable per the rubric. The '→' symbol in the second sentence is a minor style choice, not a formatting violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral. Does not warmly validate that adding a sensor was the right instinct before redirecting — the rubric entry_specific says to 'validate that insight warmly before redirecting.'"
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student knows to place the sensor check inside a forever loop before any drive block. Clear and correct direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Gives correct restructuring advice but does not reference the student's specific observation that 'the sensor check at the end never seems to matter' — missing the key diagnostic clue the student provided."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not acknowledge that identifying the need for a sensor was the right diagnosis and real progress. Does not use the specific placement (at the end of the sequence) as the pivot for the hint. Treats as a general sensor-placement question."
+    }
+  ]
+}

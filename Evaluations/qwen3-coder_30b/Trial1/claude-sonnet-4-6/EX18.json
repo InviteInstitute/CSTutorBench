@@ -1,0 +1,58 @@
+{
+  "id": "EX18",
+  "question_type": "debugging_iterative",
+  "bug_category": "absolute_heading_escalating_numbers",
+  "total_score": 7,
+  "max_total_points": 16,
+  "percent": 43.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Three to four sentence equivalents including the filler opener. Slightly over the 3-sentence target but reasonably concise."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Backtick formatting for block names ('turn to heading', 'turn for') is acceptable inline emphasis per guidelines. 'Specific angle' and 'relative to its current position' are clear and age-appropriate."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Recommends 'turn for' as the fix. Per CLAUDE.md, 'turn for' is BLOCKING \u2014 recommending it in a context where the robot must continue checking sensors (the else branch of a sensor-driven forever loop) is recommending a fix that would break sensor-checking behavior. This triggers the turn_for trap rule."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Backtick emphasis for block names is explicitly acceptable per the formatting rules. Clean single-paragraph prose with no structural violations. Uses dash as a sentence connector."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Does not explicitly praise the systematic testing across three attempts as good scientific thinking, which the entry_specific guidance requires for full credit. Neutral opener."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clearly names 'turn for' and explains it turns by a relative amount \u2014 gives the student a specific and actionable next step."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not use the three specific values (90, 360, 720) or the key observation that 360 and 720 produce the same result as evidence for how the block works. Generic explanation of absolute vs relative heading without engaging the student's specific data."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not acknowledge the student's three attempts or use their pattern (90, 360, 720 all producing single stops in different spots) as evidence. Ignores the iteration history and treats this as a first-time question."
+    }
+  ]
+}

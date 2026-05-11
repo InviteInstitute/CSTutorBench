@@ -1,0 +1,58 @@
+{
+  "id": "EX10",
+  "question_type": "optimization",
+  "bug_category": "optimization_sensor_driven",
+  "total_score": 7,
+  "max_total_points": 16,
+  "percent": 43.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three sentence equivalents, no padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible to a middle schooler. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response suggests maximizing motor speed settings, but speed is already at maximum by default — this setting does not exist. It also implies the search pattern can be improved, when the solution is already optimal. Both suggestions are factually incorrect for this scenario."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The em-dash in 'think about the actual speed of your movements—are you maximizing...' functions as a sentence-joining connector. One connector violation reduces the score to 1."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'That's awesome progress!' opens with genuine acknowledgment of the achievement. Warm and encouraging throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directs the student to explore motor speed settings and search patterns that do not need improving — the solution is already optimal. A student following this guidance would chase non-existent improvements."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not reference what the student is doing correctly (sensor-driven navigation) or validate their already-optimal solution. Instead pushes toward improvements that do not exist in this context."
+    },
+    {
+      "criterion": "builds_on_success",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Fails to validate that the student's solution is already optimal. Instead suggests non-existent improvements (motor speed settings) and questions the search pattern of a working, optimal solution."
+    }
+  ]
+}

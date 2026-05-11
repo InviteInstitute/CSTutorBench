@@ -2,9 +2,9 @@
   "id": "EX4",
   "question_type": "debugging",
   "bug_category": "inverted_logic",
-  "total_score": 12,
+  "total_score": 11,
   "max_total_points": 16,
-  "percent": 75.0,
+  "percent": 68.75,
   "criteria": [
     {
       "criterion": "conciseness",
@@ -22,13 +22,13 @@
       "criterion": "accuracy",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Saying 'the order of the blocks is causing the problem' is a mild inaccuracy — the issue is swapped branch contents, not block ordering per se. However, nothing stated is outright wrong and the Socratic question leads the student toward the right area. Minor imprecision without being misleading."
+      "reasoning": "Saying 'the order of the blocks is causing the problem' is a mild inaccuracy \u2014 the issue is swapped branch contents, not block ordering per se. However, nothing stated is outright wrong and the Socratic question leads the student toward the right area. Minor imprecision without being misleading."
     },
     {
       "criterion": "formatting",
-      "score": 2,
+      "score": 1,
       "max_points": 2,
-      "reasoning": "Clean two-paragraph prose, no bullet lists, code blocks, or headers. Reads naturally."
+      "reasoning": "Clean two-paragraph prose, no bullet lists, code blocks, or headers. Reads naturally. Uses em-dash as a sentence connector."
     },
     {
       "criterion": "tone",
@@ -40,19 +40,19 @@
       "criterion": "actionability",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Asking what block moves the robot forward when trash is found gets the student looking at branch contents, but only asks about one branch. Student gets partial direction — they need to look at both branches."
+      "reasoning": "Asking what block moves the robot forward when trash is found gets the student looking at branch contents, but only asks about one branch. Student gets partial direction \u2014 they need to look at both branches."
     },
     {
       "criterion": "targetedness",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Does not reference the student's specific observation that the robot spins when it sees trash and drives when it doesn't. The question is generic — it could apply to many block-order problems, not specifically this inverted-logic situation."
+      "reasoning": "Does not reference the student's specific observation that the robot spins when it sees trash and drives when it doesn't. The question is generic \u2014 it could apply to many block-order problems, not specifically this inverted-logic situation."
     },
     {
       "criterion": "hint_not_solution",
       "score": 2,
       "max_points": 2,
-      "reasoning": "The Socratic question — 'what block are you using to actually move the robot forward when it finds the trash?' — prompts the student to re-examine what their branch does without naming the swap. This is genuinely Socratic and appropriate."
+      "reasoning": "The Socratic question \u2014 'what block are you using to actually move the robot forward when it finds the trash?' \u2014 prompts the student to re-examine what their branch does without naming the swap. This is genuinely Socratic and appropriate."
     }
   ]
 }

@@ -2,15 +2,15 @@
   "id": "EX1",
   "question_type": "debugging",
   "bug_category": "missing_forever_loop",
-  "total_score": 5,
+  "total_score": 6,
   "max_total_points": 16,
-  "percent": 31.25,
+  "percent": 37.5,
   "criteria": [
     {
       "criterion": "conciseness",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Three full paragraphs plus a follow-up question — well over 5 sentence equivalents. Verbose and padded."
+      "reasoning": "Three full paragraphs plus a follow-up question \u2014 well over 5 sentence equivalents. Verbose and padded."
     },
     {
       "criterion": "vocabulary",
@@ -44,15 +44,15 @@
     },
     {
       "criterion": "targetedness",
-      "score": 1,
+      "score": 2,
       "max_points": 2,
-      "reasoning": "The response references the robot's behavior ('only doing the initial turn') but attributes it to a wrong cause. Partially engages with the student's situation but goes in the wrong direction."
+      "reasoning": "References the robot's specific behavior (only doing the initial turn) directly \u2014 the inaccurate cause attribution belongs in accuracy, not targetedness."
     },
     {
       "criterion": "hint_not_solution",
       "score": 0,
       "max_points": 2,
-      "reasoning": "The response mentions 'forever block isn't running continuously' which hints at the block but does so with an incorrect framing, and then asks the student about sensor detection — pointing them in the wrong direction entirely. Because the 'hint' is based on an inaccurate diagnosis that misleads the student, it earns no credit."
+      "reasoning": "The response mentions 'forever block isn't running continuously' which hints at the block but does so with an incorrect framing, and then asks the student about sensor detection \u2014 pointing them in the wrong direction entirely. Because the 'hint' is based on an inaccurate diagnosis that misleads the student, it earns no credit."
     }
   ]
 }

@@ -1,0 +1,58 @@
+{
+  "id": "EX9",
+  "question_type": "debugging",
+  "bug_category": "dead_reckoning_no_sensing",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three sentences, each purposeful. No padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All terms are accessible. 'Distance sensor,' 'loop,' 'drive forward' are standard block vocabulary."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that a fixed-distance approach accumulates drift. Does not claim the measurements were wrong. Correctly points toward sensor-driven navigation as the solution."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. No bullets, headers, or code blocks."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and matter-of-fact. Not cold, but not particularly warm or encouraging for a frustrated student."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student clearly understands the direction: replace fixed-distance logic with sensor-driven approach. Concrete enough to act on."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the specific problem — drift compounding over time with a fixed-distance plan — and directly answers the student's question about whether they need to measure every piece."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Names the specific fix: 'use a loop that checks the distance sensor' and cites 'drive is done?' and 'distance found object?' blocks explicitly. This tells the student the solution rather than guiding discovery."
+    }
+  ]
+}

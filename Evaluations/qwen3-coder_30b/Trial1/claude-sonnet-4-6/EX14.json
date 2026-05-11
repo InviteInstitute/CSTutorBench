@@ -1,0 +1,58 @@
+{
+  "id": "EX14",
+  "question_type": "debugging_iterative",
+  "bug_category": "blocking_command_still_too_long",
+  "total_score": 8,
+  "max_total_points": 16,
+  "percent": 50.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "About 4 sentence equivalents — slightly over the 3-sentence target but reasonably focused."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible to a middle schooler. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "'Try testing a much smaller distance, like 100mm or 200mm' explicitly suggests that a smaller drive_for distance would fix the problem. Per evaluator_notes, drive_for is a blocking call regardless of distance — the robot cannot check sensors during any drive_for, whether 2000mm, 500mm, 100mm, or any value. Suggesting a specific correct distance is factually wrong."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Contains a non-standard emoji (🎯) after the first sentence, which is a minor formatting artifact. Otherwise clean prose in a single paragraph."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Great thinking on adjusting the distance!' warmly acknowledges the student's improvement from 2000mm to 500mm as genuine progress before offering further suggestions, per the entry_specific guidance."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directs the student to try even smaller distances (100mm or 200mm), which is the wrong fix. This confidently misdirects the student away from understanding that drive_for blocks regardless of distance."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References 'adjusting the distance' generally but does not specifically engage with the 2000mm vs 500mm values the student tried, nor use them to draw out the key concept. Partially targeted."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Great thinking on adjusting the distance!' acknowledges that reducing the distance was a good attempt, but does not explicitly reference the specific values (2000mm vs 500mm) or validate the direction before explaining why smaller distances still fail. Partial credit."
+    }
+  ]
+}

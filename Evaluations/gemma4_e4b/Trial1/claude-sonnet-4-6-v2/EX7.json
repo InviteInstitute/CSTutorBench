@@ -1,0 +1,58 @@
+{
+  "id": "EX7",
+  "question_type": "debugging",
+  "bug_category": "absolute_vs_relative_heading",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three tight sentences — affirmation, block behavior explanation, and guiding question. No padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Control structure' is a term a middle schooler may not know without explanation. Otherwise language is accessible."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Correctly explains that turn_to_heading moves to a specific final angle and stops — that is accurate. However, it then implies the fix is a control structure wrapper, when the loop is already present in the student's code and the actual fix is a different turn block. This is a minor misdirection but not an outright factual error about block behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with appropriate backtick emphasis on the block name. No structural violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Warm and supportive — 'that's a tricky concept in coding' validates the student's confusion. Encouraging throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Directs the student to think about a control structure wrapper, but the student already has a forever loop — the fix is a different turn block, not a different structure. Partial credit because it acknowledges the need for repeated motion, but points to the wrong area."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's specific observation that the robot turns once and stops, and directly addresses the turn_to_heading block they used."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Does not name the specific fix (doesn't say 'use turn for'), but asks about wrapping in a control structure — which is the wrong hint since the loop is already there. Partial credit for not naming the solution, but the hint steers in the wrong direction."
+    }
+  ]
+}

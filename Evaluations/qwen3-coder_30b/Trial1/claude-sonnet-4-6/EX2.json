@@ -1,0 +1,58 @@
+{
+  "id": "EX2",
+  "question_type": "debugging",
+  "bug_category": "blocking_command_drive_for",
+  "total_score": 8,
+  "max_total_points": 16,
+  "percent": 50.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Three paragraphs with ~6 sentence equivalents. The response restates the student's problem ('the robot should check for sensors while driving, not just at the start') and pads with multiple follow-up questions. Clearly verbose."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is age-appropriate. No unexplained technical jargon used."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that drive_for 2000mm prevents sensor checking during its execution. However, suggests 'putting a sensor check inside your drive command,' which is not how VEX blocks work \u2014 this is a minor inaccuracy that doesn't directly mislead about the root cause but confuses the fix."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Three-paragraph structure is one structural violation; no bullet lists, headers, or code blocks. Per the rules, a 3+ paragraph structure alone is a minor issue scoring 1. Uses dash connectors and 4 paragraphs \u2014 multiple structural violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Great question!' is automatic filler praise. The rest of the response is informational but neutral \u2014 not particularly warm or supportive."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Student is directed toward thinking about what the robot can do during a drive, which is correct direction. But the suggested fix ('put a sensor check inside your drive command') is vague and doesn't map to any real VEX block, leaving the student uncertain about what to actually try."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the 2000mm drive and the student's specific observation that sensors are ignored during the long drive. Engages concretely with the described situation."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Hints at the concept \u2014 sensor can't check during a fixed-distance drive \u2014 without explicitly naming drive_for vs drive as the specific blocks to change. Does not name the exact fix, earning partial credit."
+    }
+  ]
+}

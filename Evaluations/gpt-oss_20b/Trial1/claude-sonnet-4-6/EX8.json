@@ -1,0 +1,58 @@
+{
+  "id": "EX8",
+  "question_type": "debugging",
+  "bug_category": "micro_step_jitter",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Three sentences but the second is heavily compound with multiple recommendations strung together. Slightly over the ideal in density, though not padded."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Sensor noise' is used but contextually clear enough. No unexplained jargon that would confuse a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Opens with a wrong diagnosis: 'hitting the distance sensor's noise.' The correct cause is blocking drive_for and turn_for calls. Also suggests raising drive velocity and larger turn angles, which are not valid fixes — the jitter comes from blocking calls, not velocity or angle size. While the final suggestion to switch to plain 'drive forward' is correct, the response is grounded in a wrong cause and includes explicitly wrong fixes."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. Single-quoted block names are acceptable. No bullets, headers, or code blocks."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral. Does not acknowledge the frustration of thinking the simulator is broken, nor does it explicitly validate that the behavior looks strange while redirecting. Not cold, but not empathetic per the entry-specific guidance."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The last suggestion (switch to plain drive forward) is correct, but the earlier suggestions (raise velocity, larger angle) are wrong fixes. Mixed actionability — student would be partially misled."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's stop-and-go jitter observation, using their exact description."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Names specific blocks and changes: 'set drive velocity block,' 'larger turn angle,' 'switch from drive forward for 50mm to a plain drive forward block.' These are explicit instructions, not Socratic nudges."
+    }
+  ]
+}

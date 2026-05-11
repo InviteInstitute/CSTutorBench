@@ -1,0 +1,58 @@
+{
+  "id": "EX15",
+  "question_type": "debugging_iterative",
+  "bug_category": "inverted_logic_wrong_fix",
+  "total_score": 5,
+  "max_total_points": 16,
+  "percent": 31.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Four to five sentence equivalents including the conditional questions. Over the 3-sentence target and crosses into the 5+ equivalents zone."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. Bold on 'does' and 'doesn't' is acceptable emphasis. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Try reversing your logic' points correctly toward swapping the branches. However, the final question 'What happens if you change the direction of the turn when the sensor does find an object?' revisits changing turn direction, which is exactly the failed approach from attempt2. This creates minor confusion but the core diagnostic about reversing logic is correct."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Clean prose with acceptable bold emphasis. No lists, headers, or code blocks. Uses dash connector and 3 paragraphs \u2014 multiple structural violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Does not acknowledge the student's expressed frustration ('been staring at this forever'). The entry_specific guidance calls for being especially empathetic. Neutral rather than warmly supportive."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Try reversing your logic' gives partial direction toward branch swapping but is muddled by also suggesting a direction change \u2014 leaving the student uncertain whether to swap branches or change turn direction again."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not reference the student's two specific attempts or use the result of attempt2 (still circles, just the other way) as evidence that direction is not the issue. Generic logic-checking advice."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Ignores both attempts entirely. Does not reference that the student already tried flipping the direction or use that result as diagnostic data. Treats this as a fresh first-attempt question."
+    }
+  ]
+}

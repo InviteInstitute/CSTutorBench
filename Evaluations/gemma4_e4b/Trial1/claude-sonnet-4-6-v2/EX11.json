@@ -1,0 +1,58 @@
+{
+  "id": "EX11",
+  "question_type": "conceptual",
+  "bug_category": "sensor_field_of_view",
+  "total_score": 14,
+  "max_total_points": 16,
+  "percent": 87.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three tight sentences — affirmation, factual answer, and guiding follow-up. No padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Field of view' is used in context and is interpretable. No unexplained jargon that would confuse a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states the sensor has a narrow field of view and is not a 360-degree radar. This is factually accurate for the forward-facing distance sensor."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean conversational prose with no structural violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Warm and affirming — 'very important question about sensor range' validates the student's curiosity."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "For a direct factual question, the student should leave knowing clearly whether they need to spin the robot. The response asks 'think about what movement you might need' rather than confirming they need to rotate — leaves the student somewhat uncertain."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly addresses the student's specific radar vs. narrow-field question and frames the answer in terms of what the student asked."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "States the sensor has a limited narrow field of view, which is correct, but does not clearly confirm the student needs to rotate to scan and does not use a memorable analogy (like flashlight vs. radar). Partial credit for correctly stating the limitation without fully confirming the implication."
+    }
+  ]
+}

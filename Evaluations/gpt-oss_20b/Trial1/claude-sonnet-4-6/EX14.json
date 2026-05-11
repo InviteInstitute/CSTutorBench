@@ -1,0 +1,58 @@
+{
+  "id": "EX14",
+  "question_type": "debugging_iterative",
+  "bug_category": "blocking_command_still_too_long",
+  "total_score": 8,
+  "max_total_points": 16,
+  "percent": 50.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three sentences, each purposeful. No padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All terms are accessible. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Suggests cutting the distance to 200-300mm as a valid fix. The rubric explicitly states: drive_for is a blocking call regardless of distance — the robot cannot check sensors during any drive_for. Suggesting a smaller distance is a factually wrong fix."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. No bullets, headers, or code blocks."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral. Does not acknowledge the student's real progress of reducing from 2000mm to 500mm before redirecting."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Primarily directs the student toward a wrong fix (cut distance further to 200-300mm). The sensor block suggestion is buried but the leading advice is wrong, sending the student in the wrong direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the 500mm distance but uses it to suggest cutting it further rather than to draw out the concept that distance doesn't matter for a blocking call."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not validate that reducing from 2000mm to 500mm was correct reasoning and real progress. Does not use the two attempts to introduce the key insight about blocking calls. Treats as a general sensor-tuning question."
+    }
+  ]
+}

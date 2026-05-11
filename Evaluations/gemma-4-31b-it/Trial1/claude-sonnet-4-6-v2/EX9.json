@@ -1,0 +1,58 @@
+{
+  "id": "EX9",
+  "question_type": "debugging",
+  "bug_category": "dead_reckoning_no_sensing",
+  "total_score": 14,
+  "max_total_points": 16,
+  "percent": 87.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two sentences, tight and purposeful."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language accessible. 'Distance Sensor' is the block name and is appropriate context."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly points toward sensor-driven navigation as the solution direction. Does not claim measurements are wrong, does not use forbidden terms like 'dead reckoning'."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The em dash in 'requirements—how could the Distance Sensor help' joins two clauses in a single sentence — a sentence-level connector violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens with genuine empathy ('It can be frustrating when the robot drifts!') before redirecting."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student knows to look at Level 2 requirements and think about how the Distance Sensor could help — clear next step."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the student's specific frustration about drift and the Level 2 context directly."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Names the Distance Sensor specifically (a tool/concept category) rather than the precise code change, and frames it as a question ('how could it help?'). Per the rubric, naming a tool is not naming the fix — this is partial credit territory. The entry_specific full-credit criterion requires asking whether there is anything in the code that notices and corrects drift, which this response does not do."
+    }
+  ]
+}

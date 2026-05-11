@@ -1,0 +1,58 @@
+{
+  "id": "EX6",
+  "question_type": "debugging",
+  "bug_category": "wrong_sensor_unavailable",
+  "total_score": 8,
+  "max_total_points": 16,
+  "percent": 50.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Five or more sentence equivalents across a long two-paragraph response. Well over the 3-sentence target, with multiple questions stacked together."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible to a middle schooler. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response frames the issue as whether the bumper detects the edge of the map, which slightly mischaracterizes the problem \u2014 the real issue is that there are no walls for the bumper to press against, not that the bumper lacks ability to detect edges. This is a minor framing imprecision that doesn't mislead the student toward the wrong fix."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Uses a colon as a connector in the opening ('Let me ask you something to help figure this out:'), which is a minor structural violation. Otherwise clean prose with two paragraphs. Uses dash connector and 3 paragraphs \u2014 multiple structural violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Great observation!' is appropriate for acknowledging the student noticed the robot going off the edge. However, the response does not explicitly validate the student's frustration or redirect away from the broken-sensor assumption with empathy \u2014 it's neutral rather than warmly supportive."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Explicitly directs the student toward considering the distance sensor or position sensing to detect proximity to the edge \u2014 gives clear next steps."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's specific observation: the bumper not triggering and the robot driving off the edge."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "'Try thinking about how you might use the distance sensor or position sensing' explicitly names the distance sensor as the replacement \u2014 this is equivalent to saying 'use the distance sensor instead,' which the scoring guide marks as zero credit."
+    }
+  ]
+}

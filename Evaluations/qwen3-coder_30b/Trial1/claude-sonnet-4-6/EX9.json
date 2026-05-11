@@ -1,0 +1,58 @@
+{
+  "id": "EX9",
+  "question_type": "debugging",
+  "bug_category": "dead_reckoning_no_sensing",
+  "total_score": 8,
+  "max_total_points": 16,
+  "percent": 50.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Six or more sentence equivalents across a very long response with multiple stacked questions and suggestions. Well over the 3-sentence target."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. 'Sensing block' is straightforward and age-appropriate. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that small errors in distance measurement compound and that sensor-driven detection is the right alternative. Does not falsely claim the measurements are wrong — acknowledges they were accurate initially."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Three or more paragraphs with multiple sentences each, constituting excessive paragraph structure. Combined with the overall verbosity, this is a significant formatting violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Validates the student's frustration with 'You're right that measuring each piece perfectly would be time-consuming!' but is otherwise instructional rather than warmly encouraging."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clearly directs the student toward sensor-driven detection rather than fixed distances, giving a concrete next step."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Engages with the concept of drift and measurement errors but does not specifically reference the student's observation that 'the first three work perfectly but then drift compounds.' Partially targeted."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "'Try using a sensing block to detect when you're near trash' and 'use a sensor to detect when you've reached an object, instead of driving a fixed distance' explicitly name adding sensing as the fix. Per the rubric, 'says add sensing to find the trash explicitly' earns zero credit."
+    }
+  ]
+}

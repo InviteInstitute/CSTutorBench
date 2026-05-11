@@ -1,0 +1,58 @@
+{
+  "id": "EX12",
+  "question_type": "conceptual",
+  "bug_category": "misunderstood_block_magnet",
+  "total_score": 4,
+  "max_total_points": 16,
+  "percent": 25.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Six or more sentence equivalents across multiple paragraphs with several stacked questions. Well over the 3-sentence target."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible and age-appropriate. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response implies the magnet has a correct way to be used ('it's not just like a real magnet that pulls things toward you — think about how it might work differently') and directs the student to experiment with turning it on and off before driving. In this simulation, the magnet block has no effect at all. Suggesting the student test the magnet to find the correct timing is factually misleading."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Three or more paragraphs with multiple stacked questions — multiple structural violations combined."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Warm and inviting in phrasing, but the encouragement is misdirected toward a non-solution. Neutral overall because the warmth doesn't serve the student's actual need."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directs the student to test the magnet by placing it before driving and toggling it on and off — this is the wrong direction entirely. The magnet has no effect in this simulation."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Acknowledges the student's expectation that the magnet attracts trash, but instead of redirecting away from the magnet, it encourages further magnet experimentation. Partially engages with the misconception without resolving it."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Leaves the student believing a correct magnet setting or timing exists ('think about how it might work differently in this virtual environment'). Per the rubric, this earns zero credit — the student should be redirected away from the magnet entirely toward simply driving over the trash."
+    }
+  ]
+}

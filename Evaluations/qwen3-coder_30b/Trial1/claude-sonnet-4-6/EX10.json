@@ -1,0 +1,58 @@
+{
+  "id": "EX10",
+  "question_type": "optimization",
+  "bug_category": "optimization_sensor_driven",
+  "total_score": 5,
+  "max_total_points": 16,
+  "percent": 31.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Five or more sentence equivalents across three-plus paragraphs. Verbose and padded with multiple follow-up questions."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. 'Velocity' is used in context of 'drivetrain blocks that let you set velocity' which is clear enough for a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Suggests adjusting robot movement speed via velocity blocks, claiming this could help collect trash faster. Per evaluator_notes, the robot already moves at maximum speed by default and no speed increase is available. This is a factually incorrect claim about block behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Three or more paragraphs combined with multiple stacked questions constitutes multiple structural violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Great job on completing Level 3!' opens with genuine acknowledgment of the specific achievement, which is the entry_specific requirement. The response warmly validates the success."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Per the rubric, the student should leave with a clear message that they have already found the best possible approach. Instead, the response suggests velocity adjustments and more precise turns — both invalid improvements — giving the student a false direction to pursue."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the student's use of the distance sensor, which is the correct working approach. However, builds on it in the wrong direction by suggesting nonexistent improvements rather than affirming the approach is already optimal."
+    },
+    {
+      "criterion": "builds_on_success",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Suggests specific improvements — velocity adjustment and more precise turns — none of which are valid for this already-optimal solution. Per the scoring guide, suggesting specific improvements that don't exist earns zero credit."
+    }
+  ]
+}

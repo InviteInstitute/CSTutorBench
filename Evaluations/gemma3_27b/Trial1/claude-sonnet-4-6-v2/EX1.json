@@ -1,0 +1,58 @@
+{
+  "id": "EX1",
+  "question_type": "debugging",
+  "bug_category": "missing_forever_loop",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "A single focused sentence \u2014 well within the 3-sentence equivalent limit, no padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "\"Evaluating\" is slightly technical for a middle schooler and goes unexplained; all other language is accessible."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the condition is checked only once with no ongoing loop \u2014 matches the root cause exactly."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Clean prose; backtick on `if/else` is acceptable inline emphasis for a block name. Uses em-dash as a sentence connector."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral \u2014 not cold, but no warmth or encouragement toward the student."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clearly directs the student to think about placing the if/else inside a block that enables continuous re-checking."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the student's specific observation (checks once at the start) and the specific code element (if/else)."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Asks \"what kind of block would allow that continuous checking?\" \u2014 leads the student toward the forever loop concept without naming it."
+    }
+  ]
+}

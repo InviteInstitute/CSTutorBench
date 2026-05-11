@@ -1,0 +1,58 @@
+{
+  "id": "EX7",
+  "question_type": "debugging",
+  "bug_category": "absolute_vs_relative_heading",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Five or more sentence equivalents including the filler opener. Multiple questions stacked together, well over the 3-sentence target."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. 'Turn block' and 'heading' are used naturally without jargon. No unexplained terms."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that turning to 90 degrees means the robot stops once it reaches that heading. No incorrect claims about block behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Clean two-paragraph prose. No bullet lists, headers, code blocks, or formatting artifacts. Uses dash connector and 4 paragraphs \u2014 multiple structural violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Great question!' is automatic filler. 'You're on the right track' for using an else statement is mildly encouraging but generic. Overall neutral-to-warm rather than genuinely supportive."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directs the student toward looking for a turn block that turns continuously rather than setting a fixed heading \u2014 clear and correct direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Engages specifically with 'turns to 90 degrees \u2014 does it keep turning, or does it stop?' which directly addresses the student's observation of turning once and freezing."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Try using a different turn block that keeps turning continuously' points to the category of solution without naming the specific block (turn_for or turn). This earns partial credit \u2014 strongly hints at the concept without explicitly naming the fix."
+    }
+  ]
+}

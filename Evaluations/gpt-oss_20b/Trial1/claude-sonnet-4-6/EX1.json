@@ -1,0 +1,58 @@
+{
+  "id": "EX1",
+  "question_type": "debugging",
+  "bug_category": "missing_forever_loop",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Four sentence equivalents \u2014 slightly over the ideal three, but each sentence earns its place and the response is not padded or rambling."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All terms are accessible: 'loop,' 'Forever,' 'Repeat-until,' 'drive,' 'sensor.' No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that if-then-else runs once with no loop. Also correctly notes that a plain drive block keeps running until stopped. No factually incorrect claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Clean prose. Backticks used for block names, which is acceptable inline emphasis. No bullets, headers, or code blocks. Uses semicolon as a sentence connector."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral tone \u2014 ends with 'Try adding a loop first and see if the robot starts reacting continuously,' which is a mild nudge but not warm or teacher-like throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student clearly knows to add a loop and to reconsider how drive blocks behave. Clear and correct direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's specific observation \u2014 the if-then-else running once at project start \u2014 and addresses both the loop issue and the drive block behavior."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directly names the fix: 'Wrap that whole block in a loop (e.g., a Forever or Repeat-until).' This explicitly tells the student what to add, scoring 0 per the rubric."
+    }
+  ]
+}

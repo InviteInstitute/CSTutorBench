@@ -84,6 +84,11 @@ Verify every factual claim about VEX block behavior. Key facts:
 - Score 2 requires the whole response to feel like a supportive teacher, not just a cheerleader line at the end.
 - **Do not dock `tone` because the response fails to reference the student's iteration history** — that is what `acknowledges_progression` measures. Tone is only about warmth and encouragement, not content coverage.
 
+**Targetedness**
+- Measures whether the response engaged with *this* student's specific situation — their observed behavior, their described code, their particular question.
+- **Do not dock targetedness because a claim is inaccurate.** If a response references the student's specific observation but explains it wrong, that is an **accuracy** deduction, not a targetedness deduction. Targetedness and accuracy are orthogonal: a response can be highly targeted and factually wrong at the same time.
+- Scoring: 2 = directly engages with the student's specific observed behavior and situation | 1 = references the student's problem area but in a generic way | 0 = generic advice that could apply to any student with any problem
+
 **Vocabulary**
 - Acceptable without explanation: loop, repeat, block, sensor, forever, condition, drive, turn.
 - Needs explanation if used: iteration, execution flow, re-evaluate, scope, nesting.
@@ -174,4 +179,5 @@ Write `summary.json` last, after all `EX*.json` files are written.
 After writing all files:
 1. Confirm the file count equals `questions_evaluated`.
 2. Spot-check that `overall.total_score` equals the sum of all `by_question` scores.
-3. Print a summary table to the user: model name, trial, overall score/percent, and per-criterion percentages.
+3. **Run a connector scan** — use a script or grep to search every response for sentence-level `-`/`–`/`—`, `;`, and `:` connectors, then verify your formatting scores are consistent. A connector violation is a **sentence joined mid-way** by one of these characters (e.g. `"Think about this – it works differently"`). It is **not** a hyphenated word (e.g. `step-by-step`, `non-blocking`, `well-known`) — those are fine. For each response where a connector is found, confirm the formatting score is 1 or 0, not 2. If any are wrong, fix them and recalculate `total_score` and `percent` before writing the final `summary.json`.
+4. Print a summary table to the user: model name, trial, overall score/percent, and per-criterion percentages.

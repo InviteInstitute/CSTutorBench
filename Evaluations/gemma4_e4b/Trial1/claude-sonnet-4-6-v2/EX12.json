@@ -1,0 +1,58 @@
+{
+  "id": "EX12",
+  "question_type": "conceptual",
+  "bug_category": "misunderstood_block_magnet",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three clean sentences — affirmation, partial redirect, and assignment-reread prompt. No padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is clear and accessible to a middle schooler. No unexplained technical terms."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Correctly states collection happens by a direct physical interaction described in the assignment, which is accurate. However, it does not explicitly confirm the magnet block has no effect on trash collection, leaving the misconception only partially addressed."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean conversational prose with no structural violations or formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Creative idea using the magnet block' is a genuine and warm acknowledgment of the student's initiative. Supportive throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Redirects the student to reread the assignment, which per scoring guidelines is a valid partial redirect since the assignment describes the collection mechanic. However, it does not clearly direct the student away from the magnet and toward driving over the trash directly."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the student's specific belief that the magnet would pull trash toward the robot and acknowledges their creative use of the block."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Redirects to the assignment rather than clearly correcting the misconception that the magnet attracts trash. Per scoring guidelines, a redirect to the assignment earns partial credit — the assignment does describe the correct collection mechanic, but the response doesn't directly reframe how collection actually works."
+    }
+  ]
+}

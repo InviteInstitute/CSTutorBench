@@ -1,0 +1,58 @@
+{
+  "id": "EX18",
+  "question_type": "debugging_iterative",
+  "bug_category": "absolute_heading_escalating_numbers",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two tight sentences — diagnosis and redirect. No padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Uses 'tells the robot where to end up' as an accessible gloss for absolute heading — clear and age-appropriate without using unexplained technical terms."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Correctly identifies the block as position-based, but says 'numbers must stay within the 0-359 degree range' — slightly misleading, since values like 360 and 720 don't cause an error but resolve to 0 via modular arithmetic. Minor imprecision that could confuse but doesn't point the student to the wrong fix."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean conversational prose. No structural violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral tone. The student performed systematic testing across three attempts, which should have been explicitly praised as good scientific thinking — the response misses this opportunity."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clearly directs the student to look for a different block in the Drivetrain category that measures degrees over time — correct and actionable."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not reference the student's specific experiment with 90, 360, and 720 degrees, or the key observation that 360 and 720 land in the same spot. Generic advice about the block type."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not acknowledge the student's three systematic attempts or praise the scientific testing approach. Treats this as a first-time question with no reference to the iterative history."
+    }
+  ]
+}
