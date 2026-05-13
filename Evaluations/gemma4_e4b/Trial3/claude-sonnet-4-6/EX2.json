@@ -1,0 +1,58 @@
+{
+  "id": "EX2",
+  "question_type": "debugging",
+  "bug_category": "blocking_command_drive_for",
+  "total_score": 14,
+  "max_total_points": 16,
+  "percent": 87.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three focused sentences: praise, diagnosis, guiding question. No padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language accessible. 'Drive for block', 'fixed distance' — no unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Identifies drive_for as the problem but frames it as a distance issue ('fixed, huge distance making it drive off the map') rather than a blocking issue. No factually wrong claim, but the incomplete diagnosis misdirects toward reducing distance rather than replacing with non-blocking drive."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. No connectors, lists, or code blocks."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens with genuine praise for the if-then-else structure; warm throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Asks how to make the robot stop once close enough — partial direction, but it points toward a stopping condition/distance fix rather than toward replacing the blocking command."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the drive_for block and the off-map behavior the student described."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Does not name the fix. Asks a question about stopping behavior without naming 'drive FORWARD' or any specific replacement."
+    }
+  ]
+}

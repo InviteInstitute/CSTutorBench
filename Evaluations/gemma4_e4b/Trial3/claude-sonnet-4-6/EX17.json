@@ -1,0 +1,58 @@
+{
+  "id": "EX17",
+  "question_type": "debugging_iterative",
+  "bug_category": "sensor_added_wrong_position",
+  "total_score": 14,
+  "max_total_points": 16,
+  "percent": 87.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three tight sentences: validation, diagnosis, guiding question. No padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Accessible throughout. 'Set path', 'control block', 'distance sensor check' — clear."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states the code runs through a set path only one time and the robot stops searching at the end. No false claims about block behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'You made excellent progress by adding the distance sensor check, which is exactly what we needed!' — genuinely warm and validating."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Asks where to put a control block to keep cleaning forever — gives a direction, but the real issue is when the sensor check fires (at the end of the sequence rather than before/during driving). Nudging toward a forever loop is only part of the fix."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly validates the student's sensor addition as the right move and references the specific code structure (set path, one-time execution)."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Validates adding the sensor ('exactly what we needed') — acknowledges the specific change the student made in Attempt 2. Does not describe the difference between attempts or use the sensor placement at the end as evidence for the hint."
+    }
+  ]
+}

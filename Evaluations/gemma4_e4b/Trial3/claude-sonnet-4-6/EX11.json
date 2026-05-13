@@ -1,0 +1,58 @@
+{
+  "id": "EX11",
+  "question_type": "conceptual",
+  "bug_category": "sensor_field_of_view",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The first sentence answers the question. Sentences 2 and 3 pivot to unrequested code feedback ('looking at your code, when the sensor detects something...'). This adds off-topic content that wasn't asked for, making the response slightly padded."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Laser pointer', '360-degree radar' — clear analogies with no unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states the sensor looks straight out in front like a laser pointer, not a 360-degree radar. The secondary claim about the drive block ('that block keeps moving until it's told to stop') is also accurate."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. No formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral — informative but not particularly warm or encouraging. No praise or empathy markers."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The first sentence unambiguously answers the laser-vs-radar question, making clear the sensor is forward-only and spinning is needed to scan."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "First sentence directly answers the student's radar/laser question. However, sentences 2–3 pivot to code feedback the student didn't ask about, diluting the focus."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "States the sensor is forward-facing like a laser pointer (correct) but never explicitly confirms 'yes, you need to spin to find things' — the student's direct question goes unconfirmed. Scores partial credit."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX15",
+  "question_type": "debugging_iterative",
+  "bug_category": "inverted_logic_wrong_fix",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three purposeful sentences: praise, framing of the correct goal, guiding question. No padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All accessible. 'Forever loop', 'distance sensor', 'movement block' — clear."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states that when the sensor sees trash the robot needs to move toward it. No false claims about block behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Warm, opens with genuine praise for the forever loop and distance sensor usage."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Asks 'what movement block should we use instead of turning to get the robot to the trash?' — clear and specific direction toward fixing the DO branch."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the forever loop and distance sensor but doesn't engage with the student's specific symptom or their two failed attempts. The student said both attempts produced wrong behavior; the response treats it as a first-pass question."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not reference either attempt or what changed between them (turning right → turning left). Treats the question as if the student has made no prior attempts. The iteration history — and the key insight that changing turn direction made no difference — is entirely ignored."
+    }
+  ]
+}

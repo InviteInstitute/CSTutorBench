@@ -1,0 +1,58 @@
+{
+  "id": "EX7",
+  "question_type": "debugging",
+  "bug_category": "absolute_vs_relative_heading",
+  "total_score": 14,
+  "max_total_points": 16,
+  "percent": 87.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three tight sentences: validation, diagnosis, guiding question. No padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Accessible throughout. 'Turn to heading block', 'control block', 'if/else structure' — all within reach."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Says the block 'just does that single movement and then immediately finishes' — partially correct for the first call, but misses the key insight that once the robot reaches 90°, subsequent calls do nothing because it is already there. Incomplete but not outright wrong."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. No connectors, lists, or code blocks."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens with genuine praise for the forever loop and if/else setup; warm and supportive."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Asks 'what type of control block do we use when we want the robot to keep doing the same action over and over?' — nudges toward adding a loop, but the real fix is replacing turn_to_heading with a relative turn block, not wrapping it in another loop."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the turn_to_heading block, the forever loop, and the if/else structure the student set up."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Does not name 'turn' or 'turn_for' as the fix. Asks about a control block for repetition without specifying which block."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX5",
+  "question_type": "debugging",
+  "bug_category": "sequential_blocking_conflict",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "About 4 sentence equivalents total: the third sentence is quite long with multiple embedded clauses ('like driving just a little and then turning just a little, and repeating that pattern'). Slightly over but still focused."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All accessible. 'Blocks run one after the other' is a perfectly clear phrase for a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "States 'the robot has to finish driving before it even starts turning' — this is factually wrong. The drive FORWARD block is non-blocking; both drive and turn execute in rapid succession each loop iteration. Claiming drive blocks execution is a zero-score accuracy violation per rubric."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. No `;`, `–`, `:` connectors, no lists or code blocks."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Warm and validating: opens by calling the strategy smart, and guides with a collaborative question."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Asks how to break into smaller repeating steps — gives a direction, but it points toward using drive_for + turn_for in small increments rather than toward the correct fix (removing drive FORWARD and turning in place)."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the student's specific goal (big circle search), the drive + turn setup, and the observed vibration behavior."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Does not name the fix. Asks a question about breaking into smaller steps without saying 'remove drive' or 'just use turn.'"
+    }
+  ]
+}

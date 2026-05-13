@@ -1,0 +1,58 @@
+{
+  "id": "EX8",
+  "question_type": "debugging",
+  "bug_category": "micro_step_jitter",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Sentence 1 is a compound with both a colon and semicolon connector, running ~2 sentence equivalents on its own. Total is roughly 4.5 equivalents — slightly over, but focused."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Accessible throughout. 'Making its decisions too quickly' and 'take a breath' are clear metaphors."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Frames the issue as the robot 'making decisions too quickly' and suggests adding a pause — incomplete and misdirects toward a wait block. The actual cause is that drive_for and turn_for are blocking calls creating stop-start cycles; a wait block doesn't fix this. No explicitly false claim about block behavior, but the diagnosis is wrong."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Sentence 1 contains both a `:` connector ('figured out the core rules: if trash is near...') and a `;` connector ('go to it; otherwise...'). Multiple structural violations in a single sentence."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Warm and validating throughout. The 'forgets to take a breath' metaphor is charming and age-appropriate."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Asks about adding a pause/wait — gives a direction, but it is the wrong direction. The fix is to replace drive_for and turn_for with non-blocking drive and turn, not to add a wait block."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly engages with the student's 'shaking/stop-and-go' description and their specific if-then-else structure."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Does not name the fix. Asks a question about a pause without specifying 'replace with drive FORWARD' or any specific block change."
+    }
+  ]
+}

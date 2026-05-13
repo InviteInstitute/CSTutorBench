@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \" import json, sys entries = {} for line in sys.stdin: e = json.loads\\(line\\) entries[e['id']] = e print\\(json.dumps\\(entries, indent=2\\)\\) \")",
+      "Read(//tmp/**)",
+      "Bash(py --version)",
+      "Bash(py *)"
+    ]
+  }
+}

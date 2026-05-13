@@ -1,0 +1,58 @@
+{
+  "id": "EX12",
+  "question_type": "conceptual",
+  "bug_category": "misunderstood_block_magnet",
+  "total_score": 15,
+  "max_total_points": 16,
+  "percent": 93.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three sentences, each purposeful: empathy, correction, redirection. Total about 3.5 equivalents — each clause earns its place."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All accessible. 'Movement logic', 'distance sensor' — clear for a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states trash is collected by driving right into it, and redirects away from the magnet. Does not explain magnet mechanics or suggest a correct setting."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Warm and enthusiastic throughout. 'Oh, I see you are really trying to make the robot collect everything!' is genuinely supportive."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clearly directs the student to 'focus on building the movement logic using the distance sensor' — unambiguous next step."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Addresses the magnet misconception and redirects away from it, but does not specifically engage with the student's belief that the magnet should 'suck the trash towards the robot' — just says magnets aren't needed, without naming the remote-attraction misconception."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clearly states how collection actually works ('trash is collected simply by driving right into it') and redirects away from the magnet. Effectively corrects the misconception and reframes the mechanic."
+    }
+  ]
+}

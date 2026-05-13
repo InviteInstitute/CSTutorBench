@@ -1,0 +1,58 @@
+{
+  "id": "EX10",
+  "question_type": "optimization",
+  "bug_category": "optimization_sensor_driven",
+  "total_score": 8,
+  "max_total_points": 16,
+  "percent": 50.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three tight sentences with no padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Velocity' is paired with 'speed' making it accessible in context."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "States 'you should focus on the speed settings for your movements' and asks the student to find velocity controls. The robot moves at maximum speed by default — speed increases are not available. Suggesting speed improvements are possible is factually wrong."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens with genuine acknowledgment of beating Level 3 and creating a solid routine — exactly what the entry_specific calls for."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directs the student to find speed/velocity controls that do not meaningfully exist. The correct action is to affirm the solution is complete; instead it sends the student on a fruitless search."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not affirm that the student's sensor-driven approach is already optimal and complete. Instead it implies there is more to improve, which contradicts what the student needs to hear."
+    },
+    {
+      "criterion": "builds_on_success",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Suggests specific improvements (speed settings) when none are valid. The expected response should clearly communicate that the student has found the complete solution and no further improvements are needed."
+    }
+  ]
+}
