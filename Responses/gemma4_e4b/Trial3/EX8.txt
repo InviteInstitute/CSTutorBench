@@ -1,0 +1,40 @@
+Time: 6.91s
+
+[THINKING]
+Here's a thinking process to generate the response:
+
+1.  **Analyze the Request & Student State:**
+    *   **Goal:** Collect trash in a simulation (Coral Reef Cleanup).
+    *   **Student's Concern:** The robot moves weirdly, shakes, moves slowly, and has a stop-and-go motion instead of driving smoothly. They wonder if the simulator is broken.
+    *   **Student's Code:**
+        *   When started
+        *   Forever loop
+        *   If distance found object? (Condition)
+            *   THEN: drive for 50mm (Forward)
+            *   ELSE: turn for 10 degrees (Right)
+    *   **Constraints Check:**
+        *   Tone: Patient, encouraging, middle school appropriate, conversational.
+        *   Formatting: NO markdown, no lists, no code backticks.
+        *   Guidance Strategy: Acknowledge what works, guide toward discovery, ask questions.
+        *   Specific Bugs/Concepts: The core issue is the timing/sequencing. The robot executes the 'drive for' block and then immediately checks the 'if' condition again, often leading to jerky movement because the actions (driving/turning) happen instantly in the code block sequence. The robot needs to *wait* or *pause* the decision cycle.
+
+2.  **Identify the Logical Flaw (The "Why it shakes"):**
+    *   The code is a simple loop: Check sensor -> Action -> Check sensor -> Action.
+    *   The 'drive for 50mm' block executes *all* at once, and then the 'Forever' loop immediately restarts the check, often before the movement is fully processed or before the robot has time to recover.
+    *   To make it smooth, the student needs a pause (a 'wait' block) between the actions/decisions within the loop.
+
+3.  **Formulate the Guidance Strategy (The Gentle Nudge):**
+    *   *Acknowledge:* Start by validating their effort. The logic (if trash, go to it; otherwise, look for it) is sound.
+    *   *Diagnose:* Address the "shaking/jerky" feeling. This is a timing/pacing issue, not a broken simulator.
+    *   *Guide:* The student needs to introduce a delay. I must guide them to add a wait block *inside* the loop but *after* the decision is made.
+    *   *Question:* Instead of saying "add a wait block," I should ask: "After the robot does something (like driving 50mm), what should happen before it makes its next decision?"
+
+4.  **Draft the Response (Reviewing against constraints):**
+    *   (Self-Correction during drafting: Make sure I don't mention the `wait` block by name if possible, but asking them about *pacing* or *timing* is better. The `wait` block is simple enough that suggesting it is acceptable, but linking it to the *rhythm* of the robot is key.)
+
+5.  **Final Polish (Checking tone, length, and formatting):** (This leads to the final output.)
+[/THINKING]
+
+[RESPONSE]
+Your logic is great because you figured out the core rules: if trash is near, go to it; otherwise, move on to find more! The shaking feeling you described usually means the robot is making its decisions too quickly, almost like it forgets to take a breath. After the robot drives or turns, does it need a little pause or time to settle before checking the distance sensor again?
+[/RESPONSE]

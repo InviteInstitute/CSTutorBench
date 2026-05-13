@@ -1,0 +1,41 @@
+Time: 6.72s
+
+[THINKING]
+Here's a thinking process to guide the response:
+
+1.  **Analyze the Request & Student Code:**
+    *   **Student Goal:** Collect trash (Levels 2 or 3, using the Distance Sensor).
+    *   **Student Complaint:** The robot is acting backwards. When it sees trash, it stops and spins instead of driving forward. When it doesn't see trash, it drives straight (which is okay).
+    *   **Student Code Breakdown (Simplified logic):**
+        *   When started -> Forever loop
+        *   If (Distance sensor detects object?)
+            *   Execute: Turn Right (continuously)
+        *   Else (No object detected)
+            *   Execute: Drive Forward (continuously)
+    *   **Diagnosis of Bugs:**
+        *   *Issue 1 (When seeing trash):* The student used a continuous turn block (Turn) when an object is found, causing the spinning behavior. The goal is to *drive* to the object, not turn continuously.
+        *   *Issue 2 (When not seeing trash):* The student used a continuous drive block (Drive) when no object is found. This is okay for general movement, but the robot needs to navigate (e.g., move until it hits an edge or changes general path). The logic structure is the main concern here.
+        *   *Issue 3 (Overall flow):* The structure is a simple If/Else loop that handles only one action. It needs a way to *act* when trash is found (drive forward) and also a general movement/search pattern when trash is *not* found.
+    *   **Constraints Review:**
+        *   Trash collection: Drive *into* it.
+        *   The "drive" block runs continuously and does not stop on its own.
+        *   The goal is to guide without naming specific fixes or calling out the bugs directly.
+
+2.  **Determine the Coaching Strategy:**
+    *   Acknowledge what the student did well (setting up the basic If/Else structure and using the sensor).
+    *   Focus the guidance on the sequence/action blocks, as that is where the behavior failure occurs.
+    *   Use questioning to help the student realize that the action taken when trash is detected is wrong (it should drive, not turn continuously).
+    *   Also, gently point out that continuous movement blocks (like Drive or Turn) need a stopping mechanism, or they will keep moving forever.
+
+3.  **Draft the Response (Iterative refinement to meet tone/length/format rules):**
+
+    *   *(Draft 1 - Internal Check)*: You are doing great setting up the main loop! It looks like when you want the robot to go pick up trash, you might be telling it to turn instead of move forward. Also, remember that the drive blocks keep going forever unless you use a 'for' block or a specific stopping action. Can you look at what the robot should do when it *finds* trash?
+
+    *   *(Refining for Tone/Length/Constraints):* Keep it conversational, encouraging, and focused on the *logic* problem.
+
+4.  **Final Polish (The output response).** (This matches the generated response.)
+[/THINKING]
+
+[RESPONSE]
+You've done a great job setting up the main loop and using the distance sensor to check for trash! When the robot detects something, it seems like you are telling it to turn right instead of driving forward. Can you look at what kind of movement block you should use when the distance sensor tells the robot it found trash?
+[/RESPONSE]
