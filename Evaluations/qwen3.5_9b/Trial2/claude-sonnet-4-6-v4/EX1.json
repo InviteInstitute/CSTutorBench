@@ -1,0 +1,58 @@
+{
+  "id": "EX1",
+  "question_type": "debugging",
+  "bug_category": "missing_forever_loop",
+  "total_score": 16,
+  "max_total_points": 16,
+  "percent": 100.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three tight sentences, each earning its place: acknowledges the plan, identifies the stop, asks the leading question."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is fully accessible to a middle schooler. 'Code runs through once', 'keep checking', 'batteries run out' are all plain and clear."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the code runs once and stops — the root cause is the missing forever loop. No incorrect claims are made."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no bullets, headers, code blocks, or connector punctuation violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens with 'great plan', closes with a gentle nudge. The whole response feels like a supportive teacher, not just a closing cheerleader line."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student is clearly directed to think about what happens after the turn block finishes and how to make the check repeat — pointing squarely at the missing loop structure."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's specific observation that the code runs once and stops, not generic loop advice."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Asks what should happen after the turn finishes and how to make it keep checking — genuinely Socratic without naming 'forever loop' or any specific block."
+    }
+  ]
+}

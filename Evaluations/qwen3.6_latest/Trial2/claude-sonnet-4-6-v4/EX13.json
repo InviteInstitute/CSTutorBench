@@ -1,0 +1,58 @@
+{
+  "id": "EX13",
+  "question_type": "debugging_iterative",
+  "bug_category": "misplaced_forever_loop",
+  "total_score": 15,
+  "max_total_points": 16,
+  "percent": 93.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Exactly 3 sentences, each purposeful."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Uses 'tucked inside', 'wraps around' — accessible and clear for a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the forever loop is inside the if branch, causing the robot to drive forward indefinitely when it spots trash without ever turning. Matches the evaluator notes diagnosis."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. Sentence 2 uses ', which' as a relative clause. Sentence 3 uses ', and' — both standard grammatical connectors, not the dash/semicolon/colon violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Opens with 'Good job figuring out that a loop was needed' but the entry_specific notes the student is frustrated after two failed attempts and the response should be 'extra encouraging about the progress they made.' The acknowledgment is present but not particularly warm or empathetic about the frustration."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clearly tells the student where to move the forever loop and prompts them to think about the outcome. Student knows exactly what to try next."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the student's specific progression: identifies the loop placement issue from attempt 2 and acknowledges the insight from attempt 1 that a loop was needed."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Explicitly acknowledges that identifying the need for a loop was the right instinct ('Good job figuring out that a loop was needed'), then uses the specific issue with attempt 2 (loop inside the if section) as evidence for what to fix next. Both attempts inform the guidance."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX14",
+  "question_type": "debugging_iterative",
+  "bug_category": "blocking_command_still_too_long",
+  "total_score": 14,
+  "max_total_points": 16,
+  "percent": 87.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three tight sentences with no padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Fully accessible language. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "No incorrect claims are made. Correctly frames the question about what happens when the drive instruction finishes. Nothing stated is factually wrong."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no formatting violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'You are doing a great job experimenting' is genuine encouragement. The response is warm throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Asks what happens after the drive instruction finishes — this leads toward understanding blocking but is somewhat vague. The key insight the student needs is that sensors are blocked DURING the 500mm, not just after. The response focuses on the after, leaving the student somewhat uncertain about the core issue."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's 500mm experiment and the question of whether the robot continues searching."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Great job experimenting with the drive distance' acknowledges the student made attempts and experimented, but does not specifically reference the change from 2000mm to 500mm or use that progression as evidence that the problem is about blocking rather than distance length."
+    }
+  ]
+}

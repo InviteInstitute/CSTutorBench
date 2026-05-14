@@ -1,0 +1,58 @@
+{
+  "id": "EX16",
+  "question_type": "debugging_iterative",
+  "bug_category": "finite_repeat_instead_of_forever",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Sentence 3 is compound ('You will see the program ends completely after that last number, so how could you swap out that block...'), making it roughly 1.5 equivalents. Total across 3 sentences is about 3.5 equivalents — slightly over the ideal but still focused."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Code execution' is used naturally in context and is accessible. 'Counting down to zero' is clear. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly explains that the repeat block counts down to zero and then the program ends completely. All claims are factually accurate."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. Sentence 3 uses 'so' as a coordinating conjunction (FANBOYS) — standard compound sentence structure, not a dash/semicolon/colon connector violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Great job experimenting with the number of repetitions' — warm and genuine acknowledgment of their testing approach."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Asks how the student could swap out the repeat block to keep checking continuously — correct direction toward the forever loop concept."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References 'experimenting with the number of repetitions' but does not specifically call out the student's specific values (10 then 100). The entry_specific requires referencing the specific experiments for full credit."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Acknowledges the experimentation but does not explicitly validate that 'bigger number runs longer' is correct reasoning. The entry_specific requires validating that the student's reasoning was actually correct before pointing to the conceptual gap."
+    }
+  ]
+}

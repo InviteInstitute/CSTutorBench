@@ -1,0 +1,58 @@
+{
+  "id": "EX8",
+  "question_type": "debugging",
+  "bug_category": "micro_step_jitter",
+  "total_score": 16,
+  "max_total_points": 16,
+  "percent": 100.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Exactly 3 sentences, tight and purposeful."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Movement command', 'drivetrain' — both accessible. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states that the robot finishes each movement command before checking the sensor again — accurate for drive_for and turn_for which are both blocking calls. The stop-and-start explanation is accurate."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. Sentence 1 uses ', but' as a standard conjunction. Sentence 2 starts with 'Because' — a subordinating clause, not a dash/semicolon/colon connector violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens with 'I can see you set up a smart loop' — warm, genuine acknowledgment. Doesn't confirm the broken-simulator assumption while remaining encouraging."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Asks student to compare current blocks with 'blocks that just keep the drivetrain moving continuously' — correct direction toward using non-blocking drive instead of drive_for."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly engages with the student's specific description of stop-and-go shaking motion and their smart loop setup."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Points to 'blocks that just keep the drivetrain moving continuously' — hints at continuous motion blocks without naming 'drive' specifically. Socratic question at the end leads student to discover the concept."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX14",
+  "question_type": "debugging_iterative",
+  "bug_category": "blocking_command_still_too_long",
+  "total_score": 14,
+  "max_total_points": 16,
+  "percent": 87.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Exactly 3 sentences, each purposeful."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Sensing block', 'fixed distance' — accessible to a middle schooler. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response attributes the problem to overshoot caused by trash movement ('Since the trash moves around on the playground') rather than the correct diagnosis: drive_for is a blocking call that prevents sensor checks regardless of distance. No single claim is outright false (trash does move), but the core blocking-call explanation is missing, making the diagnosis incomplete and misdirected. Minor inaccuracy (incomplete, not outright wrong)."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no markdown or connector violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens with genuine validation ('You have done a great job testing different distances') before redirecting — matches the entry_specific note about validating before redirecting."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Asks the student to consider using a sensing block to measure distance dynamically — the correct direction toward 'drive for distance to object'."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the student's specific behavior of testing different distances, engaging with their actual experiments."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Acknowledges 'testing different distances' in general but does not specifically validate that reducing from 2000mm to 500mm was correct reasoning and real progress. The entry_specific requires that the reduction itself be recognized as valid reasoning before pointing to the next issue."
+    }
+  ]
+}

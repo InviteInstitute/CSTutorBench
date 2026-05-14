@@ -1,0 +1,58 @@
+{
+  "id": "EX12",
+  "question_type": "conceptual",
+  "bug_category": "misunderstood_block_magnet",
+  "total_score": 16,
+  "max_total_points": 16,
+  "percent": 100.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two tight sentences that cover everything needed without padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Fully accessible language throughout."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Accurately states that trash is collected by driving into it and that the magnet is not needed. Correctly follows the assignment rule without explaining magnet behavior in other contexts."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. No formatting violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'That sounds like a helpful idea' validates the student's intent before gently correcting — warm and supportive."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clearly and correctly tells the student to remove the magnet block and drive into the trash — the exact right action."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly addresses the student's magnet misconception and redirects to the correct collection mechanic."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clearly explains that driving into trash is all that is needed, redirecting away from the magnet without creating confusion about what the magnet does elsewhere."
+    }
+  ]
+}

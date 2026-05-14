@@ -1,0 +1,58 @@
+{
+  "id": "EX17",
+  "question_type": "debugging_iterative",
+  "bug_category": "sensor_added_wrong_position",
+  "total_score": 16,
+  "max_total_points": 16,
+  "percent": 100.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three sentences, each earning its place. Slight compound structure in sentences 2 and 3 but the total stays at approximately 3 equivalents."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Fully accessible language. 'Top to bottom', 'pre-set driving', 'control block' — all appropriate for a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the code runs top-to-bottom once and the sensor check only fires after all pre-set driving finishes. Matches the evaluator notes diagnosis."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. Sentence 2 uses ', so' and sentence 3 uses ', and' — both standard coordinating conjunctions, not connector violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens with 'You did a great job experimenting with where to place your sensor!' — warmly validates the sensor insight per the entry_specific note."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Asks what happens after the sensor check finishes and what control block could wrap the movement steps — directly prompts the student to think about when the check runs and how to make it repeat."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the student's observation that the sensor check 'never seems to matter' by explaining it runs after all driving is done — precisely what the entry_specific requests."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Validates that adding the sensor was the right instinct ('great job experimenting with where to place your sensor'), then uses the placement (end of sequence) as the issue to address. Meets the full credit standard per entry_specific."
+    }
+  ]
+}

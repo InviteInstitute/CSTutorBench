@@ -1,0 +1,58 @@
+{
+  "id": "EX6",
+  "question_type": "debugging",
+  "bug_category": "wrong_sensor_unavailable",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response spans three structural units (two paragraphs plus a standalone question) and contains 4+ sentence equivalents. Clearly long."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is plain and accessible. 'Bumper sensor', 'arena', 'walls' are student-facing terms requiring no explanation."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the arena has no walls and the bumper can't detect anything. Accurately redirects to the actual collection mechanic."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Three separate structural paragraphs/units including a standalone question as its own paragraph — this is a 3+ paragraph structure violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Patient and encouraging throughout, validating the student's intent while gently redirecting. Feels like a supportive teacher."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clearly redirects the student to focus on driving into trash and suggests looking at the example solution — gives correct, useful next steps."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly engages with the bumper sensor use, the no-walls arena, and the student's specific falling-off-the-edge scenario."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Does not name the specific fix (use the distance sensor instead). Redirects to the general concept of how collection works without naming the replacement block. Score 1 for hinting at the right area without stating the specific change."
+    }
+  ]
+}

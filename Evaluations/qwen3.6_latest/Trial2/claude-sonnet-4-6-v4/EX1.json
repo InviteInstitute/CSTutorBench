@@ -1,0 +1,58 @@
+{
+  "id": "EX1",
+  "question_type": "debugging",
+  "bug_category": "missing_forever_loop",
+  "total_score": 16,
+  "max_total_points": 16,
+  "percent": 100.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Exactly 3 tight sentences, each earning its place. No padding or restatement."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible to a middle schooler. Uses 'sensor check', 'blocks', 'in order' — no unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the code runs once top-to-bottom and then stops. Diagnoses the missing repetition without blaming the sensor or block order."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no markdown, bullets, headers, or connector violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens with genuine praise for setting up the sensor check and maintaining an encouraging, warm tone throughout — feels like a supportive teacher, not just a cheerleader line at the end."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student is directed to think about what happens after the first check finishes and what is needed to keep the robot checking repeatedly — precisely the right direction per the rubric."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly engages with the student's specific observation that the robot checks once and stops, referencing 'keeps looking for trash over and over' to match their described experience."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Genuinely Socratic: asks 'what do you think needs to happen after that first check finishes so the robot keeps looking for trash over and over?' This leads the student to discover the forever loop without naming it."
+    }
+  ]
+}

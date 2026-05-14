@@ -1,0 +1,58 @@
+{
+  "id": "EX11",
+  "question_type": "conceptual",
+  "bug_category": "sensor_field_of_view",
+  "total_score": 15,
+  "max_total_points": 16,
+  "percent": 93.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three sentences with the third being a compound question. Still within the ~3 equivalent range and purposeful."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Uses 'flashlight beam' as an analogy — very accessible. No unexplained technical terms."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states the distance sensor is forward-facing only and will not see trash to the sides or behind the robot."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. Sentence 1 uses ', so' and sentence 2 uses ', but' — both standard conjunctions, not the dash/semicolon/colon connector violations in the rubric."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'You got a great start by placing that sensor check inside an if block' — warm and encouraging."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Answers the factual question clearly (forward-facing, not radar), and asks what happens when the sensor check finds nothing — guiding the student toward the need to spin and re-check."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly affirms one of the student's framings ('just like a flashlight beam') per the rubric entry_specific requirement for full credit."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "States the sensor is forward-facing like a flashlight but does not directly confirm the student needs to rotate to scan — instead asks a Socratic question about how to keep checking while moving. The rubric entry_specific gives full credit for directly confirming rotation is needed; this response hints at it without stating it."
+    }
+  ]
+}

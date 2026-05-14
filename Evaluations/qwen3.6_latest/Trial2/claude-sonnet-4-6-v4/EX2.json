@@ -1,0 +1,58 @@
+{
+  "id": "EX2",
+  "question_type": "debugging",
+  "bug_category": "blocking_command_drive_for",
+  "total_score": 16,
+  "max_total_points": 16,
+  "percent": 100.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three tight sentences, each earning its place. The compound structure in sentence 2 is purposeful and not padded."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. Terms like 'locked to a fixed distance' and 'distance sensor' are age-appropriate without jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that drive_for 2000mm is a blocking call that prevents sensor checks during execution. All factual claims are accurate."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no markdown, bullets, headers, or sentence-level connector violations. The word 'so' here is a conjunction, not a semicolon or dash connector."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens with genuine acknowledgment that the forever loop and sensor check are placed correctly, which is warm and validating. Maintains encouraging tone throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student is directed to think about using the sensor reading to set the drive distance dynamically instead of a fixed number — the correct direction per the rubric."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's observation that the robot ignores the sensor while moving and ties it to the specific 2000mm fixed distance in their code."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Asks 'what would happen to the distance if you changed that fixed number to match the actual reading from your distance sensor?' — Socratic, does not name the fix explicitly."
+    }
+  ]
+}

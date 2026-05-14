@@ -15,7 +15,9 @@
       "Bash(python3 *)",
       "Bash(Measure-Object -Line)",
       "Bash(python3.exe -c ' *)",
-      "Bash(python *)"
+      "Bash(python *)",
+      "Bash(Get-Content \"C:/hcl/CSTutorBench/Dataset/benchmark.jsonl\")",
+      "PowerShell(Get-Content \"C:/hcl/CSTutorBench/Dataset/benchmark.jsonl\" | ForEach-Object { \\($_ | ConvertFrom-Json\\).id })"
     ]
   }
 }

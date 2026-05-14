@@ -1,0 +1,58 @@
+{
+  "id": "EX13",
+  "question_type": "debugging_iterative",
+  "bug_category": "misplaced_forever_loop",
+  "total_score": 15,
+  "max_total_points": 16,
+  "percent": 93.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three sentence equivalents, each purposeful. Tight and focused."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Fully accessible. 'Run over and over again', 'checks for trash', 'drive on' are plain language."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the robot gets stuck driving forever when it finds trash — the symptom of the forever loop being inside the if branch rather than wrapping the entire if-else. No incorrect claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses an em-dash as a sentence connector: 'checks for trash—does the robot'. One connector violation, so score 1."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'That's a solid step to keep the robot moving' genuinely validates the student's improvement. The whole response feels like a supportive teacher acknowledging real progress."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directs the student to think about which blocks should run over and over versus once — pointing directly at the loop placement issue without naming the fix."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References both the Attempt 1 behavior ('stopping after one trip') and Attempt 2 behavior ('stuck driving forever when it finds trash') specifically."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Explicitly references what changed: the student moved from stopping after one trip (Attempt 1) to getting stuck driving forever when finding trash (Attempt 2). Uses this progression to frame the guidance about loop placement."
+    }
+  ]
+}

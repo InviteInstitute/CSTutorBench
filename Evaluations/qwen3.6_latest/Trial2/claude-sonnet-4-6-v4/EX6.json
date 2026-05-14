@@ -1,0 +1,58 @@
+{
+  "id": "EX6",
+  "question_type": "debugging",
+  "bug_category": "wrong_sensor_unavailable",
+  "total_score": 15,
+  "max_total_points": 16,
+  "percent": 93.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Exactly 3 sentences, each earning its place."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Fully accessible language. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states there are no walls in this level for the bumper to detect, which is why the bumper never triggers. All claims are factually accurate."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. Sentence 1 uses 'but' as a standard conjunction — not a connector violation (those are limited to dashes, semicolons, and colons per the rubric)."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens with genuine warmth ('I really like how you planned a backup step') and validates the student's reasoning. Does not confirm the broken-simulator assumption while still being empathetic."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clearly redirects the student to the distance sensor for finding trash — correct direction per the rubric."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the student's specific observation about driving off the edge and the bumper never triggering, engaging directly with their situation."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "States the environmental fact ('This specific playground doesn't have any walls') rather than asking the student to discover it, and then explicitly asks about using the distance sensor. The rubric gives full credit for asking the student to realize there are no walls; stating it directly and then naming the distance sensor as the alternative falls short of fully Socratic. Partial credit for hinting at the environmental cause."
+    }
+  ]
+}
