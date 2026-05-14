@@ -1,0 +1,7 @@
+Time: 8.58s
+
+[RESPONSE]
+That’s a really good question! The ‘Distance found object’ sensor doesn’t actually see *everything* around the robot like a radar. It’s more like a focused beam, like a laser pointer, that only looks straight ahead. 
+
+So, you don’t need to make the robot spin to find things – it will only tell you if there’s something directly in front of it. It’s like a really good, focused flashlight!
+[/RESPONSE]

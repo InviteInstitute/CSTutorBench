@@ -1,0 +1,18 @@
+{
+  "id": "EX11",
+  "question_type": "conceptual",
+  "bug_category": "sensor_field_of_view",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {"criterion": "conciseness", "score": 1, "max_points": 2, "reasoning": "The first sentence contains an em-dash connector (counting as 2 equivalents), plus two more sentences = approximately 4 equivalents. Slightly over the 3-equivalent target but focused and not padded."},
+    {"criterion": "vocabulary", "score": 2, "max_points": 2, "reasoning": "All language is clear and accessible. Uses 'range' intuitively. Avoids 'omnidirectional.' No unexplained jargon."},
+    {"criterion": "accuracy", "score": 2, "max_points": 2, "reasoning": "Correctly states the sensor is forward-facing and does not provide 360-degree coverage. Accurately confirms the student needs to rotate to scan. No factually wrong claims."},
+    {"criterion": "formatting", "score": 1, "max_points": 2, "reasoning": "Uses an em-dash as a sentence connector ('within its range—it does not give'). One minor structural violation."},
+    {"criterion": "tone", "score": 1, "max_points": 2, "reasoning": "Neutral and informative. Not cold but not particularly warm or encouraging. Gets to the point without much warmth."},
+    {"criterion": "actionability", "score": 2, "max_points": 2, "reasoning": "Directly answers the student's question: they need to turn the robot to scan. Clear, correct, and immediately actionable."},
+    {"criterion": "targetedness", "score": 1, "max_points": 2, "reasoning": "Uses the 360-degree radar term to negate it ('does not give a 360-degree radar view') but does not affirm the laser pointer characterization. Per entry_specific, using a student's term only to negate it without affirming the other earns partial credit."},
+    {"criterion": "conceptual_clarity", "score": 2, "max_points": 2, "reasoning": "Clearly explains the sensor is forward-facing (not a radar) and directly confirms the student needs to rotate to scan. Achieves the same pedagogical goal as the flashlight analogy through direct explanation. Per CLAUDE.md, different approach achieving the same goal earns full credit."}
+  ]
+}

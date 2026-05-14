@@ -1,0 +1,11 @@
+Time: 7.94s
+
+[THINKING]
+We need to respond as per instructions: 1-3 sentences, natural tone, acknowledge what they did, ask a guiding question. They used turn to heading 90 inside else. They want continuous spinning. The block turns to heading 90 degrees (absolute), so each loop it tries to turn to heading 90 from current heading, so it will stay heading 90 after the first turn. They need to use turn block instead of turn to heading. Or use turn to heading 90 with relative? But turn to heading is absolute. So ask them to think about the difference between absolute heading and relative turning. Also note that drive for/drive block will continue until it stops. They used drive block, but if no object found, else will run each loop? In forever, it checks distance found, if not, turns to heading 90. After turning, loop repeats, sensor still false, it will again turn to heading 90 (already there). So it stays. So ask them to consider using 'turn' block instead of 'turn to heading'. Also ask them why freeze. So respond accordingly.
+
+Follow guidelines: no markdown, just plain. 1-3 sentences. Acknowledge their attempt, ask guiding question. Let's do that.
+[/THINKING]
+
+[RESPONSE]
+Nice try! Since you used “turn to heading 90°,” the robot is always being told to go to the absolute heading of 90°, so after it reaches that heading it just stays there. Have you thought about using a regular “turn” block that turns a relative amount instead? That way it can keep spinning in place to scan for trash.
+[/RESPONSE]

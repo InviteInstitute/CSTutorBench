@@ -1,0 +1,7 @@
+Time: 9.79s
+
+[RESPONSE]
+That’s a really good question, and it's frustrating when your code stops working! It seems like the robot is getting stuck in a loop, and increasing the number of repetitions doesn’t solve the problem because it's still running the same code repeatedly. 
+
+Let’s look at how your loop is set up – you’re using a ‘repeat’ block to make the code run many times. The problem might be that something inside that loop isn't finishing correctly, causing it to keep running. Could you double-check that the 'drive forward' block finishes its movement before the loop runs again?
+[/RESPONSE]

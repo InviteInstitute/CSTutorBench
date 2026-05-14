@@ -1,0 +1,18 @@
+{
+  "id": "EX16",
+  "question_type": "debugging_iterative",
+  "bug_category": "finite_repeat_instead_of_forever",
+  "total_score": 6,
+  "max_total_points": 16,
+  "percent": 37.5,
+  "criteria": [
+    {"criterion": "conciseness", "score": 1, "max_points": 2, "reasoning": "Sentence 1 uses a colon as a connector ('loop-timing issue: a long repeat keeps'), adding an equivalent. Total is approximately 4 equivalents — slightly over 3 but still focused."},
+    {"criterion": "vocabulary", "score": 1, "max_points": 2, "reasoning": "'CPU busy' is a technical term that a middle schooler would not be expected to know without explanation. One unexplained term."},
+    {"criterion": "accuracy", "score": 0, "max_points": 2, "reasoning": "The claim 'a long repeat keeps the CPU busy so the sensor blocks don't update as expected' is factually wrong. The issue is simply that repeat N stops after exactly N iterations — it is not a CPU timing or sensor update problem. This is an invented technical explanation."},
+    {"criterion": "formatting", "score": 0, "max_points": 2, "reasoning": "Uses backtick code formatting for `repeat`, `forever`, and `wait 0.1` — these are inline code blocks which are docked per the rubric. Also contains a colon connector. Multiple violations."},
+    {"criterion": "tone", "score": 1, "max_points": 2, "reasoning": "Neutral and functional. Not discouraging but not particularly warm or encouraging."},
+    {"criterion": "actionability", "score": 2, "max_points": 2, "reasoning": "'Try swapping the repeat for a forever loop' — correctly identifies and points toward the right fix. Student knows what to try next."},
+    {"criterion": "targetedness", "score": 1, "max_points": 2, "reasoning": "References the repeat loop issue but does not engage with the student's specific experiments (10 then 100). Addresses the problem area generically."},
+    {"criterion": "acknowledges_progression", "score": 0, "max_points": 2, "reasoning": "Does not reference either attempt (repeat 10 or repeat 100) and does not validate that the student's reasoning ('bigger number runs longer') was correct. Treats the question as a fresh first-time debugging question."}
+  ]
+}

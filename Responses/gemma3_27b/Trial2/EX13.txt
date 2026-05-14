@@ -1,0 +1,7 @@
+Time: 65.70s
+
+[RESPONSE]
+I see you’ve been working on this and trying different things – good job keeping at it! It sounds like you correctly identified that you needed a loop, but it looks like it’s stuck *inside* the loop once it finds trash. 
+
+Let’s think about what happens when your robot finds trash. Right now, it drives forward forever. What do you think needs to happen *after* it drives forward, so it can then check for more trash or turn if needed?
+[/RESPONSE]

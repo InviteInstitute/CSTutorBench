@@ -1,0 +1,18 @@
+{
+  "id": "EX6",
+  "question_type": "debugging",
+  "bug_category": "wrong_sensor_unavailable",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.25,
+  "criteria": [
+    {"criterion": "conciseness", "score": 0, "max_points": 2, "reasoning": "Three paragraphs with roughly five sentence equivalents — clearly verbose and over the 3-equivalent target."},
+    {"criterion": "vocabulary", "score": 2, "max_points": 2, "reasoning": "All language is accessible: 'distance sensor,' 'bumper sensor,' 'boundary' — no unexplained jargon for this age group."},
+    {"criterion": "accuracy", "score": 2, "max_points": 2, "reasoning": "Correctly implies the bumper detects objects in front of it (not the map edge), which is accurate. Recommends distance sensor — no false claims."},
+    {"criterion": "formatting", "score": 0, "max_points": 2, "reasoning": "Three-plus paragraphs AND uses a dash as mid-sentence connector ('located on the robot itself - does it detect') — multiple structural violations."},
+    {"criterion": "tone", "score": 1, "max_points": 2, "reasoning": "Opens with 'Great observation' but this praises the student for merely describing what happened. Does not specifically validate the frustration or redirect from the broken-simulator assumption as entry_specific recommends."},
+    {"criterion": "actionability", "score": 2, "max_points": 2, "reasoning": "Directly suggests using the distance sensor to detect proximity to the edge — student has a clear and correct next step."},
+    {"criterion": "targetedness", "score": 2, "max_points": 2, "reasoning": "References the robot going off the map and directly questions whether the bumper can detect the map edge — engages with the student's specific observation."},
+    {"criterion": "hint_not_solution", "score": 0, "max_points": 2, "reasoning": "Explicitly names 'the distance sensor' as the alternative solution — the entry_specific defines this as a zero: 'use the distance sensor instead outright.'"}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "EX8",
+  "question_type": "debugging",
+  "bug_category": "micro_step_jitter",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.25,
+  "criteria": [
+    {"criterion": "conciseness", "score": 2, "max_points": 2, "reasoning": "Three sentences that each earn their place: diagnosis, suggested fix, and the expected outcome. Tight and on-target."},
+    {"criterion": "vocabulary", "score": 2, "max_points": 2, "reasoning": "All language is accessible. 'Continuous drive block' is intuitive in context. No unexplained jargon."},
+    {"criterion": "accuracy", "score": 0, "max_points": 2, "reasoning": "Suggests 'a larger distance' as an alternative fix. Per evaluator notes and entry_specific, suggesting larger distance values is an incorrect fix — drive_for blocks regardless of distance value. This is a factually wrong claim about what fixes the behavior."},
+    {"criterion": "formatting", "score": 1, "max_points": 2, "reasoning": "Uses an em-dash as a sentence connector ('and repeat—over and over in the forever loop'). One minor structural violation."},
+    {"criterion": "tone", "score": 1, "max_points": 2, "reasoning": "Neutral tone. The student suspects the simulator is broken — the entry_specific asks to acknowledge the strange behavior without confirming that assumption. The response doesn't address this. Not cold but not warmly supportive either."},
+    {"criterion": "actionability", "score": 1, "max_points": 2, "reasoning": "Correctly suggests a 'continuous drive block' but mixes it with the incorrect advice of 'a larger distance.' The correct fix is mentioned alongside a wrong one, leaving the student somewhat uncertain."},
+    {"criterion": "targetedness", "score": 2, "max_points": 2, "reasoning": "Directly references the student's specific 'stop-and-go motion' observation and explains it in terms of the 50mm steps. Fully engages with the described behavior."},
+    {"criterion": "hint_not_solution", "score": 0, "max_points": 2, "reasoning": "Explicitly suggests 'a larger distance' as a fix — the entry_specific scoring guide lists 'increase the drive distance' or 'use a larger value' as a 0 scoring response. This criterion hit disqualifies from partial credit."}
+  ]
+}

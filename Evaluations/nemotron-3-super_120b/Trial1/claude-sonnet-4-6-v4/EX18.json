@@ -1,0 +1,18 @@
+{
+  "id": "EX18",
+  "question_type": "debugging_iterative",
+  "bug_category": "absolute_heading_escalating_numbers",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {"criterion": "conciseness", "score": 1, "max_points": 2, "reasoning": "Four sentences totaling approximately 4 equivalents. Slightly over the 3-equivalent target but focused and not padded."},
+    {"criterion": "vocabulary", "score": 2, "max_points": 2, "reasoning": "Uses 'specific compass direction' which contextually glosses the absolute heading concept. Uses 'relative to where you are now' to explain relative rotation. Both technical concepts are adequately explained."},
+    {"criterion": "accuracy", "score": 2, "max_points": 2, "reasoning": "Correctly explains turn_to_heading sets a compass direction (0-359°) and that 360° and 720° both resolve to 0°. No factually wrong claims."},
+    {"criterion": "formatting", "score": 2, "max_points": 2, "reasoning": "Clean prose, no lists, headers, or structural violations. Bold used for block names which is acceptable."},
+    {"criterion": "tone", "score": 1, "max_points": 2, "reasoning": "Neutral and informative. Entry_specific explicitly asks to praise the student's systematic testing across three attempts as good scientific thinking. Response doesn't acknowledge the approach at all. Not discouraging but misses the required warmth."},
+    {"criterion": "actionability", "score": 2, "max_points": 2, "reasoning": "Clearly directs the student to use the turn for block — correct and actionable. Also prompts experimentation."},
+    {"criterion": "targetedness", "score": 2, "max_points": 2, "reasoning": "Directly references the student's specific data: 'When you give it 360° or 720°, those values are interpreted as the same heading (0°).' Acknowledges that two attempts produced the same result, exactly as the entry_specific requires."},
+    {"criterion": "acknowledges_progression", "score": 1, "max_points": 2, "reasoning": "Uses the 360° and 720° landing in the same spot as evidence for the concept explanation. However, does not explicitly praise the systematic testing approach as good scientific thinking, which is required for full credit. Partial credit for using the data without validating the method."}
+  ]
+}

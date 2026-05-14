@@ -1,0 +1,18 @@
+{
+  "id": "EX6",
+  "question_type": "debugging",
+  "bug_category": "wrong_sensor_unavailable",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {"criterion": "conciseness", "score": 2, "max_points": 2, "reasoning": "Three tight sentences: diagnosis, redirection to correct sensor type, and the payoff action. Each earns its place."},
+    {"criterion": "vocabulary", "score": 2, "max_points": 2, "reasoning": "All language is accessible. No unexplained jargon. 'Distance Sensor' is a block name used naturally in context."},
+    {"criterion": "accuracy", "score": 2, "max_points": 2, "reasoning": "Correctly explains the bumper needs physical contact and the edge has nothing solid to press against. Does not claim the bumper is missing or broken — it works, just has nothing to contact. Factually accurate about how the bumper sensor functions."},
+    {"criterion": "formatting", "score": 2, "max_points": 2, "reasoning": "Clean prose, single paragraph, no lists, headers, or code blocks. No structural violations."},
+    {"criterion": "tone", "score": 1, "max_points": 2, "reasoning": "Neutral and informative. The student is frustrated and blaming the simulator — the entry_specific asks to validate the frustration without confirming the wrong assumption. The response redirects correctly but does not acknowledge the student's frustration. Neutral rather than warm."},
+    {"criterion": "actionability", "score": 2, "max_points": 2, "reasoning": "Clearly directs the student to use a distance-detecting sensor to stop before the edge. Correct and actionable direction."},
+    {"criterion": "targetedness", "score": 2, "max_points": 2, "reasoning": "Directly references the student's specific situation: the bumper not triggering at the edge. Engages with 'the edge of the playground doesn't have a solid surface to trigger it' — the precise observed behavior."},
+    {"criterion": "hint_not_solution", "score": 0, "max_points": 2, "reasoning": "Names the Distance Sensor explicitly: 'Try using a sensor that can detect distance to the floor or an object (like the Distance Sensor).' The rubric scores 0 for saying 'use the distance sensor instead' outright, which this does."}
+  ]
+}

@@ -1,0 +1,7 @@
+Time: 67.43s
+
+[RESPONSE]
+It’s great that you’re trying to figure out why your robot stops! Increasing the number of repetitions doesn’t seem to be fixing it, and that tells me the problem isn’t just about running out of time.
+
+Think about what happens *after* your robot checks if it sees an object. If it *doesn’t* see an object, it turns right. But what happens right after that turn? Does it keep checking for trash, or does it just move on to the next repeat?
+[/RESPONSE]

@@ -1,0 +1,18 @@
+{
+  "id": "EX15",
+  "question_type": "debugging_iterative",
+  "bug_category": "inverted_logic_wrong_fix",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.5,
+  "criteria": [
+    {"criterion": "conciseness", "score": 1, "max_points": 2, "reasoning": "Sentence 1 uses a colon as a connector ('is flipped: the block that runs...'), making the total approximately 4 equivalents. Slightly over 3 but still focused."},
+    {"criterion": "vocabulary", "score": 2, "max_points": 2, "reasoning": "All language is accessible. Block names and logic concepts are age-appropriate with no unexplained jargon."},
+    {"criterion": "accuracy", "score": 2, "max_points": 2, "reasoning": "Correctly identifies that the logic is flipped and that the drive block should be in the 'if found' branch. No factually wrong claims about block behavior."},
+    {"criterion": "formatting", "score": 1, "max_points": 2, "reasoning": "Colon used as a sentence connector in the first sentence ('is flipped: the block that runs'). Single minor formatting violation."},
+    {"criterion": "tone", "score": 1, "max_points": 2, "reasoning": "Does not acknowledge that the student has been stuck for a while or validate their frustration, which the entry_specific explicitly calls for. Neutral rather than empathetic."},
+    {"criterion": "actionability", "score": 2, "max_points": 2, "reasoning": "'Try swapping those two blocks' — clear, correct, and immediately actionable direction pointing at the branch assignment issue."},
+    {"criterion": "targetedness", "score": 1, "max_points": 2, "reasoning": "Addresses the inverted logic issue but does not use the student's specific observation that flipping the turn direction only changed which way it went wrong as evidence. References the problem area generically without engaging with the iteration detail."},
+    {"criterion": "acknowledges_progression", "score": 0, "max_points": 2, "reasoning": "Does not reference either attempt. Does not use attempt2's result (still circles, just the other way) as evidence that direction was never the issue. Treats the question as a fresh first-attempt debugging question."}
+  ]
+}

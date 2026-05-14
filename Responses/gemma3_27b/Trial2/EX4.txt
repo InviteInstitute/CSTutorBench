@@ -1,0 +1,9 @@
+Time: 65.33s
+
+[RESPONSE]
+It sounds like you're on the right track with finding the trash! I see your robot is turning when it *finds* trash, and driving when it doesn't – that's definitely backwards for what we want.
+
+Take a look at the blocks inside your “if/else” block. Right now, the “turn” block is connected to what should happen when trash is found, and the “drive” block is for when no trash is found. 
+
+Can you switch those around so your robot drives forward when it sees trash, and turns when it doesn’t?
+[/RESPONSE]

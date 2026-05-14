@@ -1,0 +1,7 @@
+Time: 67.43s
+
+[RESPONSE]
+It's great that you're experimenting with the distance and thinking about why it might be missing trash! Reducing the distance to 500mm was a smart step. 
+
+Right now, your robot checks if it sees trash *once* at the beginning of each loop. Then, it either drives forward or turns. What do you think happens after the robot drives forward – does it check for trash again right away? If not, how could you add another check to help it find more trash while it's driving around?
+[/RESPONSE]

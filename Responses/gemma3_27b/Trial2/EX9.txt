@@ -1,0 +1,7 @@
+Time: 68.09s
+
+[RESPONSE]
+It sounds really frustrating to get so close and then have it all fall apart! You’re right, measuring every piece of trash would take a long time, and it’s not a very reliable solution. 
+
+Looking at your code, you're using "drive for" blocks, which is great for accuracy. But think about what happens *after* each of those drive blocks finishes. Right now, your robot just moves to the next instruction, regardless of where it is. Do you think that could be where the drifting is starting?
+[/RESPONSE]

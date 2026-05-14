@@ -1,0 +1,7 @@
+Time: 9.92s
+
+[RESPONSE]
+That's a really good start, and it’s great that you're experimenting with different distances! It sounds frustrating when the robot ignores the sensor, and I’m glad you're trying to figure out what’s going on.
+
+Let’s look at how your code is set up. You’re using an “if then else” block to decide what to do when the sensor finds something, and if it doesn't, it turns right. Think about what happens *right* after the "drive for" block finishes. Does it immediately start checking the distance sensor again, or does it just keep driving forward?
+[/RESPONSE]

@@ -1,0 +1,9 @@
+Time: 66.91s
+
+[RESPONSE]
+It's great that your robot is finding and collecting the trash! That means the basic idea of your code is working really well.
+
+The shaky, stop-and-go motion sounds like it might be happening because of how often your robot is checking for trash and then reacting. Think about what happens *immediately* after your robot drives forward 50 millimeters. What does it do next? Could it be checking the sensor again right away, and then turning a tiny bit, then checking again? 
+
+Try to think about how you could smooth out those actions to make it look more like a continuous motion.
+[/RESPONSE]

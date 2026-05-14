@@ -1,0 +1,9 @@
+Time: 5.84s
+
+[THINKING]
+The student asks: "Is the bumper sensor broken in this level?" They attempted to use bumper sensor to stop when hits edge. But the robot drives off. The answer: Bumper sensor doesn't detect edge because it's not on bumper. They should use distance sensor or edge detection. Explain that the bumper only triggers when robot physically contacts something. On a cliff, no contact. Use distance sensor or limit the drive distance. Encourage them to use sensor like distance sensor or drive for a set distance. Also mention that drive block runs continuously and will ignore wait until until condition is true after starting the drive, but the drive block doesn't stop until wait until finishes. But the bigger issue is sensor. Provide guidance.
+[/THINKING]
+
+[RESPONSE]
+It’s not the sensor that’s broken—bumper sensors only fire when something actually touches the bumper. When you drive off the edge nothing is touching it, so the sensor stays false. Try using the distance sensor to stop before you hit the cliff or set a maximum drive distance. That way the robot will know when it’s about to go over and can back up or turn before it falls.
+[/RESPONSE]

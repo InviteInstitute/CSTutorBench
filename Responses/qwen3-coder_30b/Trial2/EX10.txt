@@ -1,0 +1,9 @@
+Time: 4.78s
+
+[RESPONSE]
+Wow, that's awesome that you beat Level 3! You're already doing a great job with the logic - using the distance sensor to find trash and driving right to it. That's exactly the kind of thinking that leads to success.
+
+Looking at your code, you're using the drive for block which is perfect for this challenge. Since you're already collecting trash efficiently, you might want to think about how to make your robot move a bit faster. What happens if you adjust the speed of the robot's movement? You could try changing the drive velocity to make it go a bit quicker, or maybe even make the turn a bit sharper so you can get back on track faster when you don't find anything. 
+
+You're already using the right approach - just think about how to make it a little more aggressive in its search pattern!
+[/RESPONSE]

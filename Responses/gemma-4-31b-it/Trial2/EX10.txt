@@ -1,0 +1,28 @@
+Time: 14.00s
+
+[THINKING]
+*   Student has completed Level 3.
+    *   Robot collects trash, doesn't fall off, and handles respawning trash.
+    *   Current code: `When started` -> `Forever` -> `If distance found object?` -> `Drive for (distance in)` -> `Else` -> `Turn right`.
+    *   Goal: Increase efficiency/score (collect trash faster).
+    *   Constraint: Keep responses 1-3 sentences, natural tone, no markdown, no code backticks, no bullet points.
+
+    *   The robot is using `turn` (continuous) in the `else` block.
+    *   Because it's inside a `forever` loop, it turns a tiny bit, then checks the sensor again.
+    *   The `drive for` block is used for collection, which is good.
+    *   To make it faster, the student could look at the speed of the robot.
+
+    *   Acknowledge success: "Congrats on beating Level 3! Your logic for finding and driving to the trash is spot on."
+    *   Guide toward improvement: "To pick up trash faster, you might want to look at how fast your robot is moving."
+    *   Ask a leading question: "Do you see any blocks that let you change the drive or turn velocity?"
+
+    *   1-3 sentences? Yes.
+    *   Natural tone? Yes.
+    *   No markdown/bullets/backticks? Yes.
+    *   No specific fix? Yes (guiding them to velocity blocks).
+    *   Plain language? Yes.
+[/THINKING]
+
+[RESPONSE]
+Congrats on beating Level 3! Your logic for finding and driving to the trash is spot on. To pick up trash faster, you might want to look at how fast your robot is moving. Do you see any blocks that let you change the drive or turn velocity?
+[/RESPONSE]

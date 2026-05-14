@@ -1,0 +1,5 @@
+Time: 4.56s
+
+[RESPONSE]
+You're on the right track by trying a shorter distance, and 500mm is a lot better than 2000mm for this task. The issue is that your robot is still driving forward too far and missing trash because it's not stopping right when it finds something. Try thinking about what happens after the robot drives forward for 500mm - does it stop right at the trash or keep going? Also, what if you tried making the drive distance even shorter, maybe even just 100mm or 200mm? That might help it stop closer to the trash.
+[/RESPONSE]

@@ -1,0 +1,7 @@
+Time: 9.11s
+
+[RESPONSE]
+Okay, that’s a really good question! It looks like your robot stopped turning because the “turn to heading 90 degrees” block is trying to turn all the way, and then it’s getting stuck. 
+
+Let’s think about what’s happening when the robot *doesn’t* find an object – you want it to keep spinning, right?  Look at how your “turn to heading” block is set up. Does it turn all the way to 90 degrees, or does it just try to keep turning until it reaches that angle?
+[/RESPONSE]

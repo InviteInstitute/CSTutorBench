@@ -1,0 +1,9 @@
+Time: 3.87s
+
+[RESPONSE]
+Hey, I like that you're thinking about making the robot move in a circle to search for trash! That's a smart plan. The problem is that your robot is trying to do two things at once - drive forward and turn right - but it's not quite set up right. 
+
+You know how when you're walking and trying to turn a big circle, you have to keep moving forward while turning? That's exactly what your robot needs to do, but the way it's set up now, it's doing one action, then the other, instead of doing them together. 
+
+What happens if you look at how the drive forward block works compared to the turn right block? Does one stop when it's done, or do they both keep going?
+[/RESPONSE]

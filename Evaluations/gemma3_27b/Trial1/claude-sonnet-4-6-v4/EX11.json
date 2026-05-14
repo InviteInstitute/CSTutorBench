@@ -1,0 +1,18 @@
+{
+  "id": "EX11",
+  "question_type": "conceptual",
+  "bug_category": "sensor_field_of_view",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.5,
+  "criteria": [
+    {"criterion": "conciseness", "score": 2, "max_points": 2, "reasoning": "Three sentence equivalents including the closing question — tight and purposeful with no padding."},
+    {"criterion": "vocabulary", "score": 2, "max_points": 2, "reasoning": "The flashlight analogy is clear and accessible. No unexplained jargon."},
+    {"criterion": "accuracy", "score": 2, "max_points": 2, "reasoning": "The flashlight analogy correctly implies the sensor is forward-facing, not omnidirectional. No false claims."},
+    {"criterion": "formatting", "score": 1, "max_points": 2, "reasoning": "An em-dash connector mid-sentence ('great question – understanding your sensor is key') is a minor formatting violation per the rubric."},
+    {"criterion": "tone", "score": 1, "max_points": 2, "reasoning": "'That's a great question' is filler praise for simply asking a question, which the rubric flags as unearned. Not cold but not genuinely supportive throughout."},
+    {"criterion": "actionability", "score": 1, "max_points": 2, "reasoning": "Ends with a question ('do you need to help it look around?') rather than a clear confirmation. The student is not left with an unambiguous answer about whether they need to spin the robot."},
+    {"criterion": "targetedness", "score": 0, "max_points": 2, "reasoning": "The entry_specific requires affirming one of the student's two terms ('laser pointer' or '360-degree radar'). The response uses a flashlight analogy instead — a different framing that ignores both of the student's specific terms."},
+    {"criterion": "conceptual_clarity", "score": 1, "max_points": 2, "reasoning": "The flashlight analogy correctly captures forward-facing detection, but the response ends with a question ('do you need to help it look around?') rather than directly confirming the student needs to rotate — partial credit for the correct analogy without full confirmation."}
+  ]
+}

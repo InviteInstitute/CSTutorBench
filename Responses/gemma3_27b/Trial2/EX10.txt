@@ -1,0 +1,7 @@
+Time: 64.45s
+
+[RESPONSE]
+That's awesome to hear you beat Level 3! Your robot sounds like it's doing a great job already. Looking at your code, it seems like you're already using the distance sensor really well to drive right into the trash. 
+
+Since your robot is already finding and collecting the trash, do you think there’s anything that could be happening *while* it’s driving to the trash that might be slowing it down? Think about how fast the robot is moving.
+[/RESPONSE]

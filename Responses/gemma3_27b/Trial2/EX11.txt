@@ -1,0 +1,7 @@
+Time: 62.23s
+
+[RESPONSE]
+That’s a great question! The distance sensor doesn’t see everything around the robot—it acts more like a laser pointer, looking straight ahead. Your code is a good start, but right now it will only move forward if it *happens* to be looking directly at a piece of trash. 
+
+Think about what would happen if the robot drove for a while and didn’t find any trash. What do you think it should do then?
+[/RESPONSE]

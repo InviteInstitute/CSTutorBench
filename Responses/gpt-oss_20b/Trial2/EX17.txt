@@ -1,0 +1,9 @@
+Time: 7.57s
+
+[THINKING]
+We need to respond as per guidelines: we see code attempts with only sensor check after drive, no loop. The issue: sensor check not used before driving into trash. They added sensor block but it's placed after movement. The sensor block should be before or inside loop, checking for trash. Also using "drive" block which continues moving, so sensor may not trigger because it stops only when sensor sees object. But the block order matters. The question: "Where should I have put it?" So explain that the sensor should be before the drive block, or in a loop, to check continuously. Also note that they used distance sensor block but not distance value. Should use "distance found object?" as condition. Also need to use a "forever" loop or "repeat until" to keep checking. So answer: you need to place sensor before movement, maybe inside a forever loop, etc. Keep short.
+[/THINKING]
+
+[RESPONSE]
+It looks like you’re only checking the distance sensor after all the drives are finished. Put the sensor check *before* you send the robot forward, or inside a loop that keeps looking for trash. That way the robot will stop and drive toward the trash right when the sensor sees it, instead of driving past it.
+[/RESPONSE]

@@ -1,0 +1,7 @@
+Time: 3.42s
+
+[RESPONSE]
+Hey, I can see what's happening here! You've got the if/else logic backwards - that's a common mix-up. When the robot *does* find trash, it should drive forward to pick it up, but instead it's turning. And when it doesn't find anything, it should drive forward, but it's spinning around. 
+
+Look at your if/else structure - what happens in the "DO" section when trash is found? And what happens in the "ELSE" section when there's no trash? Try switching those two blocks around and see if that fixes the direction problem.
+[/RESPONSE]

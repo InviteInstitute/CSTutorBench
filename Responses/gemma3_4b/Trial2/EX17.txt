@@ -1,0 +1,7 @@
+Time: 10.43s
+
+[RESPONSE]
+Okay, that’s really frustrating! It seems like adding the sensor isn't helping because the robot isn’t checking the sensor at all. You need to make sure the sensor check is actually happening *before* the robot keeps driving forward. 
+
+Look at how your loop is set up. You’re using an “if then” block to check for an object, but the “then” part of the block is just driving forward.  You need to put the sensor check *inside* the “then” part of the “if” block, so the robot only drives forward if it finds something.
+[/RESPONSE]

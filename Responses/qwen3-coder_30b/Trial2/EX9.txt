@@ -1,0 +1,9 @@
+Time: 4.37s
+
+[RESPONSE]
+You're doing great by measuring and using the "drive for" blocks - that's a smart approach for Level 2! The drifting you're seeing is probably because the robot isn't turning exactly to the right angle or isn't driving straight after each turn. 
+
+Instead of measuring every piece, try using the distance sensor to detect trash and drive to it. You can check if there's trash nearby, then drive forward until you reach it, which should be more accurate than using fixed distances. 
+
+What happens if you add a check for trash after each turn to see if you're heading in the right direction?
+[/RESPONSE]

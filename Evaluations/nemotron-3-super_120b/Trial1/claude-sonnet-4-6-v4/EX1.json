@@ -1,0 +1,18 @@
+{
+  "id": "EX1",
+  "question_type": "debugging",
+  "bug_category": "missing_forever_loop",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.25,
+  "criteria": [
+    {"criterion": "conciseness", "score": 1, "max_points": 2, "reasoning": "Four sentence equivalents: the diagnosis sentence, the 'try wrapping' directive, a complex 'also remember' sentence with a semicolon-style clause, and the closing encouragement. Slightly over the 3-equivalent target but focused and not padded."},
+    {"criterion": "vocabulary", "score": 1, "max_points": 2, "reasoning": "'Re-evaluate' is used ('re-evaluating the sensor while moving') without explanation — a middle schooler would likely not know this term. Otherwise language is clear."},
+    {"criterion": "accuracy", "score": 2, "max_points": 2, "reasoning": "All factual claims are correct. Correctly states the code runs once because there is no loop. Correctly notes the drive block keeps moving continuously (non-blocking). No factually wrong claims about block behavior."},
+    {"criterion": "formatting", "score": 1, "max_points": 2, "reasoning": "The response is split into three paragraph-like blocks separated by line breaks. This is a 3-paragraph structure, which earns one minor issue demerit. No bullets or code blocks."},
+    {"criterion": "tone", "score": 1, "max_points": 2, "reasoning": "Ends with an encouraging 'Give that a try!' but the overall response reads more like instructions than a supportive teacher. Neutral-to-warm but not consistently warm throughout."},
+    {"criterion": "actionability", "score": 1, "max_points": 2, "reasoning": "Correctly directs student toward a forever loop (the right fix). However, the additional suggestion to 'drive for a short distance or stop and check again' is a mild side-track that could confuse the student about what the core fix is. Correct main direction with minor misdirection."},
+    {"criterion": "targetedness", "score": 2, "max_points": 2, "reasoning": "Directly engages with the student's specific observation that the robot 'runs only once' — references the core behavior the student described. Uses 'keep re-checking the sensor over and over' to address the specific complaint about not checking for trash."},
+    {"criterion": "hint_not_solution", "score": 0, "max_points": 2, "reasoning": "Directly names the fix: 'Try wrapping the if/else inside a Forever loop (or a Repeat Until).' This explicitly tells the student what block to add, scoring 0 regardless of surrounding phrasing."}
+  ]
+}

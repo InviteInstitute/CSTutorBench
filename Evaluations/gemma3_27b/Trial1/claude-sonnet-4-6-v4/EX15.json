@@ -1,0 +1,18 @@
+{
+  "id": "EX15",
+  "question_type": "debugging_iterative",
+  "bug_category": "inverted_logic_wrong_fix",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {"criterion": "conciseness", "score": 0, "max_points": 2, "reasoning": "Five sentence equivalents in one paragraph — exceeds the 3-sentence target and the 5+ threshold for a score of 0."},
+    {"criterion": "vocabulary", "score": 2, "max_points": 2, "reasoning": "All language is clear and accessible. No unexplained jargon."},
+    {"criterion": "accuracy", "score": 2, "max_points": 2, "reasoning": "No false claims. The framing correctly points toward the if/then/else branches without mischaracterizing block behavior."},
+    {"criterion": "formatting", "score": 2, "max_points": 2, "reasoning": "Single paragraph prose with no bullets, headers, or connector-character violations."},
+    {"criterion": "tone", "score": 2, "max_points": 2, "reasoning": "'It sounds frustrating' directly addresses the student's expressed frustration ('been staring at this forever') and 'you're on the right track' warmly validates their instinct."},
+    {"criterion": "actionability", "score": 2, "max_points": 2, "reasoning": "'Take a close look at what your code is telling the robot to do when it does see trash, and when it doesn't' clearly directs the student to re-examine the branch assignments — the correct area."},
+    {"criterion": "targetedness", "score": 2, "max_points": 2, "reasoning": "References the specific observation that the robot is doing the opposite of expected when trash is and isn't seen, engaging with this student's exact situation."},
+    {"criterion": "acknowledges_progression", "score": 1, "max_points": 2, "reasoning": "'You're on the right track thinking about the if/then/else' validates the direction, but the response does not reference that flipping the turn direction was the specific fix attempted or use the result (still circles the other way) as evidence that direction is not the issue."}
+  ]
+}

@@ -1,0 +1,7 @@
+Time: 64.03s
+
+[RESPONSE]
+I see you're trying to get your robot to collect trash and avoid driving off the edge! It's great that it finds the trash and starts moving towards it.
+
+Right now, your robot checks if it sees trash *once* at the very beginning of the loop. Then, it either drives forward or turns, and doesn't check the sensor again until the *next* time through the loop. How could you add another check inside the driving section to see if it still sees trash while it's moving forward?
+[/RESPONSE]

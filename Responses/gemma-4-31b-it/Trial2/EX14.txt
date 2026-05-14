@@ -1,0 +1,35 @@
+Time: 21.19s
+
+[THINKING]
+*   Student is working on Coral Reef Cleanup (Level 2, using Distance Sensor).
+    *   Goal: Collect trash by driving into it.
+    *   Problem: Robot "ignores sensors while driving" and "misses things while it's moving."
+    *   Student's approach: Reduced `drive for` distance from 2000mm to 500mm.
+    *   Current Code (Attempt 2):
+        *   `when started`
+        *   `forever`
+        *   `if distance found object?`
+            *   `drive forward for 500mm`
+        *   `else`
+            *   `turn right`
+
+    *   The `drive for` block is a blocking command. The robot will drive the full 500mm before it checks the `if` condition again.
+    *   If trash is detected, it drives 500mm. If trash was only 100mm away, it drives right through it (which is fine for collection) but then keeps going for another 400mm without checking the sensor.
+    *   The real issue is that while the robot is executing `drive for 500mm`, it isn't checking the `if` condition.
+    *   The student is trying to fix a logic issue (blocking vs. non-blocking/continuous checking) by adjusting a parameter (distance).
+
+    *   Acknowledge the effort: They tried two different distances to see if it helped.
+    *   Guide toward the problem: The `drive for` block makes the robot finish the whole distance before looking at the sensor again.
+    *   Ask a leading question: What happens to the sensor check while the robot is in the middle of that 500mm drive?
+
+    *   Patient and encouraging? Yes.
+    *   Plain language? Yes.
+    *   1-3 sentences? Yes.
+    *   No markdown/bullets/backticks? Yes.
+    *   No naming the fix directly? Yes.
+    *   Reference the progression? Yes.
+[/THINKING]
+
+[RESPONSE]
+It is great that you tried different distances to see how it affects the robot. Think about what the robot is doing while it is in the middle of that drive for block. Does it check the sensor again before it finishes moving that full distance?
+[/RESPONSE]

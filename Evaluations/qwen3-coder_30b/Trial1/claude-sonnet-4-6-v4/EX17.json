@@ -1,0 +1,18 @@
+{
+  "id": "EX17",
+  "question_type": "debugging_iterative",
+  "bug_category": "sensor_added_wrong_position",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.00,
+  "criteria": [
+    {"criterion": "conciseness", "score": 0, "max_points": 2, "reasoning": "Three paragraphs with four to five sentence equivalents — over the target."},
+    {"criterion": "vocabulary", "score": 2, "max_points": 2, "reasoning": "All language is accessible; no unexplained jargon."},
+    {"criterion": "accuracy", "score": 2, "max_points": 2, "reasoning": "'You drive, turn, drive again, then check for trash' correctly describes the placement — the sensor runs after all movement. No false claims."},
+    {"criterion": "formatting", "score": 0, "max_points": 2, "reasoning": "Three paragraphs (structural violation) AND dash connector mid-sentence ('looking for trash - is it checking') — multiple structural violations."},
+    {"criterion": "tone", "score": 2, "max_points": 2, "reasoning": "'You're on the right track by adding a sensor check' warmly validates that the student's instinct was correct, meeting the entry_specific requirement."},
+    {"criterion": "actionability", "score": 2, "max_points": 2, "reasoning": "Prompts the student to think about when the sensor check fires relative to the movement blocks — correct and clear direction."},
+    {"criterion": "targetedness", "score": 2, "max_points": 2, "reasoning": "Uses the student's specific observation that the sensor check 'never seems to matter' as the entry point, then describes the student's specific code flow to illustrate why."},
+    {"criterion": "acknowledges_progression", "score": 2, "max_points": 2, "reasoning": "Validates adding a sensor was the right instinct, then uses the specific end-of-sequence placement from attempt 2 ('you drive, turn, drive again, then check for trash') as the pivot for the hint — meets full credit criteria."}
+  ]
+}

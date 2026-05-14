@@ -1,0 +1,18 @@
+{
+  "id": "EX9",
+  "question_type": "debugging",
+  "bug_category": "dead_reckoning_no_sensing",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.50,
+  "criteria": [
+    {"criterion": "conciseness", "score": 0, "max_points": 2, "reasoning": "Four paragraphs with six or more sentence equivalents — well over the 3-equivalent target."},
+    {"criterion": "vocabulary", "score": 2, "max_points": 2, "reasoning": "All language is accessible; no unexplained jargon. Avoids 'dead reckoning' and 'odometry' as instructed."},
+    {"criterion": "accuracy", "score": 2, "max_points": 2, "reasoning": "No false claims — correctly implies that sensing-based approach removes reliance on fixed distances. Does not say measurements are wrong."},
+    {"criterion": "formatting", "score": 0, "max_points": 2, "reasoning": "Four paragraphs (structural violation) AND uses a dash connector mid-sentence ('sensing blocks in your toolbox - do you see') — multiple structural violations."},
+    {"criterion": "tone", "score": 2, "max_points": 2, "reasoning": "'You're right that measuring each piece perfectly would be time-consuming!' validates the student's frustration and the response stays warm and encouraging throughout."},
+    {"criterion": "actionability", "score": 2, "max_points": 2, "reasoning": "Correctly redirects toward sensor-based detection instead of fixed-distance driving — student has a clear and accurate next step."},
+    {"criterion": "targetedness", "score": 2, "max_points": 2, "reasoning": "References the student's specific approach of measuring distances and the accumulating drift, engaging directly with their described situation."},
+    {"criterion": "hint_not_solution", "score": 0, "max_points": 2, "reasoning": "Explicitly names the fix: 'Try using a sensing block to detect when you're near trash, then drive forward just enough to pick it up' — directly tells the student to add sensing to find the trash, which the entry_specific marks as a zero."}
+  ]
+}

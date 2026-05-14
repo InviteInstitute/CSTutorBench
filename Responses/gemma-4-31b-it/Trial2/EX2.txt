@@ -1,0 +1,32 @@
+Time: 15.65s
+
+[THINKING]
+*   Student is working on Level 2 (Coral Reef Cleanup).
+    *   Goal: Collect trash using the Distance Sensor.
+    *   Problem: Robot finds trash, drives forward (2000mm), but if it misses, it drives off the edge because it doesn't check sensors while driving.
+    *   Code analysis:
+        *   `when started` -> `forever` loop.
+        *   `if distance found object?` then `drive for 2000 mm` else `turn right`.
+    *   The core issue: `drive for` is a blocking block. It completes the entire distance before the loop repeats and checks the sensor again.
+
+    *   Patient, encouraging coding tutor for middle school.
+    *   Plain language.
+    *   1-3 sentences.
+    *   Natural, conversational tone.
+    *   No markdown, bullet points, numbered lists, or backticks.
+    *   Guide toward discovery, don't give the fix directly.
+    *   Acknowledge what's working.
+
+    *   *Acknowledge:* The robot is successfully finding the trash and starting to move toward it.
+    *   *Guide:* The student is using `drive for`. I need them to realize that `drive for` finishes its whole distance before the robot looks at the sensor again.
+    *   *Question:* Ask what happens to the rest of the code while the robot is busy driving that 2000mm.
+
+    *   *Draft 1:* It's great that your robot can find the trash! Take a look at your drive for block. Does the robot check the sensor again while it is still moving that 2000mm, or does it wait until it finishes the distance?
+    *   *Refining for constraints:* No markdown. No backticks. 1-3 sentences.
+
+    *   "It is awesome that your robot is successfully finding the trash! Take a look at your drive for block and think about whether the robot can check its sensors while it is still moving that distance. What happens to the rest of your code while the robot is busy driving those 2000 millimeters?"
+[/THINKING]
+
+[RESPONSE]
+It is awesome that your robot is successfully finding the trash! Take a look at your drive for block and think about whether the robot can check its sensors while it is still moving that distance. What happens to the rest of your code while the robot is busy driving those 2000 millimeters?
+[/RESPONSE]

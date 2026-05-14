@@ -1,0 +1,47 @@
+Time: 104.29s
+
+[THINKING]
+Okay, let's see. The student wants their robot to spin around when it doesn't detect trash, but it's freezing after turning once. Hmm. They used a forever loop with an if-else structure. The condition checks if trash is found using the distance sensor. If true, it drives forward; else, it turns 90 degrees.
+
+Wait, the problem might be with how the turning is set up. The else block has a "turn to heading 90 degrees" block. But turning to a heading sets the robot's direction, not making it continuously turn. So after the turn, the robot faces 90 degrees, but without any movement or another loop, it just stops. The forever loop is only around the if-else, so once it does the turn, it should loop back to the start. But maybe the turn is only happening once because the condition is never met again?
+
+Wait, no. The forever loop should keep repeating. Let me think: every time the loop runs, it checks if trash is found. If yes, it drives forward. If not, it turns 90 degrees. But after turning, the next iteration of the loop would again check the sensor. If still no trash, it turns again 90 degrees each time? Wait, no. Because the turn to heading 90 degrees just sets the heading to 90, but the robot isn't moving. So each time the else branch runs, it just changes the heading to 90, but doesn't actually start turning continuously. So the robot isn't spinning; it's just facing 90 degrees and staying there. 
+
+Oh right! The turn to heading block sets the direction but doesn't make the robot move in that direction. To spin continuously, they need a turn for block with a duration or a loop that keeps turning. The student probably intended to have the robot turn continuously (like a loop of turning right) when no trash is found. But instead, they just set the heading once. So the fix is to replace the single turn to heading with a loop that continuously turns, maybe using a forever loop inside the else clause. For example, in the else part, instead of just turning 90 once, have another forever loop that keeps turning right by a certain angle each time until it finds trash. Or perhaps use a turn for block with a specific angle and repeat that.
+
+Alternatively, maybe the student should have a loop that, when no trash is detected, makes the robot turn continuously (like using a turn for block with a positive angle each time). But how to structure that? Maybe inside the else clause, they need another loop that keeps turning. For example, in the else part, have a forever loop that does a turn right by, say, 30 degrees each time, so it spins around. But the student might not have set that up correctly. Since the current code just does a single turn to heading 90, which doesn't cause continuous movement. The robot's direction is set, but without movement commands, it stays in place. So the solution is to have the robot continuously turn (like using a turn for block with a positive angle in a loop) when not detecting trash. The student's else block only executes the turn once per loop iteration, but the heading isn't changing each time because the turn to heading sets it to 90 once. To make it spin, they need to have a loop that keeps turning, perhaps with a turn for block that turns by a certain angle each time. For example, in the else part, instead of the single turn to heading, they could have a forever loop that does a turn right by, say, 10 degrees each time until it finds trash. But how to implement that? Maybe the else clause needs another loop structure. Let me think about the block structure. The main loop is forever checking if trash is found. If not, they need to have the robot turn continuously. So inside the else block, instead of just turning once, they should have a loop that makes the robot turn repeatedly. Like, in the else part, have a forever loop that does a turn for (e.g., turn right by 10 degrees each time) until it finds trash. Wait, but how to structure that? Maybe the else block's action is to start a loop that continuously turns. For example:
+
+In the else clause, instead of the single turn to heading, have a forever loop that does a turn for (e.g., turn right by 10 degrees). But the student might not have structured it that way. Looking at their code: the else block has a single turn to heading 90. That block just sets the heading to 90 but doesn't make the robot move. So after that, the next iteration of the outer forever loop will again check the condition. If still no trash, it will again execute the else clause, which sets the heading to 90 again (no change) and then loop. So the robot is just facing 90 but not moving. It's stuck because after turning once, the heading is set but there's no movement command. So the robot isn't spinning; it's just stationary. The student probably intended to have the robot keep turning in place until it finds trash. To do that, they need to have a loop inside the else clause that continuously turns. For instance, using a forever loop inside the else block that uses a turn for block with a positive angle each time. For example, in the else part, instead of the single turn to heading, they could have:
+
+Forever
+  Turn right for 30 degrees
+End forever
+
+But then how does that fit into the structure? The main loop is the forever loop checking for trash. So when the condition is false, they need to execute a loop that spins. Maybe the else block should contain another forever loop for the turning. So the structure would be:
+
+When started
+  Forever
+    If trash found:
+      Drive forward
+    Else:
+      Forever
+        Turn right for X degrees
+      End forever
+  End forever
+End when started
+
+But in the student's code, the else clause only has the single turn to heading. So replacing that with a loop that continuously turns. The key is that the turn to heading only changes the direction once, but doesn't make the robot move in that direction unless there's a drive command. So the student needs to have a continuous turning action when not detecting trash. The error is that they used a one-time turn to set the heading but didn't have a loop that actually makes the robot turn continuously. So the solution is to have, in the else part, a loop that makes the robot turn repeatedly until it finds trash. The exact blocks would involve a forever loop inside the else clause that uses a turn for block with a positive angle each time. For example, using a turn for block with angle 10 degrees (or some small angle) and looping that. So the student should adjust their else block to have a nested forever loop for the turning. That way, each iteration of the outer loop (checking for trash) when no trash is found will enter the inner forever loop, making the robot turn repeatedly until it eventually finds trash or the angle accumulates to a full 360, but probably they just need to keep turning until the condition is met. Alternatively, maybe the angle is set to a value that makes it spin in place until the condition is true. The key point is that the current code only changes the heading once, so the robot doesn't move and stays facing 90, hence freezing because there's no movement command after the turn. They need continuous turning movement.
+[/THINKING]
+
+[RESPONSE]
+The issue is that the "turn to heading 90 degrees" block only sets the direction once and doesn’t make the robot move continuously. To spin, you need a loop that keeps turning. Try replacing the single turn with a **forever loop** that uses a "turn for [angle]" block (e.g., turn right by 10 degrees) in the else clause. This will make the robot keep turning until it finds trash.  
+
+In your code, the else block should look like this:  
+**Else**  
+  Forever  
+    Turn right for [small angle, e.g., 10 degrees]  
+  End forever  
+**End else**  
+
+This way, the robot will spin in place until the distance sensor detects trash.
+[/RESPONSE]

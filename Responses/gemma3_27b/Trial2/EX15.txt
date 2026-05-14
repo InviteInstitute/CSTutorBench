@@ -1,0 +1,7 @@
+Time: 66.97s
+
+[RESPONSE]
+It sounds like you’ve been thinking really hard about this, and it’s great that you tried changing the turn direction! You're on the right track with using the "if/then/else" block. 
+
+Think about what your code is doing *inside* the "if" and "else" parts. When it *finds* trash, what action is it taking? And when it *doesn't* find trash, what happens then? Does that match what you want?
+[/RESPONSE]

@@ -1,0 +1,58 @@
+{
+  "id": "EX5",
+  "question_type": "debugging",
+  "bug_category": "sequential_blocking_conflict",
+  "total_score": 4,
+  "max_total_points": 16,
+  "percent": 25.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Multi-paragraph response with numbered list, code block example, and closing sentence — far exceeds 5 sentence equivalents."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses 'sequentially' which the rubric explicitly flags as too advanced for a middle schooler in this context. Also uses 'heading' and 'turn velocity' without explanation, but 'sequentially' alone warrants a deduction."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The rubric allows 'execute sequentially' as a factually acceptable description. However the response does not correctly identify that drive is non-blocking (the root cause), and the fix recommendation (drive for + set turn velocity) would create a blocking command. No outright false factual claim is stated, but the explanation is incomplete enough to warrant a minor deduction."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Contains a numbered list, a code block, and is multi-paragraph — multiple structural violations that are explicitly prohibited."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Closes with 'Test with lower turn speeds first to see the effect' which is slightly encouraging, but the overall tone is instructional/transactional rather than warmly supportive."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Sends the student toward using drive for (blocking), set turn velocity, and set drive heading — a complex wrong direction entirely. The actual fix is simpler (remove drive forward; turning alone suffices). This is major misdirection."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the student's specific setup (drive forward and turn right in a forever loop) but does not correctly engage with the specific observation (vibration/staying in place means a tight circle is occurring). Partially targeted."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Names specific blocks to add (drive for, set turn velocity, set drive heading) and provides example code structure. This explicitly names specific blocks and changes, scoring 0."
+    }
+  ]
+}

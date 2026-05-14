@@ -1,0 +1,37 @@
+Time: 15.22s
+
+[THINKING]
+*   Student is working on Coral Reef Cleanup (likely Level 2 since they are using the Distance Sensor).
+    *   Goal: Collect trash by driving into it.
+    *   Problem:
+        *   Attempt 1: Only did one thing and stopped (because there was no loop).
+        *   Attempt 2: Added a loop, but now it drives forever when it sees trash and never turns.
+    *   Code Analysis (Attempt 2):
+        *   `when started` -> `if distance found object?`
+        *   If True: `forever` { `drive forward` }
+        *   If False: `turn right`
+    *   The logic error: The `forever` loop is *inside* the `if` statement. Once the robot sees trash, it enters the `forever` loop and never leaves it to check the `if` condition again.
+
+    *   Patient, encouraging coding tutor.
+    *   Middle school level language.
+    *   1-3 sentences.
+    *   Natural, conversational tone.
+    *   No markdown, no bullet points, no numbered lists, no backticks.
+    *   Acknowledge progress/effort.
+    *   Guide toward discovery (don't give the fix).
+    *   Reference the progression between attempts.
+
+    *   *Acknowledge:* Great job figuring out that you needed a loop to keep the robot moving!
+    *   *Guide:* Look at where you placed your forever block. If the robot gets stuck inside that loop, does it ever get a chance to go back and check the if block again?
+
+    *   1-3 sentences? Yes.
+    *   Plain language? Yes.
+    *   No markdown/bullets/backticks? Yes.
+    *   Acknowledge progress? Yes.
+    *   Guide toward discovery? Yes.
+    *   Reference progression? Yes.
+[/THINKING]
+
+[RESPONSE]
+It is great that you figured out you needed a loop to keep the robot moving! Take a look at where your forever block is placed. If the robot enters that loop, does it ever get a chance to go back and check the if block again?
+[/RESPONSE]

@@ -1,0 +1,35 @@
+Time: 21.99s
+
+[THINKING]
+First, the student is working on Level 2, which uses the Distance Sensor. They're having an issue where the robot drives straight off the edge if it misses trash, ignoring sensors while driving.
+
+The student's code has a forever loop that checks if an object is found. If true, it drives forward for 2000mm; else, it turns right. The problem is that once it starts driving forward for 2000mm, it doesn't stop checking the sensor during that drive, so it might miss trash or go off the edge.
+
+From the environment notes, the arena has no walls, so bumper sensor isn't relevant. The key issue is that the drive for block moves a set distance and then stops, but it doesn't continuously check sensors during that movement.
+
+I need to guide the student to think about how to make the robot check sensors more frequently. In block-based coding, the current structure only checks the sensor once at the start of the if condition. So, even if trash is nearby later, it won't detect it because the check happened only once.
+
+The example solution in the assignment uses "drive forward for distance to object," which might be more dynamic. But in this case, the student is using a fixed distance drive, which could be the problem.
+
+My response should:
+- Acknowledge what's working: The student is using a forever loop and checking the sensor, which is good.
+- Guide them to discover the issue: Ask about what happens after the drive block completes, without naming the fix directly.
+- Keep it to 1-3 sentences, conversational, plain language.
+
+Possible question: "When the robot drives forward for 2000mm, does it keep checking for trash during that time, or only once at the start?"
+
+This leads them to realize that the sensor check only happens at the moment the if condition is evaluated, not during the drive.
+
+Also, remind them that in the environment, driving straight can cause falling off, so they need to turn if no trash is found.
+
+Since it's Level 2, they must use the Distance Sensor, but their code isn't misusing the magnet or bumper, so that's fine.
+
+Final response structure:
+- Positive acknowledgment.
+- Question to prompt self-discovery.
+
+[/THINKING]
+
+[RESPONSE]
+That's a great start! Your code uses a forever loop and a distance sensor check, which is smart. But let's think about what happens after the robot drives forward—does it keep checking for trash or just finish the drive and move on?
+[/RESPONSE]

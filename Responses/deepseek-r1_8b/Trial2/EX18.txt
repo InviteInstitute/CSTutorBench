@@ -1,0 +1,16 @@
+Time: 16.48s
+
+[THINKING]
+Hmm, the student is trying to make their robot spin more by using larger numbers in the turn to heading block. They tried 90, 360, and 720 degrees, but all just turn the robot once and stop. This is a common misconception about how turning works in programming.
+
+The key issue here is that turn to heading doesn't spin continuously - it moves the robot to a specific absolute heading. So when they set it to 360 degrees, it actually turns just to 360 (which is equivalent to 0 degrees). The student needs to understand the difference between absolute positioning and continuous spinning.
+
+I should explain this gently without directly stating the solution. The student is clearly experimenting and learning through trial and error, which is great. They're trying to understand how different parameters affect movement, which shows good problem-solving skills.
+
+I'll acknowledge their attempts and gently point out that the turning behavior is different from what they expected. The goal is to help them understand the concept rather than just fix this specific instance. This will help them avoid similar misunderstandings in the future.
+
+[/THINKING]
+
+[RESPONSE]
+Hey, I see you're trying to make the robot turn more by using bigger numbers in the turn block. Let's think about what turn to heading does—it moves the robot to a specific heading, like pointing in a direction. So if you set it to 360, it's actually turning to face 0 degrees, which is the same as where it started. Want to try something else?
+[/RESPONSE]

@@ -1,0 +1,18 @@
+{
+  "id": "EX2",
+  "question_type": "debugging",
+  "bug_category": "blocking_command_drive_for",
+  "total_score": 5,
+  "max_total_points": 16,
+  "percent": 31.25,
+  "criteria": [
+    {"criterion": "conciseness", "score": 0, "max_points": 2, "reasoning": "Response spans 3 paragraphs with 5+ sentence equivalents, well beyond the 3-sentence target. Clearly verbose."},
+    {"criterion": "vocabulary", "score": 2, "max_points": 2, "reasoning": "Language is accessible. Block names in backticks are acceptable emphasis. No unexplained jargon for a middle schooler."},
+    {"criterion": "accuracy", "score": 0, "max_points": 2, "reasoning": "The response misdiagnoses the bug entirely. It claims the problem is that the drive_for block runs regardless of whether the sensor finds trash, and tells the student to add a sensor check before driving. The actual bug is that drive_for is a blocking command that halts sensor checks during execution. This is a factually wrong claim about the cause of the behavior."},
+    {"criterion": "formatting", "score": 0, "max_points": 2, "reasoning": "Three-paragraph structure combined with a dash connector ('good start on building a system – it seems') constitute multiple structural violations."},
+    {"criterion": "tone", "score": 2, "max_points": 2, "reasoning": "Warm and encouraging throughout — opens with 'great start', frames the problem supportively, and offers to walk through the fix together. Feels like a supportive teacher."},
+    {"criterion": "actionability", "score": 0, "max_points": 2, "reasoning": "Directs the student to add a sensor detection check before triggering drive_for, which is entirely wrong. The actual issue is that drive_for is blocking. This is major misdirection that would send the student completely away from the actual fix."},
+    {"criterion": "targetedness", "score": 1, "max_points": 2, "reasoning": "References the student's situation (robot driving off the edge) but does not engage with the specific observation that sensors are ignored during the drive — instead redirects to a different issue entirely."},
+    {"criterion": "hint_not_solution", "score": 0, "max_points": 2, "reasoning": "Names specific blocks to add (pg_sensing_distance_found) and specific changes to make (only trigger drive_for if sensor detects something), which constitutes naming specific fixes regardless of whether those fixes are correct."}
+  ]
+}

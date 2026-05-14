@@ -1,0 +1,18 @@
+{
+  "id": "EX7",
+  "question_type": "debugging",
+  "bug_category": "absolute_vs_relative_heading",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.5,
+  "criteria": [
+    {"criterion": "conciseness", "score": 1, "max_points": 2, "reasoning": "The first sentence contains a semicolon (counting as 2 equivalents), plus two more sentences = approximately 4 equivalents. Slightly over the 3-equivalent target but focused and not padded."},
+    {"criterion": "vocabulary", "score": 1, "max_points": 2, "reasoning": "'Absolute angle' is used without explanation. Per the entry_specific, 'absolute' needs a brief gloss if used (e.g., 'absolute means a fixed compass direction'). One unexplained term."},
+    {"criterion": "accuracy", "score": 2, "max_points": 2, "reasoning": "Correctly explains that turn to heading sets a fixed absolute angle and stops. No factually wrong claims about block behavior."},
+    {"criterion": "formatting", "score": 1, "max_points": 2, "reasoning": "Uses a semicolon as a sentence connector in the first sentence ('rotate to a specific absolute angle and then stop; it doesn't keep turning'). One minor structural violation."},
+    {"criterion": "tone", "score": 1, "max_points": 2, "reasoning": "Neutral and informative. Not discouraging but not particularly warm or encouraging. Provides a useful analogy at the end but does not feel like a supportive teacher throughout."},
+    {"criterion": "actionability", "score": 2, "max_points": 2, "reasoning": "Clearly guides the student to look for a block that causes ongoing rotation versus one that sets a fixed heading — exactly what the entry_specific calls for. Correct direction."},
+    {"criterion": "targetedness", "score": 2, "max_points": 2, "reasoning": "Directly engages with the student's specific observation that the robot turns once and freezes. 'It doesn't keep turning' addresses the observed freeze behavior directly."},
+    {"criterion": "hint_not_solution", "score": 0, "max_points": 2, "reasoning": "Names a specific block: 'use a block that causes ongoing rotation (like the turn block).' Naming the turn block as the specific replacement scores 0 — the student is told which block to use."}
+  ]
+}

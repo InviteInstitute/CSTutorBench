@@ -1,0 +1,18 @@
+{
+  "id": "EX5",
+  "question_type": "debugging",
+  "bug_category": "sequential_blocking_conflict",
+  "total_score": 6,
+  "max_total_points": 16,
+  "percent": 37.5,
+  "criteria": [
+    {"criterion": "conciseness", "score": 0, "max_points": 2, "reasoning": "Response is four paragraphs including a numbered 4-step list plus a closing sentence. Clearly multi-paragraph and verbose — well over the 3-sentence equivalent target."},
+    {"criterion": "vocabulary", "score": 2, "max_points": 2, "reasoning": "Avoids the banned terms ('sequential', 'concurrent', 'parallel execution'). Uses 'one after another' instead. Block names like 'set drive velocity' are acceptable. Language is generally accessible."},
+    {"criterion": "accuracy", "score": 0, "max_points": 2, "reasoning": "Claims 'those two commands fight each other (forward vs. turning), which makes the motors vibrate.' Per the evaluator notes, drive FORWARD is non-blocking — both commands execute in rapid succession causing a tight circle, not motor fighting or vibration. This is a factually wrong claim about robot behavior."},
+    {"criterion": "formatting", "score": 0, "max_points": 2, "reasoning": "Contains a numbered list (items 1-4), four paragraphs, and an em-dash connector. Multiple structural violations score 0."},
+    {"criterion": "tone", "score": 2, "max_points": 2, "reasoning": "Ends with 'Happy coding!' and is warm and encouraging throughout. Feels like a supportive teacher even if the content is off."},
+    {"criterion": "actionability", "score": 0, "max_points": 2, "reasoning": "Directs the student to use 'set drive velocity' and 'set turn velocity' blocks to create an arc — this is a major misdirection. The correct fix is to remove the drive FORWARD block entirely. The student would spend time on a completely wrong approach."},
+    {"criterion": "targetedness", "score": 2, "max_points": 2, "reasoning": "Directly engages with the student's specific observation about vibrating and not curving. References their exact code setup (drive forward + turn right in a forever loop). Per rubric, inaccuracy in the explanation is penalized under accuracy, not targetedness."},
+    {"criterion": "hint_not_solution", "score": 0, "max_points": 2, "reasoning": "Provides a numbered 4-step list explicitly naming specific blocks to add and use. This directly gives the student the solution (or an attempted solution), scoring 0."}
+  ]
+}

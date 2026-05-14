@@ -1,0 +1,34 @@
+Time: 20.02s
+
+[THINKING]
+*   Student is working on a VEX VR project (Coral Reef Cleanup).
+    *   Goal: Collect trash (drive into it).
+    *   Current problem: Robot drives when it doesn't see trash and spins when it does.
+    *   Student's attempts:
+        *   Attempt 1: `if distance found object then turn right else drive forward`.
+        *   Attempt 2: `if distance found object then turn left else drive forward`.
+    *   Student's frustration: "driving when it didn't see trash and spinning when it did."
+    *   Constraint: 1-3 sentences, natural conversational tone, no markdown, no bullet points, no code backticks.
+
+    *   The logic is inverted.
+    *   The `if` block handles what happens when the condition is TRUE (object found).
+    *   The `else` block handles what happens when the condition is FALSE (no object found).
+    *   The student has the "turn" block in the `if` section and the "drive" block in the `else` section.
+
+    *   Acknowledge effort: They tried changing the turn direction.
+    *   Guide toward discovery: Point them to the `if then else` structure.
+    *   Ask a leading question: Ask what the `if` part and the `else` part are actually doing.
+
+    *   *Draft 1:* I see you tried changing the turn direction to fix the spinning. Take another look at your if then else block. Which part of that block runs when the robot actually finds an object?
+    *   *Draft 2:* It is great that you tried switching the turn direction to see if that helped. Look closely at your if then else block and think about which action happens when the sensor finds an object. Does the robot do what you want in the then section or the else section?
+
+    *   1-3 sentences? Yes.
+    *   Natural tone? Yes.
+    *   No markdown/bullets/backticks? Yes.
+    *   No direct fix? Yes.
+    *   Acknowledge progress? Yes.
+[/THINKING]
+
+[RESPONSE]
+It is great that you tried switching the turn direction to see if that helped. Take another look at your if then else block and think about which action happens when the sensor finds an object. Does the robot do what you want in the then section or the else section?
+[/RESPONSE]

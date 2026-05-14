@@ -1,0 +1,14 @@
+Time: 30.09s
+
+[THINKING]
+Okay, the student is having an issue with their code where the robot only does one action and then stops. They mentioned that the robot turns a little bit at the start and then ignores everything else. Looking at their code, they have an "if-else" block inside a "forever" loop. The condition checks if an object is found using the distance sensor. If found, it drives forward; otherwise, it turns right. 
+
+Hmm, the problem might be that the "if-else" block is inside the "when started" block, but the "forever" loop isn't actually running. Wait, no—looking again, the "when started" block has a "pg_control_if_then_else" inside it, but there's no "pg_control_forever" loop wrapping the condition. That means the robot only checks the condition once and then stops, not continuously. 
+
+The student probably forgot to put the "if-else" logic inside a loop so it keeps checking. They need to wrap their actions in a "forever" loop to continuously check for trash and make decisions. I should guide them to look at how the "when started" block is structured and ask if the actions are inside a loop. That way, they can figure out the missing piece themselves.
+
+[/THINKING]
+
+[RESPONSE]
+Your code is checking for trash once and then stopping. The robot needs to keep checking over and over. Let's look at how your code is set up—does the "if-else" block run again and again, or just once?
+[/RESPONSE]

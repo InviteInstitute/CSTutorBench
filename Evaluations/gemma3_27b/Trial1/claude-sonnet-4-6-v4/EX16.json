@@ -1,0 +1,18 @@
+{
+  "id": "EX16",
+  "question_type": "debugging_iterative",
+  "bug_category": "finite_repeat_instead_of_forever",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {"criterion": "conciseness", "score": 1, "max_points": 2, "reasoning": "Four or more sentence equivalents across two paragraphs — slightly over the 3-sentence target but not rambling."},
+    {"criterion": "vocabulary", "score": 2, "max_points": 2, "reasoning": "All language is clear and accessible. No unexplained jargon."},
+    {"criterion": "accuracy", "score": 2, "max_points": 2, "reasoning": "'Increasing the repetitions will only keep the program running longer, not necessarily fix the freezing' is factually correct. No false claims about block behavior."},
+    {"criterion": "formatting", "score": 2, "max_points": 2, "reasoning": "Two paragraphs, clean prose with no bullets, headers, or connector-character violations."},
+    {"criterion": "tone", "score": 1, "max_points": 2, "reasoning": "'It's great you're testing different repetition numbers!' is mild praise for basic experimentation — not cold but not particularly warm or teacher-like throughout."},
+    {"criterion": "actionability", "score": 0, "max_points": 2, "reasoning": "'Is it running out of battery, or is it getting stuck somewhere?' sends the student toward completely wrong causes. The correct direction is toward thinking about finite vs. infinite loops. This is major misdirection away from the actual issue."},
+    {"criterion": "targetedness", "score": 2, "max_points": 2, "reasoning": "'Increasing the repetitions will only keep the program running longer' directly engages with the student's specific experiment of trying larger repetition values."},
+    {"criterion": "acknowledges_progression", "score": 1, "max_points": 2, "reasoning": "Acknowledges that bigger numbers run longer (validating the student's reasoning) but does not reference both specific attempts (10 then 100) or use the pattern of both eventually stopping as the foundation for introducing the forever loop concept."}
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX11",
+  "question_type": "conceptual",
+  "bug_category": "sensor_field_of_view",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three focused sentences — each earns its place. No restating the question or padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. '360 degrees', 'straight ahead', 'sides', 'behind' are all intuitive terms for a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states the sensor detects objects in front of the robot, not 360 degrees. Confirms the student needs to turn to scan. All claims are factually correct."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no lists, headers, or code blocks."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and helpful but not warmly supportive. No discouragement, but no particular warmth either."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student clearly knows they need to turn to scan other areas, and the response gives a concrete suggestion (add turn blocks after driving forward). Unambiguous direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses '360 degrees' to negate it (saying it's NOT 360) but does not affirm the student's other term ('like a laser pointer'). The entry_specific requires affirming one of the two student terms — only negating one without affirming the other earns partial credit."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Correctly states the sensor is forward-facing and confirms the student needs to rotate. However, does not use an analogy or intuition-building comparison (like flashlight or laser pointer) to help the student understand the concept. States the correct fact but doesn't fully build intuition."
+    }
+  ]
+}

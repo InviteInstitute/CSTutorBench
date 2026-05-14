@@ -1,0 +1,33 @@
+Time: 19.21s
+
+[THINKING]
+*   Student is trying to make the robot spin to find trash.
+    *   They are using `turn to heading`.
+    *   They tried 90, 360, and 720 degrees, but the robot just turns once and stops (or doesn't spin continuously).
+    *   They are confused why a bigger number doesn't make it spin more.
+
+    *   `turn to heading` moves the robot to a specific absolute angle on the compass (0-359).
+    *   If the robot is at 0 and told to go to 90, it turns 90 degrees.
+    *   If it's told to go to 360 (which is the same as 0), it might not move or just move to 0.
+    *   If it's told to go to 720, it's still just heading 0.
+    *   The student wants a relative turn (spin), but they are using an absolute heading block.
+
+    *   Acknowledge effort: They tried different numbers to see what happens.
+    *   Guide toward the problem: Explain the difference between "heading" (a specific direction) and "turning" (a movement).
+    *   Ask a leading question: Ask them to look at the difference between `turn to heading` and `turn for`.
+
+    *   1-3 sentences.
+    *   Plain language.
+    *   No markdown, no bullets, no backticks.
+    *   Conversational tone.
+    *   Don't give the answer directly.
+
+    *   *Draft 1:* It's great that you tried different numbers to see how the robot reacts! The turn to heading block tells the robot to face a specific direction, like a compass, rather than how much to spin. Can you find a block that tells the robot to turn for a certain number of degrees instead?
+    *   *Check constraints:* No markdown? Yes. 1-3 sentences? Yes. Conversational? Yes. No code backticks? Yes.
+
+    *   "It's great that you tried different numbers to see how the robot reacts! The turn to heading block tells the robot to face a specific direction, like a compass, rather than how much to spin. Can you find a block that tells the robot to turn for a certain number of degrees instead?"
+[/THINKING]
+
+[RESPONSE]
+It is great that you tried different numbers to see how the robot reacts! The turn to heading block tells the robot to face a specific direction, like a compass, rather than how much to spin. Can you find a block that tells the robot to turn for a certain number of degrees instead?
+[/RESPONSE]

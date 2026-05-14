@@ -1,0 +1,7 @@
+Time: 69.56s
+
+[RESPONSE]
+It’s great that you’re experimenting with different numbers to see how they affect the turning! It looks like you’re trying to make the robot spin continuously, but it’s only turning once and stopping. 
+
+Think about what happens *after* the “turn to heading” block finishes. Right now, your robot turns to the angle you set, and then what does it do? How can you make it keep turning over and over again?
+[/RESPONSE]

@@ -1,0 +1,7 @@
+Time: 71.55s
+
+[RESPONSE]
+It's great that you're thinking about how to use the distance sensor to improve your robot's behavior! I see you've added a check to see if an object is found, but right now that check happens *after* your robot has already driven a set distance. 
+
+What do you think will happen after that "if found an object" block runs once? Will your robot keep checking for objects, or will it just finish the program? Think about how the blocks run one after another.
+[/RESPONSE]

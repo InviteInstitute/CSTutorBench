@@ -1,0 +1,9 @@
+Time: 3.94s
+
+[RESPONSE]
+Hey, I like that you're trying to make your robot keep looking for trash by turning around! The issue is that your robot only turns 90 degrees once and then stops. The `turn to heading` block makes the robot turn to a specific angle and then stop, so it won't keep spinning around to look for trash.
+
+Think about what happens when your robot checks if it sees trash and doesn't find any - it turns 90 degrees and then goes back to the beginning of the loop. It never checks again to see if it found trash in the new direction.
+
+What do you think would happen if you changed your turn block to keep spinning in a circle instead of just turning to one angle?
+[/RESPONSE]

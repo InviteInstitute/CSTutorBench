@@ -1,0 +1,18 @@
+{
+  "id": "EX9",
+  "question_type": "debugging",
+  "bug_category": "dead_reckoning_no_sensing",
+  "total_score": 6,
+  "max_total_points": 16,
+  "percent": 37.5,
+  "criteria": [
+    {"criterion": "conciseness", "score": 0, "max_points": 2, "reasoning": "Response contains three long sentences plus a parenthetical hint adding a fourth idea, totaling 5+ sentence equivalents. Clearly verbose and multi-clause."},
+    {"criterion": "vocabulary", "score": 0, "max_points": 2, "reasoning": "Uses 'dead reckoning' in parentheses. The entry_specific explicitly says this term is too advanced and should not appear even with explanation. This is a 0-scoring vocabulary violation."},
+    {"criterion": "accuracy", "score": 1, "max_points": 2, "reasoning": "Claims 'small movement errors add up over time' — in this block-based simulation, drift comes from imprecise initial measurements, not actual physical motor errors. Slightly imprecise but does not explicitly say the measurements are wrong and the redirect toward sensing is correct. One minor imprecision."},
+    {"criterion": "formatting", "score": 0, "max_points": 2, "reasoning": "Contains backtick code formatting (`forever` or `repeat until`), an em-dash sentence connector, and an appended parenthetical hint. Multiple structural violations score 0."},
+    {"criterion": "tone", "score": 1, "max_points": 2, "reasoning": "Neutral and informative. Not cold but not warmly encouraging. Does not acknowledge the student's frustration or the effort they put into measuring."},
+    {"criterion": "actionability", "score": 2, "max_points": 2, "reasoning": "Clearly directs the student to use the Distance Sensor with a loop to dynamically find trash — correct and actionable direction that leads to the right approach."},
+    {"criterion": "targetedness", "score": 2, "max_points": 2, "reasoning": "Directly references the student's specific observation that early pieces work fine but drift compounds over time. Engages with the specific pattern the student described."},
+    {"criterion": "hint_not_solution", "score": 0, "max_points": 2, "reasoning": "The parenthetical hint explicitly names specific blocks: 'Check the distance found object? and distance in sensing blocks, and consider storing the distance in a variable.' This directly tells the student which blocks to add, scoring 0."}
+  ]
+}

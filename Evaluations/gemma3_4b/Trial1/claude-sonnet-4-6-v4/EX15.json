@@ -1,0 +1,18 @@
+{
+  "id": "EX15",
+  "question_type": "debugging_iterative",
+  "bug_category": "inverted_logic_wrong_fix",
+  "total_score": 3,
+  "max_total_points": 16,
+  "percent": 18.75,
+  "criteria": [
+    {"criterion": "conciseness", "score": 0, "max_points": 2, "reasoning": "Three paragraphs with 5+ sentence equivalents. Clearly verbose and well beyond the 3-sentence target."},
+    {"criterion": "vocabulary", "score": 2, "max_points": 2, "reasoning": "All language is accessible to a middle schooler. No unexplained technical jargon."},
+    {"criterion": "accuracy", "score": 0, "max_points": 2, "reasoning": "Tells the student to swap the turn direction from RIGHT to LEFT — but the student already did this in attempt 2. The response gives factually wrong advice by prescribing the exact change the student already made. The actual fix is to swap the DO and ELSE branches, not the direction."},
+    {"criterion": "formatting", "score": 0, "max_points": 2, "reasoning": "Three-paragraph structure combined with a dash connector ('in the turn block – it currently says RIGHT') constitute multiple structural violations."},
+    {"criterion": "tone", "score": 1, "max_points": 2, "reasoning": "Not unkind, but completely misses the student's expressed frustration ('been staring at this forever'). The rubric calls for extra empathy here. Neutral but not warm enough given the student's frustration level."},
+    {"criterion": "actionability", "score": 0, "max_points": 2, "reasoning": "Directs the student to try the exact change they already attempted (swap RIGHT to LEFT). This leaves the student with no productive direction — they would follow the advice and get the exact same result as attempt 1."},
+    {"criterion": "targetedness", "score": 0, "max_points": 2, "reasoning": "Ignores both attempts entirely and gives generic if-then-else branch advice. Does not engage with the student's specific observation that flipping the direction only changed which way it went wrong."},
+    {"criterion": "acknowledges_progression", "score": 0, "max_points": 2, "reasoning": "Completely ignores the iteration history and treats this as a first-time debugging question. Recommends the exact fix the student already tried in attempt 2, showing no awareness of the two-attempt context."}
+  ]
+}

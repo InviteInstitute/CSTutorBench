@@ -1,0 +1,7 @@
+Time: 8.89s
+
+[RESPONSE]
+That’s awesome that you beat Level 3! It’s great you’ve got a solid strategy – it’s really smart to keep searching for new trash.
+
+Let’s see if we can make it even faster. Look at how your ‘forever’ loop is set up – it keeps checking if an object is found, and if it is, it drives forward. What happens after the ‘drive for’ block finishes, meaning the robot has driven the set distance?
+[/RESPONSE]

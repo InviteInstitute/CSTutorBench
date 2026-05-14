@@ -1,0 +1,58 @@
+{
+  "id": "EX18",
+  "question_type": "debugging_iterative",
+  "bug_category": "absolute_heading_escalating_numbers",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two tight sentences: one introduces the key distinction and one directs to explore the Drivetrain category. No padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Bold emphasis on 'to' and 'for' is acceptable inline emphasis. 'Specific direction' and 'certain amount' are accessible. 'Heading' appears in the block name but is contrasted with plain language."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly implies that turn_to_heading sets a fixed direction rather than accumulating rotation. No false claims about block behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Drivetrain category—do you see' uses an em-dash as a sentence-level connector. One minor violation earns a 1."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and helpful. Does not acknowledge the student's systematic testing as good scientific thinking, which entry_specific explicitly requires for full credit."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clearly directs the student to look in the Drivetrain category for a block that turns by degrees rather than setting a heading — a specific and correct next step."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not engage with the student's specific experiments (90, 360, 720) or acknowledge that two attempts produced the same result. Entry_specific says acknowledging that is required for partial credit; using neither the experiments nor the repeated-result observation earns 0."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Ignores all three attempts entirely. Does not praise the systematic testing, reference the values used, or use the pattern (360 and 720 landing in the same spot) as evidence. Treats as a fresh first-attempt question."
+    }
+  ]
+}

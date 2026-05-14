@@ -1,0 +1,18 @@
+Time: 16.94s
+
+[THINKING]
+Okay, this student is experiencing weird movement in their robot simulation. They mention the robot shakes and moves slowly with stop-and-go motion, but their code appears to be finding trash and collecting it. 
+
+First, I should acknowledge that their core functionality is working since they're able to collect trash. The issue likely lies in how the movement is implemented. The student seems to be using drive for blocks which move a fixed distance and then stop, causing those abrupt stops and starts that create the shaky motion. 
+
+The key insight here is that the "drive" blocks provide continuous movement while "drive for" blocks stop after a set distance. Since the environment is just trash scattered on a flat surface without obstacles, the robot doesn't need to stop precisely. 
+
+I should guide them to consider why stopping might be causing problems - perhaps the abrupt stops are making the robot unstable or triggering the simulator's physics engine to behave strangely. The solution would be to switch to continuous drive blocks for smoother motion, but I shouldn't just tell them that directly. 
+
+This seems like a good teaching moment about different movement behaviors in programming. The student is probably frustrated with the simulator acting up, but it's actually a logical behavior based on their code choices. I'll help them connect the stop-and-go motion to their use of "drive for" blocks rather than blaming the simulator.
+
+[/THINKING]
+
+[RESPONSE]
+Hey, that's a great question! Let's check out what your robot is doing. You're using a "drive for" block to move forward 50mm when trash is found. Maybe try using a "drive" block instead of "drive for" to see if it moves more smoothly?
+[/RESPONSE]

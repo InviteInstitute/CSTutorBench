@@ -1,0 +1,7 @@
+Time: 62.36s
+
+[RESPONSE]
+I see you're trying to make the robot search for trash by driving and turning! It's great that you're using a forever loop to keep it searching continuously. 
+
+Right now, the robot is likely vibrating because it's trying to drive *and* turn at the same time. Think about what happens after the 'drive forward' block finishes – does it immediately start the 'turn right' block? How could you change the order or add something in between to make it move more smoothly?
+[/RESPONSE]

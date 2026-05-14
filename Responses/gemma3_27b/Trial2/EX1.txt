@@ -1,0 +1,7 @@
+Time: 78.52s
+
+[RESPONSE]
+Okay, I see what you've done – you're using an "if/else" block, which is a great start to making decisions! It sounds like the robot is only checking for trash *once* at the very beginning. 
+
+Think about what happens right after the robot either drives forward or turns. Is there anything that would make it check for trash again? How could you make it loop back and keep checking?
+[/RESPONSE]

@@ -1,0 +1,7 @@
+Time: 9.59s
+
+[RESPONSE]
+Okay, that’s a really common problem when you’re starting with loops! It looks like you’ve added a `forever` block, which is great for making it repeat, but it’s not stopping the robot from driving forward. 
+
+Let’s think about what happens when the sensor finds an object – you want the robot to drive *towards* it, right? To figure out what’s going wrong, look at how your loop is set up.  Does the robot keep driving forward *after* it finds the trash, or does it stop when it finds the trash?
+[/RESPONSE]

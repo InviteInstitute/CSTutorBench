@@ -1,0 +1,58 @@
+{
+  "id": "EX9",
+  "question_type": "debugging",
+  "bug_category": "dead_reckoning_no_sensing",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "About 4-5 sentence equivalents — slightly over the 3-sentence ideal but each clause is focused and carries meaning. Not rambling or padded."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "No prohibited terms (dead reckoning, odometry). Language is accessible: 'Distance Sensor', 'hardcoded distances', 'loop iteration' are all understandable in context."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that hardcoded sequences compound drift and that using sensor-measured distances is the fix. Does not claim the measurements were wrong. All factual claims are accurate."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Mostly clean prose with no bullet lists, headers, or code blocks. However, 'in a single loop iteration—handle one trash pickup at a time' uses an em-dash as a sentence connector, which is a minor structural violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and instructional. Not discouraging but not warmly supportive. No acknowledgment of the student's frustration ('It takes forever!')."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clearly directs student to use the Distance Sensor to get dynamic distances and replace hardcoded values. Student knows exactly what to look at next and the direction is correct."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's specific observation about drift compounding — acknowledges the hardcoded-distance approach and references picking up trash one at a time with precise turns."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Explicitly names the fix: 'Use the Distance Sensor to measure the exact distance' and 'Replace hardcoded distances in Drive For blocks with values obtained from the sensor.' This names the specific approach and blocks to change, scoring 0."
+    }
+  ]
+}

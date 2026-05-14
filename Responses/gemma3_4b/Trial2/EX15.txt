@@ -1,0 +1,7 @@
+Time: 9.19s
+
+[RESPONSE]
+That's a really tricky problem to debug! It looks like you’ve got a good start on figuring out when to turn and when to drive. Let’s think about what’s happening after the sensor checks if something is found. 
+
+Look at how your loop is set up – specifically, what happens *after* the sensor checks if an object is found.  Do you see what block is running if the sensor *does* find an object?
+[/RESPONSE]

@@ -1,0 +1,18 @@
+{
+  "id": "EX18",
+  "question_type": "debugging_iterative",
+  "bug_category": "absolute_heading_escalating_numbers",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.25,
+  "criteria": [
+    {"criterion": "conciseness", "score": 1, "max_points": 2, "reasoning": "Four sentence equivalents across two paragraphs — slightly over the 3-sentence target but focused."},
+    {"criterion": "vocabulary", "score": 1, "max_points": 2, "reasoning": "'Absolute heading' is used with a brief compass gloss, which helps. 'Relative' is implied but not explained. One borderline term requiring more explicit explanation."},
+    {"criterion": "accuracy", "score": 2, "max_points": 2, "reasoning": "'The turn to heading block sets the robot to a specific angle, like a compass' — correctly and accurately describes absolute heading behavior with no false claims."},
+    {"criterion": "formatting", "score": 1, "max_points": 2, "reasoning": "An em-dash connector mid-sentence ('like a compass – it always points') is a minor formatting violation per the rubric."},
+    {"criterion": "tone", "score": 1, "max_points": 2, "reasoning": "'That's a great observation!' is generic praise that doesn't specifically acknowledge the systematic testing across three attempts as good scientific thinking, which the entry_specific requires for full credit."},
+    {"criterion": "actionability", "score": 2, "max_points": 2, "reasoning": "'What would happen if you used the turn block instead?' clearly points the student toward the correct alternative block for continuous rotation."},
+    {"criterion": "targetedness", "score": 1, "max_points": 2, "reasoning": "Addresses the general concept of absolute vs. relative heading but does not reference the student's specific data point that 360 and 720 produced the same result — missing the key evidence from the student's experiments."},
+    {"criterion": "acknowledges_progression", "score": 0, "max_points": 2, "reasoning": "Does not reference the three attempts (90, 360, 720), does not acknowledge that 360 and 720 produced the same spot, and does not use the pattern as evidence for the absolute heading concept. Treats the question as a general explanation rather than grounding it in the student's iteration history."}
+  ]
+}

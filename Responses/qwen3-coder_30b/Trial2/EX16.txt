@@ -1,0 +1,9 @@
+Time: 5.45s
+
+[RESPONSE]
+Hey, I like how you're trying different numbers of repetitions to see what works best! That shows you're really thinking about the problem. The issue is that your robot keeps driving forward and never stops checking if it found something. When you use a "drive" block, it keeps going until you tell it to stop, but you're not checking if it actually picked up the trash. 
+
+Think about what happens when your robot drives forward - does it ever check if it's actually picked up the trash? What would happen if it kept driving forward forever without stopping to see if there's something to collect? 
+
+Try adding a check to see if the robot actually found the trash before driving forward, and then make sure it stops driving once it gets close to the trash. What do you think happens if you add a "wait until" block after the drive command?
+[/RESPONSE]

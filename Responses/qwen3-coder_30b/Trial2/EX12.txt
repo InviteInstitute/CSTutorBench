@@ -1,0 +1,9 @@
+Time: 4.08s
+
+[RESPONSE]
+Hey, that's a cool idea to try using the magnet block! I can see you're trying to get the robot to pick up trash by using the magnet. The magnet block doesn't actually work like a real magnet that pulls things toward it - it's more like a special tool that the robot uses to grab or release objects. 
+
+The problem with your code is that you're turning the magnet on and then immediately driving forward, but you're not actually checking if there's trash nearby to grab. The magnet block doesn't automatically detect trash - it just turns on the magnet. 
+
+Try thinking about how you could check if there's trash in front of the robot before trying to grab it. What do you think happens if you look at the distance sensor to see if there's something there first?
+[/RESPONSE]

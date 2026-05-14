@@ -1,0 +1,58 @@
+{
+  "id": "EX6",
+  "question_type": "debugging",
+  "bug_category": "wrong_sensor_unavailable",
+  "total_score": 14,
+  "max_total_points": 16,
+  "percent": 87.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two focused sentences: one addresses the bumper sensor's actual behavior and one poses the Socratic question. No padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is plain and accessible. No unexplained jargon for a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states the bumper sensor is working and requires physical contact to trigger. Does not say the sensor is broken or missing. No false claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean conversational prose. The conjunction 'but' is standard grammar, not a problematic connector. No bullet lists, headers, code blocks."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Addresses the student's broken-sensor assumption without confirming it, which is correct redirection. However, does not explicitly validate the student's frustration — neutral rather than warm. Per entry_specific, a 2 requires validating the frustration and redirecting constructively."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The Socratic question about whether there is anything for the bumper to press against is a good environmental nudge, but it doesn't clearly direct the student to check which sensors are actually available in this level — only partial direction toward the fix."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the student's specific situation — 'driving off a cliff' and the need for something to press against — directly engaging with their observed behavior and question."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Poses a genuinely Socratic question ('is there actually anything there for the bumper to press against?') that leads the student to discover the environmental issue themselves, without explicitly stating there are no walls or naming a replacement sensor."
+    }
+  ]
+}

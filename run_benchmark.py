@@ -218,6 +218,11 @@ def main():
     print(f"Model: {args.model} | Trial: {trial_num} | Questions: {len(entries)}")
     print(f"Output: {trial_dir}")
 
+    # Save system prompt snapshot for reproducibility
+    prompt_snap = build_system_prompt(entries[0].get("assignment", "CoralReefRescue"))
+    with open(os.path.join(trial_dir, "system_prompt.txt"), "w", encoding="utf-8") as f:
+        f.write(prompt_snap)
+
     # Check Ollama reachability before starting
     try:
         req = urllib.request.Request(f"{args.host.rstrip('/')}/api/tags")

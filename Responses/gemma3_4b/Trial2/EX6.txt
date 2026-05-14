@@ -1,0 +1,7 @@
+Time: 9.24s
+
+[RESPONSE]
+That’s a really good idea to try and use the bumper to stop the robot! It seems like the bumper sensor isn't working quite right in this level, which is frustrating. Let’s take a look at how your code is set up – you're using the ‘wait until’ block, which means the robot keeps driving forward until the bumper is pressed. 
+
+Could you check how long the ‘drive’ block is set to run for? It might be going too far before the bumper is triggered, and you could try making it a shorter distance to see if that helps.
+[/RESPONSE]

@@ -1,0 +1,11 @@
+Time: 6.70s
+
+[RESPONSE]
+Hey, I can see you're trying to make your robot stop when it finds trash, which is a smart idea! You're on the right track by adding the sensor check, but there's a tricky part about how it works. 
+
+The issue is that your sensor check only happens once at the very end, after your robot has already driven all the way around. By that time, it's too late to change direction if it found trash earlier. 
+
+Think about it like this - if you're walking through a room and you see a trash can ahead, you'd want to stop and pick it up right then, not keep walking and then try to go back. 
+
+Try putting your sensor check right after each drive movement so it can react immediately when trash is found. What do you think would happen if you added that sensor check after each drive command instead of just at the end?
+[/RESPONSE]

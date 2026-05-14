@@ -1,0 +1,5 @@
+Time: 9.18s
+
+[RESPONSE]
+That’s a really good observation – it’s frustrating when things start going wrong after a while! It sounds like the robot is having trouble keeping a consistent path, and that’s exactly what’s happening when it drifts. Let’s look at how your code is set up – specifically, the ‘Turn’ blocks. Do you think it’s possible that the turns aren't exactly the same size each time, and that’s why the robot is drifting?
+[/RESPONSE]

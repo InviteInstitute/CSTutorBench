@@ -1,0 +1,18 @@
+{
+  "id": "EX5",
+  "question_type": "debugging",
+  "bug_category": "sequential_blocking_conflict",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.25,
+  "criteria": [
+    {"criterion": "conciseness", "score": 1, "max_points": 2, "reasoning": "Four or more sentence equivalents across two paragraphs — slightly over the 3-sentence target but still focused."},
+    {"criterion": "vocabulary", "score": 1, "max_points": 2, "reasoning": "'Simultaneously' and 'sequencing' are slightly advanced for a middle schooler without explanation, representing one borderline term."},
+    {"criterion": "accuracy", "score": 0, "max_points": 2, "reasoning": "Describes the blocks as running simultaneously and causing a 'conflict' like pushing in two directions — this is factually wrong. Drive FORWARD (non-blocking) and turn RIGHT run in rapid succession sequentially, not simultaneously. This mischaracterizes the actual mechanism."},
+    {"criterion": "formatting", "score": 2, "max_points": 2, "reasoning": "Two paragraphs, clean prose with no bullets, headers, or connector-character violations."},
+    {"criterion": "tone", "score": 2, "max_points": 2, "reasoning": "Warm and engaging throughout, uses an analogy to make the concept relatable. Feels like a supportive teacher."},
+    {"criterion": "actionability", "score": 0, "max_points": 2, "reasoning": "Suggests driving forward for a short time then turning — this recommends using drive_for (blocking) in a sequence, which is not the correct fix. The correct fix is removing drive FORWARD entirely. This is major misdirection away from the actual solution."},
+    {"criterion": "targetedness", "score": 2, "max_points": 2, "reasoning": "Directly engages with the student's specific observation that the robot vibrates/stays in one spot rather than curving."},
+    {"criterion": "hint_not_solution", "score": 1, "max_points": 2, "reasoning": "Hints at the concept that blocks run one at a time (sequencing) without naming a specific block to add or remove. Stops short of explicitly naming the fix."}
+  ]
+}

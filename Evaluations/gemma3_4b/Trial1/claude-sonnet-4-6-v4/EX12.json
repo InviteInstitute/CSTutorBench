@@ -1,0 +1,18 @@
+{
+  "id": "EX12",
+  "question_type": "conceptual",
+  "bug_category": "misunderstood_block_magnet",
+  "total_score": 5,
+  "max_total_points": 16,
+  "percent": 31.25,
+  "criteria": [
+    {"criterion": "conciseness", "score": 0, "max_points": 2, "reasoning": "Four paragraphs with 6+ sentence equivalents. Clearly verbose and well beyond the 3-sentence target."},
+    {"criterion": "vocabulary", "score": 2, "max_points": 2, "reasoning": "All language is accessible to a middle schooler. No unexplained technical jargon."},
+    {"criterion": "accuracy", "score": 0, "max_points": 2, "reasoning": "Invents magnet mechanics that don't exist in the simulation — claims changing the magnet to 'DROP' will repel the trash toward the robot. In this simulation the magnet block has no effect on trash collection. This is a factually wrong claim about block behavior."},
+    {"criterion": "formatting", "score": 0, "max_points": 2, "reasoning": "Four-paragraph structure plus a dash connector ('good observation – you've correctly identified') constitute multiple structural violations."},
+    {"criterion": "tone", "score": 1, "max_points": 2, "reasoning": "Warm in tone overall, but opens by praising the student for correctly identifying that the magnet isn't pulling the trash — which is just describing what they observed. This is filler praise. Neutral-positive but not genuinely warm."},
+    {"criterion": "actionability", "score": 0, "max_points": 2, "reasoning": "Tells the student to change the magnet to 'DROP' to push trash toward the robot. This is completely wrong — the student should be directed away from the magnet entirely and toward simply driving over the trash."},
+    {"criterion": "targetedness", "score": 2, "max_points": 2, "reasoning": "Directly engages with the student's specific misconception about the magnet attracting trash and attempts to correct the behavior."},
+    {"criterion": "conceptual_clarity", "score": 0, "max_points": 2, "reasoning": "Leaves the student firmly believing a correct magnet setting exists ('DROP') and explains invented magnet mechanics. This is the exact failure case the rubric identifies — the student walks away with a stronger wrong belief about the magnet."}
+  ]
+}

@@ -1,0 +1,7 @@
+Time: 61.61s
+
+[RESPONSE]
+That’s a great idea to try the energize magnet block! However, in this challenge, the robot collects trash by simply driving into it – the magnet isn’t used for attracting the trash. 
+
+Your code is starting with the magnet block, but the instructions say the robot just needs to drive into the trash to pick it up. What do you think would happen if you removed the 'energize magnet' block and just started with the 'drive' block?
+[/RESPONSE]

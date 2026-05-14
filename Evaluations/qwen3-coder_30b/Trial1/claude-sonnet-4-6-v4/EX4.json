@@ -1,0 +1,18 @@
+{
+  "id": "EX4",
+  "question_type": "debugging",
+  "bug_category": "inverted_logic",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.50,
+  "criteria": [
+    {"criterion": "conciseness", "score": 1, "max_points": 2, "reasoning": "Three short paragraphs with ~3-4 sentence equivalents total — slightly over target but not padded or rambling."},
+    {"criterion": "vocabulary", "score": 2, "max_points": 2, "reasoning": "All terms (if/else, DO, ELSE) are age-appropriate and require no glossing."},
+    {"criterion": "accuracy", "score": 2, "max_points": 2, "reasoning": "Correctly identifies that blocks are in the wrong places — accurate diagnosis without false claims."},
+    {"criterion": "formatting", "score": 1, "max_points": 2, "reasoning": "Three separate paragraphs constitutes a 3+ paragraph structure — one minor structural violation, no other issues."},
+    {"criterion": "tone", "score": 1, "max_points": 2, "reasoning": "Neutral but not warm — does not validate the student's correct instinct ('I think I mixed up my blocks') as the entry_specific guidance recommends."},
+    {"criterion": "actionability", "score": 2, "max_points": 2, "reasoning": "Directs student to swap DO and ELSE sections — correct and clear direction."},
+    {"criterion": "targetedness", "score": 1, "max_points": 2, "reasoning": "References the if/else structure but does not engage with the student's specific observation that the robot drives when no trash is present and spins when trash is detected."},
+    {"criterion": "hint_not_solution", "score": 0, "max_points": 2, "reasoning": "Explicitly names the fix: 'Try swapping the blocks inside the DO and ELSE sections' — directly tells the student exactly what to change."}
+  ]
+}

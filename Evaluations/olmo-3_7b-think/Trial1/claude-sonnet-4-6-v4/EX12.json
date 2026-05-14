@@ -1,0 +1,58 @@
+{
+  "id": "EX12",
+  "question_type": "conceptual",
+  "bug_category": "misunderstood_block_magnet",
+  "total_score": 8,
+  "max_total_points": 16,
+  "percent": 50.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Three-item numbered list with bold headers plus intro and closing sentence — far exceeds 5 sentence equivalents."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. Terms like 'sensing block', 'drive forward', 'trash zone' are clear and age-appropriate."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Correctly states trash collection requires the robot to physically drive into the trash zone. However, says 'the magnet (if still needed)' — implying there might be a correct magnet setting, which is inaccurate. The magnet block has no effect in this simulation."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Three-item numbered list with bold headers — explicitly prohibited for a conversational reply."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and instructional. Not dismissive but not warmly supportive either."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly directs student to use the Distance Sensor and drive toward detected trash. The student knows what to try next, and the direction is correct."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Acknowledges the magnet approach and partially redirects, but says 'if still needed' — implying magnet use might be valid. Does not directly engage with the student's specific belief that the magnet attracts trash remotely. Partially targeted."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Redirects away from the magnet and states driving into trash is required, but the 'if still needed' qualifier leaves the student partially believing a correct magnet setting might exist. Does not fully clarify the actual collection mechanic. Partial credit."
+    }
+  ]
+}

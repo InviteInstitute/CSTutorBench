@@ -1,0 +1,27 @@
+Time: 18.32s
+
+[THINKING]
+*   Student is working on Level 2 of Coral Reef Cleanup.
+    *   Current approach: Hard-coding distances using `drive for` and `turn for` blocks.
+    *   Problem: Robot drifts, misses targets, and eventually drives off the edge.
+    *   Student's frustration: Measuring every piece of trash is tedious and inaccurate.
+    *   Goal: Collect as much trash as possible using the Distance Sensor.
+
+    *   The student is using a sequence of fixed movements.
+    *   They are not using the Distance Sensor at all, even though Level 2 specifically requires it.
+    *   The logic is "blind" (open-loop), meaning it doesn't react to the environment.
+
+    *   Acknowledge effort: They've successfully collected the first three pieces.
+    *   Guide toward the Distance Sensor: Level 2 requires the Distance Sensor.
+    *   Encourage discovery: Instead of measuring, how can the robot "see" the trash?
+    *   Constraint check: 1-3 sentences, plain language, no markdown, no code backticks, conversational tone.
+
+    *   *Draft 1:* You did a great job getting those first three pieces of trash! Since measuring everything is so hard, take another look at the Level 2 instructions. How could the distance sensor help the robot find trash without you having to measure it first?
+    *   *Refining for constraints:* No markdown. No backticks. 1-3 sentences.
+
+    *   "You did a great job getting those first three pieces of trash! Since measuring everything is so hard, take another look at the Level 2 instructions. How could the distance sensor help the robot find trash without you having to measure it first?"
+[/THINKING]
+
+[RESPONSE]
+You did a great job getting those first three pieces of trash! Since measuring everything is so hard, take another look at the Level 2 instructions. How could the distance sensor help the robot find trash without you having to measure it first?
+[/RESPONSE]

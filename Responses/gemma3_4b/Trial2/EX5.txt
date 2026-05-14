@@ -1,0 +1,7 @@
+Time: 8.99s
+
+[RESPONSE]
+That's a really good start – it’s great that you’re thinking about making a circle! It looks like the robot isn’t moving because the ‘drive forward’ and ‘turn right’ blocks are running one after the other, instead of at the same time. 
+
+Look at how your ‘turn right’ block is set up; it makes the robot turn a little bit, but then it immediately starts driving forward again. Try adding a little bit of a pause after the turn, like a ‘wait’ block, to give the robot time to actually turn fully before it starts driving.
+[/RESPONSE]

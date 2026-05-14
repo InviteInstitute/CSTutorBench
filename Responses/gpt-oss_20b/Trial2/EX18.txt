@@ -1,0 +1,35 @@
+Time: 26.29s
+
+[THINKING]
+The user: robot turns to 90 deg then freezes. They try larger numbers 360, 720 but it still turns once and stops in different spots. They wonder why bigger number doesn't spin more.
+
+We must respond per guidelines: Acknowledge what is working: They have if else block that drives forward if object found else turn. The freeze indicates maybe drive block keeps going? Actually they said "turns once to 90 degrees and then freezes." That suggests the drive block might be causing continuous drive? But they used drive block in "if" for forward. But they said it turns once to 90 and then freezes. That means after turning, the else block might execute again? Wait: They start, forever loop: if distance found then drive forward, else turn to heading 90. Suppose distance sensor initially not found, so else turns to heading 90. That completes. Then loop repeats: sensor still not found, so again else turns to heading 90. But since it's same heading, maybe it does nothing but maybe stops? Actually "turn to heading" sets heading to target; if already at heading, maybe no movement. So it "freezes" because no movement and sensor still not detecting. The user may think bigger number will turn more; but "turn to heading" sets absolute heading; not relative. So bigger number is like heading 360 or 720 degrees which are equivalent mod 360 to 0 or 0, so turning to heading 360 ends at 0 heading, not more spins. That's why freeze.
+
+Thus we need to explain conceptually: turn to heading sets absolute heading; use turn block for relative spin. Also the sensor condition might be wrong. They use distance sensor; but they didn't set distance? They use distance sensor? They use distance found which is true when any object within sensor range. But maybe no objects initially? They want to detect trash. The freeze occurs because sensor false then they keep turning to heading 90, 360, etc. So they never drive forward. So bigger numbers just turn to heading 360 (0) or 720 (0). So not spin more.
+
+We should guide: look at how your loop is set up. Are you using a turn block or turn to heading? Bigger number won't spin more if using turn to heading; you need a turn block or turn for a number of degrees. Also consider sensor reading: if no object, your else will keep turning. You might need to drive forward first, then check sensor. Or use a repeat until sensor true then drive forward. Also freeze due to not resetting heading.
+
+Also mention that turn to heading doesn't spin repeatedly; it just goes to target angle. So if you set 360 or 720, you end up at 0 heading, no extra spins.
+
+We need to ask guiding question: What happens after the turn finishes? Does the sensor pick up an object? The robot may be turning to heading 90 but then stops because turn to heading completes. Then loop repeats. So maybe nothing else. So we ask: what does the sensor show after you turn? Is it still false? If so, the robot keeps turning to the same heading and nothing else. Also maybe you used distance sensor but not checking distance threshold? That may not matter.
+
+We should respond with a short, encouraging, explanation: bigger numbers are absolute angles; use turn for relative. Ask: Did you notice that turn to heading will stop once it's at that heading? What does your code do after the turn finishes? Are you expecting continuous spin? Suggest maybe to use turn block.
+
+Also mention that freeze occurs because the robot stops moving after turning because the loop continues but nothing triggers movement. If you use drive block inside the if, you might be driving forward until sensor true, but you used drive block without a distance, so it continues driving forever, but you may want to use drive for.
+
+We should mention that you should use the drive block inside the loop but not forever: maybe drive for a set distance then stop.
+
+But main question: bigger number doesn't spin more? Answer: because it's heading; same final heading, just absolute.
+
+We must not use code or block references like system names. Use names as seen.
+
+We must keep 1-3 sentences.
+
+Let's craft: "It turns once because the 'turn to heading' block goes straight to the angle you give and stops; 360 and 720 are the same as 0 so it just ends at the same spot. If you want it to spin more, try a 'turn' block or a 'turn for' block and make sure your loop keeps moving after the turn. Also check that your sensor condition is actually true when you expect it, otherwise the robot keeps executing the else branch and stops." Maybe ask question: "What happens to the sensor after you turn? Does it see the trash?"
+
+Ok.
+[/THINKING]
+
+[RESPONSE]
+It looks like your loop keeps hitting the “else” side and doing a **turn to heading**. That block only takes the robot to the angle you give it and then stops – 90, 360, or 720 all end up at the same final heading (360 and 720 are just 0° wrapped around). If you want the robot to spin repeatedly, try a **turn** or **turn for** block instead of “turn to heading”, and make sure the sensor actually turns the loop back to the forward branch when it sees trash. How does the sensor read right after you finish the turn?
+[/RESPONSE]

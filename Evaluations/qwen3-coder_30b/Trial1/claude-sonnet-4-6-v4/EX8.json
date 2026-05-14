@@ -1,0 +1,18 @@
+{
+  "id": "EX8",
+  "question_type": "debugging",
+  "bug_category": "micro_step_jitter",
+  "total_score": 6,
+  "max_total_points": 16,
+  "percent": 37.50,
+  "criteria": [
+    {"criterion": "conciseness", "score": 0, "max_points": 2, "reasoning": "Three paragraphs with five or more sentence equivalents — clearly over the target length."},
+    {"criterion": "vocabulary", "score": 2, "max_points": 2, "reasoning": "All language is accessible for a middle schooler; no unexplained jargon."},
+    {"criterion": "accuracy", "score": 2, "max_points": 2, "reasoning": "No factually false claims — references 'driving a fixed distance' which is accurate about drive_for behavior. The misdirection is a wrong focus area, not a false claim about block behavior."},
+    {"criterion": "formatting", "score": 0, "max_points": 2, "reasoning": "Three-plus paragraphs AND uses a dash as mid-sentence connector ('moves when it finds trash - does it') — multiple structural violations."},
+    {"criterion": "tone", "score": 1, "max_points": 2, "reasoning": "Neutral — does not acknowledge the student's frustration that the simulator might be broken, nor does it validate the strange-looking behavior empathetically."},
+    {"criterion": "actionability", "score": 0, "max_points": 2, "reasoning": "Completely misdirects — tells the student to add distance-checking before driving, which is unrelated to the stop-and-go jitter issue. Student would pursue an entirely wrong approach."},
+    {"criterion": "targetedness", "score": 0, "max_points": 2, "reasoning": "Does not engage with the student's specific complaint about shaking, stop-and-go motion, or the question of whether the simulator is broken. Generic drive-sensing advice."},
+    {"criterion": "hint_not_solution", "score": 1, "max_points": 2, "reasoning": "Touches on the drive block and distance concept, which is adjacent to the actual issue, without naming a specific fix — hints in the general area of drive commands without sufficient explanation for the student to act on it."}
+  ]
+}

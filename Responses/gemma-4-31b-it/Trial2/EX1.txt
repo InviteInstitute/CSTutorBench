@@ -1,0 +1,43 @@
+Time: 16.47s
+
+[THINKING]
+*   Student's goal: Collect trash in Coral Reef Cleanup.
+    *   Student's problem: Robot does one action (turns a bit) and then stops reacting.
+    *   Student's logic: "drive if it sees the trash or turn if it doesn't".
+    *   Student's code:
+        *   `when started`
+        *   `if distance found object? then`
+            *   `drive forward`
+        *   `else`
+            *   `turn right`
+
+    *   The code is a single `if then else` block.
+    *   It runs once at the start.
+    *   Since it's not in a loop, it checks the sensor once, performs one action (either drive or turn), and then the program ends.
+    *   The student wants it to *keep* checking.
+
+    *   Patient and encouraging coding tutor.
+    *   Middle school student.
+    *   Plain language.
+    *   1-3 sentences.
+    *   Natural, conversational tone.
+    *   No markdown, no bullet points, no numbered lists, no backticks.
+    *   Acknowledge what's working/tried.
+    *   Guide toward discovery (don't state the fix).
+    *   Name the area to investigate.
+    *   Ask a leading question.
+
+    *   *Acknowledge:* You've got the logic for checking the sensor and moving perfectly!
+    *   *Guide:* Look at how your blocks are sequenced.
+    *   *Question:* Since the robot only checks the sensor once at the very beginning, what would make it keep checking over and over again?
+
+    *   1-3 sentences? Yes.
+    *   Plain language? Yes.
+    *   No markdown/bullets/backticks? Yes.
+    *   No specific fix named? Yes (didn't say "forever loop").
+    *   Conversational? Yes.
+[/THINKING]
+
+[RESPONSE]
+You have the logic for checking the sensor and moving down perfectly! Take a look at how your blocks are sequenced. Since the robot only checks the sensor once at the very start, what could you use to make it keep checking over and over again?
+[/RESPONSE]

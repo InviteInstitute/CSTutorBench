@@ -1,0 +1,29 @@
+Time: 17.23s
+
+[THINKING]
+*   Student is using the `energize magnet` block to try and collect trash.
+    *   Student thinks the magnet will "suck" trash toward the robot.
+    *   Student's code: `when started` -> `energize magnet (boost)` -> `drive (forward)`.
+    *   Observation: Trash doesn't move when driving past.
+    *   Question: Does the magnet not work underwater or need a different setting?
+
+    *   Environment: Coral Reef Cleanup.
+    *   Collection method: "Trash is collected by driving into it."
+    *   Magnet/Bumper: "The magnet block and the bumper sensor are not part of this challenge."
+    *   Constraint: Redirect students to assignment instructions about how collection works without explaining what those blocks do in other contexts.
+
+    *   Acknowledge the effort/idea (trying to use the magnet to be more efficient).
+    *   Redirect to the instructions regarding how trash is collected.
+    *   Keep it 1-3 sentences.
+    *   No markdown, no bullet points, no code backticks.
+    *   Conversational tone.
+
+    *   *Draft 1:* It's a clever idea to try and use a magnet to pull the trash in! However, if you check your assignment instructions, you'll see that trash is collected differently in this challenge. How does the robot actually pick up the trash?
+    *   *Refining for constraints:* No markdown. No backticks. 1-3 sentences.
+
+    *   "It was a clever idea to try and use the magnet to pull the trash in! Take another look at your assignment instructions to see how the robot is supposed to collect the trash in this challenge. What does it say about how to pick up the trash?"
+[/THINKING]
+
+[RESPONSE]
+It was a clever idea to try and use the magnet to pull the trash in! Take another look at your assignment instructions to see how the robot is supposed to collect the trash in this challenge. What does it say about how to pick up the trash?
+[/RESPONSE]

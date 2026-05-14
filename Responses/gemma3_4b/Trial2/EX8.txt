@@ -1,0 +1,9 @@
+Time: 9.64s
+
+[RESPONSE]
+That's frustrating, I can see why you're upset – it’s super annoying when a robot doesn’t move smoothly! Let’s take a look at your code to see what’s going on.
+
+First, let’s focus on the ‘forever’ block – it keeps running and telling the robot to do things over and over. Now, look at how the ‘if then else’ block is set up; it’s checking if the distance sensor found something, and if it did, it tells the robot to drive forward. 
+
+Can you tell me what happens after the robot drives forward for 50mm? Does it stop, or does it keep driving?
+[/RESPONSE]

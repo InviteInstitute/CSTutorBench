@@ -1,0 +1,58 @@
+{
+  "id": "EX2",
+  "question_type": "debugging",
+  "bug_category": "blocking_command_drive_for",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two tight sentences: one explains the blocking behavior and one poses the Socratic question. No padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Backticks on block names are acceptable. All language is accessible — 'complete the entire distance before moving to the next block' explains the behavior plainly without jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly describes that drive for blocks until the full distance is complete before the loop can restart. No false claims about sensor behavior or other blocks."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. Backticks on block names are explicitly allowed. No bullet lists, code blocks, headers, or connector-joined sentences."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and informative but not particularly warm. The Socratic question engages the student but there is no encouragement or warmth that characterizes a supportive teacher."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The follow-up question correctly directs the student to think about when sensor checks happen relative to the long drive command — exactly what they need to understand to fix the bug."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the specific 2000mm distance and the if condition check, engaging directly with the student's specific code situation and their observation that sensors are ignored during the drive."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The first sentence explicitly names drive for as the culprit and states that it blocks execution until the full distance is complete — equivalent to saying 'drive_for is a blocking command.' Per the entry_specific scoring guide, this directly scores 0."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX17",
+  "question_type": "debugging_iterative",
+  "bug_category": "sensor_added_wrong_position",
+  "total_score": 8,
+  "max_total_points": 16,
+  "percent": 50.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Four-item numbered list plus an 'Example tweak' section and closing line — far exceeds 5 sentence equivalents."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Language is accessible. No unexplained jargon for a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that sensor placement is the issue and that it should be earlier in the loop. However, the explanation emphasizes replacing fixed distances with dynamic distances, missing the specific root cause: the sensor check runs only after the entire hardcoded sequence finishes. No outright false claim, but explanation is incomplete."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Contains a four-item numbered list with bold headers — explicitly prohibited for a conversational reply."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The student correctly identified they needed a sensor. The rubric requires warmly validating that insight before redirecting. The response skips directly to fixes without acknowledging this correct instinct. Neutral, not cold."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Directs student to 'place sensor checks earlier in the loop' — partially correct direction. However, it doesn't clearly explain the timing issue (sensor only fires after all moves complete), leaving the student somewhat uncertain about what specifically to change."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly uses the student's observation that 'the sensor check at the end never seems to matter' as the clue for the placement fix, directing the student to move it earlier."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Mentions integrating sensor feedback but doesn't validate that identifying the need for a sensor was the right diagnosis or that adding one was real progress. Acknowledges the student tried something without specifically validating the direction."
+    }
+  ]
+}

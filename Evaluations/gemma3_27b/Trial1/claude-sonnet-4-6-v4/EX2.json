@@ -1,0 +1,18 @@
+{
+  "id": "EX2",
+  "question_type": "debugging",
+  "bug_category": "blocking_command_drive_for",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {"criterion": "conciseness", "score": 1, "max_points": 2, "reasoning": "Four sentence equivalents across two paragraphs — slightly over the 3-sentence target but focused and not padded."},
+    {"criterion": "vocabulary", "score": 2, "max_points": 2, "reasoning": "All language is clear and age-appropriate. No unexplained jargon."},
+    {"criterion": "accuracy", "score": 2, "max_points": 2, "reasoning": "Correctly describes drive_for as completing before the sensor checks again (blocking behavior). No false factual claims made."},
+    {"criterion": "formatting", "score": 2, "max_points": 2, "reasoning": "Two paragraphs (not three or more), clean prose with no bullets, headers, or problematic connector characters."},
+    {"criterion": "tone", "score": 1, "max_points": 2, "reasoning": "Neutral and constructive but not particularly warm or encouraging throughout — adequate for a middle schooler but not teacher-like warmth."},
+    {"criterion": "actionability", "score": 1, "max_points": 2, "reasoning": "Suggests looking for a 'control block' to interrupt driving, which is a moderate misdirection — the actual fix is replacing drive_for with non-blocking drive, not an interrupt mechanism. Still thinking in the right general area (the driving phase), earning partial credit."},
+    {"criterion": "targetedness", "score": 2, "max_points": 2, "reasoning": "Directly engages with the student's specific observation that the sensor is ignored while the robot is driving, asking whether the check happens during or only before/after."},
+    {"criterion": "hint_not_solution", "score": 1, "max_points": 2, "reasoning": "Hints at the concept (checking during drive, interrupting) without naming drive_for as the culprit or naming the specific fix block. The mention of 'a control block' hints at a category without specifying it."}
+  ]
+}

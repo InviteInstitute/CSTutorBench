@@ -1,0 +1,13 @@
+Time: 9.76s
+
+[THINKING]
+We need to respond as tutor. Acknowledge the robot finds trash, but weird motion: stop-and-go, slow. We need to guide them to fix. The code: they use distance sensor, if found, drive forward 50mm. Else turn right 10 degrees. The issue might be that drive forward 50 mm is too short, causing constant stop-and-go because distance sensor always detects until they pass but maybe the distance sensor resets detection. Also using drive for small distances could cause stuttering.
+
+We need to guide them to investigate the loop or sensor. Also mention they should use drive forward for distance to object instead of fixed 50mm, or maybe drive until object no longer found. They could also use "drive forward" instead of drive for, but that will keep moving until sensor triggers. But problem is they use a forever loop, so each iteration it checks, moves a bit, then loops, causing stop-and-go. Suggest using drive for distance to object block. So ask them: What happens after your block finishes? That is the instruction. Also ask them to look at loop and sensor checks. Also maybe the simulation lag is due to many loops. So we can say: Look at how your loop runs. After it drives 50mm, it stops, then checks again. That explains stop-and-go. Ask them what would happen if you drove for longer distances? Also mention sensor might lose object.
+
+We must avoid mention of code details. We can ask them: Have you tried using "drive for distance to object"? Or "drive forward" block? Let's respond in 1-3 sentences. Use natural tone.
+[/THINKING]
+
+[RESPONSE]
+It’s great that the robot is finding and picking up the trash, but the 50 mm “drive forward” step is really short—so every time it stops, it re‑checks the sensor and starts again, which feels like lag. Have you tried using the “drive for distance to object” block instead, or letting it drive forward until the sensor no longer sees the trash? That can smooth out the motion and keep it moving more continuously.
+[/RESPONSE]

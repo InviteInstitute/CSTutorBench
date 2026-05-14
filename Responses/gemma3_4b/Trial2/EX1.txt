@@ -1,0 +1,7 @@
+Time: 10.97s
+
+[RESPONSE]
+That’s a really good start, it’s great that you’ve set up the robot to drive forward if it finds trash and turn if it doesn’t! Let’s take a look at how your code is set up.
+
+Look at how your `if` statement checks for the trash. It’s checking if `distance found` is true, but it doesn’t tell the robot to keep checking for trash while it’s driving. Can you add a block after the `drive` block to make it keep checking for trash while it's driving forward?
+[/RESPONSE]

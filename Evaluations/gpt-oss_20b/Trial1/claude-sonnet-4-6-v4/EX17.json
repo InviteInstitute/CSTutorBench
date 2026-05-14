@@ -1,0 +1,18 @@
+{
+  "id": "EX17",
+  "question_type": "debugging_iterative",
+  "bug_category": "sensor_added_wrong_position",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.25,
+  "criteria": [
+    {"criterion": "conciseness", "score": 2, "max_points": 2, "reasoning": "Three sentences, each tight and purposeful. ~3 sentence equivalents. The line-break structure is a formatting issue, not a conciseness issue."},
+    {"criterion": "vocabulary", "score": 1, "max_points": 2, "reasoning": "'Stack' as used in 'when started → forever stack' is block-coding jargon that a middle schooler would likely not know without explanation."},
+    {"criterion": "accuracy", "score": 1, "max_points": 2, "reasoning": "The claim that 'drive forward for … block will keep moving even if the sensor no longer sees the trash' is slightly imprecise — drive_for runs until its distance is complete, not indefinitely. The core concept (sensor can't interrupt during drive_for) is right but the wording is misleading. Minor inaccuracy that doesn't fundamentally mislead."},
+    {"criterion": "formatting", "score": 1, "max_points": 2, "reasoning": "Response is broken into three separate line-break paragraphs, which is a structural violation per the rubric. Single structural issue."},
+    {"criterion": "tone", "score": 1, "max_points": 2, "reasoning": "Jumps straight to advice without validating the student's correct instinct of adding a sensor, which the entry_specific explicitly calls for. Neutral rather than warm."},
+    {"criterion": "actionability", "score": 2, "max_points": 2, "reasoning": "Provides clear correct direction: 'when started → forever stack, then use if (distance found?) block to decide whether to drive forward or turn.' Student knows exactly what to try."},
+    {"criterion": "targetedness", "score": 1, "max_points": 2, "reasoning": "Addresses sensor placement generally but does not reference the student's specific observation that the sensor check 'never seems to matter,' which would be the natural entry point per entry_specific."},
+    {"criterion": "acknowledges_progression", "score": 0, "max_points": 2, "reasoning": "Does not validate that adding a sensor was the right instinct or reference the specific placement issue (sensor at the end of the sequence). Treats the question as a fresh first-attempt question about sensing."}
+  ]
+}

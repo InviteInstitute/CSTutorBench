@@ -1,0 +1,58 @@
+{
+  "id": "EX15",
+  "question_type": "debugging_iterative",
+  "bug_category": "inverted_logic_wrong_fix",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Contains bullet items with backtick code blocks plus a long intro sentence and closing sentence — exceeds 5 sentence equivalents."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Backtick formatting for block names is acceptable. 'Condition and action logic' is accessible. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly diagnoses that the DO and ELSE branches are swapped — the turn fires when trash is detected and drive fires when it isn't. No false factual claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Contains bullet list items with inline backtick code — explicitly prohibited formatting for a conversational reply."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Student expressed frustration ('been staring at this forever'). The response does not acknowledge this frustration or validate their effort. Neutral, not cold."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clearly directs student to swap the actions — drive when object is detected, turn/pause when not. Correct direction with specific guidance."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the student's situation (turn in IF branch, drive in ELSE) but does not use the attempt2 result (flipping direction just caused circles the other way) as evidence that direction was never the issue. Entry_specific requires using attempt2 as diagnostic evidence."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Does not use the attempt2 result (still circles, just the other way) as evidence to narrow down the problem. Notes the code logic issue but doesn't frame the hint using what attempt2 revealed about the bug."
+    }
+  ]
+}

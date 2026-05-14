@@ -1,0 +1,27 @@
+Time: 18.48s
+
+[THINKING]
+First, the student is describing an issue where their robot stops spinning after turning to 90 degrees in the else statement. They're trying to make the robot spin continuously to scan for trash if it doesn't see any trash.
+
+Looking at the code, they have a forever loop that checks if an object is found. If yes, it drives forward. If not, it uses the "turn to heading 90 degrees" block. The problem is that "turn to heading" moves the robot to a specific heading and stops when it reaches it, which is why it freezes.
+
+My role is to guide the student without directly stating the fix. I should name the area to investigate, like the behavior of the turn block, and ask a question that leads them to the solution.
+
+The core issue is that "turn to heading" is a block that moves to a specific angle and stops, whereas the student probably needs continuous turning. In the reference table, "turn" is for continuous turning, and "turn to heading" is for moving to a specific angle.
+
+I need to redirect them to use the correct block for continuous spinning. But I should ask a question: "What happens after the robot reaches the 90 degree heading?"
+
+Also, acknowledge what they've done: They're trying to scan by turning, and they used the turn to heading block, which is a good start but not sufficient.
+
+Finally, keep the response to 1-3 sentences, conversational, and in plain language.
+
+Response structure:
+- Acknowledge their attempt.
+- Point out the issue with the turn block.
+- Ask a question to guide them to the solution.
+
+[/THINKING]
+
+[RESPONSE]
+It sounds like you're trying to make the robot spin continuously to scan for trash, but the "turn to heading" block only turns to a specific angle and then stops. What happens after the robot reaches the 90-degree heading?
+[/RESPONSE]

@@ -1,0 +1,18 @@
+Time: 18.48s
+
+[THINKING]
+Hmm, the student is struggling with their Coral Reef Cleanup project in VEX VR. They added a distance sensor but it still isn't helping their robot collect trash effectively. This is a common issue for beginners in block-based coding because they're trying to fix the problem too quickly without understanding how sensors work in programming.
+
+The key issue here is that the student's code only checks the sensor once at the very end. Programming logic requires continuous monitoring, not one-time checks. The robot needs to constantly check its surroundings while moving, not just at the conclusion of its path.
+
+I should explain this in simple terms without using technical jargon. The student needs to understand that sensors should be checked repeatedly throughout movement, not just at specific moments. I'll use the concept of "forever loops" since that's the most straightforward way to demonstrate continuous checking.
+
+The student seems a bit frustrated because their sensor addition didn't immediately solve their problem. This is a great teaching moment about how programming logic works - sometimes you need to change your approach rather than just adding more blocks. I'll acknowledge their effort while guiding them toward the correct solution path.
+
+I'll keep my response simple and conversational, focusing on why continuous checking works better than one-time checks. The middle schooler might not grasp recursion or while loops yet, so I'll stick to basic concepts about checking things repeatedly during movement.
+
+[/THINKING]
+
+[RESPONSE]
+Hey, I see you're trying to use the distance sensor to help collect trash! That's a good idea. But let's think about how sensors work. The robot needs to check for trash continuously while moving, not just at the end. Try adding the sensor check inside a "forever" loop so the robot keeps checking as it moves.
+[/RESPONSE]

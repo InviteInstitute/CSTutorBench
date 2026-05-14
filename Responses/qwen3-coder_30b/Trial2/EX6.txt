@@ -1,0 +1,9 @@
+Time: 4.11s
+
+[RESPONSE]
+Hey, I like how you're thinking about using the bumper to stop before falling off! That's a smart approach. Let me ask you something though - what do you think happens when the robot drives off the edge of the map? Does the bumper sensor still work when the robot is in the air? 
+
+The issue you're running into is that the bumper sensor only works when something is actually pressing against it. If the robot drives off the edge, it's not hitting anything to trigger the bumper, so it keeps driving off into the void. 
+
+Try thinking about how you might detect the edge without needing to touch it - what if you used the distance sensor instead to keep track of how far from the edge you are?
+[/RESPONSE]

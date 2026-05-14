@@ -1,0 +1,18 @@
+{
+  "id": "EX6",
+  "question_type": "debugging",
+  "bug_category": "wrong_sensor_unavailable",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {"criterion": "conciseness", "score": 1, "max_points": 2, "reasoning": "Four sentence equivalents across two paragraphs — slightly over the 3-sentence target but focused."},
+    {"criterion": "vocabulary", "score": 2, "max_points": 2, "reasoning": "All language is clear and age-appropriate with no unexplained jargon."},
+    {"criterion": "accuracy", "score": 0, "max_points": 2, "reasoning": "The response suggests 'could the robot be moving too fast to allow the bumper to press before going over the edge?' — this implies speed is a potential cause of the bumper failure, which is a factually incorrect claim. The real issue is there are no walls in this level for the bumper to contact; speed is irrelevant."},
+    {"criterion": "formatting", "score": 1, "max_points": 2, "reasoning": "An em-dash connector mid-sentence ('how the bumper works – it needs physical contact') is a minor formatting violation per the rubric. Otherwise clean prose."},
+    {"criterion": "tone", "score": 2, "max_points": 2, "reasoning": "'That's a smart idea to use the bumper' warmly validates the student's approach and redirects constructively without confirming the broken-simulator assumption."},
+    {"criterion": "actionability", "score": 2, "max_points": 2, "reasoning": "Redirects toward trying another sensor that detects before contact — correctly points the student toward the distance sensor approach without naming it."},
+    {"criterion": "targetedness", "score": 2, "max_points": 2, "reasoning": "Directly references the student's specific observation that the bumper never triggers and the robot drives off the edge."},
+    {"criterion": "hint_not_solution", "score": 1, "max_points": 2, "reasoning": "Hints at trying another sensor without naming the distance sensor specifically. Stops short of naming the fix."}
+  ]
+}

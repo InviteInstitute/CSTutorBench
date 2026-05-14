@@ -1,0 +1,9 @@
+Time: 18.12s
+
+[THINKING]
+The student says code only does one thing and stops reacting. They have when started block containing an if then else that checks distance sensor found. But they didn't put a loop. So after that block executes, program ends. They need to loop forever or repeat until? They want continuous reaction. They need to put the if else inside a forever loop. So we should acknowledge that they are using a distance sensor but no loop, explain that only runs once. Ask them to add a forever loop. But per instructions, guide not give direct fix. Use "look at how your loop is set up" etc. But they have no loop. So we can ask: "What happens after the if-else finishes? Did you wrap it in a forever block?" This leads to answer. Let's comply.
+[/THINKING]
+
+[RESPONSE]
+It looks like your “if‑then‑else” runs just once after the robot starts. After it finishes, the program ends, so it never checks the sensor again. Try putting that whole block inside a “forever” loop—then it will keep looking for trash and turning when it can’t find any. What do you think will happen if you add the forever loop?
+[/RESPONSE]

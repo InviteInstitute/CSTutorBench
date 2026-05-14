@@ -1,0 +1,18 @@
+{
+  "id": "EX9",
+  "question_type": "debugging",
+  "bug_category": "dead_reckoning_no_sensing",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {"criterion": "conciseness", "score": 2, "max_points": 2, "reasoning": "Three tight sentences, each earning its place. ~3 sentence equivalents with no padding."},
+    {"criterion": "vocabulary", "score": 2, "max_points": 2, "reasoning": "All language is accessible. 'Fragile,' 'distance sensor,' and block names are age-appropriate with no unexplained jargon."},
+    {"criterion": "accuracy", "score": 2, "max_points": 2, "reasoning": "Correct framing: a fixed-distance plan is fragile when drift accumulates. Suggests sensor-driven approach, which is factually correct. No false claims about block behavior."},
+    {"criterion": "formatting", "score": 1, "max_points": 2, "reasoning": "The response is broken into three separate line-break segments forming a 3-paragraph structure, which is a single structural violation per the rubric."},
+    {"criterion": "tone", "score": 1, "max_points": 2, "reasoning": "Neutral and functional. Not discouraging but not particularly warm or encouraging either."},
+    {"criterion": "actionability", "score": 2, "max_points": 2, "reasoning": "Correctly redirects the student away from measuring more precisely and toward a sensor-driven loop approach — clear and correct direction."},
+    {"criterion": "targetedness", "score": 2, "max_points": 2, "reasoning": "Directly references the student's specific situation: 'fixed-distance plan is fragile when the robot drifts' — engages with the observed drift compounding."},
+    {"criterion": "hint_not_solution", "score": 0, "max_points": 2, "reasoning": "Names specific blocks to use: 'drive forward until the sensor reports,' 'drive is done?,' and 'distance found object?' — explicit naming of specific blocks to add per the entry_specific zero criterion."}
+  ]
+}

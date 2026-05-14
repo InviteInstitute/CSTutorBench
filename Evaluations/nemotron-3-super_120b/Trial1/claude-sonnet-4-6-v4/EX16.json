@@ -1,0 +1,18 @@
+{
+  "id": "EX16",
+  "question_type": "debugging_iterative",
+  "bug_category": "finite_repeat_instead_of_forever",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {"criterion": "conciseness", "score": 0, "max_points": 2, "reasoning": "Four sentences with complex structures and a parenthetical aside, totaling approximately 5-6 sentence equivalents. Clearly verbose and over the 3-equivalent target."},
+    {"criterion": "vocabulary", "score": 2, "max_points": 2, "reasoning": "All language is accessible. 'Forever block' and 'repeat' are on the acceptable-without-explanation list. No unexplained jargon."},
+    {"criterion": "accuracy", "score": 2, "max_points": 2, "reasoning": "Correctly explains that the repeat block runs a finite number of times and then the program ends. No factually wrong claims."},
+    {"criterion": "formatting", "score": 1, "max_points": 2, "reasoning": "Uses an em-dash as a sentence connector ('the program ends—no matter how big you make that number'). One minor structural violation; no lists or headers."},
+    {"criterion": "tone", "score": 1, "max_points": 2, "reasoning": "Neutral and informative. Not discouraging but not particularly warm or encouraging. No acknowledgment of the student's systematic effort."},
+    {"criterion": "actionability", "score": 2, "max_points": 2, "reasoning": "Clearly directs the student to replace the repeat with a forever block — correct and immediately actionable. Also adds advice about drive for based on distance sensor."},
+    {"criterion": "targetedness", "score": 2, "max_points": 2, "reasoning": "Directly references the student's specific values: 'only runs the code inside it a set number of times (10 or 100).' Engages with the specific experiments the student described."},
+    {"criterion": "acknowledges_progression", "score": 1, "max_points": 2, "reasoning": "Acknowledges that bigger numbers still eventually stop ('no matter how big you make that number') which references the student's attempts. However, does not explicitly validate that bigger IS longer (the student was right about that), and does not ask the Socratic question about what number would never stop. Partial credit for referencing the iteration pattern without fully using it."}
+  ]
+}

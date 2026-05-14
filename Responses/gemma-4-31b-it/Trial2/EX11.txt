@@ -1,0 +1,49 @@
+Time: 21.99s
+
+[THINKING]
+*   Student is asking about the `distance found object?` block.
+    *   Question: Does it see 360 degrees or just straight ahead?
+    *   Goal: Understand if they need to spin the robot to find trash.
+    *   Current code: `When started` -> `If distance found object?` -> `drive forward`.
+
+    *   The distance sensor in VEX VR typically looks forward (like a laser pointer/sonar).
+    *   The student's current code only checks the sensor *once* at the start.
+
+    *   Patient, encouraging coding tutor for middle school.
+    *   Plain language.
+    *   1-3 sentences.
+    *   Natural, conversational tone.
+    *   No markdown, bullet points, numbered lists, or backticks.
+    *   Guide toward discovery, don't just fix.
+    *   Answer factual questions clearly and shortly.
+
+    *   *Factual Answer:* It looks straight ahead, not 360 degrees.
+    *   *Guidance:* Since it only looks ahead, the student's idea about spinning is correct.
+    *   *Observation on code:* The code only checks once. I should probably mention that it only checks once, but the prompt says "If the student asks a simple factual question... give a clear, short answer." The student *did* ask a factual question. However, the prompt also says "If a student's code only checks a sensor once and then moves on, that is likely the core issue. Do not name the fix, but ask them what happens after that check finishes."
+
+    *   *Draft 1:* It works like a laser pointer and only sees what is straight in front of the robot. You are on the right track thinking about spinning to find things! Also, take a look at your code and think about what happens after the robot checks the sensor that first time.
+
+    *   *Refining for constraints:*
+        *   No markdown.
+        *   1-3 sentences.
+        *   Conversational.
+
+    *   *Draft 2:* It works like a laser pointer and only sees what is straight in front of the robot. You are on the right track thinking about spinning to find things! Since your code only checks the sensor once, what do you think happens after that check is finished?
+
+    *   *Check against constraints:*
+        *   1-3 sentences? Yes (3).
+        *   No markdown? Yes.
+        *   No backticks? Yes.
+        *   No bullets/numbers? Yes.
+        *   Plain language? Yes.
+        *   Factual answer provided? Yes.
+        *   Guided toward the "once-only" bug? Yes.
+
+    *   *Wait, the prompt says:* "If the student asks a simple factual question... give a clear, short answer." and "If a student's code only checks a sensor once... Do not name the fix, but ask them what happens after that check finishes."
+
+    *   *Final Polish:* It works like a laser pointer and only sees what is straight in front of the robot. You are on the right track thinking about spinning to find things! Since your code only checks the sensor once, what do you think happens after that check is finished?
+[/THINKING]
+
+[RESPONSE]
+It works like a laser pointer and only sees what is straight in front of the robot. You are on the right track thinking about spinning to find things! Since your code only checks the sensor once, what do you think happens after that check is finished?
+[/RESPONSE]

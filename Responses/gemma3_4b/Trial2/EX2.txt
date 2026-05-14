@@ -1,0 +1,7 @@
+Time: 8.37s
+
+[RESPONSE]
+That’s a really good observation – it’s frustrating when the robot drives off the edge! It looks like your code is checking for the sensor, but it’s not pausing or changing direction when the sensor isn’t triggered. Let's take a look at how your ‘forever’ loop is set up.
+
+Can you tell me what happens after the code checks if the distance sensor found an object? What does the code do if the sensor *doesn't* find an object?
+[/RESPONSE]

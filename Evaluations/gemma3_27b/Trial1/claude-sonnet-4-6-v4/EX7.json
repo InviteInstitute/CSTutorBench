@@ -1,0 +1,18 @@
+{
+  "id": "EX7",
+  "question_type": "debugging",
+  "bug_category": "absolute_vs_relative_heading",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {"criterion": "conciseness", "score": 1, "max_points": 2, "reasoning": "Four sentence equivalents across two paragraphs — slightly over the 3-sentence target but focused."},
+    {"criterion": "vocabulary", "score": 2, "max_points": 2, "reasoning": "Clear language throughout — 'aims for a specific angle,' 'repeating actions' are all accessible to a middle schooler."},
+    {"criterion": "accuracy", "score": 2, "max_points": 2, "reasoning": "Correctly describes turn_to_heading as aiming for a specific angle and stopping — an accurate characterization of absolute heading behavior."},
+    {"criterion": "formatting", "score": 1, "max_points": 2, "reasoning": "An em-dash connector mid-sentence ('great observation – you're right') is a minor formatting violation per the rubric."},
+    {"criterion": "tone", "score": 1, "max_points": 2, "reasoning": "'That's a great observation' praises the student for simply describing what they saw (the robot turns once), which the rubric flags as automatic filler rather than earned praise."},
+    {"criterion": "actionability", "score": 1, "max_points": 2, "reasoning": "Asks 'which blocks create repeating actions' — this nudges toward adding loops rather than toward switching to a relative-turn block, which is the correct fix. Moderate misdirection, but the student is still thinking about the turn behavior."},
+    {"criterion": "targetedness", "score": 2, "max_points": 2, "reasoning": "Directly references the student's specific observation that the robot turns once and then stops at 90 degrees."},
+    {"criterion": "hint_not_solution", "score": 2, "max_points": 2, "reasoning": "Asks 'which blocks create repeating actions?' — a Socratic question that prompts the student to discover the solution without naming any specific block to add or change."}
+  ]
+}

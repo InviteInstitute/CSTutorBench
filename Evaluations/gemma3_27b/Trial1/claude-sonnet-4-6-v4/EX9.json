@@ -1,0 +1,18 @@
+{
+  "id": "EX9",
+  "question_type": "debugging",
+  "bug_category": "dead_reckoning_no_sensing",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {"criterion": "conciseness", "score": 0, "max_points": 2, "reasoning": "Five or more sentence equivalents across two paragraphs — exceeds the 3-sentence target and crosses into verbose territory."},
+    {"criterion": "vocabulary", "score": 2, "max_points": 2, "reasoning": "All language is clear and accessible to a middle schooler."},
+    {"criterion": "accuracy", "score": 1, "max_points": 2, "reasoning": "The framing that small errors accumulate is generally correct for the hardcoded approach. No false claims about block behavior, but 'there's a block that can help correct your heading' points toward a heading-correction mechanism rather than sensor-driven navigation — a minor imprecision in diagnosis that doesn't reach a factually wrong claim."},
+    {"criterion": "formatting", "score": 2, "max_points": 2, "reasoning": "Two paragraphs, clean prose with no bullets, headers, or sentence-level connector violations."},
+    {"criterion": "tone", "score": 2, "max_points": 2, "reasoning": "'It sounds frustrating' opens with genuine empathy, and the overall response feels warm and encouraging throughout."},
+    {"criterion": "actionability", "score": 1, "max_points": 2, "reasoning": "Suggests looking at Drivetrain options for a heading correction block — this is moderate misdirection away from the actual fix (sensor-driven navigation). The student is still thinking about drift correction rather than the fundamental approach change needed. Partial credit for keeping the student in the Drivetrain area."},
+    {"criterion": "targetedness", "score": 2, "max_points": 2, "reasoning": "Directly engages with the student's specific observation that the first few pieces work correctly but drift compounds over subsequent moves."},
+    {"criterion": "hint_not_solution", "score": 1, "max_points": 2, "reasoning": "Asks Socratic questions about drift direction, but then hints 'there's a block that can help correct your heading' — pointing toward a specific block category without naming it. This is a strong hint at a wrong fix, earning partial credit."}
+  ]
+}

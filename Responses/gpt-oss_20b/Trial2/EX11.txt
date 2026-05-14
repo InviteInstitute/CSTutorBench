@@ -1,0 +1,15 @@
+Time: 6.49s
+
+[THINKING]
+We need to respond in plain language, 1-3 sentences, encouraging. Recognize student's question: "Does this sensor see everything around the robot like a 360-degree radar? Or does it only look straight ahead like a laser pointer? I want to know if I need to make the robot spin to find things or if it just knows where they are automatically."
+
+We should explain that distance sensor looks straight ahead, like a laser pointer, not 360. So to find things you must turn. Also note that 'distance found object' checks if any object within range directly ahead. We should suggest spinning. Ask a question: what is the best strategy? We must avoid giving code fix. Use "look at how your robot currently moves" etc.
+
+We also see code: they use 'distance found object' condition, then drive forward block. So we should give guidance: The sensor only looks forward; you need to turn. Also maybe ask: "What happens after the if condition finishes?" Provide guidance.
+
+Let's produce 1-3 sentences.
+[/THINKING]
+
+[RESPONSE]
+The distance sensor only looks straight ahead, like a laser pointer, not all around the robot. So you’ll need to turn the robot to scan for trash. Try adding a turn block after the if statement—what do you think the robot should do while it’s turning?
+[/RESPONSE]

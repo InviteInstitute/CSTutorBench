@@ -1,0 +1,7 @@
+Time: 10.09s
+
+[RESPONSE]
+That’s a really good observation! The “turn” block doesn’t automatically turn more just because you change the number. The turn block rotates the robot based on the angle you specify, and it rotates until that angle is reached. 
+
+Think of it like spinning a circle – if you tell it to spin half a circle, it will spin half a circle, no matter how fast you spin it.  Do you want to try changing the angle to a smaller number, like 90 degrees, and see if that’s what you’re looking for?
+[/RESPONSE]

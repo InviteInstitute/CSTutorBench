@@ -1,0 +1,5 @@
+Time: 3.77s
+
+[RESPONSE]
+Hey, you're really close! I can see you're trying to make the robot drive when it sees trash and turn when it doesn't. The issue is that you're using the wrong sensor check. Look at what happens when the robot drives forward - does it keep checking if it found trash? What happens after it drives for a bit? That's the key to fixing it. Try thinking about what the robot should do after it moves, and how that affects the next check.
+[/RESPONSE]

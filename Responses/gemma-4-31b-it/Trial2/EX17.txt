@@ -1,0 +1,28 @@
+Time: 14.74s
+
+[THINKING]
+*   Student is working on Coral Reef Cleanup.
+    *   Goal: Collect trash by driving into it.
+    *   Problem: Robot "drifts" (misses trash), and the sensor check at the end doesn't seem to work.
+    *   Attempt 1: A sequence of `drive for` and `turn for` blocks.
+    *   Attempt 2: Same sequence, but added an `if then` block at the very end checking `distance found object?` and then `drive`.
+
+    *   The student is using a linear sequence of blocks.
+    *   The sensor check happens *once* at the very end of the program.
+    *   The robot drives a fixed path regardless of where the trash is.
+    *   The `if then` block only runs once after all the driving is done. If no object is found at that exact millisecond, it does nothing.
+
+    *   Acknowledge effort: They tried adding a sensor to fix the drifting.
+    *   Guide toward the problem: The sensor check is at the end.
+    *   Ask a leading question: What happens after that check finishes? Or, does the robot check for trash while it's moving?
+    *   Constraint check: 1-3 sentences, plain language, no markdown, no code backticks, no bullet points.
+
+    *   *Draft 1:* It's great that you tried adding a sensor to help the robot find trash! Right now, your robot only checks the sensor once at the very end of its path. Do you think the robot should be checking for trash while it is driving or only after it finishes all its moves?
+    *   *Refining for constraints:* No markdown. No backticks. Natural tone.
+
+    *   "It is great that you tried adding a sensor to help the robot find trash! Right now, your robot only checks the sensor once at the very end of its path. Do you think the robot should be checking for trash while it is driving or only after it finishes all its moves?"
+[/THINKING]
+
+[RESPONSE]
+It is great that you tried adding a sensor to help the robot find trash! Right now, your robot only checks the sensor once at the very end of its path. Do you think the robot should be checking for trash while it is driving or only after it finishes all its moves?
+[/RESPONSE]

@@ -1,0 +1,9 @@
+Time: 4.83s
+
+[RESPONSE]
+Hey, I can see what's happening here! You're on the right track by using the distance sensor to find trash, but there's a small but important issue. When you use the "drive for" block, it moves the robot a set distance and then stops, but it doesn't keep checking if it's found the trash while it's moving. 
+
+Look at your code - when the robot drives forward for 2000mm, it doesn't check if it found the trash during that drive. It just keeps going the full distance even if it misses the trash. What happens if you try to check if the robot found the trash while it's driving? 
+
+Also, you're using a very long distance of 2000mm - that's almost the size of the whole arena! That's probably why it's driving off the edge. What do you think would be a better distance to use?
+[/RESPONSE]

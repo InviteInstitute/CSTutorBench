@@ -1,0 +1,18 @@
+Time: 16.77s
+
+[THINKING]
+Okay, the student is reporting an issue where their robot behaves incorrectly when it detects trash. They mentioned it stops and spins instead of driving forward. Let me look at their code first. 
+
+Hmm, the structure starts with a "forever" loop, which is correct for continuous checking. Inside, they have an "if then else" block. The condition checks if an object is found using the distance sensor. If true, it turns right (spinning), else it drives forward. That explains the behavior—when trash is detected, it turns instead of driving. 
+
+Wait, the problem is the logic is reversed. They intended to drive forward when trash is found, but their code turns right in that case. The else part should be the action to take when no trash is found, which is driving forward. But in their code, the "DO" part for the condition (trash found) is turning right, which is wrong. 
+
+The student might have confused the condition with the action. They probably meant to drive forward when trash is found and turn when not found, but the code does the opposite. I should guide them to check the order of the actions inside the "if then else" block. 
+
+They might not realize that the condition's "DO" part is executed when the condition is true, so turning right only happens when trash is detected. By flipping the logic, they can fix the issue. Maybe ask them to verify which action should happen in each case.
+
+[/THINKING]
+
+[RESPONSE]
+I see the issue! In your code, the robot turns right when it finds trash and drives forward when it doesn’t find anything. That’s the opposite of what you want. Let's fix that by making sure the robot drives forward when it finds trash and turns when it doesn’t. What do you think should happen when the robot finds trash versus when it doesn’t?
+[/RESPONSE]

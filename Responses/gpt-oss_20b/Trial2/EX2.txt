@@ -1,0 +1,9 @@
+Time: 6.23s
+
+[THINKING]
+We must respond as tutor. Student's code uses distance sensor condition but uses drive for 2000 mm; after driving 2000 mm they stop and then loop again. Problem: they drive a long way before checking again because drive for blocks are synchronous? Actually "drive for" moves and stops, but sensor not checked until after finish. They need to drive forward continuously while checking sensor, or use drive for distance to object or loop inside. So ask about checking sensor during drive? Provide guidance: they can replace drive for with drive and then check if sensor still true? But can't use drive since continuous. Maybe use "drive" block inside loop and check sensor in repeat until? Ask about using "drive for distance to object" block? Encourage to use "drive for distance to object" or "while" loop. Let's ask question.
+[/THINKING]
+
+[RESPONSE]
+You’re on the right track with the sensor check, but the “drive for 2000 mm” block takes the robot straight ahead for a full 2000 mm before the loop repeats. Try using a continuous “drive” block so the sensor can be checked every cycle. How could you arrange the loop so the robot keeps checking the distance sensor while it’s still moving forward?
+[/RESPONSE]

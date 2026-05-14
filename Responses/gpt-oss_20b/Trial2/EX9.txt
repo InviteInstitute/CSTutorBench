@@ -1,0 +1,9 @@
+Time: 6.89s
+
+[THINKING]
+The student used fixed distances. We should point out they can use distance sensor to drive until object. Suggest loop: if found object then drive for distance to object else turn right. But they may ask if need to measure each. We should guide them: use distance sensor blocks, not fixed. Ask them what they could use to detect and drive. Also mention the drift issue: small errors accumulate. Ask what block could help? "What happens after the turn block?" Maybe we ask to think about loop. We'll comply: explain that need not measure each, use sensor in a loop. Ask them what block they could use to drive until object. Provide hint.
+[/THINKING]
+
+[RESPONSE]
+It’s really hard to keep adding exact distances because small errors add up, and that’s why you’re drifting. Think about letting the robot keep moving until the distance sensor says it’s close enough to a trash piece, then stop and turn. How could you set up a loop that keeps checking “distance found object?” before each drive‑for block? When that sensor says true, you can drive the exact distance to that object, and if it’s false you can turn right and keep looking. This way you only have to set the distance once for each drive‑for block, and the robot will adjust automatically for any drift.
+[/RESPONSE]

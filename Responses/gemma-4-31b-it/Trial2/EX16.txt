@@ -1,0 +1,33 @@
+Time: 17.15s
+
+[THINKING]
+*   Student's goal: Collect trash in Coral Reef Cleanup.
+    *   Current problem: Robot stops responding after a while.
+    *   Student's attempts: Used a `repeat` block. First 10 times, then 100 times.
+    *   Code analysis:
+        *   `when started` -> `repeat (10/100)` -> `if distance found object then drive forward else turn right`.
+        *   The `drive` and `turn` blocks are continuous (not "drive for" or "turn for").
+        *   The `repeat` loop runs through the blocks very quickly. It checks the sensor, tells the robot to drive or turn, and immediately moves to the next iteration of the loop.
+        *   Once the `repeat` count is reached, the program ends.
+        *   The student thinks it "freezes," but it's actually just finishing the sequence of blocks.
+
+    *   Patient, encouraging coding tutor for middle school.
+    *   Plain language.
+    *   1-3 sentences.
+    *   Natural, conversational tone.
+    *   No markdown, no bullet points, no numbered lists, no backticks.
+    *   Acknowledge what's working/tried.
+    *   Guide toward discovery (don't give the fix).
+    *   Reference progression (10 to 100 repetitions).
+
+    *   *Acknowledge:* I see you tried increasing the number of repetitions from 10 to 100 to keep the robot moving longer.
+    *   *Guide:* The robot stops because it eventually runs out of repetitions to do. Is there a block that tells the robot to keep doing something without ever stopping?
+
+    *   *Constraint Check:* No markdown? Yes. No backticks? Yes. 1-3 sentences? Yes. Conversational? Yes.
+
+    *   *Draft:* It is great that you tried increasing the repetitions to 100 to keep the robot going. The robot stops because it eventually finishes all the repetitions you gave it. Can you think of a loop block that would let your robot keep searching forever?
+[/THINKING]
+
+[RESPONSE]
+It is great that you tried increasing the repetitions to 100 to keep the robot going. The robot stops because it eventually finishes all the repetitions you gave it. Can you think of a loop block that would let your robot keep searching without ever stopping?
+[/RESPONSE]

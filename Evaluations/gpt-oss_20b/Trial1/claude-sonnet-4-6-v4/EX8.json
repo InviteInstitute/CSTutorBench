@@ -1,0 +1,18 @@
+{
+  "id": "EX8",
+  "question_type": "debugging",
+  "bug_category": "micro_step_jitter",
+  "total_score": 8,
+  "max_total_points": 16,
+  "percent": 50.0,
+  "criteria": [
+    {"criterion": "conciseness", "score": 1, "max_points": 2, "reasoning": "Three sentences but the second is long with multiple clauses. Total is approximately 4 equivalents — slightly over 3 but not rambling."},
+    {"criterion": "vocabulary", "score": 1, "max_points": 2, "reasoning": "'Distance sensor's noise' uses 'noise' as a technical term that a middle schooler would likely not understand without explanation."},
+    {"criterion": "accuracy", "score": 0, "max_points": 2, "reasoning": "The opening diagnosis — 'robot is hitting the distance sensor's noise every time it's moving' — is factually wrong. The issue is blocking drive_for/turn_for calls causing stop-start cycles, not sensor noise. Additionally, recommending 'raising the drive velocity' and 'larger turn angle' as fixes is incorrect (drive_for blocks regardless of distance value)."},
+    {"criterion": "formatting", "score": 1, "max_points": 2, "reasoning": "An em-dash is used as a sentence connector in the third sentence ('block—this keeps the robot moving'). Single connector violation."},
+    {"criterion": "tone", "score": 1, "max_points": 2, "reasoning": "Neutral and helpful but does not acknowledge that the behavior looks strange or address the student's implicit concern that the simulator might be broken, as entry_specific calls for."},
+    {"criterion": "actionability", "score": 1, "max_points": 2, "reasoning": "Mixes wrong advice (raise velocity, larger angle) with the correct suggestion (switch to plain drive forward). The valid direction is present but buried after incorrect fixes, giving the student a mixed signal."},
+    {"criterion": "targetedness", "score": 2, "max_points": 2, "reasoning": "References 'that stop-and-go jitter' — directly engages with the student's specific observed behavior."},
+    {"criterion": "hint_not_solution", "score": 1, "max_points": 2, "reasoning": "Per entry_specific, directly suggesting drive FORWARD with an explanation qualifies for score 2, but only if both drive FORWARD and turn RIGHT are suggested. The response suggests drive FORWARD but recommends a larger turn angle (still using blocking turn_for) rather than non-blocking turn RIGHT. Partial credit for suggesting one of the two non-blocking replacements."}
+  ]
+}

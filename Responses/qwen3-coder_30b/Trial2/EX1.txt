@@ -1,0 +1,9 @@
+Time: 19.21s
+
+[RESPONSE]
+Hey, I can see what you're trying to do there! You set up the check for trash and the actions to take, which is a good start. The problem is your robot only checks for trash once at the beginning and then does one action and stops. 
+
+Look at how your code is set up - it only runs the if/else check one time when the robot starts. What happens after that first check finishes? You need to make sure your robot keeps checking for trash over and over again so it can keep collecting. 
+
+Try adding a loop around your if/else block so it keeps checking and reacting to what it sees. Do you think you can figure out where to add that loop?
+[/RESPONSE]

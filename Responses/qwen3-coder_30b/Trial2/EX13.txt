@@ -1,0 +1,5 @@
+Time: 4.32s
+
+[RESPONSE]
+You're on the right track by using a loop to keep checking for trash, and I can see you're trying to make the robot keep looking for trash instead of just doing one thing. The issue is that your robot is stuck in the forever loop once it sees trash, so it never gets a chance to check if it's found trash again. Think about what happens after the robot drives forward — does it stop checking if there's more trash nearby? You need to make sure it keeps looking for trash after it moves. Try adding a way for the robot to go back to checking for trash after it moves.
+[/RESPONSE]

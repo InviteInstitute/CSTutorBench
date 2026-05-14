@@ -1,0 +1,7 @@
+Time: 69.65s
+
+[RESPONSE]
+That's a good idea to try and use the bumper to keep from falling off the edge! It sounds like you're right to question if it's working, though. Remember, this challenge asks us to collect trash by *driving into it*, and the instructions say the robot collects trash that way. The bumper and magnet aren’t used for collecting in this assignment. 
+
+Let’s set that aside for now and focus on keeping the robot in the arena. You’re using a “wait until” block with the bumper sensor, but the robot is driving forward the whole time. What do you think will happen after the “wait until” block finishes? Will the robot keep driving forward, or will it stop and do the next blocks?
+[/RESPONSE]

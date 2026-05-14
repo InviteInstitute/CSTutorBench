@@ -1,0 +1,7 @@
+Time: 64.61s
+
+[RESPONSE]
+I see you're trying to make the robot spin to find trash when it can't see any, and that's a great idea! It looks like you’re using the “turn to heading” block, which is meant to turn to a *specific* angle and then stop. 
+
+Since your robot is turning to 90 degrees and stopping, then immediately checking the sensor again, it isn’t able to complete a full scan. What would happen if you used a different block to make it turn continuously instead of to a specific heading?
+[/RESPONSE]

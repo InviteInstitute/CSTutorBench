@@ -1,0 +1,9 @@
+Time: 6.00s
+
+[RESPONSE]
+Hey, I like how you're experimenting with different numbers to see what happens! You're right that bigger numbers should make it turn more, but that's not what's happening here. 
+
+Look at the block you're using - it's called "turn to heading" and it's designed to turn the robot to a specific angle, not to keep turning. When you put 360 or 720 in there, it's still just turning to that angle and then stopping. 
+
+What you probably want is a different turn block that keeps spinning. Can you check if there's a "turn for" block or something similar that lets you turn a certain number of degrees and then keeps going? That's what you'd need to make it spin more than once.
+[/RESPONSE]

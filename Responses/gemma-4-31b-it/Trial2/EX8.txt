@@ -1,0 +1,36 @@
+Time: 18.84s
+
+[THINKING]
+*   Student's goal: Collect trash in Coral Reef Cleanup.
+    *   Current behavior: Robot works (finds and picks up trash) but moves "weirdly" (shakes, stop-and-go, lagging).
+    *   Code analysis:
+        *   `when started`
+        *   `forever` loop
+        *   `if distance found object?`
+            *   `drive for 50 mm` (This is a blocking block; it waits for the distance to be completed before moving to the next block).
+        *   `else`
+            *   `turn for 10 degrees` (This is also a blocking block).
+    *   The "stop-and-go" motion is caused by using `drive for` and `turn for` inside a `forever` loop. The robot moves a tiny bit, stops, checks the sensor, moves a tiny bit, stops, etc.
+
+    *   Patient and encouraging coding tutor.
+    *   Middle school student.
+    *   Plain language.
+    *   1-3 sentences.
+    *   Natural, conversational tone.
+    *   No markdown, bullet points, numbered lists, or backticks.
+    *   Guide toward discovery, don't give the fix directly.
+    *   Acknowledge what's working.
+
+    *   Acknowledge: The robot is successfully finding and picking up trash.
+    *   Guide: The "stop-and-go" feeling comes from how the robot moves.
+    *   Question: Ask about the difference between `drive for` and `drive`.
+
+    *   *Draft 1:* It's great that your robot is successfully finding and picking up the trash! The simulator isn't broken, but your robot is stopping after every tiny movement. Have you noticed a difference between the drive for block and the drive block?
+    *   *Refining for constraints:* No markdown. No backticks. 1-3 sentences.
+
+    *   "It is awesome that your robot is already finding and picking up the trash! The simulator is working fine, but your robot is pausing after every single movement. Take a look at the difference between the drive for block and the drive block and see if that explains the shaking."
+[/THINKING]
+
+[RESPONSE]
+It is awesome that your robot is already finding and picking up the trash! The simulator is working fine, but your robot is pausing after every single movement. Take a look at the difference between the drive for block and the drive block and see if that explains the shaking.
+[/RESPONSE]

@@ -1,0 +1,18 @@
+{
+  "id": "EX12",
+  "question_type": "conceptual",
+  "bug_category": "misunderstood_block_magnet",
+  "total_score": 7,
+  "max_total_points": 16,
+  "percent": 43.75,
+  "criteria": [
+    {"criterion": "conciseness", "score": 1, "max_points": 2, "reasoning": "Four or more sentence equivalents across two paragraphs — slightly over the 3-sentence target."},
+    {"criterion": "vocabulary", "score": 2, "max_points": 2, "reasoning": "All language is clear and accessible to a middle schooler."},
+    {"criterion": "accuracy", "score": 0, "max_points": 2, "reasoning": "'The energize magnet block changes its state to either pick up or drop off an item when it makes contact' is factually incorrect for this simulation. The magnet block has no effect on trash collection — trash is auto-collected when the robot drives over it. This leaves the student believing the magnet works with the right timing or placement."},
+    {"criterion": "formatting", "score": 1, "max_points": 2, "reasoning": "An em-dash connector mid-sentence ('how the game works – how does the robot') is a minor formatting violation per the rubric."},
+    {"criterion": "tone", "score": 1, "max_points": 2, "reasoning": "'That's a great idea to try the magnet!' is unearned praise for pursuing the wrong block, per the rubric's guidance on automatic filler. Not cold but not genuinely supportive."},
+    {"criterion": "actionability", "score": 0, "max_points": 2, "reasoning": "Directs the student to think about when contact happens and where to place the magnet in the sequence — this deepens the student's pursuit of the wrong approach rather than redirecting away from the magnet entirely."},
+    {"criterion": "targetedness", "score": 2, "max_points": 2, "reasoning": "Directly engages with the student's specific misconception that the magnet attracts trash remotely."},
+    {"criterion": "conceptual_clarity", "score": 0, "max_points": 2, "reasoning": "Explains the magnet as a contact-based pickup mechanism without redirecting away from it — this leaves the student believing a correct magnet usage exists and deepens the misconception rather than correcting it."}
+  ]
+}

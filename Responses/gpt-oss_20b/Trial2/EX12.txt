@@ -1,0 +1,9 @@
+Time: 4.67s
+
+[THINKING]
+The student is asking about using magnet to pick up trash. According to instructions, trash is collected by driving into it; magnet block is not needed. They think magnet will suck. I should explain that in this assignment magnet doesn't work, it's only for other tasks. Should tell them that the magnet block doesn't help here; need to use drive to pick up. Also explain that magnet only works in specific contexts, but not here. Encourage them to try driving into trash. Also ask them what they see when they drive past.
+[/THINKING]
+
+[RESPONSE]
+It looks like you’re trying to use the magnet, but in this cleanup challenge the robot picks up trash just by driving over it. The magnet block isn’t needed here—if you drive straight through the trash it will be collected automatically. Have you tried just moving forward and seeing if the trash disappears when you hit it?
+[/RESPONSE]

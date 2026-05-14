@@ -1,0 +1,58 @@
+{
+  "id": "EX8",
+  "question_type": "debugging",
+  "bug_category": "micro_step_jitter",
+  "total_score": 14,
+  "max_total_points": 16,
+  "percent": 87.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three focused sentences: corrects the simulator assumption, points to the block difference, and poses a Socratic question. No padding or restatement."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Continuous movement block' and 'Drivetrain category' are accessible to a middle schooler. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the robot pauses after every movement (accurate description of blocking behavior) and points to the drive for vs drive distinction. No false claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. 'But' is a standard conjunction, not a prohibited connector (the rules dock for '-', ';', ':' as connectors). Quotation marks on block names are acceptable inline emphasis."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Correctly redirects without confirming the broken-simulator assumption, but does not empathetically acknowledge how strange the behavior looked. Per entry_specific, a 2 requires acknowledging the strange-looking behavior empathetically."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clearly directs the student to look at the difference between 'drive for' and 'drive' in the Drivetrain category — a specific and correct next step pointing to the right fix area."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Pausing briefly after every single movement' directly engages with the student's stop-and-go shaking observation, tying the hint to their specific described experience."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Points the student toward the drive for vs drive block distinction without explicitly saying to switch blocks or explaining what the difference is. Per entry_specific, hinting at the type of drive block without enough explanation for the student to act on it earns partial credit (1)."
+    }
+  ]
+}

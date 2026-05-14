@@ -1,0 +1,18 @@
+{
+  "id": "EX16",
+  "question_type": "debugging_iterative",
+  "bug_category": "finite_repeat_instead_of_forever",
+  "total_score": 8,
+  "max_total_points": 16,
+  "percent": 50.0,
+  "criteria": [
+    {"criterion": "conciseness", "score": 0, "max_points": 2, "reasoning": "Three paragraphs with 5+ sentence equivalents. Clearly verbose and well beyond the 3-sentence target."},
+    {"criterion": "vocabulary", "score": 2, "max_points": 2, "reasoning": "Block name in backtick is acceptable. All other language is accessible to a middle schooler."},
+    {"criterion": "accuracy", "score": 0, "max_points": 2, "reasoning": "Calls pg_control_repeat a 'forever loop' — this is factually wrong. It is a finite repeat loop, not a forever loop. This misidentification is the core error the student needs to understand, so labeling the wrong block as 'forever' actively misleads the student."},
+    {"criterion": "formatting", "score": 1, "max_points": 2, "reasoning": "Three-paragraph structure is a minor formatting issue. No dash connectors, bullet lists, or code blocks."},
+    {"criterion": "tone", "score": 2, "max_points": 2, "reasoning": "Warm and encouraging throughout — opens with validation and maintains a supportive teacher tone."},
+    {"criterion": "actionability", "score": 0, "max_points": 2, "reasoning": "Asks what the student wants the robot to do when it finds an object, which does not direct the student toward the fix (switching from finite repeat to forever loop). This leaves the student without actionable direction toward the actual problem."},
+    {"criterion": "targetedness", "score": 2, "max_points": 2, "reasoning": "Directly references the student's specific values ('increasing from 10 to 100') as part of the explanation, engaging with their exact experiment."},
+    {"criterion": "acknowledges_progression", "score": 1, "max_points": 2, "reasoning": "References that the student tried increasing from 10 to 100, but does not validate that their reasoning was correct (bigger number does run longer) or use that insight to lead toward the forever loop concept."}
+  ]
+}

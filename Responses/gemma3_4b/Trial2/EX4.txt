@@ -1,0 +1,9 @@
+Time: 9.09s
+
+[RESPONSE]
+Okay, it sounds like you've got a good start on your code! It’s really common for things to feel a little backwards when you’re first building a program, so don’t worry – we can figure this out together.
+
+Let’s look at how your code is set up. You’re using an “if then else” block to check if the distance sensor finds something, and if it does, it makes the robot spin instead of drive forward. 
+
+Can you tell me what happens after the "if" block finishes running? Does it go straight, or does it keep spinning?
+[/RESPONSE]

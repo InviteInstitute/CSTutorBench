@@ -1,9 +1,0 @@
-Time: 14.86s
-
-[THINKING]
-We need to provide a concise response, 1-3 sentences, guiding student to correct logic. They have: if distance found (i.e., object detected) then turn right else drive forward. They want opposite: when sees trash, go forward; when not sees trash, turn to search. So we suggest swapping condition or swapping blocks inside. Encourage them to test and think about condition meaning. Provide a hint: The condition reports TRUE when sensor detects an object; you want to drive forward when TRUE, turn when FALSE. So swap the DO and ELSE blocks. Also maybe suggest using "drive for" distance to object for better pickup. But keep short.
-[/THINKING]
-
-[RESPONSE]
-Your condition is correct—it reports TRUE when trash is detected—but you’ve swapped what happens in each branch. Try moving the “drive forward” block into the “DO” (true) section and the “turn right” block into the “ELSE” (false) section, then test again.
-[/RESPONSE]

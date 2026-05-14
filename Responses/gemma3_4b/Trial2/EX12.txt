@@ -1,0 +1,9 @@
+Time: 9.19s
+
+[RESPONSE]
+That’s a really good observation – it’s tricky to figure out how the magnet works! The magnet block doesn't actually *pull* things towards the robot like a real magnet; instead, it turns on a motor that creates a magnetic field. 
+
+Let’s look at your code. You’ve set the magnet to “BOOST,” which means it's trying to create a strong magnetic pull. Because the magnet doesn’t actually pull things, the drivetrain isn’t reacting to it. 
+
+Try changing the magnet’s setting to “DROP”. Then, let’s see if that helps the trash get collected!
+[/RESPONSE]

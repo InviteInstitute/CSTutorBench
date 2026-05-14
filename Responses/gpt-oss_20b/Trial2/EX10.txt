@@ -1,0 +1,15 @@
+Time: 10.30s
+
+[THINKING]
+The student claims to have beat Level 3 and wants to improve speed. We need to give suggestion, but in line with guidelines: we should say something like increase drive speed or change turning to more efficient. But we must not give code but ask question or point area. For example, ask: "Have you tried setting drive velocity higher? What happens when you drive faster?" Also can suggest using "drive forward" instead of drive for distance to object? But note that they want to collect faster; maybe increasing speed but also turning strategy: use a smaller turn angle or use a "turn for" to a heading. Suggest using "drive forward" instead of "drive for distance" to keep moving continuously. Or using a repeat until condition with drive for distance to object? But simple change: set drive velocity higher. Ask if they used set drive velocity block. Or can use "drive forward" plus wait until distance found again. But guidelines: guide, not direct.
+
+Thus respond: "Nice job! To get more trash faster, try raising the drive velocity before you start. You can use the set drive velocity block right after the when started. Do you think that might help? Or consider turning less often by turning until you find an object instead of turning right each time. What happens if you change the turn block to a turn for 90 degrees or use turn to heading?".
+
+Also mention they are using drive for distance to object; maybe drive forward block will keep driving and pick up quickly. But be cautious about losing detection. Ask: "What if you use a drive forward block instead of drive for distance to object? How might that change the timing?"
+
+We'll give a short response 1-3 sentences.
+[/THINKING]
+
+[RESPONSE]
+Great job beating Level 3! A quick tweak that often helps is to raise the drive speed—add a “set drive velocity” block after “when started” and bump the percent up a bit. You could also try turning less sharply (for example, use “turn for” 90° or “turn to heading”) so the robot spends more time driving straight toward trash. What do you think will happen if you try those changes?
+[/RESPONSE]

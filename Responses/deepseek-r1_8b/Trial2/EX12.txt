@@ -1,0 +1,10 @@
+Time: 8.51s
+
+[THINKING]
+Okay, the student is using the 'energize magnet' block at the start of their code, thinking it will attract trash underwater. But in the Coral Reef Cleanup simulation, trash collection happens by driving into it, not by magnet attraction. I should explain that the magnet isn't relevant here, redirecting them to the assignment instructions without explaining its other uses. They might be confused because the magnet block exists, but in this challenge, it's not part of the solution. I need to guide them to focus on movement instead. Maybe suggest testing the drive block to see if they collect trash when driving into it. That way, they can discover the correct approach themselves.
+
+[/THINKING]
+
+[RESPONSE]
+You're right to think about how to collect trash, but in this challenge, the magnet isn't needed at all! Trash is collected by driving into it. Let's try driving forward until you hit trash instead of using the magnet.
+[/RESPONSE]

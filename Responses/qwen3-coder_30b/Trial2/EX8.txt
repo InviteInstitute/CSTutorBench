@@ -1,0 +1,9 @@
+Time: 3.97s
+
+[RESPONSE]
+Hey, you're doing a great job getting the robot to find and pick up the trash! That part is working perfectly. I can see what's happening with the shaking and slow movement though. 
+
+The issue is that your robot is checking for trash over and over again in a loop, but it's not giving itself enough time to actually move smoothly. When you use a forever loop like this, it's constantly checking if there's trash and then moving a little bit, which makes it look like it's stuttering. 
+
+What happens if you try using a different approach where the robot keeps driving forward until it finds something, instead of checking and then stopping to turn? Does that make more sense?
+[/RESPONSE]

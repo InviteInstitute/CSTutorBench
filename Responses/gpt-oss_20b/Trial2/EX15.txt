@@ -1,0 +1,21 @@
+Time: 12.66s
+
+[THINKING]
+We need to respond: first acknowledge what student tried and what's working or not. They are using distance sensor "distance found?" condition. They drive forward when no trash found? Wait they have if found then turn right, else drive forward. They say robot drives when it didn't see trash and spins when it did. That matches their code: when found object then turn; else drive. They flipped direction but now it circles the other way. They likely need to change logic: If found then drive forward, else turn. So they should reverse the if block: If distance found then drive forward for distance; else turn. Also maybe use "drive for distance to object" to avoid missing. They are using drive forward block but sensor may lose detection before pickup, but they still want to go into trash. The issue is they reversed. We should guide them to think about logic: What should happen when sensor sees trash? It should go forward, not turn. So maybe "if found then drive forward; else turn." Also note that "drive forward" continues until stop. But they'd want "drive for distance to object". But we can suggest.
+
+We need to respond following instructions: Acknowledge what they tried, guide them to investigate, not directly give fix. Suggest to swap the blocks inside the if else. Ask: Did you think about what happens when sensor is true? Should the robot move forward? Provide question.
+
+We need to keep response 1-3 sentences, no bullet points. Provide encouragement. Let's craft:
+
+"Looks like you set up the logic so when the sensor says 'found' you spin, and when it's false you drive. Think about what the robot should do when it actually sees trash. What would happen if you swapped the drive and turn blocks in the if‑else?".
+
+Make sure not to mention code names like 'pg_sensing_distance_found' etc. Just use "distance found?" etc. Also note not to use bullet list. Provide natural conversational tone. Ensure 1-3 sentences.
+
+Let's do 3 sentences: first acknowledge. second suggest rethinking logic. third question.
+
+
+[/THINKING]
+
+[RESPONSE]
+It looks like you set the robot to turn whenever the distance sensor says it’s found something and drive only when nothing is detected. When the sensor actually sees trash, the robot should be moving into it, not spinning. Try swapping the drive and turn blocks inside the if‑else—does that get it to move toward the trash instead?
+[/RESPONSE]

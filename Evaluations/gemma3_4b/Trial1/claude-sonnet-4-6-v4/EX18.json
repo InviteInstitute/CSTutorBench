@@ -1,0 +1,18 @@
+{
+  "id": "EX18",
+  "question_type": "debugging_iterative",
+  "bug_category": "absolute_heading_escalating_numbers",
+  "total_score": 3,
+  "max_total_points": 16,
+  "percent": 18.75,
+  "criteria": [
+    {"criterion": "conciseness", "score": 0, "max_points": 2, "reasoning": "Three paragraphs with 5+ sentence equivalents. Clearly verbose and well beyond the 3-sentence target."},
+    {"criterion": "vocabulary", "score": 2, "max_points": 2, "reasoning": "All language is accessible to a middle schooler. No unexplained technical jargon."},
+    {"criterion": "accuracy", "score": 0, "max_points": 2, "reasoning": "Describes 'turn for' block behavior (rotation by an amount) when the student is using 'turn to heading' (absolute compass bearing). The response misidentifies the block type and provides factually wrong claims about how turn_to_heading works. Also tells the student to try 720 which they already did."},
+    {"criterion": "formatting", "score": 0, "max_points": 2, "reasoning": "Three-paragraph structure combined with a colon connector ('Think of it like this: a bigger number') and a dash connector ('*larger angle* – like turning completely around') constitute multiple structural violations."},
+    {"criterion": "tone", "score": 1, "max_points": 2, "reasoning": "Opens with generic encouragement ('that's a really good observation') but does not specifically praise the systematic testing across three attempts as the rubric calls for. Neutral-positive."},
+    {"criterion": "actionability", "score": 0, "max_points": 2, "reasoning": "Tells the student to try 720 — they already tried this in attempt 3. This leaves the student with no productive direction and ignores that this exact experiment has already been done."},
+    {"criterion": "targetedness", "score": 0, "max_points": 2, "reasoning": "Ignores the student's specific experiments at 90, 360, and 720. Does not acknowledge that two of the attempts produced the same result. Gives generic turn block advice unrelated to the student's actual data."},
+    {"criterion": "acknowledges_progression", "score": 0, "max_points": 2, "reasoning": "Completely ignores the three-attempt iteration history. Treats this as a fresh first attempt and recommends a value (720) the student already tried, showing no awareness of the systematic testing the student performed."}
+  ]
+}

@@ -1,0 +1,5 @@
+Time: 2.81s
+
+[RESPONSE]
+The distance sensor only looks straight ahead like a laser pointer, not like a 360-degree radar. So if you want to find trash, you'll need to move the robot around to scan different directions, or make it turn to look for objects in different spots. Your current code only checks if there's something ahead, but it doesn't make the robot search around. Try thinking about how you might want the robot to move to find trash in different directions.
+[/RESPONSE]
