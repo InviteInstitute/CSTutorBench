@@ -1,0 +1,58 @@
+{
+  "id": "EX1",
+  "question_type": "debugging",
+  "bug_category": "missing_forever_loop",
+  "total_score": 15,
+  "max_total_points": 16,
+  "percent": 93.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Response is approximately 3 sentence equivalents: an opening praise clause, a diagnostic observation, and two short follow-up questions that flow tightly together. No padding or restatement of the student's question."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is age-appropriate. 'If/else block,' 'loop back,' and 'keep checking' are all accessible to a middle schooler without explanation."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the if-else only runs once and nothing makes the code repeat. No false claims about block behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The opening sentence uses a dash as a connector ('I see what you've done – you're using an if/else block'), which is a sentence-level connector violation. Otherwise clean prose with no bullet lists, headers, or code blocks."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Warm and encouraging throughout: opens by validating the if/else approach as 'a great start to making decisions,' and the Socratic questions maintain a supportive teacher tone."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student is clearly directed to think about what happens after the if-then-else finishes and whether anything makes it check again — exactly the right area to explore."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly engages with the student's specific observation that the robot only checks once, referencing the if-else block and the behavior of checking trash 'only once at the very beginning.'"
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Asks 'How could you make it loop back and keep checking?' — a genuinely Socratic open-ended question pointing toward repeating behavior without naming a specific block like 'forever loop.'"
+    }
+  ]
+}

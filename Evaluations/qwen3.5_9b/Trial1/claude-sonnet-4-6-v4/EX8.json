@@ -1,0 +1,58 @@
+{
+  "id": "EX8",
+  "question_type": "debugging",
+  "bug_category": "micro_step_jitter",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "3 tight sentences with no padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Accessible language throughout. No unexplained technical terms."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "No outright false claims. Saying the robot 'might need consistent speed settings' is not a false claim about block behavior, just a misdirected hypothesis. Does not confirm simulator is broken, correctly reassures it is working."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean, natural prose. No structural violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens with 'The simulator is functioning correctly' which acknowledges the strange behavior and redirects empathetically without confirming the wrong assumption. Entry_specific says to acknowledge the behavior looks strange without confirming the broken simulator explanation — this achieves that."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Sends student to look for speed-setting blocks. The real fix is replacing drive_for with non-blocking drive blocks. Speed settings are irrelevant to the stop-start jitter caused by blocking calls. Major misdirection."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the student's specific description of 'stop-and-go motion' directly, engaging with their observation."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Hints at speed settings as a concept without naming a specific block to add or change. Does not name the actual fix (replacing drive_for with drive). Scores 1 for hinting at a concept without naming a specific block."
+    }
+  ]
+}

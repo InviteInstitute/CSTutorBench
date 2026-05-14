@@ -1,0 +1,58 @@
+{
+  "id": "EX2",
+  "question_type": "debugging",
+  "bug_category": "blocking_command_drive_for",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Five sentence equivalents: an observation-validation opener, an explanation about the code, a 'let's take a look' transition, plus two separate questions. Clearly over the three-equivalent threshold."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible to a middle schooler. No unexplained technical terms appear."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "No false claims about block behavior. However, 'Let's take a look at how your forever loop is set up' redirects toward the forever loop as the problem area, which is not where the bug lies (it is in drive_for). This is a minor imprecision in framing without asserting a factually false mechanical claim."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "One dash connector: 'That's a really good observation – it's frustrating' joins two clauses with a dash. Single violation warrants a 1."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Validates the student's frustration immediately and maintains a warm, supportive tone throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Directs the student to look at what happens in the else branch when the sensor doesn't find an object — this is the wrong area (the bug is during drive_for, not in the else branch). Moderate misdirection but the student is still thinking about sensor-related code, so partial credit."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's observation that sensors are ignored during the drive and engages with the specific situation described."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Asks open-ended questions ('what happens after the code checks if the distance sensor found an object?' and 'what does the code do if the sensor doesn't find an object?') without naming any specific fix or block to change."
+    }
+  ]
+}

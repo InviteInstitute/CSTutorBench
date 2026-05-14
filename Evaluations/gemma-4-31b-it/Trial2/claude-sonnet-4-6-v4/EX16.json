@@ -1,0 +1,58 @@
+{
+  "id": "EX16",
+  "question_type": "debugging_iterative",
+  "bug_category": "finite_repeat_instead_of_forever",
+  "total_score": 14,
+  "max_total_points": 16,
+  "percent": 87.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three focused sentences — validation, explanation of stopping behavior, and a Socratic question."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Repetitions' is used contextually and clearly. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states the robot stops because it finishes all its repetitions. No false claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no formatting violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens warmly by acknowledging the attempt to increase repetitions. Encouraging throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Asks 'can you think of a loop block that would let your robot keep searching without ever stopping?' — directly prompts thinking about an infinite/forever loop."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Mentions 'tried increasing the repetitions to 100' but does not reference the 10→100 comparison the student made. Entry_specific requires engaging with the 10 vs 100 comparison for full credit."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Acknowledges the increase to 100 but does not validate that the student's reasoning ('bigger number runs longer') is correct, nor uses both attempts (10 and 100) as evidence for the key insight. Partial credit for acknowledging the attempt without leveraging the pattern."
+    }
+  ]
+}

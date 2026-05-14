@@ -1,0 +1,58 @@
+{
+  "id": "EX7",
+  "question_type": "debugging",
+  "bug_category": "absolute_vs_relative_heading",
+  "total_score": 15,
+  "max_total_points": 16,
+  "percent": 93.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two tight sentences: one that contextualizes the student's intent and correctly diagnoses the block behavior, and one Socratic question. Each earns its place."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible — 'specific angle', 'turn to heading', '90-degree heading' are plain terms. No unexplained technical jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states the 'turn to heading' block turns to a specific angle and then stops. This aligns with the evaluator notes that it sets an absolute compass heading and does nothing once the robot is already there."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. The 'but' in the first sentence is a standard conjunction, not a banned connector. No bullets, code blocks, headers, or disqualifying punctuation connectors."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Opens by acknowledging what the student is trying to do, which is respectful, but the response is neutral and matter-of-fact rather than warmly encouraging. No supportive language throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The question 'What happens after the robot reaches the 90-degree heading?' directly prompts the student to think about what the block does when called repeatedly at the same heading, guiding them toward understanding absolute vs. relative rotation."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the student's specific situation of wanting continuous spinning, their use of 'turn to heading', and the 90-degree value. Directly engages with their specific observed behavior."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The Socratic question does not name any alternative block or specific fix. The student is led to think about what happens when the heading is already reached, without being told to use turn_for or any other block."
+    }
+  ]
+}

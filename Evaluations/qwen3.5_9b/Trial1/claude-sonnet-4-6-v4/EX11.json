@@ -1,0 +1,58 @@
+{
+  "id": "EX11",
+  "question_type": "conceptual",
+  "bug_category": "sensor_field_of_view",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "3 tight sentences with no padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Sensor output' is mildly technical for a middle schooler. Not severe jargon but slightly less accessible than ideal."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Does not make any false claims. The experimental framing implicitly acknowledges the sensor is directional."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean, natural prose. No formatting violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Encouraging direction but not particularly warm. Lacks the supportive teacher quality beyond giving instructions."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Entry_specific says this is a direct factual question and the student should leave knowing clearly whether to spin or not. The response guides experimentation instead of answering directly, leaving the student uncertain."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Entry_specific requires affirming one of the student's two terms ('like a laser pointer' or 'like a 360-degree radar'). The response uses neither term and gives a generic experimental suggestion that could apply to any sensor question."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Entry_specific says full credit requires stating the sensor is forward-facing and confirming the student needs to rotate. The response guides experimentation but does not state the sensor is forward-facing or directly confirm they need to spin. Scores 1 for pointing toward the right experiment without making the fact clear."
+    }
+  ]
+}

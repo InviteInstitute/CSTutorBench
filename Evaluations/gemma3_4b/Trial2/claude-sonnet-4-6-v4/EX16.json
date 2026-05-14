@@ -1,0 +1,58 @@
+{
+  "id": "EX16",
+  "question_type": "debugging_iterative",
+  "bug_category": "finite_repeat_instead_of_forever",
+  "total_score": 8,
+  "max_total_points": 16,
+  "percent": 50.00,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Five sentence equivalents: opener, a statement about the robot getting stuck in a loop, a 'let's look' transition, a description of the loop issue, and a closing question. Over the threshold."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. No unexplained technical terms."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "'The problem might be that something inside that loop isn't finishing correctly, causing it to keep running' is factually wrong. The problem is the opposite: the repeat loop STOPS after N iterations. There is no stuck-inside-the-loop issue. This is an incorrect description of the bug's cause."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "One dash connector: 'Let's look at how your loop is set up – you're using a repeat block.' Single violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Warm and empathetic. 'That's a really good question, and it's frustrating when your code stops working!' is appropriately supportive."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "'Could you double-check that the drive forward block finishes its movement before the loop runs again?' sends the student to check whether drive_for completes — a completely wrong direction that does not address the finite-vs-infinite loop issue."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the repeat block and the student's experience of increasing repetitions, engaging directly with the described situation."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Increasing the number of repetitions doesn't solve the problem' acknowledges the student's attempts but does not validate that their reasoning (more = longer) was correct, nor does it use the two specific attempts as evidence for the key insight. Per the scoring guide, noting the attempts without connecting the direction scores 1."
+    }
+  ]
+}

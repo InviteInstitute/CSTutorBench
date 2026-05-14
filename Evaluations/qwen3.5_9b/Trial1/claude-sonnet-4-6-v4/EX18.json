@@ -1,0 +1,58 @@
+{
+  "id": "EX18",
+  "question_type": "debugging_iterative",
+  "bug_category": "absolute_heading_escalating_numbers",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "3 tight sentences with no padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses 'absolute heading' without glossing it. Entry_specific says 'absolute' is a key concept that needs a brief explanation if used. One unexplained term."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states the block is designed for an absolute heading between 0-359 degrees and that numbers like 360 wrap around. Accurate."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean, natural prose. No formatting violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Entry_specific says to explicitly praise the systematic testing approach. The response does not acknowledge the student's three-attempt systematic experiment. Neutral rather than praising."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directs to search for 'a block description that talks about turning for a specific number of degrees' — correct direction toward turn_for."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Entry_specific says to acknowledge that two of the student's attempts produced the same result (360 and 720 landing in the same spot). The response mentions numbers over 359 wrap around but does not reference the student's specific experiments or acknowledge that two attempts produced the same result. References the block behavior but not the student's specific data."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Entry_specific says full credit requires explicitly praising the systematic testing across three attempts and using all three data points (especially that 360 and 720 land in the same spot) as evidence. The response ignores all three attempts entirely."
+    }
+  ]
+}

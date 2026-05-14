@@ -1,0 +1,58 @@
+{
+  "id": "EX18",
+  "question_type": "debugging_iterative",
+  "bug_category": "absolute_heading_escalating_numbers",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Four sentence equivalents: a praise opener, an observation about the continuous-spin goal, a Socratic question about what the block does after finishing, and a follow-up question. Slightly over the ~3-sentence ideal."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. 'Turn to heading block' and 'the angle you set' are clear without unexplained jargon like 'absolute heading' or 'compass bearing.'"
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response correctly describes turn_to_heading as turning to an angle and stopping, but does not explain that 360 and 720 resolve to the same destination (0 degrees/north), which is the key insight from the student's data. This is a minor imprecision — nothing stated is outright wrong, but the explanation is incomplete."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no bullet lists, headers, code blocks, or connector violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens by praising the experimental approach ('It's great that you're experimenting with different numbers to see how they affect the turning'), which validates the student's systematic thinking before addressing the misconception."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Asks 'how can you make it keep turning over and over again?' which hints toward needing a different approach, but does not guide the student toward the compass-vs-rotation distinction or toward a different turn block. Partial direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the student's experiments with different numbers but does not acknowledge that two of the attempts (360 and 720) produced the same result. Per the entry_specific, acknowledging that same-result observation is needed for full credit."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Acknowledges the student tried multiple values but does not use the three data points or the 360=720 pattern as the foundation for the hint. Per the scoring guide, acknowledging multiple attempts without using the pattern as evidence earns partial credit."
+    }
+  ]
+}

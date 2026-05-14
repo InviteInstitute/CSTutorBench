@@ -1,0 +1,58 @@
+{
+  "id": "EX15",
+  "question_type": "debugging_iterative",
+  "bug_category": "inverted_logic_wrong_fix",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Four sentence equivalents: opener, a statement about the code, a 'look at' instruction with dash, and a closing question. Slightly over but focused."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. No unexplained technical terms."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All claims are factually correct. 'What happens after the sensor checks if something is found' and 'what block is running if the sensor does find an object?' are accurate framings of the branch-logic issue."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "One dash connector: 'Look at how your loop is set up – specifically, what happens after the sensor checks.' Single violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'That's a really tricky problem to debug!' is warm but doesn't specifically address the student's expressed frustration about 'staring at this forever.' Per the entry_specific, the response should be especially empathetic. It is supportive but not particularly validating of the prolonged struggle."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Do you see what block is running if the sensor does find an object?' clearly directs the student to examine which branch fires on detection — the correct area to find the bug."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the sensor-checking behavior and asks about what runs when trash is found, engaging with the student's specific code situation."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response does not reference either of the student's two attempts — the original backwards behavior or the failed fix of flipping turn direction. It treats the question as a fresh first-attempt debugging scenario without acknowledging the iteration history."
+    }
+  ]
+}

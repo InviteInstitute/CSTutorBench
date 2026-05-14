@@ -1,0 +1,58 @@
+{
+  "id": "EX10",
+  "question_type": "optimization",
+  "bug_category": "optimization_sensor_driven",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "3 tight sentences with no padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Accessible language. 'Percentage' is understandable in context."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response implies the robot is not at max speed and that speed can be increased. The evaluator notes state the robot moves at maximum speed by default. This is not a false claim about block behavior but an inaccurate premise — the student cannot actually increase speed further. Minor inaccuracy without an outright wrong claim."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean, natural prose. No formatting violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens with 'That's a great job on the cleanup!' which warmly acknowledges the Level 3 achievement. Entry_specific says to open with genuine acknowledgment — this meets that requirement."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The entry_specific says there are no valid improvements — the code is already optimal. The response sends the student to check/increase speed which is misdirection since the robot already moves at max speed. This gives the student a false sense of direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References 'how quickly your robot moves forward' — loosely related to the student's context but does not engage with the fact that the student has already achieved an optimal sensor-driven approach."
+    },
+    {
+      "criterion": "builds_on_success",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Entry_specific says full credit requires validating the working solution and clearly communicating no further improvements are needed. The response instead implies improvements exist by asking if speed can be increased — fails to communicate that the solution is already optimal."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX10",
+  "question_type": "optimization",
+  "bug_category": "optimization_sensor_driven",
+  "total_score": 8,
+  "max_total_points": 16,
+  "percent": 50.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Four sentences, clearly over the ~3 equivalent limit. The praise, the observation about the code, the suggestion, and the elaboration each add up to more than ideal."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible — 'drive block', 'checks for trash', 'keep searching' are plain terms. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The suggestion to replace 'drive' with 'drive forward' is internally confused (these are the same concept) and implies an improvement exists when the evaluator notes say the code is already optimal. No outright false factual claim is made about block behavior, but the response implies suboptimal code when none exists."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no bullets, code blocks, headers, or sentence-level connector violations. Four sentences in one paragraph."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Great job on beating Level 3!' opens with genuine acknowledgment of the student's achievement, as the entry_specific calls for. The tone is warm and encouraging throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The entry_specific states there are no valid improvements — the code is already optimal. The response sends the student toward a non-existent improvement, which is major misdirection. The student should have been told their solution is complete."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the sensor-driven approach ('checks for trash and moves toward it') which shows engagement with the student's code, but then undermines this by suggesting a change rather than affirming the solution is complete. Partially targeted but not fully appropriate."
+    },
+    {
+      "criterion": "builds_on_success",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The entry_specific requires validating the solution and clearly communicating that no further improvements are needed. The response suggests a specific improvement that does not exist, failing to affirm that the student's approach is already optimal."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX15",
+  "question_type": "debugging_iterative",
+  "bug_category": "inverted_logic_wrong_fix",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three focused sentences — validation, a redirect, and a Socratic question."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is clear and age-appropriate. 'If then else block' is natural vocabulary."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "No false claims. Correctly points at the if-then-else branch assignment as the area to examine."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no formatting violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Validates the effort but does not address the student's expressed frustration ('been staring at this forever') or explicitly validate that their instinct ('something is backwards') was correct. Entry_specific requires extra empathy and validation for the student's frustration."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Question directly asks whether the robot does what the student wants in the then section or else section — correctly points at branch assignment rather than turn direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Mentions the turn-direction switch attempt but does not use the result (still circles the other way) as evidence that direction is not the issue. Entry_specific requires using the two-attempt comparison as evidence."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Acknowledges the student tried switching the turn direction but does not use attempt2's outcome (still circles, just the other way) as concrete evidence that direction is not the root issue. Partial credit for acknowledging the attempt without leveraging the result."
+    }
+  ]
+}

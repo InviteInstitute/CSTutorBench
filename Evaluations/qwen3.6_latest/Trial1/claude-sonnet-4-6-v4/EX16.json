@@ -1,0 +1,58 @@
+{
+  "id": "EX16",
+  "question_type": "debugging_iterative",
+  "bug_category": "finite_repeat_instead_of_forever",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two sentences with no padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. 'Loop category', 'overload', and 'set cycles' are understandable without explanation."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Claims that 'running continuous movement blocks inside a loop without pauses will overload the simulation and cause it to freeze' — this is factually wrong. The robot stops because the finite repeat loop exhausts its count, not because the simulation is overloaded by movement commands. This is an incorrect claim about why the code behaves wrongly."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "One minor issue: the first sentence uses 'while' to join two independent clauses in a compound structure ('...stop your program, while running continuous movement blocks...'), functioning as a sentence-level connector."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and informative but does not acknowledge the student's effort or validate their reasoning about bigger numbers running longer."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Asks 'what loop category should you use instead' — correctly points the student toward an infinite/forever loop type, giving clear direction despite the inaccurate explanation."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the repeat loop and the general 'stops eventually' problem but does not engage with the student's specific experiments (10 then 100 repetitions) that define their situation."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The entry_specific requires validating that the student's reasoning (bigger number = runs longer) is actually correct and using both attempts as evidence. The response ignores both specific attempts and the progression entirely."
+    }
+  ]
+}

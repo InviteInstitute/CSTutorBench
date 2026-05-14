@@ -1,0 +1,58 @@
+{
+  "id": "EX17",
+  "question_type": "debugging_iterative",
+  "bug_category": "sensor_added_wrong_position",
+  "total_score": 14,
+  "max_total_points": 16,
+  "percent": 87.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Five sentences, well over the ~3 equivalent limit. The opener, validation, general sensor concept, timing explanation, and fix each add up to excess."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is plain and accessible — 'distance sensor', 'continuously', 'forever loop', 'check for trash' are everyday terms a middle schooler would understand."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the robot checks only at the end rather than continuously, and correctly recommends adding the sensor check inside a forever loop. No false claims about block behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no bullets, code blocks, headers, or sentence-level connector violations. 'But' starts a new sentence, which is acceptable."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'That's a good idea' warmly validates that adding a sensor was the right instinct before redirecting, as the entry_specific requires. The response is encouraging throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Try adding the sensor check inside a forever loop so the robot keeps checking as it moves' is a clear and correct direction. The student knows exactly what to do next."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'not just at the end' directly engages with the student's observation that the sensor check 'never seems to matter,' using that observation as the clue about timing."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'That's a good idea' validates that adding the sensor was the right diagnosis and real progress. 'not just at the end' then uses the placement (at the end) as the pivot for the hint. This meets the full-credit threshold from the entry_specific."
+    }
+  ]
+}

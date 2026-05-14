@@ -1,0 +1,58 @@
+{
+  "id": "EX11",
+  "question_type": "conceptual",
+  "bug_category": "sensor_field_of_view",
+  "total_score": 15,
+  "max_total_points": 16,
+  "percent": 93.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three tight sentences: the direct answer using the student's own analogy, the actionable implication, and a follow-up prompt. Each earns its place."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Uses 'laser pointer' and '360 degrees' — the student's own analogies — making the explanation immediately accessible. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states the sensor looks straight ahead like a laser pointer, not 360 degrees. The implication that the robot needs to turn to scan is also correct."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. 'So,' starts a new independent sentence rather than connecting two clauses mid-sentence, which is not a formatting violation. No bullets, headers, or code blocks."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response is straightforward and informative but lacks warmth. No encouraging language or acknowledgment of the student's question quality."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly tells the student 'you'll need to drive forward or turn to scan different areas,' giving an unambiguous answer about whether spinning is required."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Uses the student's own 'laser pointer' analogy to affirm the correct characterization and explicitly negates '360 degrees.' This directly engages with the student's specific framing and earns full credit per the entry_specific."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "States the sensor looks straight ahead like a laser pointer and confirms the student must turn to scan. This directly answers the conceptual question and builds intuition through the student's own analogy."
+    }
+  ]
+}

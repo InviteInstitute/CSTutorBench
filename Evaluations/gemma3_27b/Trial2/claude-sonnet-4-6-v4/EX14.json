@@ -1,0 +1,58 @@
+{
+  "id": "EX14",
+  "question_type": "debugging_iterative",
+  "bug_category": "blocking_command_still_too_long",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Four to five sentence equivalents: a validation opener, a praise statement for 500mm, a description of loop behavior, a dash-connected question, and a follow-up. Slightly over the ~3-sentence ideal but focused."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. No unexplained jargon for a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response frames the problem as the robot only checking the sensor once per loop iteration, implying the fix is adding more sensor checks within the drive segment. This mischaracterizes the root cause: drive_for is a blocking call that freezes all loop execution during the drive, regardless of distance. Describing it as a checking-frequency issue is factually incorrect about how blocking commands work."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "One dash connector violation: 'after the robot drives forward – does it check for trash again right away?' Otherwise clean prose."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Validates that reducing to 500mm was 'a smart step' before redirecting — exactly what the entry_specific calls for. Warm and encouraging."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Asks how to 'add another check to help it find more trash while driving around,' directing the student toward the wrong fix. The actual issue is that drive_for blocks all execution; adding more checks inside the driving segment cannot help. The student would pursue a solution that doesn't address the root cause."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Explicitly references the student's reduction from 2000mm to 500mm ('Reducing the distance to 500mm was a smart step'), meeting the entry_specific requirement."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Validates that 500mm was a smart step but does not use the persistence-of-the-problem to introduce the idea that distance is not the root issue. Per the entry_specific, full credit requires using the still-missing-things observation to pivot toward the blocking concept, which this response does not do."
+    }
+  ]
+}

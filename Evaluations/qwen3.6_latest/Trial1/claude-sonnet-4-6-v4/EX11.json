@@ -1,0 +1,58 @@
+{
+  "id": "EX11",
+  "question_type": "conceptual",
+  "bug_category": "sensor_field_of_view",
+  "total_score": 15,
+  "max_total_points": 16,
+  "percent": 93.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three tight sentences with no padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. 'Forward cone' is used naturally with enough context. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states the sensor looks straight ahead in a forward cone and is not a 360-degree radar. All factual claims are correct."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no bullet lists, headers, or connector violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and helpful but not particularly warm. Ends with a guiding question but the overall feel is more informative than warmly supportive."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clearly states the student will need to tell the robot when to change direction, and asks if they've tried adding a turn right block in an else section — clear, correct, and actionable."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The entry_specific requires affirming one of the student's two terms. The response says 'It acts more like a laser pointer than a 360-degree radar' — directly affirms 'laser pointer' as the correct characterization, earning full credit."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "States the sensor is forward-facing like a laser pointer (not a radar), uses a clear analogy, and directly confirms the student needs to rotate/turn to scan. Meets the entry_specific criteria for full credit."
+    }
+  ]
+}

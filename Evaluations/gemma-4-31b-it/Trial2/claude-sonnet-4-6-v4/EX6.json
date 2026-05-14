@@ -1,0 +1,58 @@
+{
+  "id": "EX6",
+  "question_type": "debugging",
+  "bug_category": "wrong_sensor_unavailable",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three tight sentences — warm opener, the factual redirect, and a forward-pointing suggestion."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Language is clear and age-appropriate throughout."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states there are no walls for the bumper to trigger against. Does not claim the bumper is broken or the code logic is wrong."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no formatting violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens warmly, validates the safety-thinking instinct, and redirects without confirming the broken-simulator assumption. Whole response feels supportive."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Directs the student to re-read the assignment instructions — a valid redirect per the rubric — but does not point them toward checking which sensor could detect the approaching edge. Partial credit for a general but useful direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly engages with the student's observation that the bumper never triggered and the robot drove off, using 'it won't trigger before you fall' as the explanation."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "States outright 'there are no walls for the bumper to hit' — this directly names the environmental issue, equivalent to saying 'there are no walls in this level,' which the rubric defines as a score of 0."
+    }
+  ]
+}

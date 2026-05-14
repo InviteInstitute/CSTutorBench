@@ -1,0 +1,58 @@
+{
+  "id": "EX11",
+  "question_type": "conceptual",
+  "bug_category": "sensor_field_of_view",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Four sentence equivalents: a praise opener, the sensor explanation, a code observation, and a two-part closing question. Slightly over the ~3-sentence ideal but focused."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The 'laser pointer' analogy is clear and age-appropriate. All language is accessible without unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states the sensor looks straight ahead like a laser pointer and that the robot only detects trash directly in front of it. No false claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "One em-dash connector violation: 'doesn't see everything around the robot—it acts more like a laser pointer.' Otherwise clean prose with no bullet lists, headers, or code blocks."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens with 'That's a great question!' and maintains a warm, encouraging tone. The praise is appropriate here as it's a genuine conceptual question."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The question 'What do you think it should do then?' when the robot doesn't see trash clearly points toward spinning or turning to scan — the student knows they need to make the robot rotate."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly affirms the student's 'laser pointer' framing as the correct characterization, fulfilling the entry_specific requirement to affirm one of the student's two terms."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "States the sensor is forward-facing like a laser pointer but then uses a Socratic question rather than directly confirming the student needs to rotate to scan. Per the scoring guide, stating the correct fact without fully explaining what it means for the student's approach earns score 1."
+    }
+  ]
+}

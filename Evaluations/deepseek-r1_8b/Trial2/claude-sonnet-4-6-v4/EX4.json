@@ -1,0 +1,58 @@
+{
+  "id": "EX4",
+  "question_type": "debugging",
+  "bug_category": "inverted_logic",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Five sentences: 'I see the issue!', diagnosis of what it currently does, 'That's the opposite of what you want.', the fix statement, and the closing question. This is well over the ~3 equivalent target and restates information the student already knows."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is plain and accessible — 'turns right', 'drives forward', 'finds trash' are simple terms. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the robot turns when it finds trash and drives when it doesn't, accurately diagnosing the swapped branches. No false claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no bullet lists, code blocks, headers, or sentence-level connector characters (no em-dash, semicolon, or colon connectors). Multiple sentences but no structural violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens with 'I see the issue!' and ends with an engaging question. The student suspected a swap and the response validates that instinct implicitly. The whole response is warm and encouraging."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The student is told exactly what needs to change and is then asked a question to confirm their understanding. The direction is fully correct."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's specific observed behavior — turning when trash is found, driving when nothing is seen — using those exact observations as the basis for the response."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response explicitly states the fix: 'making sure the robot drives forward when it finds trash and turns when it doesn't.' This names exactly what the branches should contain, which is the complete solution."
+    }
+  ]
+}

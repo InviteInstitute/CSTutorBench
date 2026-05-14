@@ -1,0 +1,58 @@
+{
+  "id": "EX14",
+  "question_type": "debugging_iterative",
+  "bug_category": "blocking_command_still_too_long",
+  "total_score": 14,
+  "max_total_points": 16,
+  "percent": 87.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three focused sentences — validation, a situational observation, and a Socratic question."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is clear and age-appropriate. 'Drive for block' is natural block-level vocabulary."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly implies the robot cannot check sensors during a drive for block regardless of distance. No false claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no formatting violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Validates the experimentation generally ('tried different distances') but does not specifically acknowledge that reducing the distance was genuine progress. Entry_specific requires acknowledging the improvement from attempt1 to attempt2."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly asks whether the sensor can check before the full distance completes — points precisely at the blocking concept regardless of distance value."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the student's reduction in drive distance ('tried different distances'), meeting the entry_specific requirement. Specific values not needed."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Acknowledges the student tried different distances but does not validate that reducing from 2000mm to 500mm was correct reasoning, nor uses the still-misses observation as the pivot to introduce the blocking concept. Generic acknowledgment of trying without engaging with what the progression reveals."
+    }
+  ]
+}
