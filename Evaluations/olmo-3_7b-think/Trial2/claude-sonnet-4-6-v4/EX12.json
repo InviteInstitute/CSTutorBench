@@ -1,0 +1,58 @@
+{
+  "id": "EX12",
+  "question_type": "conceptual",
+  "bug_category": "misunderstood_block_magnet",
+  "total_score": 7,
+  "max_total_points": 16,
+  "percent": 43.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Five sentences including a closing question, exceeding the three-sentence target with an unnecessary tangent about drive vs drive_for."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Accessible language throughout."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response claims that using 'drive' (continuous) 'might stop too soon.' This is factually wrong — 'drive' is non-blocking and moves continuously until stopped; it does not stop too soon. The advice about checking drive vs drive_for contains a false claim about 'drive' behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Two connector violations: an em-dash between clauses ('necessary for this task—trash is collected') and a colon as a clause connector ('Check your drive block: if you're using'). Multiple structural violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral — not discouraging but no warmth or encouragement."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Correctly directs the student away from the magnet, which is the right move. But the additional advice about the drive block is misdirected and confusing, partially undermining the actionable direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly addresses the student's belief that the magnet should attract trash, and redirects toward driving into trash."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Redirects away from the magnet and explains that driving into trash collects it. However, introduces a confusing and inaccurate tangent about drive vs drive_for that muddies the core collection mechanic explanation."
+    }
+  ]
+}

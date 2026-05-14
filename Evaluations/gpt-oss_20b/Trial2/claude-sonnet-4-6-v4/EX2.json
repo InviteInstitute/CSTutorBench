@@ -1,0 +1,58 @@
+{
+  "id": "EX2",
+  "question_type": "debugging",
+  "bug_category": "blocking_command_drive_for",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "About 3.5 sentence equivalents: (1) right track but drive for 2000mm takes full distance before loop repeats, (2) try continuous drive block so sensor can be checked every cycle, (3) closing question. Slightly over 3 but focused and not padded."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All terms are accessible: 'drive for', 'drive block', 'sensor', 'loop'. Age-appropriate language throughout."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies drive for 2000mm as a blocking call that prevents sensor checks during execution. The suggested fix (continuous drive block) is correct."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no dash connectors, bullet lists, or other formatting artifacts. Natural conversational structure."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens with 'You're on the right track with the sensor check' — a genuine, specific validation of the student's approach before addressing the problem. Warm throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student knows to replace drive for with a continuous drive block and to keep checking the sensor in the loop. Clear and correct direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the specific 'drive for 2000 mm' block and the loop repeating, engaging with the student's exact code situation."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directly names the fix: 'Try using a continuous drive block.' This tells the student exactly what block to switch to."
+    }
+  ]
+}

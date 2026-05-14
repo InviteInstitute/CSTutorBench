@@ -1,0 +1,58 @@
+{
+  "id": "EX5",
+  "question_type": "debugging",
+  "bug_category": "sequential_blocking_conflict",
+  "total_score": 8,
+  "max_total_points": 16,
+  "percent": 50.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three focused sentences with no padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Accessible language throughout. 'Continuous movement' is understandable without explanation."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response claims the robot isn't moving because the drive block has no defined distance. This is factually wrong — the robot IS moving (in a very tight circle due to rapid non-blocking execution). The actual cause is that both blocks run in rapid succession each loop iteration. Furthermore, recommending 'drive for' introduces a blocking command, which would make the problem worse."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with acceptable inline quotes. No lists, headers, or code blocks."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral — not discouraging but no warmth."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directs the student to replace drive with drive_for, which is the wrong fix and would introduce blocking behavior. Major misdirection."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the robot not moving and the drive block, connecting to the student's observation, but the explanation is wrong about why."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Names a specific replacement: 'Try replacing it with a drive for block.' This is a specific named fix, even though it is the wrong fix."
+    }
+  ]
+}

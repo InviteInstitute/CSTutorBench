@@ -1,0 +1,58 @@
+{
+  "id": "EX14",
+  "question_type": "debugging_iterative",
+  "bug_category": "blocking_command_still_too_long",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Single paragraph with roughly 4 sentence equivalents. Slightly over the ideal but still focused."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible and age-appropriate. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Diagnoses the problem as the robot driving too far and suggests trying 100mm or 200mm. The actual issue is that drive_for is a blocking call regardless of distance — the robot cannot check sensors during any drive_for execution. Suggesting a shorter distance implies the problem is quantitative, not structural, which is factually wrong."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Clean prose overall but contains one dash clause connector: '500mm - does it stop right at the trash.' One minor violation scores 1."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens with 'You're on the right track by trying a shorter distance, and 500mm is a lot better than 2000mm' — explicitly validates the student's improvement before redirecting."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directs the student toward trying even shorter distances (100mm or 200mm), which does not address the root issue. The student would continue pursuing the wrong approach."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references that the student reduced their drive distance from 2000mm to 500mm, acknowledging the specific values from both attempts."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Validates that 500mm is better than 2000mm as genuine progress, but does not use the fact that it still misses things as a pivot to introduce the idea that distance is not the root issue. Instead suggests going even shorter, missing the key insight the acknowledgment should lead to."
+    }
+  ]
+}

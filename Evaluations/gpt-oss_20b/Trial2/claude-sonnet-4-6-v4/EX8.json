@@ -1,0 +1,58 @@
+{
+  "id": "EX8",
+  "question_type": "debugging",
+  "bug_category": "micro_step_jitter",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "About 3-4 sentence equivalents: the first sentence is long with a dash and multiple clauses, then a question with two alternatives, then a short concluding sentence. Slightly over 3 but focused."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Accessible language: '50 mm drive step', 'sensor', 'lag', 'drive for distance to object'. All appropriate for a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the 50mm drive step is very short, causing repeated stop-start cycles that look like jitter. The explanation matches the actual blocking-call diagnosis without making false claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses an em-dash as a clause connector ('step is really short—so every time it stops'). Otherwise clean prose."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens with 'It's great that the robot is finding and picking up the trash' — a genuine, specific acknowledgment of what's working before addressing the problem. Warm and supportive."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student has clear alternatives: use the 'drive for distance to object' block or drive until the sensor no longer detects. Concrete and correct direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's specific complaint of stop-and-go shaking motion and the specific '50 mm' step size they are using."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "'Have you tried using the drive for distance to object block instead, or letting it drive forward until the sensor no longer sees the trash?' Names both specific alternative blocks/approaches directly."
+    }
+  ]
+}

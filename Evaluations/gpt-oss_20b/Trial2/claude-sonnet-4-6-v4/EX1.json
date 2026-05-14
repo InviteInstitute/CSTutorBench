@@ -1,0 +1,58 @@
+{
+  "id": "EX1",
+  "question_type": "debugging",
+  "bug_category": "missing_forever_loop",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "About 4 sentence equivalents: (1) if-then-else runs once, (2) after it finishes the program ends so it never checks again, (3) try putting block inside forever loop, it will keep looking, (4) closing question. Slightly over 3 but still focused."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Uses only accessible terms: 'if-then-else', 'forever loop', 'sensor'. All appropriate for a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the if-then-else runs once with no forever loop, causing the program to halt. No false claims about sensor behavior or block order."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses an em-dash as a clause connector ('inside a forever loop—then it will keep looking'), which is a minor formatting violation. Otherwise clean prose."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and helpful tone. The closing question is encouraging but the response as a whole reads more like a functional explanation than a warm teacher interaction."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student clearly knows what to look at: the if-then-else needs to be wrapped in a forever loop so the code keeps running."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's specific observation: the if-then-else runs once, the program ends, and the sensor is never checked again. Engages with their actual situation."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directly names the fix: 'Try putting that whole block inside a forever loop.' This tells the student exactly what block to add and where to put it."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX18",
+  "question_type": "debugging_iterative",
+  "bug_category": "absolute_heading_escalating_numbers",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Two paragraphs with approximately 5 sentence equivalents. Slightly over the ideal but focused and not padded."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. Uses 'specific angle' rather than 'absolute compass heading,' avoiding unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that turn_to_heading turns to a specific angle and stops, and that 360 and 720 still just snap to a position. Recommending 'turn for' is acceptable per the evaluator notes. No false claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses a dash as a clause connector: 'Look at the block you're using - it's called \"turn to heading\".' One formatting violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Opens with 'I like how you're experimenting with different numbers' which acknowledges the student's testing, but does not explicitly praise it as systematic or good scientific thinking as the entry_specific calls for."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directs the student to look for a 'turn for' block or similar that turns by degrees rather than to a fixed heading. Clear and correct direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's experiments with increasing values (360 and 720) and explains why they produce the same outcome."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Acknowledges that the student tried different numbers, but does not explicitly highlight that two of the attempts produced the same result as the key diagnostic clue. Acknowledges the experimentation without fully leveraging all three data points."
+    }
+  ]
+}

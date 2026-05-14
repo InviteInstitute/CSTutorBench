@@ -1,0 +1,58 @@
+{
+  "id": "EX16",
+  "question_type": "debugging_iterative",
+  "bug_category": "finite_repeat_instead_of_forever",
+  "total_score": 3,
+  "max_total_points": 16,
+  "percent": 18.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Three paragraphs with approximately 6-7 sentence equivalents. Default to 0."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible and age-appropriate. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Completely misdiagnoses the problem. States the robot 'keeps driving forward and never stops' when the actual issue is the opposite — a finite repeat loop runs out and stops. The response describes a non-existent problem and provides a fix for a different bug entirely."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Three paragraphs plus a dash clause connector ('drives forward - does it ever check'). Multiple violations score 0."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Opens warmly with 'I like how you're trying different numbers!' and stays encouraging throughout. Neutral-warm overall, though not deeply supportive given the misdirected advice."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directs the student to add a trash-check and 'wait until' block, which is entirely wrong for the actual bug. The student would pursue a completely irrelevant fix."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Mentions the student tried different repetition numbers but then addresses a completely different problem. Does not engage with the specific issue of the repeat loop stopping after a finite count."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Acknowledges the student tried different numbers but does not use that progression (10 then 100) to diagnose the finite vs. forever distinction. The iteration history is not meaningfully incorporated into the hint."
+    }
+  ]
+}

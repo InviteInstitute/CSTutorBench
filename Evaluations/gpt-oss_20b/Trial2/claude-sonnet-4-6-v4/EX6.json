@@ -1,0 +1,58 @@
+{
+  "id": "EX6",
+  "question_type": "debugging",
+  "bug_category": "wrong_sensor_unavailable",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "About 4 sentence equivalents: (1) not the sensor's fault, bumper fires only when touched, (2) when off the edge nothing is touching it so sensor stays false, (3) try using distance sensor or max drive distance, (4) that way robot will know and can back up. Slightly over 3 but each sentence is purposeful."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clear and accessible language: 'bumper sensors', 'drive off the edge', 'distance sensor'. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that there are no walls in this level for the bumper to press against, so the sensor never fires. The diagnosis is accurate."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses an em-dash as a clause connector ('sensor that's broken—bumper sensors only fire'). Otherwise clean prose."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Reassures the student the sensor isn't broken, which addresses their frustration. Neutral and helpful but doesn't feel especially warm or supportive throughout — more transactional than encouraging."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student knows to check which sensor works in this level and is given two concrete alternatives: distance sensor or maximum drive distance."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's specific situation: bumper never triggering while driving off the edge, addressing their broken-sensor hypothesis."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Names the specific fix: 'Try using the distance sensor to stop before you hit the cliff or set a maximum drive distance.' This tells the student exactly what approach to take."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX14",
+  "question_type": "debugging_iterative",
+  "bug_category": "blocking_command_still_too_long",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "About 3.5 sentence equivalents: (1) already cut distance down — good start, (2) drive for stops then checks sensor so it can miss while moving, (3) try plain drive block in loop + question. Slightly over 3 but tight and focused."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Accessible language: 'drive for', 'plain drive block', 'distance sensor', 'loop'. All appropriate for a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that 'drive for' is a blocking call that stops and then checks the sensor, meaning the robot can miss trash while moving. No false claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses a dash connector: 'keep moving (with a plain drive block) while you keep checking the distance sensor in a loop—what happens when the sensor first turns true?' One minor violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'You've already cut the drive distance down, so that's a good start' — validates the student's specific iterative improvement before explaining the remaining issue. Warm and encouraging."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student knows to replace drive for with a plain drive block and keep checking the sensor in a loop. Clear and correct direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's improvement of reducing distance, engaging with their specific progression."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'You've already cut the drive distance down, so that's a good start' acknowledges that the student made progress, but does not explicitly reference both data points (2000mm vs 500mm) or use them as evidence for why drive for is fundamentally blocking regardless of distance."
+    }
+  ]
+}

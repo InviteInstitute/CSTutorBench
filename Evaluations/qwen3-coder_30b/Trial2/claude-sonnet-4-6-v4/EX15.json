@@ -1,0 +1,58 @@
+{
+  "id": "EX15",
+  "question_type": "debugging_iterative",
+  "bug_category": "inverted_logic_wrong_fix",
+  "total_score": 5,
+  "max_total_points": 16,
+  "percent": 31.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Single paragraph with roughly 4-5 sentence equivalents. Slightly over but focused."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible and age-appropriate. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "States 'the issue is that you're using the wrong sensor check.' The actual bug is that the DO and ELSE branches are swapped — the sensor itself is not wrong. This is a false claim about the cause of the problem."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Clean prose overall but contains one dash clause connector: 'drives forward - does it keep checking.' One minor violation scores 1."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Opens warmly with 'you're really close!' but does not address the student's stated frustration ('been staring at this forever'). Neutral rather than empathetically validating."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directs the student to look at their sensor check, which is the wrong area entirely. The student would pursue a completely incorrect fix."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not reference the student's two attempts or the fact that flipping the turn direction only changed which way the problem manifested. Generic advice that ignores the specific iteration history."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Ignores the two-attempt progression entirely. Does not acknowledge that the student tried changing turn direction or use that data as evidence for what the real problem is."
+    }
+  ]
+}

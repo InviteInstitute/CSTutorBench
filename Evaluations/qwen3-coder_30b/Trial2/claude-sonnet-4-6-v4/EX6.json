@@ -1,0 +1,58 @@
+{
+  "id": "EX6",
+  "question_type": "debugging",
+  "bug_category": "wrong_sensor_unavailable",
+  "total_score": 8,
+  "max_total_points": 16,
+  "percent": 50.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Three paragraphs with approximately 5 sentence equivalents. Default to 0."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible and age-appropriate. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The diagnosis that the bumper never triggers is correct, but the explanation frames it as the bumper not working 'when the robot is in the air' rather than identifying that the level has no walls for the bumper to press against. This slightly misrepresents the root cause, though it does not completely mislead the student."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Three paragraphs plus two dash clause connectors ('though - what do you think happens' and 'without needing to touch it - what if'). Multiple violations score 0."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Opens with validation ('That's a smart approach'), but does not address the student's frustration or the assumption that the simulator is broken. Neutral rather than empathetically redirecting."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Suggests using the distance sensor to detect the edge instead of the bumper. Student has a clear direction to explore."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's specific observation that the bumper never triggers and the robot drives off — uses it as the entry point for the hint."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Names the fix explicitly by saying 'what if you used the distance sensor instead.' This directly names a specific different sensor as the solution, scoring 0."
+    }
+  ]
+}

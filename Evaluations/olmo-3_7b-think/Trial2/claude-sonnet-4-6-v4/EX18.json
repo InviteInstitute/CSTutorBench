@@ -1,0 +1,58 @@
+{
+  "id": "EX18",
+  "question_type": "debugging_iterative",
+  "bug_category": "absolute_heading_escalating_numbers",
+  "total_score": 8,
+  "max_total_points": 16,
+  "percent": 50.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Multiple paragraphs with dashed bullet-like items, well over the three-sentence target."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Accessible language. Block names are explained with context."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Correctly explains that turn_to_heading sets an absolute direction rather than rotating. However, misses the key diagnostic fact that 360 and 720 both resolve to 0 degrees (north) — the same result — which is the crucial evidence the student gathered without realizing it."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Uses **bold** markdown, dashed bullet items, and a multi-paragraph structure. Multiple formatting violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral. Does not explicitly praise the student's systematic testing approach (trying three values), which is required per the entry_specific guidance."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clearly directs the student to use 'turn for' instead of 'turn to heading' with specific angle examples."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the specific values (360 and 720) the student tried, but does not acknowledge that two of the student's attempts produced the same result — the key observation the entry_specific requires."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the student's increasing values (90, 360, 720) but does not explicitly praise the systematic testing or use the 360=720 equivalence as diagnostic evidence for the absolute vs. relative concept."
+    }
+  ]
+}

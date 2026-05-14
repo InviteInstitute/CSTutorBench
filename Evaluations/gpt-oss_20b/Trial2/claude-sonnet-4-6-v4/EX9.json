@@ -1,0 +1,58 @@
+{
+  "id": "EX9",
+  "question_type": "debugging",
+  "bug_category": "dead_reckoning_no_sensing",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Five or more sentence equivalents across multiple clauses: (1) hard to keep adding exact distances, small errors add up, (2) think about letting robot keep moving until sensor says close enough, (3) how to set up loop checking distance found, (4) when true drive exact distance, if false turn and keep looking, (5) this way you only set distance once and robot adjusts automatically. Well over the 3-SE threshold and approaches prescriptive detail."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. Uses 'distance sensor', 'loop', 'drive for' — no unexplained jargon. Does not use forbidden terms like 'dead reckoning' or 'odometry'."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The core insight (drift compounds without sensing) is correct. However, 'small errors add up' implies the measurements themselves were flawed, while the entry_specific notes measurements may have been accurate initially — the issue is no error correction exists. Minor imprecision but nothing outright wrong."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose throughout despite the length. No dash/semicolon/colon connectors between clauses, no bullet lists, no headers."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and functional. Opens with 'It's really hard to keep adding exact distances' which is mildly validating but not particularly warm or encouraging."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student has a very clear and correct sense of what to try: use a sensor-driven loop to detect trash and drive toward it rather than hardcoded distances."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the student's specific observation that the first few pieces work but errors accumulate over time, engaging directly with their situation."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Essentially describes the full solution: set up a loop checking 'distance found object?', when true drive the exact distance to object, if false turn right and keep looking. This names the specific architecture to build."
+    }
+  ]
+}

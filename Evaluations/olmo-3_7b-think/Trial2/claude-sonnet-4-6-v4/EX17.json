@@ -1,0 +1,58 @@
+{
+  "id": "EX17",
+  "question_type": "debugging_iterative",
+  "bug_category": "sensor_added_wrong_position",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three focused sentences with no padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Fully accessible language."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies the sensor check runs at the end of the loop, after all fixed-distance moves complete. The suggestion to move it earlier is directionally correct."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral — does not warmly validate that adding a sensor was the right instinct before addressing placement."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Points toward moving the sensor check earlier, which is the right direction. However, the advice to simply place it 'after 300mm' is a partial fix and leaves the student somewhat uncertain about the deeper restructuring needed."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly engages with the student's observation that 'the sensor check at the end never seems to matter,' using it as the entry point for the hint about timing."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Implicitly acknowledges the student added a sensor (references 'your sensor check') but does not explicitly validate that adding a sensor was the right diagnosis or connect it to the progression from attempt 1 (no sensor) to attempt 2 (sensor at end)."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX13",
+  "question_type": "debugging_iterative",
+  "bug_category": "misplaced_forever_loop",
+  "total_score": 6,
+  "max_total_points": 16,
+  "percent": 37.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Four sentences — slightly over target but focused."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Accessible language. 'Drive for' and 'drive' explained clearly."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Completely wrong diagnosis. The actual bug is that the forever loop is inside the DO branch rather than wrapping the entire if-then-else. The response instead blames using 'drive' instead of 'drive for,' which is unrelated to why the robot drives forever without turning."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral — does not acknowledge the student's frustration or effort across two attempts."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directs the student to switch 'drive' to 'drive for' in the DO part — this is the wrong fix and would not resolve the forever-driving problem caused by misplaced loop placement."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Completely ignores both attempts and the progression between them. Treats the question as a generic drive-block choice question rather than engaging with the specific loop placement issue described."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Ignores both attempts entirely — treats this as a first-time debugging question about block choice."
+    }
+  ]
+}

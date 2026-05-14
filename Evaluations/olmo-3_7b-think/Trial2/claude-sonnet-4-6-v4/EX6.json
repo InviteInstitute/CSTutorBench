@@ -1,0 +1,58 @@
+{
+  "id": "EX6",
+  "question_type": "debugging",
+  "bug_category": "wrong_sensor_unavailable",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Five-plus sentences across multiple paragraphs, including restatement of what the student already knows ('your code makes sense for trying to stop when the bumper is pressed') and a closing filler line. Well over the 3-sentence target."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Fully accessible language throughout."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly explains the bumper never triggers because there are no walls — does not say the sensor is broken or unavailable."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Response is broken into three-plus paragraphs and has a closing filler invitation line ('Let me know if you'd like help'), constituting multiple structural violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Validates the student's code logic ('your code makes sense'), redirects constructively without confirming the broken-sensor assumption, and ends with an open invitation. Warm and supportive throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Gives the student a clear alternative approach (fixed distance movement with turns) to stay within the arena."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the bumper never triggering and the robot driving off the map."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directly states 'the arena has no walls' (naming the environmental cause) and names specific fixes: 'try using a fixed distance for movement (like the drive for block) and add turns.' This explicitly tells the student what blocks to use."
+    }
+  ]
+}

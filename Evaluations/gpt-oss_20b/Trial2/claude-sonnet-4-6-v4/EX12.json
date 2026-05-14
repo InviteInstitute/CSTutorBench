@@ -1,0 +1,58 @@
+{
+  "id": "EX12",
+  "question_type": "conceptual",
+  "bug_category": "misunderstood_block_magnet",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "About 3.5 sentence equivalents: (1) using magnet but robot picks up by driving over, (2) magnet block not needed — if you drive through it's collected, (3) encouraging question. Slightly over 3 but tight."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Accessible language throughout. No specialized jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states that trash is collected automatically by driving over it and the magnet block is not needed in this simulation. All claims accurate."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses a dash connector: 'The magnet block isn't needed here—if you drive straight through the trash it will be collected automatically.' One minor violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Gentle and helpful. The closing question is encouraging but the response overall reads as neutral rather than warmly supportive."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student is directed clearly away from the magnet and toward simply driving over the trash. Correct and actionable."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the student's specific belief about the magnet and redirects with the actual mechanic (driving over trash)."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clearly corrects the misconception that the magnet attracts trash and reframes how collection actually works. Matches the full-credit criteria in the entry_specific."
+    }
+  ]
+}

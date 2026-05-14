@@ -1,0 +1,58 @@
+{
+  "id": "EX8",
+  "question_type": "debugging",
+  "bug_category": "micro_step_jitter",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Three paragraphs with approximately 5 sentence equivalents. Default to 0."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is clear and age-appropriate. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Misidentifies the cause as the forever loop checking too frequently. The actual cause is that drive_for 50mm and turn_for 10 degrees are blocking calls that each halt the robot, producing repeated stop-start cycles. The response never mentions the blocking nature of those movement blocks and instead blames the loop structure."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Clean prose with no bullets or headers. Three paragraphs is one structural violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens warmly with 'You're doing a great job getting the robot to find and pick up the trash!' and acknowledges the strange-looking behavior empathetically without confirming it is a simulator glitch."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Suggests having the robot drive forward until it finds something rather than stopping to check. This is partially in the right direction but based on a wrong diagnosis about the loop being the problem. The student is given some direction but it is grounded in a misdirected explanation."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's specific description of shaking and slow movement, using it as the entry point for the response."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Suggests a different approach where the robot drives forward continuously rather than stopping, hinting at restructuring without naming a specific block to add or swap."
+    }
+  ]
+}

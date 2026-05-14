@@ -1,0 +1,58 @@
+{
+  "id": "EX9",
+  "question_type": "debugging",
+  "bug_category": "dead_reckoning_no_sensing",
+  "total_score": 8,
+  "max_total_points": 16,
+  "percent": 50.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three sentences, each purposeful."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All terms are accessible. 'Reorients' is clear in context."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The root cause is a hardcoded sequence with no sensor feedback — small errors compound with nothing to correct them. The response instead blames the turning angle and recommends measuring more precisely. The evaluator notes explicitly state that measuring more carefully is not the solution, as the approach is fundamentally flawed without sensing."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "One em-dash used as a clause connector ('trash positions—maybe measure closer next time') is a minor formatting violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral. The closing 'maybe measure closer next time!' is casual and not particularly supportive."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directs the student to increase the turning angle and measure distances more carefully — both are wrong directions. The real issue is absence of sensing, which neither fix addresses."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly engages with the student's description of drift after collecting trash and missing subsequent pieces."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Names specific changes: 'increasing the turn angle (e.g., 90 degrees instead of 45)' and 'measure closer next time.' Both are specific named changes, even though they are wrong."
+    }
+  ]
+}

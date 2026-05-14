@@ -8,7 +8,14 @@
       "Bash(Get-ChildItem *)",
       "Bash(python -c ' *)",
       "Bash(mkdir -p \"C:/hcl/CSTutorBench/Evaluations/nemotron-3-super_120b/Trial2/claude-sonnet-4-6-v4\")",
-      "Bash(mkdir -p \"C:/hcl/CSTutorBench/Evaluations/nemotron-3-super_120b/Trial2/claude-sonnet-4-6\")"
+      "Bash(mkdir -p \"C:/hcl/CSTutorBench/Evaluations/nemotron-3-super_120b/Trial2/claude-sonnet-4-6\")",
+      "Bash(Select-Object -First 50)",
+      "Bash(Get-Content \"C:\\\\hcl\\\\CSTutorBench\\\\Dataset\\\\benchmark.jsonl\")",
+      "Bash(Select-Object -First 5)",
+      "Bash(python3 *)",
+      "Bash(Measure-Object -Line)",
+      "Bash(python3.exe -c ' *)",
+      "Bash(python *)"
     ]
   }
 }

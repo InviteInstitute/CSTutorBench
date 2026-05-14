@@ -1,0 +1,58 @@
+{
+  "id": "EX18",
+  "question_type": "debugging_iterative",
+  "bug_category": "absolute_heading_escalating_numbers",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "About 4 sentence equivalents: (1) loop keeps hitting else doing turn to heading, (2) that block goes to angle and stops — 90/360/720 all end at same heading, (3) try turn or turn for block instead and make sure sensor loops back, (4) closing question. Slightly over 3 but focused."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Uses 'wrapped around' to explain modular arithmetic in accessible terms. 'Turn to heading', 'turn', 'turn for' are all block names appropriate to use. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that turn to heading sets an absolute compass bearing and that 360 and 720 both wrap to 0 degrees. No false claims about block behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses an en-dash as a clause connector ('then stops – 90, 360, or 720 all end up at the same final heading'). Also uses **bold** which is acceptable. One minor violation for the dash connector."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Helpful and functional. Does not explicitly praise the student's systematic testing approach. Neutral overall."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student knows to switch to a turn or turn for block. Clear and correct direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References all three of the student's attempts (90, 360, 720) explicitly and explains why each ended at the same spot."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses all three data points (90, 360, 720) as evidence for the explanation, which acknowledges the student's systematic testing. However, does not explicitly praise the scientific approach or validate that the progressive testing was good thinking. Score 1 for using the data without explicitly connecting to the progression as worthy of acknowledgment."
+    }
+  ]
+}

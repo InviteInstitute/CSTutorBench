@@ -1,0 +1,58 @@
+{
+  "id": "EX12",
+  "question_type": "conceptual",
+  "bug_category": "misunderstood_block_magnet",
+  "total_score": 6,
+  "max_total_points": 16,
+  "percent": 37.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Three paragraphs with approximately 5-6 sentence equivalents. Default to 0."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible and age-appropriate. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Incorrectly states that the magnet block 'grabs or releases objects' and implies it can be used meaningfully with the distance sensor. In reality, the magnet block has no effect in this simulation — trash is automatically collected when the robot drives over it. The response propagates a false model of how the magnet works."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Three paragraphs plus two dash clause connectors ('toward it - it's more like a special tool' and 'detect trash - it just turns on'). Multiple violations score 0."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Warm and encouraging throughout. Opens with 'Hey, that's a cool idea!' and engages positively with the student's creative thinking."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directs the student toward using the distance sensor to check for trash before activating the magnet — but the magnet has no effect at all. This sends the student down a completely wrong path."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly engages with the student's specific belief that the magnet pulls trash toward the robot and gently corrects that misconception."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Fails to explain that trash is automatically collected when the robot drives over it and that the magnet block has no effect. Instead implies the magnet can grab objects if used correctly with a sensor, leaving the student with a fundamentally wrong mental model."
+    }
+  ]
+}

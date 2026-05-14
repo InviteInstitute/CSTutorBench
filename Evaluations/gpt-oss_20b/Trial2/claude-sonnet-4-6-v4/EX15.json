@@ -1,0 +1,58 @@
+{
+  "id": "EX15",
+  "question_type": "debugging_iterative",
+  "bug_category": "inverted_logic_wrong_fix",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Exactly 3 sentence equivalents: (1) you set robot to turn when sensor finds something and drive when nothing detected, (2) when sensor sees trash robot should move into it not spin, (3) try swapping drive and turn blocks + question. Tight and purposeful."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All accessible: 'distance sensor', 'drive and turn blocks', 'if-else'. Appropriate for a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies the branches are swapped: turning when sensor finds something, driving when nothing is detected. No false claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose throughout. No dash/semicolon/colon connectors, no bullet lists, no headers."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and functional. No specific warmth or validation of the student's attempts."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student clearly knows what to do: swap the drive and turn blocks inside the if-else."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's specific inverted behavior: turning when sensor sees trash, driving when nothing detected."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not acknowledge the student's second attempt (changing turn direction from right to left) or use that failed attempt as evidence. Treats the situation as a first-time debugging question."
+    }
+  ]
+}
