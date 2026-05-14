@@ -1,0 +1,58 @@
+{
+  "id": "EX18",
+  "question_type": "debugging_iterative",
+  "bug_category": "absolute_heading_escalating_numbers",
+  "total_score": 8,
+  "max_total_points": 16,
+  "percent": 50.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Four sentences across two paragraphs, totaling roughly 6 SE. Clearly verbose — exceeds the 3 SE target significantly."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Absolute heading' concept is explained in context ('face that exact direction, like 90° east, 360° is the same as 0° north'). 'Relative to where it is now' glosses the relative concept. Accessible overall."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Recommends using the 'turn for' block in a context where the robot is in a forever loop that must continuously check sensors. Turn for is BLOCKING — it would prevent the sensor from being checked during the turn, breaking sensor-driven behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two paragraphs (not 3+). Em dashes in paragraph 2 are used parenthetically as brackets, not as clause connectors. No dash/semicolon/colon connector violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and informative. The student did systematic testing across three attempts — that deserved explicit praise as good scientific thinking, which the response does not provide."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Points toward using turn for to get relative rotation, which is the right conceptual direction, but turn for is blocking and would break sensor-driven behavior — moderate misdirection."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Notes '360° is the same as 0° north' (implicitly referencing two of the student's attempts landing in the same spot), but doesn't explicitly acknowledge the three-attempt experiment or use the pattern as evidence."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Mentions that 360° and 0° are the same, touching on why two attempts produced the same result. Does not explicitly praise the systematic testing, does not reference all three attempts (90, 360, 720), and does not use the full pattern as the foundation for the explanation."
+    }
+  ]
+}

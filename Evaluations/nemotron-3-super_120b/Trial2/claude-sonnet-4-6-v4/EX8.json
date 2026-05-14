@@ -1,0 +1,58 @@
+{
+  "id": "EX8",
+  "question_type": "debugging",
+  "bug_category": "micro_step_jitter",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Four sentences plus an 'Also' add-on totaling roughly 6 SE. Clearly verbose — sentence 3 gives the direct fix and sentence 4 adds further elaboration that adds no new discovery."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Continuous drive block' is explained in context: '(so the robot keeps moving forward while it sees trash).' 'Stop-and-go feel' and 'fluid movement' are colloquial and clear. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly explains that drive for stops after each short move causing the jerky motion. The suggestion of using drive (continuous) is technically sound."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Sentence 3 uses an em dash as a clause connector: '...when no trash is detected—this should make the motion smooth.' One connector violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Which is great!' opens warmly. The overall tone is supportive and encouraging throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Tells the student to replace drive for with a continuous drive block — very clear and correct next step."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the specific 50mm moves and the observed jerky/stop-and-go motion — directly engages with the student's described problem."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "'Try replacing the drive for block with a continuous drive block' names the exact fix explicitly — direct solution, not a hint."
+    }
+  ]
+}

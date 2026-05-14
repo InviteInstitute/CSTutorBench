@@ -1,0 +1,58 @@
+{
+  "id": "EX15",
+  "question_type": "debugging_iterative",
+  "bug_category": "inverted_logic_wrong_fix",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two tight sentences: one description of the current behavior, one double question. Very concise."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Forever loop,' 'distance sensor,' 'detects trash' — all clear and accessible."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Accurately describes the current (attempt2) behavior — turning when trash detected, driving forward when not. No false claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. 'But' is a regular conjunction. No dash/semicolon/colon connector violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Completely neutral — no acknowledgment of the student's frustration ('been staring at this forever') or validation of their attempt. The student needed extra empathy here."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'What should the robot do when it sees trash, and what should it do when it doesn't?' — clearly guides the student to examine branch assignment, which is the right area."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Describes the current behavior accurately but doesn't reference that flipping the turn direction (attempt1→attempt2) only changed which way it went wrong — misses the key diagnostic observation."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Neither attempt1 nor attempt2 is referenced. The response describes the current state as if this is the first time the student has encountered the problem, ignoring that flipping the turn direction was tried and failed."
+    }
+  ]
+}

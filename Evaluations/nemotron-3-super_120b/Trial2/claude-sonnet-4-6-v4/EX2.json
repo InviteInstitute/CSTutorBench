@@ -1,0 +1,58 @@
+{
+  "id": "EX2",
+  "question_type": "debugging",
+  "bug_category": "blocking_command_drive_for",
+  "total_score": 15,
+  "max_total_points": 16,
+  "percent": 93.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three focused sentences: warm opener, accurate explanation of drive for blocking, then a Socratic question. Each earns its place."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All terms are accessible. 'Drive for block,' 'sensor' — no unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states that drive for completes the entire distance before the sensor can be checked again. No false claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "First sentence uses an em dash as a clause connector: '...and deciding what to do—that’s a great start!' This is one connector violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens with 'that’s a great start!' — warm acknowledgment that makes the student feel their approach is on track before explaining the issue."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Closes with 'What block lets the robot keep moving while you keep checking the sensor over and over?' — clearly points toward using drive (continuous) instead of drive for."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the student's use of drive for specifically and explains why it prevents turning while moving — directly engages with the described situation."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Asks what block lets the robot keep moving while checking the sensor — guides the student toward the concept without naming the drive (continuous) block."
+    }
+  ]
+}

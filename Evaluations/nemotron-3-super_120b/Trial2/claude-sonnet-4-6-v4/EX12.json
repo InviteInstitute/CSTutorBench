@@ -1,0 +1,58 @@
+{
+  "id": "EX12",
+  "question_type": "conceptual",
+  "bug_category": "misunderstood_block_magnet",
+  "total_score": 14,
+  "max_total_points": 16,
+  "percent": 87.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three tight sentences: corrects the misconception, gives a concrete action to try, closes with a follow-up invitation. No padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Energize magnet block' is the block's own name. All other language is clear and accessible."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states that trash is collected by driving into it, not with a magnet. No false claims about block behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Two connector violations: sentence 1 uses an em dash ('—trash is collected simply by driving into it'), and sentence 2 uses a semicolon ('drive forward; you'll see the trash get picked up'). Multiple violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Let me know how that works!' and the encouraging framing throughout make this feel like a supportive teacher rather than a dismissive correction."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Try removing the energize magnet block and just have the robot drive forward' — clear, concrete, and correct next step."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly addresses the student's belief that the magnet pulls trash toward the robot ('not by pulling it with a magnet') — engages precisely with the misconception described."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clearly corrects the attraction misconception and reframes the collection mechanic — 'trash is collected simply by driving into it' and 'you'll see the trash get picked up when you touch it' leave no ambiguity about how collection works."
+    }
+  ]
+}

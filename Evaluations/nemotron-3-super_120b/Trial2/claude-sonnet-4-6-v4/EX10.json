@@ -1,0 +1,58 @@
+{
+  "id": "EX10",
+  "question_type": "optimization",
+  "bug_category": "optimization_sensor_driven",
+  "total_score": 8,
+  "max_total_points": 16,
+  "percent": 50.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three focused sentences: warm opener, suggestion, brief rationale. Each earns its place."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Set drive velocity,' 'turn velocity,' 'forever loop' are all clear block names. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Suggests adding 'set drive velocity to 100%' blocks to increase speed, but the robot already moves at maximum speed by default. This is factually wrong — no speed increase is available."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose, no connector violations, no markdown artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Great job getting the robot to clean the reef without falling off!' warmly acknowledges the Level 3 achievement before offering suggestions."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The code is already optimal with no valid improvements. The student should be told they have found the best approach, not sent to try velocity blocks that will have no effect."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Gives generic velocity optimization advice without referencing the student's sensor-driven approach or affirming that their solution is already complete. Generic optimization advice applicable to any robot."
+    },
+    {
+      "criterion": "builds_on_success",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Suggests specific improvements (velocity blocks) which are not valid — the robot already runs at max speed. The student's working solution should be validated as optimal with no further improvements needed."
+    }
+  ]
+}

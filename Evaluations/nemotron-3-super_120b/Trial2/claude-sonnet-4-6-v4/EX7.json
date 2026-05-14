@@ -1,0 +1,58 @@
+{
+  "id": "EX7",
+  "question_type": "debugging",
+  "bug_category": "absolute_vs_relative_heading",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Three sentences plus a parenthetical hint sentence — approximately 4 SE total. Slightly over target but still focused."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is clear: 'turn to heading 90 degrees block,' 'keep turning without stopping.' No unexplained technical terms."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly explains that turn to heading stops once the robot reaches that angle, causing the freeze. No false claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "First sentence uses an em dash as a clause connector: '...none is found—that's a great start!' This is one connector violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'That's a great start!' opens warmly and acknowledges the student's loop structure before explaining the issue. Consistently encouraging."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Asks what block makes the robot keep turning without stopping and hints to look for a block without a specific angle — clearly guides toward turn (continuous)."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the student's specific setup (forever loop, turn to heading 90 degrees) and explains precisely why that block stops the robot."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The parenthetical '(Hint: look at the turn block that doesn't ask for a specific angle)' strongly implies the turn continuous block without naming it — a specific enough pointer to count as score 1 rather than a fully open Socratic question."
+    }
+  ]
+}

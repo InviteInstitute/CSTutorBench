@@ -1,0 +1,58 @@
+{
+  "id": "EX13",
+  "question_type": "debugging_iterative",
+  "bug_category": "misplaced_forever_loop",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Three sentences, but sentence 2 has three embedded clauses (~2 SE) and sentence 3 is complex (~1.5 SE), totaling roughly 4.5 SE. Slightly over but focused."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Forever drive block,' 'if-then-else,' 'condition,' 'loop' — all accessible without explanation for a middle schooler in this context."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the forever loop is inside the condition (DO branch), causing it to drive indefinitely when trash is seen without re-checking the sensor."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. Sentences use 'so' and 'so that' as conjunctions — not dash/semicolon/colon connectors. No formatting violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Which is a great start!' warmly acknowledges that adding a loop was the right instinct — appropriately encouraging for a student who is frustrated after two attempts."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Asks 'What do you think would happen if you moved the forever loop to the outside and put the if-then-else inside it?' — clearly points the student toward the correct structural change."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Acknowledges attempt2 (adding a loop) as the right instinct but doesn't reference attempt1 (ran once and stopped) or use both observations together as diagnostic evidence."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'I see you tried a loop to keep the robot running' acknowledges attempt2 and validates it as the right direction. However, the response doesn't reference attempt1 (ran once and stopped) or use both attempts together as evidence for where the loop should go."
+    }
+  ]
+}

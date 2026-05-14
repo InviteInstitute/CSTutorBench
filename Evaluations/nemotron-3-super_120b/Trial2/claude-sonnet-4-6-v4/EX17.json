@@ -1,0 +1,58 @@
+{
+  "id": "EX17",
+  "question_type": "debugging_iterative",
+  "bug_category": "sensor_added_wrong_position",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Two sentences but sentence 1 chains three clauses ('built a path,' 'check only runs once,' 'never influences drifting') making it roughly 2 SE. Total is about 3.5 SE — slightly over."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Sensor check,' 'loop,' 'movement' — all clear and accessible. No unexplained technical terms."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states the sensor check runs once after the entire sequence finishes and therefore never affects the drifting. No false claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. 'But' and 'so' are regular conjunctions — not dash/semicolon/colon connectors. No formatting violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Acknowledges what the student did but frames it in terms of the problem rather than warmly validating that adding a sensor was the right instinct. Not warm enough for the situation."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Place the sensor check inside a loop that repeats your driving and turning actions' — clear and correct direction toward a sensing loop."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's observation that the sensor check 'never seems to matter' by explaining that it runs only once after all moves finish — uses the student's own observation as the pivot."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Mentions both that the student built a hardcoded path and then added a sensor check at the end, and uses the placement as the pivot for the hint. However, doesn't explicitly validate that identifying the need for a sensor was the right diagnosis or call it real progress."
+    }
+  ]
+}

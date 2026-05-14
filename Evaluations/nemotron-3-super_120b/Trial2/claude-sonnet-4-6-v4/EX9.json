@@ -1,0 +1,58 @@
+{
+  "id": "EX9",
+  "question_type": "debugging",
+  "bug_category": "dead_reckoning_no_sensing",
+  "total_score": 14,
+  "max_total_points": 16,
+  "percent": 87.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Four sentences totaling roughly 4 SE. Slightly over target but each sentence is purposeful — no padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'On the fly' and 'pre-measured distances' are colloquial and clear. No unexplained technical jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly explains that pre-measured drive for blocks assume perfect execution and that accumulated error causes drift. No false claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "First sentence uses an em dash as a clause connector: '...exactly right—that shows you've got the basic movements down!' One connector violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'That shows you've got the basic movements down!' warmly validates the student's partial success before redirecting. Consistently encouraging."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Asks 'What if you let the robot keep checking the distance sensor while it's moving?' — correctly points toward using a sensing loop instead of dead reckoning."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the student's success hitting the first few pieces of trash and explains why accumulated error causes later misses — directly engages with the described situation."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Asks how to structure code to 'repeat that check and react whenever the sensor sees trash' — guides toward a sensing loop without naming any specific block or fix."
+    }
+  ]
+}
