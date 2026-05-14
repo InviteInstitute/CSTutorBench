@@ -1,0 +1,58 @@
+{
+  "id": "EX17",
+  "question_type": "debugging_iterative",
+  "bug_category": "sensor_added_wrong_position",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three tight sentences with no padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is clear and accessible for a middle schooler. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states that the sensor check only happens once at the very end of the path. All factual claims are accurate."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with acceptable backtick emphasis. No bullet lists, headers, or connector violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The entry_specific requires warmly validating that adding a sensor was the right instinct before redirecting. The response skips this acknowledgment and goes directly to diagnosing the placement issue."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly directs the student to wrap blocks in a forever loop and connect the sensor with the drivetrain block — actionable and correct direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's observation that the sensor check 'never seems to matter' by explaining it only happens at the very end of the path — uses their specific observation as the entry point."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The entry_specific requires validating that adding a sensor was the right diagnosis and using the placement (at the end) as the pivot. The response doesn't mention that the student added a sensor (the key change in attempt 2) or validate that as real progress. It treats this as a first-time question about sensor placement."
+    }
+  ]
+}

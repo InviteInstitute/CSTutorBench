@@ -1,0 +1,58 @@
+{
+  "id": "EX13",
+  "question_type": "debugging_iterative",
+  "bug_category": "misplaced_forever_loop",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Five sentence equivalents: opening, description of the forever block, a 'let's think about' sentence, a 'look at how your loop' instruction, and a closing question. Over the threshold."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. No unexplained jargon such as 'scope' or 'nesting' appears."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'You've added a forever block, which is great for making it repeat, but it's not stopping the robot from driving forward' is a roughly correct characterization — the forever is misplaced inside the DO branch, causing indefinite driving. No false claims about block behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "One dash connector: 'you want the robot to drive *towards* it, right? To figure out what's going wrong, look at how your loop is set up.' Wait — re-examining: 'Let's think about what happens when the sensor finds an object – you want the robot to drive *towards* it, right?' contains a dash connector. Single violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'That's a really common problem when you're starting with loops!' is warm and normalizes the frustration. Acknowledges the effort without being sycophantic."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Does the robot keep driving forward after it finds the trash, or does it stop when it finds the trash?' gives partial direction by focusing on the driving behavior, but doesn't clearly guide the student toward the question of where the loop is placed relative to the if-then-else."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References both outcomes described by the student: the original one-and-stop behavior and the current drives-forever behavior."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'You've added a forever block, which is great for making it repeat' acknowledges the student's addition but does not specifically connect the two attempts (first ran once and stopped; now drives forever) as evidence for where the loop needs to go. Per the scoring guide, acknowledging progress without connecting the specific change scores 1."
+    }
+  ]
+}

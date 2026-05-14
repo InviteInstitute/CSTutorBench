@@ -1,0 +1,58 @@
+{
+  "id": "EX1",
+  "question_type": "debugging",
+  "bug_category": "missing_forever_loop",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Four sentence equivalents: an opening compliment, a transition ('Let's take a look'), an explanation sentence, and a closing question. Slightly over the ideal three but focused."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. 'if statement' and 'distance found' are used in context without jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "No outright false claims about block behavior. However, 'it doesn't tell the robot to keep checking for trash while it's driving' is imprecise — the real issue is the absence of a forever loop, not that the drive block suppresses checking. Minor imprecision that does not assert a false mechanical fact."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. Backtick highlighting of 'if' and 'drive' is acceptable inline emphasis. No bullet lists, headers, or sentence-level connector violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Warm and encouraging throughout. Opens with genuine acknowledgment of the student's code setup and closes with a supportive question."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directs the student to 'add a block after the drive block to make it keep checking' — this is major misdirection away from the actual fix (wrapping the if-then-else in a forever loop). A student following this guidance would pursue the wrong structural change."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's specific setup (drive if trash found, turn if not) and engages with the described behavior."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Asks 'can you add a block after the drive block to make it keep checking' — hints at repetition without naming 'forever loop' specifically. Scores 1 rather than 2 because it is not a fully open Socratic question; it prescribes the action of adding a block, even if it doesn't name which block."
+    }
+  ]
+}

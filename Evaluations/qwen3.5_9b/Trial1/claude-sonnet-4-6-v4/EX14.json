@@ -1,0 +1,58 @@
+{
+  "id": "EX14",
+  "question_type": "debugging_iterative",
+  "bug_category": "blocking_command_still_too_long",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Two sentences split into two paragraphs. The first sentence contains a colon-connected compound clause. Slightly over the ideal length but focused."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Accessible language throughout. No unexplained technical terms."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response implies the problem is reacting speed ('moving too fast to stop') rather than that drive_for blocks sensor checking entirely during execution. This is a mischaracterization of the mechanism — not an outright false claim about a block but an imprecise framing that partially misdirects."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Two separate paragraphs is a structural violation. Additionally, the first sentence uses a dash connector ('all the way across - have you thought...') which is a sentence-level dash connector. Multiple structural violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'experimenting with different distances, which is great!' validates the student's work. Entry_specific says to acknowledge the improvement as genuine progress — this does so."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Directs toward 'pause or slow down once trash is found' which partially aims at the right issue but misdirects toward speed/timing rather than the blocking nature of drive_for. Moderate misdirection — student might try adding stop conditions rather than switching to non-blocking drive."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the 2000mm distance and the student's experimentation, directly engaging with their specific attempts."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Entry_specific says full credit requires validating that reducing from 2000mm to 500mm was correct reasoning and using that to introduce that distance isn't the root issue. The response says 'experimenting with different distances, which is great!' but does not validate the direction was correct or use the progression to show distance is not the root issue. Generic acknowledgment without connecting to the specific progress."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX9",
+  "question_type": "debugging",
+  "bug_category": "dead_reckoning_no_sensing",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Three sentences, but the middle one uses an em-dash connector, making it count as two equivalents for ~4 total. Focused but slightly over the ideal length."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "No banned terms ('dead reckoning', 'odometry'). All language is plain and accessible to a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response says the program isn't checking if trash is collected before moving on. This is a minor imprecision — the actual issue is that the hard-coded sequence has no sensor feedback to self-correct drift. No false factual claim is made, but the framing slightly mischaracterizes the root cause."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The second sentence uses an em-dash ('—') as a connector between two independent clauses. This is a minor structural violation per the rubric."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'You're dealing with a common challenge in programming!' warmly normalizes the struggle. The whole response is supportive and empathetic."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response says the program needs to check if trash is collected, which gives partial direction toward adding feedback, but 'Let's rethink how to approach this' is vague. The student has a sense that feedback is needed but not what to actually try next."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly addresses the student's specific frustration — 'the issue isn't that you have to measure every trash piece perfectly' — using the student's exact framing as the pivot for the response."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Hints that the program needs some form of checking without naming any specific sensor block or fix. The concept of feedback is introduced but no specific block or approach is named."
+    }
+  ]
+}

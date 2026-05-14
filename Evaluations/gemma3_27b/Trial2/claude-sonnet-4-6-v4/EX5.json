@@ -1,0 +1,58 @@
+{
+  "id": "EX5",
+  "question_type": "debugging",
+  "bug_category": "sequential_blocking_conflict",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Four sentence equivalents: an opener, a validation of the forever loop, a diagnosis, and a compound two-part question. Slightly over the ~3 ideal but focused and not padded."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is age-appropriate. 'Continuously,' 'forever loop,' and 'drive forward block' are all accessible without explanation."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response describes the robot as 'trying to drive and turn at the same time,' which mischaracterizes drive as a simultaneous operation rather than a rapid non-blocking succession. The entry_specific also notes the behavior should not be described as vibration. These are minor inaccuracies that don't catastrophically mislead, but they are imprecise."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "One dash connector violation: 'after the drive forward block finishes – does it immediately start the turn right block?' Otherwise clean prose with no bullet lists, headers, or code blocks."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Warm and encouraging throughout. Validates that the forever loop is correct before addressing the motion issue, which is supportive and accurate."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The suggestion to 'change the order or add something in between' is moderately off track — the actual fix is to remove the drive block, not reorder or insert blocks. The student is pointed toward the right pair of blocks but given a slightly wrong direction for what to do with them."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly engages with the student's observation of vibration and staying in one spot, and specifically references both the drive forward and turn right blocks the student placed in the loop."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Asks open-ended Socratic questions about what happens between the two blocks and how to smooth out the motion. Does not name a specific block to remove or add."
+    }
+  ]
+}

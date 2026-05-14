@@ -1,0 +1,58 @@
+{
+  "id": "EX2",
+  "question_type": "debugging",
+  "bug_category": "blocking_command_drive_for",
+  "total_score": 16,
+  "max_total_points": 16,
+  "percent": 100.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three focused sentences: an opener, a directing observation, and a Socratic question. No padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Language is fully accessible. 'Drive for block' is natural; no unexplained technical terms."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly implies the robot cannot check sensors while executing drive for. No false claims about block behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no bullets, headers, code blocks, or sentence-level connector violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Whole response is warm from the opening. The praise is for getting sensing and driving working correctly, which is a genuine partial achievement."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student is directed to examine the drive for block and ask whether sensing is possible mid-drive — clear, correct direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly engages with the student's specific observation that sensors are ignored during the drive, using the exact 2000mm value the student mentioned."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Socratic question — 'can the robot check its sensors while still moving that distance?' — leads student toward the blocking concept without naming drive_for as the culprit or prescribing a fix."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX5",
+  "question_type": "debugging",
+  "bug_category": "sequential_blocking_conflict",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three sentence equivalents with subordinate clauses, each earning its place. Slightly dense but focused and not padded."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "No banned terms ('parallel execution', 'concurrent', 'sequential') appear. 'Continuous' is used in plain context. Language is accessible to a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response says the blocks 'could make the robot jitter or not move smoothly.' The evaluator notes explicitly state the robot is moving in a tight circle — not jittering. Describing the behavior as jitter is a factually incorrect characterization of what drive FORWARD and turn RIGHT produce in rapid succession."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no bullet lists, code blocks, headers, or disqualifying sentence-level connector characters. Multiple subordinate clauses but no em-dash/semicolon/colon connectors."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens by affirming 'which is a great idea for circular motion!' which warmly validates the student's thinking. The whole response is encouraging and supportive."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The closing question asks what happens 'right after the robot finishes turning right,' which gives partial direction about the sequence but does not clearly guide the student toward thinking about whether two movement blocks can genuinely run simultaneously. The student is left somewhat uncertain about what to try next."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the student's vibration complaint, but the entry_specific calls for acknowledging the robot is actually moving in a tight circle (not jittering). The response engages with the student's problem area but mischaracterizes the actual behavior rather than correcting it."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The closing Socratic question does not name any specific block to add, remove, or change. The student is asked to reason about what happens next without being told the fix."
+    }
+  ]
+}

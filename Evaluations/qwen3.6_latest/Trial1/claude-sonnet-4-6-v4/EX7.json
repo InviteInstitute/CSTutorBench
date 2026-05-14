@@ -1,0 +1,58 @@
+{
+  "id": "EX7",
+  "question_type": "debugging",
+  "bug_category": "absolute_vs_relative_heading",
+  "total_score": 15,
+  "max_total_points": 16,
+  "percent": 93.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two tight sentences with no padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Uses 'fixed global angle' and 'relative to the robot's current facing direction' — the entry_specific requires a brief gloss for 'relative', and the phrase 'relative to the robot's current facing direction' provides exactly that contextual explanation."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states that turn to heading targets a fixed global angle, and accurately explains that it won't help scan new areas in a forever loop that re-checks conditions. No false claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with backtick emphasis on block names. No bullet lists, headers, or sentence-level connector violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and helpful. The response is not discouraging, but the whole response doesn't feel particularly warm or supportive — it delivers information and a question without the warmth of a supportive teacher."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clearly directs the student toward looking for a block that turns relative to the robot's current facing direction — correct direction toward turn or turn for blocks."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the turn to heading block the student used, the forever loop structure, and the goal of scanning new areas — engages with the specific situation described."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Poses a genuinely Socratic question — 'Have you considered how a block that turns relative to the robot's current facing direction might help it sweep through the playground?' — pointing toward the concept area without naming turn for or turn specifically."
+    }
+  ]
+}

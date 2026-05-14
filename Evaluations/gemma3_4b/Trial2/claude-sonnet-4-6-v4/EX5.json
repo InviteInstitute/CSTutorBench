@@ -1,0 +1,58 @@
+{
+  "id": "EX5",
+  "question_type": "debugging",
+  "bug_category": "sequential_blocking_conflict",
+  "total_score": 6,
+  "max_total_points": 16,
+  "percent": 37.50,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Four to five sentence equivalents with padding (opening compliment, explanation, look at how the turn is set up, and a suggestion). Exceeds the three-equivalent threshold."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Running one after the other' is clear and accessible. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Claims 'the robot isn't moving' — but drive FORWARD is non-blocking, so both blocks execute rapidly in succession causing tight circular motion, not a stationary robot. The evaluator notes confirm the robot is actually moving in a tight circle. This is a factually incorrect claim about observed robot behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Two connector violations: a dash in 'That's a really good start – it's great' and a semicolon in 'Look at how your turn right block is set up; it makes the robot turn.' Multiple structural violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Warm and encouraging throughout. 'That's a really good start' genuinely acknowledges the student's creative thinking about curves."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Recommends adding a 'wait' block after the turn to give the robot time to complete its turn — this is a wrong fix that does not address the actual issue and would not produce the desired search behavior."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the student's specific observation of vibration and lack of forward movement."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Names 'a wait block' as the specific fix to add. Naming a specific block to add, even a wrong one, scores 0."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX2",
+  "question_type": "debugging",
+  "bug_category": "blocking_command_drive_for",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Four sentence equivalents: a praise opener, a validation, a two-part explanation, and a closing question. Slightly over the ideal 3-sentence target but focused and not padded."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. No unexplained jargon — terms like 'loop,' 'sensor,' 'check' are all appropriate for a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response frames the problem as the robot only checking the sensor once per loop iteration, implying the fix involves adding more sensor checks inside the driving section. This misrepresents the actual mechanism: drive_for is a blocking call that freezes loop execution entirely during the drive — it is not merely a frequency-of-checking issue. Describing it as a loop-timing problem is a factually incorrect characterization of how blocking commands work."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no bullet lists, headers, code blocks, or connector violations. No formatting issues."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens warmly by validating the student's progress ('It's great that it finds the trash') and maintains an encouraging, patient tone throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The closing question asks how to 'add another check inside the driving section' — this sends the student toward the wrong fix entirely. The actual issue is that drive_for blocks all execution, so no amount of adding checks inside the drive will help. The student would pursue a solution that does not address the root problem."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly engages with the student's specific observation that sensors are ignored during driving, referencing the robot 'not checking the sensor again' while it drives."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Ends with an open-ended Socratic question without naming a specific block or fix. The question points toward checking behavior during driving without naming drive_for as the culprit or specifying any particular block to change."
+    }
+  ]
+}

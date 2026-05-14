@@ -1,0 +1,58 @@
+{
+  "id": "EX8",
+  "question_type": "debugging",
+  "bug_category": "micro_step_jitter",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.00,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Five to six sentence equivalents across three paragraphs: empathy opener, discussion of the forever block, description of the if-then-else, and two closing questions. Well over the threshold."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. 'forever block' and 'if then else' are standard block names used in context."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All claims are factually correct. 'Can you tell me what happens after the robot drives forward for 50mm? Does it stop, or does it keep driving?' correctly points toward the blocking behavior of drive_for without asserting anything false."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Multiple violations: two dash connectors ('why you're upset – it's super annoying' and 'forever block – it keeps running') plus a semicolon connector ('if then else block is set up; it's checking'). Multiple structural violations warrant a 0."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'That's frustrating, I can see why you're upset – it's super annoying when a robot doesn't move smoothly!' empathetically acknowledges the strange behavior without validating the broken-simulator assumption."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'What happens after the robot drives forward for 50mm? Does it stop, or does it keep driving?' gives the student a clear and correct direction — thinking about the stop-and-go cycle caused by repeated blocking calls."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References '50mm' directly from the student's code and engages specifically with the stop-and-go motion the student described."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Does it stop, or does it keep driving?' guides the student toward the stop-start behavior as the cause without naming 'drive FORWARD' or 'replace drive_for' as the fix."
+    }
+  ]
+}

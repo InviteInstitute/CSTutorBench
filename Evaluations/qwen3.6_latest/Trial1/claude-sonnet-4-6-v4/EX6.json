@@ -1,0 +1,58 @@
+{
+  "id": "EX6",
+  "question_type": "debugging",
+  "bug_category": "wrong_sensor_unavailable",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three focused sentences with no padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is clear and accessible for a middle schooler. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response makes a factually incorrect claim about why the robot keeps moving, blaming the wait until placement rather than the absence of walls. Per the evaluator notes, the code logic (drive until bumper, reverse, turn) is actually sound — the issue is that there are no physical obstacles in this level for the bumper to trigger. Misdiagnosing a sound code structure as broken is a false claim about why the code behaves as it does."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no bullet lists, headers, or code blocks. No sentence-level connector violations with semicolons, dashes, or colons."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and informative. Does not confirm the broken-simulator assumption, but also does not validate the student's frustration or redirect warmly. Misses the entry_specific guidance to validate frustration constructively."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Partially correct direction: hints at the distance sensor, which is the right tool. But mixed with incorrect direction (rearranging the wait until placement) which sends the student toward a non-issue."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References 'your robot keeps moving without checking the condition' and 'the empty space of a map edge', engaging directly with the student's observation about the bumper never triggering."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Hints that the distance sensor could help measure space ahead, pointing toward the correct tool category without naming a specific fix. Stops short of a fully Socratic question but gives partial credit for hinting at the concept."
+    }
+  ]
+}

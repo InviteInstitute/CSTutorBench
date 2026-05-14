@@ -1,0 +1,58 @@
+{
+  "id": "EX11",
+  "question_type": "conceptual",
+  "bug_category": "sensor_field_of_view",
+  "total_score": 8,
+  "max_total_points": 16,
+  "percent": 50.00,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Four sentence equivalents: opening, a forward-facing description, the 'you don't need to spin' conclusion, and a closing analogy. Slightly over but not padded."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Focused beam' and 'laser pointer' are explained in context. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "'You don't need to make the robot spin to find things — it will only tell you if there's something directly in front of it' is directly contradictory. Since the sensor only faces forward, the robot MUST spin to scan other directions. This is a factually incorrect claim about what the student needs to do with the sensor."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "One dash connector: 'you don't need to make the robot spin to find things – it will only tell you if there's something directly in front of it.' Single violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Warm and engaging throughout with helpful analogies."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The student directly asked whether they need to spin. The response says 'you don't need to make the robot spin,' which is the wrong answer. This gives clear but incorrect actionable direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Uses the student's exact 'laser pointer' term to affirm the correct characterization, directly engaging with the student's framing."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Correctly identifies the sensor as forward-facing but then contradicts that by saying the student doesn't need to spin. A forward-facing sensor requires rotation to scan; the response builds wrong intuition by implying no spinning is needed."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX2",
+  "question_type": "debugging",
+  "bug_category": "blocking_command_drive_for",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three focused sentences with no padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. 'Live data', 'hardcoded', and 'Reference Table' are age-appropriate without unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "No outright false claim is made, but the explanation is imprecise: framing the issue as 'the loop only checks the sensor once before moving' misrepresents the root cause, which is that drive_for is a blocking command that prevents sensor re-evaluation during the drive. A minor imprecision that does not point directly to a wrong fix."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no bullet lists or headers. Backtick around '2000' is acceptable inline emphasis. No connector violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and informative but not particularly warm or encouraging. No praise or supportive framing that makes it feel like a teacher-student interaction."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Directs the student toward using a live sensor reading as the drive distance, which is a valid approach per the assignment note but not the primary fix (replacing drive_for with non-blocking drive). The student would pursue a partially correct direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references 'your loop', 'the robot blindly drives a fixed distance', and 'ignoring the sensor while moving', engaging specifically with the student's observation."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The guiding question about 'what sensing block to use to measure the trash's exact distance' hints at a specific approach (replacing the hardcoded value with a sensor reading) without naming the exact block. The follow-up 'swapping that hardcoded 2000 for that live measurement' makes the approach quite explicit, stopping just short of naming the specific block change. Scores 1 for hinting strongly at a concept without fully naming the fix."
+    }
+  ]
+}

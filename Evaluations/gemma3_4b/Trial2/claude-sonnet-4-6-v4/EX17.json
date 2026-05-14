@@ -1,0 +1,58 @@
+{
+  "id": "EX17",
+  "question_type": "debugging_iterative",
+  "bug_category": "sensor_added_wrong_position",
+  "total_score": 8,
+  "max_total_points": 16,
+  "percent": 50.00,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Five sentence equivalents: opener, statement about the robot not checking the sensor, an instruction about placement, description of the if-then structure, and a specific fix instruction. Over the threshold."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. No unexplained technical terms."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "'The robot isn't checking the sensor at all' is factually false. Per the evaluator notes, the sensor check does run — it is placed at the end of the sequence and fires after all fixed-distance moves complete. The robot checks the sensor; the placement is wrong, not the checking itself."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose throughout. No dash, semicolon, or colon sentence connectors. No lists or headers."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Okay, that's really frustrating!' is empathetic but does not specifically validate that adding a sensor was the right instinct. Per the entry_specific, the response should warmly validate that insight before redirecting. The response immediately moves to explaining what is wrong without acknowledging the correct diagnosis."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "'You need to put the sensor check inside the then part of the if block, so the robot only drives forward if it finds something' is the wrong fix. The issue is timing/placement relative to a hardcoded sequence, not the need to nest the check inside a then branch. This major misdirection sends the student toward a structural change that doesn't address the root cause."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the specific if-then block structure in the student's code and addresses the sensor placement issue directly."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Adding the sensor isn't helping' acknowledges the student's addition but does not validate that identifying the need for a sensor was correct thinking. Per the scoring guide, noting the attempt without connecting to whether the direction was right scores 1."
+    }
+  ]
+}

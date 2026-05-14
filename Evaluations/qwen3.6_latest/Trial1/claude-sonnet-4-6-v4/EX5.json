@@ -1,0 +1,58 @@
+{
+  "id": "EX5",
+  "question_type": "debugging",
+  "bug_category": "sequential_blocking_conflict",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three tight, focused sentences with no padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The entry_specific explicitly prohibits 'sequential' even with explanation, yet the response uses 'executes commands sequentially' and 'parallel tracks' — two prohibited advanced terms in the same response."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The claim that a forever loop executes commands from top to bottom is accurate. No false claim is made about drive blocking execution. The description of rapid restart is consistent with non-blocking behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no bullet lists, headers, or code blocks. No sentence-level connector violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and informative but not particularly warm or encouraging for a middle school student."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directs the student to look for commands that run multiple movements simultaneously — this is major misdirection. The correct fix is to remove drive FORWARD entirely; there are no parallel execution blocks needed. The student would pursue the wrong approach entirely."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References 'your robot rapidly restarts the drive command instead of combining it with the turn', directly engaging with the student's specific observation about vibration and lack of curving."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Poses an open-ended Socratic question asking the student to look for commands that allow simultaneous movements — points toward a concept area without naming a specific block to add or remove."
+    }
+  ]
+}

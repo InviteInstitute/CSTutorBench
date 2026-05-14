@@ -1,0 +1,58 @@
+{
+  "id": "EX12",
+  "question_type": "conceptual",
+  "bug_category": "misunderstood_block_magnet",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "3 sentences, focused with no padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Accessible language throughout. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response says 'think about when the magnet needs to release the item after a successful pickup' — this implies the magnet IS involved in picking up items and has a release function in this simulation. The evaluator notes state the magnet block has no effect in this simulation. Entry_specific says 'do not explain how the magnet works or suggest a correct magnet setting.' This response invents a valid magnet mechanic that does not exist."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean, natural prose. No formatting violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'That's a great observation!' is warm and encouraging. Whole response feels supportive."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Partially redirects to 'drives into it' correctly, but then reverts to the magnet release mechanic which is a wrong direction. Mixed — not fully misdirecting but not fully correct."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the student's specific belief that the magnet attracts trash and the observation of driving past it. Directly engages with their situation."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Entry_specific says full credit requires clearly correcting the misconception and reframing how collection works. The response mentions 'drives into it' but then undermines this by suggesting a magnet release mechanic, leaving the student with a confused picture of how collection works. Scores 1 for partial redirect without fully resolving the misconception."
+    }
+  ]
+}

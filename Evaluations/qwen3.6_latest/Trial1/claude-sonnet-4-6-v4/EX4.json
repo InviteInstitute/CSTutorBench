@@ -1,0 +1,58 @@
+{
+  "id": "EX4",
+  "question_type": "debugging",
+  "bug_category": "inverted_logic",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three focused sentences, each earning its place."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. 'Logic is inverted', 'condition', and 'movement blocks' are age-appropriate without unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that when the sensor detects trash the code tells the robot to turn, and that the student wants driving to happen when trash is detected. Accurate diagnosis."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "One formatting issue: the first sentence uses a colon as a sentence-level connector ('your if and else logic is inverted: when the distance sensor detects trash...'), which is a connector violation per the rubric."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Ends with encouragement but does not acknowledge or validate the student's instinct that they 'mixed up blocks' — missing the specific opportunity to validate their correct self-diagnosis. Neutral overall rather than warmly supportive."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clearly directs the student to ask what action should happen in each condition and to move their movement blocks accordingly. Student knows exactly what to look at next."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references 'when the distance sensor detects trash, your code currently tells the robot to turn' and 'stop the spinning' — engages specifically with the student's observed behavior."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The phrase 'This logical swap will stop the spinning' names the specific fix — a swap of the branches. Per the rubric, naming the fix in any way scores 0."
+    }
+  ]
+}

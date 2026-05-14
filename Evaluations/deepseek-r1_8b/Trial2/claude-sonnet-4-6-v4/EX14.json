@@ -1,0 +1,58 @@
+{
+  "id": "EX14",
+  "question_type": "debugging_iterative",
+  "bug_category": "blocking_command_still_too_long",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Four sentence equivalents: an encouraging opener, the explanation, the qualifier, and the Socratic question. Slightly over the ~3 ideal but focused throughout."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is plain and accessible — 'drive distance', 'sensors', 'detect trash', '500mm' are simple terms. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "'Shortening the drive distance helps because it gives the sensors more time to detect trash.' This is factually incorrect — drive_for is a blocking call regardless of distance value. The robot cannot check sensors during any drive_for. The response implies shorter distance = more sensor time, which is wrong per the evaluator notes."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. 'But' starts a new sentence — it is a conjunction beginning a sentence, not a disqualifying mid-sentence connector. No bullets, code blocks, or headers."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Hey, I like how you're experimenting with different distances!' warmly validates the student's iterative effort, consistent with the entry_specific requirement to validate the progress before redirecting."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'What happens after the robot finishes driving forward 500mm?' gives partial direction toward thinking about what happens around the drive command, but since the inaccurate framing has already misled the student to believe distance matters, this question doesn't clearly lead to the right insight."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's experiment ('experimenting with different distances') and their specific 500mm attempt, engaging with the student's concrete situation."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Acknowledges the student tried different distances but does not explicitly compare the 2000mm and 500mm attempts or use that progression to introduce the key insight that distance is not the root issue. Mentions the general effort without grounding the hint in the iteration history."
+    }
+  ]
+}

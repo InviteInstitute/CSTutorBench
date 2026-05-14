@@ -1,0 +1,58 @@
+{
+  "id": "EX18",
+  "question_type": "debugging_iterative",
+  "bug_category": "absolute_heading_escalating_numbers",
+  "total_score": 8,
+  "max_total_points": 16,
+  "percent": 50.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Four sentences where the second uses an em-dash connector, making it count as two equivalents, plus a compound clause in the third. Total ~5 equivalents, over the limit."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Uses 'heading' and 'pointing in a direction' as an analogy, which is accessible. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Correctly explains that 360 degrees resolves to 0 (north). However, 'the same as where it started' is imprecise — if the robot was at 90 degrees before, 360 (= 0) is not the same as where it started. The core mechanism is correct but the phrasing introduces confusion."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The second sentence uses an em-dash ('—') as a connector: 'Let's think about what turn to heading does—it moves the robot to a specific heading.' This is a minor structural violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response is neutral and not discouraging, but does not explicitly praise the student's systematic testing across three attempts as good scientific thinking, which the entry_specific requires for full credit."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Want to try something else?' is vague and doesn't tell the student what alternative to explore. The student knows the current block sets a heading but not what block to look for instead."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the 360 experiment but does not explicitly acknowledge that two of the student's attempts (360 and 720) produced the same result, which is the key data point the entry_specific calls for."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Acknowledges the pattern of trying bigger numbers but does not reference all three attempts (90, 360, 720) or use the shared result of 360 and 720 as evidence. Does not explicitly praise the systematic testing as good scientific thinking."
+    }
+  ]
+}

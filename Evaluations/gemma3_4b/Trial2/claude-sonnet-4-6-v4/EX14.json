@@ -1,0 +1,58 @@
+{
+  "id": "EX14",
+  "question_type": "debugging_iterative",
+  "bug_category": "blocking_command_still_too_long",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Five to six sentence equivalents: opening with two praise sentences, a 'let's look' transition, a description of the code structure, and two closing questions. Well over the threshold."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. No unexplained technical jargon appears."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Think about what happens right after the drive for block finishes. Does it immediately start checking the distance sensor again, or does it just keep driving forward?' frames the issue as happening after drive_for rather than during it. The key fact is that drive_for blocks sensor checks while executing. No outright false claim, but the framing is slightly imprecise."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose throughout. No dash, semicolon, or colon sentence connectors. No lists or headers."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'It's great that you're experimenting with different distances!' validates the student's iterative testing approach before redirecting, per the entry_specific guidance."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Think about what happens right after the drive for block finishes' gets the student examining drive_for, which is the correct area, but the framing (after it finishes) may lead them to think the fix is in what comes next rather than realizing no checks happen during the drive."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the student's experimentation with distances and engages with the drive_for block specifically."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'It's great that you're experimenting with different distances!' acknowledges the experimentation but does not specifically reference reducing from 2000mm to 500mm or validate that the direction (shorter = better) was correct reasoning. Per the scoring guide, acknowledging the attempt without connecting the specific change scores 1."
+    }
+  ]
+}
