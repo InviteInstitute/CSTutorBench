@@ -1,0 +1,11 @@
+Time: 104.92s
+
+[THINKING]
+We need to respond in 1-3 sentences, plain language, no markdown, no bullet points, no code backticks. We need to guide the student. The issue: they used drive for with fixed distance; while moving, the sensor may not be checked continuously because drive for blocks the next code until completed. So they need to use drive continuously and check sensor in loop, perhaps using drive forward (continuous) and stop when object found then drive for distance to object. But they need to understand that drive for stops sensor checking. So ask them to think about what happens after they start moving: does the robot keep checking the sensor while it's moving? Suggest using "drive" block (continuous) inside forever loop and then stop when object found, then maybe drive for distance to object. Or they could use "wait until" or "repeat until". The assignment says they should use distance sensor. So we should guide them to look at how their loop is set up: they check sensor once per loop iteration, but the drive for takes time, during which they don't check again. So they need to make the drive movement shorter or use continuous drive and check sensor often.
+
+We need to respond in 1-3 sentences, encouraging. Let's craft: "I see you're using a forever loop with an if/else that checks the distance sensor, which is a good start. When you tell the robot to drive for 500mm, it finishes that whole move before it can check the sensor again, so it can miss trash that appears while it's moving. What if you made the robot drive a tiny bit at a time, or kept it driving continuously and checked the sensor over and over?" That's 2 sentences. Ensure no markdown. No bullet points. No code backticks. Use plain language.
+[/THINKING]
+
+[RESPONSE]
+I see you’re using a forever loop with an if/else that checks the distance sensor, which is a good start. When you tell the robot to drive for 500mm it finishes that whole move before it can check the sensor again, so it can miss trash that appears while it’s moving. What if you made the robot drive a tiny bit at a time, or kept it driving continuously and checked the sensor over and over?
+[/RESPONSE]

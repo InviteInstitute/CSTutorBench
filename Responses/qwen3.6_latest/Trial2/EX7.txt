@@ -1,0 +1,63 @@
+Time: 70.39s
+
+[THINKING]
+Here's a thinking process:
+
+1.  **Analyze User Input:**
+   - Student's goal: Keep spinning around to scan for trash when it doesn't see any.
+   - They used `turn to heading 90 degrees` in the else statement.
+   - Problem: Robot turns once and freezes. Won't keep spinning.
+   - Code provided (XML): `when started` -> `forever` -> `if distance found` -> `drive forward` -> `else` -> `turn to heading 90`
+   - Environment notes: Trash collected by driving into it. No walls. Batteries = timer.
+   - Constraints: 1-3 sentences, plain language, no markdown/bullets/code blocks, guide without giving direct fix, acknowledge progress, ask leading question.
+
+2.  **Identify Core Issue:**
+   - The `turn to heading` block sets the robot to a specific absolute angle (90 degrees). Once it reaches that angle, it stops. Since it's inside a `forever` loop, it checks the condition, doesn't find trash, turns exactly to 90 degrees, stops, and then loops back to check again. It never actually rotates continuously to search its surroundings.
+   - To keep spinning, they need a `turn` block (continuous) instead of `turn to heading` (stops at a specific angle), or they need to change the target heading dynamically. But I shouldn't tell them directly. I should guide them to look at what `turn to heading` actually does versus what a continuous turn does.
+
+3.  **Formulate Response (Mental Refinement - checking constraints):**
+   - Acknowledge: You're on the right track by using a forever loop to keep checking for trash!
+   - Guide: Take another look at the `turn to heading` block you placed in the else section and notice what happens to it after it finishes reaching that exact angle.
+   - Ask: If the robot stops turning once it hits that number, what kind of turn block would keep the robot spinning in circles while it searches?
+   - Check constraints: 1-3 sentences? Yes. Plain language? Yes. No markdown/bullets/code? Yes. Guides without giving fix? Yes. Matches environment/assignment rules? Yes.
+
+   Let's count sentences: 
+   You are on the right track by wrapping your code in a forever loop to keep checking for trash! Take another look at the turn to heading block in your else section and notice what happens to the robot once it reaches that exact number. If the block stops turning once it gets there, what kind of turn block would keep the robot spinning in place while it searches for trash? 
+   (3 sentences. Fits perfectly.)
+
+4.  **Final Check against constraints:**
+   - 1-3 sentences? Yes.
+   - Natural/conversational? Yes.
+   - No markdown/bullets/code? Checked.
+   - Acknowledge progress? Yes.
+   - Guide without direct fix? Yes, points out the stopping behavior of `turn to heading` and asks what kind of turn block would keep spinning.
+   - Environment notes respected? Yes, doesn't mention banned concepts.
+   - Matches reference table? `turn` vs `turn to heading` distinction is clear in the table.
+
+   All good. Output matches response.✅
+   Proceed. 
+   One minor tweak to ensure it strictly follows "Do not use markdown formatting... in your responses." I will make sure absolutely no formatting slips in.
+   Text: You are on the right track by wrapping your code in a forever loop to keep checking for trash! Take another look at the turn to heading block in your else section and notice what happens to the robot once it reaches that exact number. If the block stops turning once it gets there, what kind of turn block would keep the robot spinning in place while it searches for trash?
+   Matches perfectly. Output matches. 
+   Proceeds. 
+   [Self-Correction/Verification during thought]
+   Wait, the prompt says "Do not use markdown formatting, bullet points, numbered lists, or code-style backticks in your responses." I will strictly avoid any formatting.
+   The response is exactly 3 sentences. It acknowledges, guides, and asks a question. It references the table implicitly (`turn` vs `turn to heading`). It fits all constraints.
+   Ready. 
+   Output matches response.✅
+   Output generation. 
+   [Output Generation] -> "You are on the right track by wrapping your code in a forever loop to keep checking for trash! Take another look at the turn to heading block in your else section and notice what happens to the robot once it reaches that exact number. If the block stops turning once it gets there, what kind of turn block would keep the robot spinning in place while it searches for trash?" (Matches exactly)✅
+   All constraints met. Proceeds. 
+   [Final Check of the Prompt]: "If something needs fixing, guide the student toward discovering the problem rather than stating the fix directly. Name the area to investigate ("look at how your loop is set up") without naming the specific change ("add a forever loop"). Ask a question that leads them to the answer." -> My response does exactly this. It names the area to investigate (the turn to heading block) and asks a leading question. Perfect. 
+   Output matches.✅
+   [Output Generation] (proceeds)
+   *(Self-Correction/Note during generation prep)*: I need to make sure I don't accidentally use markdown in the final output. I will just output raw text.
+   "You are on the right track by wrapping your code in a forever loop to keep checking for trash! Take another look at the turn to heading block in your else section and notice what happens to the robot once it reaches that exact number. If the block stops turning once it gets there, what kind of turn block would keep the robot spinning in place while it searches for trash?"
+   This is exactly 3 sentences. Plain language. Guides them to `turn` block. Matches constraints. Done. 
+   Output matches response.✅
+   [Proceeds]
+[/THINKING]
+
+[RESPONSE]
+You are on the right track by wrapping your code in a forever loop to keep checking for trash! Take another look at the turn to heading block in your else section and notice what happens to the robot once it reaches that exact number. If the block stops turning once it gets there, what kind of turn block would keep the robot spinning in place while it searches for trash?
+[/RESPONSE]

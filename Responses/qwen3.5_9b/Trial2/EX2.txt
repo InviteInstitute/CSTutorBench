@@ -1,0 +1,13 @@
+Time: 3.96s
+
+[THINKING]
+The student is confused about their robot driving off the edge. Looking at their code, they're using "drive for 2000" which moves a fixed distance and ignores the sensor check while driving. The problem is that once the drive block starts, it won't stop for the next check until it finishes that 2000mm distance.
+
+I should point out what happens after the drive block finishes and ask them to think about whether they're checking the sensor again after that movement completes. This should lead them to realize they need to make the sensor check happen continuously or check again after driving.
+
+I need to keep this to 1-3 sentences, natural tone, and not name the fix directly. I should acknowledge their progress (they have the sensor check and turn logic) and guide them to think about what happens after driving.
+[/THINKING]
+
+[RESPONSE]
+Your code is checking the sensor and turning if needed, but after the drive block finishes moving forward, it moves right back to checking the sensor again without stopping. Think about what happens after you finish driving the 2000mm - do you want your robot to check for trash again at that point, or keep moving until it finds something? Look at the order of blocks inside your forever loop to see if you're giving it a chance to stop and turn between driving attempts.
+[/RESPONSE]

@@ -1,0 +1,9 @@
+Time: 71.15s
+
+[THINKING]
+We need to respond in plain language, 1-3 sentences, natural conversation. Acknowledge what's working, guide to discover the issue without giving direct fix. The issue is reversed logic: they turn when distance found, drive when not found. Should drive when object detected, turn when not. So ask them to think about what condition they want to trigger drive. Ask: when you see trash, what should robot do? Also note that they are using turn continuously (drive turn) which will spin forever; maybe need turn for or drive forward for distance to object. But primary fix is swapping condition. So we ask them to consider what the condition means and what action they want when true. Also maybe ask about using drive forward vs drive forward for distance to object. Keep within 1-3 sentences. Let's craft: "I see you're using a forever loop with an if‑then‑else that checks the distance sensor. Right now, when the sensor finds trash you tell the robot to turn, and when it doesn't find trash you tell it to drive forward. What do you want the robot to do when it sees trash?" That's 2 sentences. Good.
+[/THINKING]
+
+[RESPONSE]
+I see you’ve got a forever loop checking the distance sensor, but right now the robot turns when it detects trash and drives forward when it doesn’t. What should the robot do when it sees trash, and what should it do when it doesn’t?
+[/RESPONSE]

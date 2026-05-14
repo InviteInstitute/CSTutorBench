@@ -1,0 +1,17 @@
+Time: 97.22s
+
+[THINKING]
+We need to respond in 1-3 sentences, plain language, encouraging, guiding, not direct fix. The student used turn to heading block with angle 90, 360, 720. That block turns to absolute heading; values wrap modulo 360? Likely it sets heading to that angle (0-359). So turning to heading 360 same as 0, etc. They think bigger number spins more but it's absolute. Need to guide them to realize they should use turn (continuous) or turn for block with degrees, or use repeat until condition. Ask them to think about what turn to heading does. Also note they are in forever loop checking distance each iteration; else they turn to heading each time, but after turning once to that heading, condition may still be false (no object) so they keep trying to turn to same heading, but robot already at that heading so no movement. So they freeze.
+
+We need to ask them to look at the turn block type and consider if they want relative turning. Suggest they look at turn for block. Ask them what happens after the robot reaches that heading. Encourage.
+
+We must not mention XML tags. Use block names.
+
+Let's craft 2-3 sentences.
+[/THINKING]
+
+[RESPONSE]
+I see you’ve got a forever loop that checks for trash and, when none is found, tells the robot to turn to a specific heading. The “turn to heading” block tells the robot to face that exact direction (like 90° east, 360° is the same as 0° north), so once it’s there it doesn’t need to turn again, which is why it stops moving.
+
+Try using a block that turns the robot a certain amount relative to where it is now—look for the “turn for” block—and think about whether you want the robot to keep turning until it finds trash. What do you think would happen if you kept telling it to turn a little bit each time through the loop?
+[/RESPONSE]

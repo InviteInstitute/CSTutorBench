@@ -1,0 +1,9 @@
+Time: 76.46s
+
+[THINKING]
+We need to respond as a tutor, in plain language, 1-3 sentences, conversational, no markdown, no bullet points. The student asks about distance sensor: does it see 360? We need to answer: distance sensor looks straight ahead (forward) only, not all around, so you may need to turn to scan. Also we can acknowledge their code: they have if distance found object then drive forward continuously. Need to guide them to think about loop and turning. Since code only checks once, no loop. We should ask what happens after the if finishes. Also note they need to repeat. Provide guidance: they need to put the check inside a forever loop and maybe turn when not found. Keep to 1-3 sentences. Let's craft: "The distance sensor only looks straight ahead, like a flashlight beam, so the robot won’t see trash to its sides unless it turns. Your code checks the sensor just once and then stops, so after that check the robot will just drive forward forever if it saw something, or do nothing if it didn’t. Try putting that check inside a forever loop and add a turn when nothing is detected so the robot can keep scanning." That's 3 sentences. Ensure no markdown. Use plain language.
+[/THINKING]
+
+[RESPONSE]
+The distance sensor only looks straight ahead, like a flashlight beam, so the robot won’t see trash to its sides unless it turns. Your code checks the sensor just once and then stops, so after that check the robot will just drive forward forever if it saw something, or do nothing if it didn’t. Try putting that check inside a forever loop and add a turn when nothing is detected so the robot can keep scanning.
+[/RESPONSE]

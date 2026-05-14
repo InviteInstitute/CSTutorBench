@@ -1,0 +1,15 @@
+Time: 3.90s
+
+[THINKING]
+The student is trying to use the bumper sensor to detect the edge and stop from falling off, but as noted in the environment notes, the arena has no walls and the bumper sensor has nothing to detect in this environment. I need to redirect them to how collection actually works in this assignment (drive into trash), not explain what the bumper does or suggest fixes.
+
+Their code has a logic problem though - they're in a forever loop checking bumper, then waiting for it to be pressed, but in this environment it never will be. I should guide them to realize the bumper won't work here.
+
+Let me keep it simple and conversational for a middle schooler.
+[/THINKING]
+
+[RESPONSE]
+It looks like you're trying to use the bumper sensor to know when you're near the edge, but in this level the arena doesn't have walls and the bumper can't detect anything. Instead of trying to stop before falling off, try focusing on what the robot should actually do to collect trash first. Remember that in this challenge, the robot collects trash by just driving into it directly.
+
+Have you looked at what happens to the robot when you drive into a piece of trash in the example solution?
+[/RESPONSE]

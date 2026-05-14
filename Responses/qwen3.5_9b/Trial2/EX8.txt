@@ -1,0 +1,13 @@
+Time: 3.50s
+
+[THINKING]
+The student is experiencing an issue where their robot is shaking and moving slowly, and they're asking if the simulator is broken. Looking at their code, they're using "drive for" blocks which move a specific distance and stop, causing the stop-and-go motion. The assignment example shows a solution using "drive" block for continuous movement when not near trash.
+
+The core issue is they're using "drive for" blocks which stop after each movement, rather than using a continuous "drive" block. I should guide them to think about this without directly telling them to change the block.
+
+I need to keep this to 1-3 sentences, conversational tone, no markdown or code formatting.
+[/THINKING]
+
+[RESPONSE]
+It looks like your robot is moving in short bursts because the "drive for" block makes it travel a set distance and then stop. Try thinking about what would happen if you didn't stop after each movement instead of driving for a fixed amount. Maybe try removing the "drive for" block and see what type of drive block would let your robot move continuously instead of stopping frequently.
+[/RESPONSE]

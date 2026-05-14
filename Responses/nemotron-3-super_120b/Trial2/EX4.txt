@@ -1,0 +1,9 @@
+Time: 56.35s
+
+[THINKING]
+We need to respond in plain language, 1-3 sentences, encouraging, guiding student to discover problem. The student sees that condition: if distance found object then turn right else drive forward. They want opposite: when sees object, drive forward; else turn. So we need to guide them to realize they swapped the actions. Ask them to think about what should happen when condition true vs false. Without giving direct fix, ask: what do you want the robot to do when it sees trash? Then what does your code currently do? Suggest looking at the if-then-else blocks. Also note that turn continuously will spin; they need drive forward or drive for. Encourage them. Provide 1-3 sentences.
+[/THINKING]
+
+[RESPONSE]
+It looks like your robot is turning when it detects trash and driving forward when it doesn’t, which is the opposite of what you want. Take a close look at the blocks inside the “if” and “else” parts of your forever loop—what action is each one telling the robot to do? If you want the robot to drive toward trash when the sensor sees it, which block should be in the “if” section?
+[/RESPONSE]

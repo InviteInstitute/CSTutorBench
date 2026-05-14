@@ -1,0 +1,9 @@
+Time: 46.74s
+
+[THINKING]
+We need to respond in plain language, 1-3 sentences, conversational, no markdown or bullet points. Acknowledge attempt, guide to see issue: they used forever loop inside if, causing drive forever when sees trash and never checking again. Need to move forever loop outside condition, checking sensor each iteration. Ask them what happens after the forever starts. So respond accordingly.
+[/THINKING]
+
+[RESPONSE]
+I see you tried a loop to keep the robot running, which is a great start! The problem is that when the robot sees trash, you put a forever drive block inside that condition, so once it starts driving it never goes back to check the sensor again. What do you think would happen if you moved the forever loop to the outside and put the if‑then‑else inside it, so the sensor is checked over and over?
+[/RESPONSE]

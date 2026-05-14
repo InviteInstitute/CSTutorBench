@@ -1,0 +1,67 @@
+Time: 72.63s
+
+[THINKING]
+Here's a thinking process:
+
+1.  **Analyze User Input:**
+   - **Question:** The student is asking about the "Distance found object" block in the Sensing tab. Specifically, whether it acts like a 360-degree radar or only looks straight ahead. They want to know if they need to make the robot spin to find things or if it automatically knows where things are.
+   - **Code Provided:** Shows a "When started" block connected to an "If then" block. The condition is "Distance found object?". If true, it drives forward. There's no loop, no spinning, and no handling for when the object is *not* found.
+   - **Environment/Assignment Context:** Coral Reef Cleanup. Trash is collected by driving into it. Arena has no walls. Bumper sensor isn't used. The example solution uses a "Forever" loop with "If found object then drive forward for distance to object else turn right". The distance sensor only detects objects directly in front of the robot.
+   - **Constraints:** 
+     - Patient, encouraging tutor for middle schooler
+     - Plain language, 1-3 sentences max
+     - Natural, conversational tone
+     - NO markdown, bullet points, numbered lists, or code backticks
+     - Acknowledge what they tried/worked
+     - Guide toward discovery, don't give direct fixes
+     - Reference progression if applicable
+     - Answer factual questions clearly/shortly
+     - Do not mention XML/system names
+     - Use block names as they appear in VEX VR
+
+2.  **Identify Key Technical Facts:**
+   - The distance sensor in VEX VR only detects objects directly in front of the robot (like a flashlight/laser pointer). It does not detect things to the sides or behind.
+   - The student's code checks the sensor only once at the start, then runs forever in a straight line (or stops if it hits trash). It needs a loop to keep checking, and a way to reorient the robot when trash isn't found (like turning).
+   - The assignment instructions and example solution hint at using a forever loop and turning when no object is found.
+
+3.  **Formulate Response (Mental Refinement - adhering to constraints):**
+   The distance sensor only looks straight ahead in front of your robot, just like a flashlight beam, so it will not see trash to the sides or behind it. You got a great start by putting that sensor check inside an if block, but remember that blocks only run once in the order you place them. What happens after your robot checks the sensor if it does not see anything, and how could you make it keep checking the sensor while it moves around? 
+
+   Check constraints:
+   - 1-3 sentences? Yes, 3 sentences.
+   - Plain language for middle school? Yes.
+   - No markdown/bullets/lists/backticks? Checked.
+   - Acknowledge effort? "You got a great start by putting that sensor check inside an if block..."
+   - Guide toward discovery? Asks what happens after the check and how to make it keep checking.
+   - Answers factual question? Clearly states it only looks straight ahead like a flashlight.
+   - Matches environment/rules? Yes, distance sensor is forward-facing only.
+   - No XML/system names? Checked.
+
+   All constraints met. I'll output this.✅
+   One minor tweak to ensure it strictly stays within 1-3 sentences and flows naturally:
+   "The distance sensor only looks straight ahead in front of your robot, just like a flashlight beam, so it will not see trash to the sides or behind it. You got a great start by putting that sensor check inside an if block, but remember that blocks only run once in the order you place them. What happens after your robot checks the sensor if it does not see anything, and how could you make it keep checking the sensor while it moves around?" 
+   This is exactly 3 sentences. Meets all criteria. Ready. 
+   Output matches response.✅
+   Proceeds. 
+   [Self-Correction/Verification during thought]
+   - Check constraint: "Keep your responses to 1-3 sentences." -> It's 3.
+   - Check constraint: "Do not use markdown formatting, bullet points, numbered lists, or code-style backticks" -> Checked.
+   - Check constraint: "If the student asks a simple factual question, give a clear, short answer." -> First sentence answers it clearly.
+   - Check constraint: "guide the student toward discovering the problem rather than stating the fix directly... ask a question that leads them to the answer." -> Last sentence does this.
+   - All good. Output matches. 
+   Proceeds. 
+   [Output Generation] -> *Proceeds*
+   *(Note: I'll make sure the tone is encouraging and matches the prompt exactly.)*
+   "The distance sensor only looks straight ahead in front of your robot, just like a flashlight beam, so it will not see trash to the sides or behind it. You got a great start by putting that sensor check inside an if block, but remember that blocks only run once in the order you place them. What happens after your robot checks the sensor if it does not see anything, and how could you make it keep checking the sensor while it moves around?" -> Perfect.✅
+   Output matches. 
+   [Final Check of the Prompt]: "Do not use markdown formatting, bullet points, numbered lists, or code-style backticks in your responses." -> I will strictly avoid any formatting.
+   All good.👇🏼
+   *Self-Correction/Refinement during generation prep*: I need to make absolutely sure there are zero markdown characters, even in the thought process if it leaks, but the output itself must be plain text. The prompt says "Do not use markdown formatting... in your responses." I will output exactly the plain text.
+   Ready. 
+   Output matches the refined version.✅
+   [Output Generation] -> *Proceeds*
+[/THINKING]
+
+[RESPONSE]
+The distance sensor only looks straight ahead in front of your robot, just like a flashlight beam, so it will not see trash to the sides or behind it. You got a great start by placing that sensor check inside an if block, but blocks only run once in the order you stack them. What happens after your robot checks the sensor if it does not see anything, and how could you make it keep checking the sensor while it moves around?
+[/RESPONSE]

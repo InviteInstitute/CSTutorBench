@@ -1,0 +1,15 @@
+Time: 92.58s
+
+[THINKING]
+We need to respond according to guidelines: acknowledge what works, guide to discover problem. The student's code: forever loop, if distance found then drive forward 50mm else turn right 10 deg. The issue: they are using drive for 50mm each iteration when object detected, then else turn 10 deg. This causes stop-and-go because drive for moves a short distance then stops, then loop repeats, checking sensor again. If still detecting object, will drive another 50mm, etc. This leads to jerky motion. Also turning only 10 deg each loop when no object leads to small increments, causing shaking.
+
+We should suggest to use drive continuously (drive block) when object detected, and turn continuously when not. Also need to ensure the loop runs continuously without stopping. So ask them to think about what happens after drive for finishes. Guide them to look at drive vs drive for. Also mention they could use drive block and stop driving when needed.
+
+We need to respond in 1-3 sentences, conversational, no markdown. Let's craft: Acknowledge that robot works but motion is choppy because drive for stops after each short move. Ask them to consider using drive block to keep moving while checking sensor each loop, and maybe adjust turn amount. Also suggest they could increase distance or use drive continuously.
+
+Let's produce 2-3 sentences.
+[/THINKING]
+
+[RESPONSE]
+I can see your robot is detecting trash and moving, which is great! The jerky motion happens because the “drive for” block stops after each short 50 mm move, then the loop checks the sensor again and starts another short move, creating that stop‑and‑go feel. Try replacing the “drive for” block with a continuous “drive” block (so the robot keeps moving forward while it sees trash) and keep the turn block as a small continuous turn when no trash is detected—this should make the motion smooth. Also, think about whether you need to stop driving at any point, or if letting the loop run forever with those two continuous actions will give you the fluid movement you want.
+[/RESPONSE]

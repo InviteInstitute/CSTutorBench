@@ -1,0 +1,9 @@
+Time: 76.40s
+
+[THINKING]
+We need to explain that turn to heading 90 rotates to an absolute heading and then completes, then the loop continues but condition same? Actually after turning to heading 90, the robot will be at heading 90 (east). The forever loop repeats, but if still no trash detected, it will again go to else and turn to heading 90 again, but it's already at that heading, so it does nothing (or maybe it tries to turn but sees already at target, so does nothing and ends quickly). So robot appears frozen. Need to use turn block (continuous) or turn for with degrees relative, or use a loop to keep turning. Guide them to look at the turn block type they used. Ask what happens after the turn block finishes. Suggest using turn block (continuous) inside else, maybe with a wait or repeat until. So answer: The turn to heading block stops when it reaches that heading, so it only turns once. To keep spinning, use turn block (continuous) or turn for with a small amount inside a repeat forever. Ask them to consider which block makes the robot keep turning without stopping. So respond in 1-3 sentences, conversational.
+[/THINKING]
+
+[RESPONSE]
+I see you’ve got a forever loop checking for trash and then turning when none is found—that’s a great start! The “turn to heading 90 degrees” block stops as soon as the robot faces exactly 90 degrees, so after it reaches that direction it’s done and just sits there. What block could you use instead that makes the robot keep turning without stopping? (Hint: look at the turn block that doesn’t ask for a specific angle.)
+[/RESPONSE]

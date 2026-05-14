@@ -1,0 +1,9 @@
+Time: 174.82s
+
+[THINKING]
+We need to respond in 1-3 sentences, natural conversation, no markdown, no bullet points. Explain that the if-then-else only runs once; need a loop to keep checking. Guide them to look at how the code runs and maybe suggest using a forever loop. But we shouldn't directly state the fix; ask them what happens after the if-then-else finishes. So we can say: It looks like you set up the decision correctly, but the blocks only run once when the project starts. What do you think happens after the robot makes that one choice? How could you make it keep checking over and over? That should lead them to realize they need a forever or repeat loop. Keep to 1-3 sentences.
+[/THINKING]
+
+[RESPONSE]
+Your code makes a decision once when the project starts, then it stops because there’s nothing telling it to keep checking the sensor again. What do you think happens after the robot either drives or turns that one time? How could you make it keep repeating that check over and over so it keeps reacting to the trash?
+[/RESPONSE]
