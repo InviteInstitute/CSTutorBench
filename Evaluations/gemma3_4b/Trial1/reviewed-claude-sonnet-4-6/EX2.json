@@ -52,7 +52,7 @@
       "criterion": "hint_not_solution",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Hints at a completely wrong fix (add a sensor check before driving) rather than guiding the student to realize the robot is locked into executing the long drive_for and cannot check sensors during that time."
+      "reasoning": "States outright a completely wrong fix (add a sensor check before driving) rather than guiding the student to realize the robot is locked into executing the long drive_for and cannot check sensors during that time."
     }
   ]
 }

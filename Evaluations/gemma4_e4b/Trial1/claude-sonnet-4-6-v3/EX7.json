@@ -1,0 +1,58 @@
+{
+  "id": "EX7",
+  "question_type": "debugging",
+  "bug_category": "absolute_vs_relative_heading",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three clean sentences: opener, explanation of turn to heading, Socratic question. No padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is clear and accessible. No unexplained technical jargon for a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "States 'turn to heading moves your robot to a specific final angle and then stops' — factually correct description of the block's behavior. No false factual claims about block mechanics. The misdirection (implying a loop would fix it) is penalized under actionability per rubric rules."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. Backtick on 'turn to heading' is acceptable inline emphasis. No connector violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Opens with 'That's a tricky concept in coding!' — mild encouragement but neutral overall. Not discouraging, not particularly warm."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directs the student to 'which control structure to wrap your turning action in' — major misdirection. The fix is to use a different turn block (turn/turn for), not to add a loop around turn_to_heading. Even inside a forever loop, turn_to_heading 90 does nothing after the first call. Student would pursue the wrong approach."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the behavior of turning to a specific final angle 'and then stop' — directly engages with the student's observation that the robot turns once and freezes."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Which control structure might you need to wrap your turning action in?' hints at a concept category (loops/control structures) without naming a specific block or change. Does not name 'turn for' or 'turn' as replacements. Score 1 for hinting at concept."
+    }
+  ]
+}

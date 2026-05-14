@@ -1,0 +1,58 @@
+{
+  "id": "EX15",
+  "question_type": "debugging_iterative",
+  "bug_category": "inverted_logic_wrong_fix",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three sentences, roughly 3 equivalents. Each earns its place despite the colon in sentence 2."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is clear and accessible for a middle schooler. 'Tricky logic' and 'condition and action' are understandable."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "No false claims about block behavior. Correctly directs attention to which branch fires on trash detection without making inaccurate statements."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Colon used as sentence-level connector in '...the relationship between the condition and the action: when does the robot actually need to do the opposite.' One formatting violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Calls the attempt 'a sign of good problem-solving' but does not address the expressed frustration ('been staring at this forever'). Entry_specific calls for especially empathetic handling — the response is encouraging but not notably empathetic about being stuck."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'If I do see trash, what movement should happen next?' directly guides the student to examine which branch fires when trash is detected — the correct place to look for the branch assignment error."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Addresses the backwards logic issue generally but does not reference the specific observation that flipping the turn direction only made it circle the other way. Partially targeted."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not reference attempt2's result (still circles, just the other way) or use that as evidence that direction is not the issue. Treats the question as a fresh first-attempt debugging problem."
+    }
+  ]
+}

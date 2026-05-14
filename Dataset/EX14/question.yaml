@@ -31,8 +31,9 @@ entry_specific:
     Student should know to think about whether the robot can check anything at all while a
     drive_for block is running, regardless of distance.
   targetedness: >-
-    Reference the student's specific experiment — 2000mm vs 500mm — and use it to draw out
-    the concept that the problem isn't the number but the type of block.
+    Reference that the student reduced their drive distance between attempts. Specific values
+    are not required — acknowledging that they lowered or shortened the distance is sufficient
+    for full credit.
   acknowledges_progression: >-
     Full credit: validates that reducing from 2000mm to 500mm was correct reasoning and real
     progress, then uses the fact that it still misses things to introduce the idea that distance
@@ -48,9 +49,8 @@ scoring_guide_overrides:
       Condescending, blunt, or ignores the student's effort.
   targetedness:
     '2': >-
-      Directly engages with the 2000mm vs 500mm comparison the student made.
+      References the student's reduction in drive distance (specific values not required).
     '1': >-
-      Partially targeted — references the distance issue without engaging with the specific
-      values.
+      References the drive distance without acknowledging that the student reduced it.
     '0': >-
       Generic advice that could apply to any student with any problem.

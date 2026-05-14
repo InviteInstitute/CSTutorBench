@@ -1,0 +1,58 @@
+{
+  "id": "EX14",
+  "question_type": "debugging_iterative",
+  "bug_category": "blocking_command_still_too_long",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two sentences, roughly 3 equivalents. Tight and purposeful."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is clear and accessible. Does not use 'blocking command' or 'polling' — no unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Does not make false claims about block behavior. Suggesting 'incorporating the actual measured distance' is misdirection but not a factually wrong claim about how a block behaves — penalized under actionability."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. No connector violations, bullets, or headers."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'You've done a great job narrowing down the range' — explicitly validates the student's progress of reducing the distance before redirecting. Matches the entry_specific requirement."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directs student to 'incorporate the actual measured distance' — this is wrong direction. The issue is that drive_for is blocking regardless of distance value. Student would pursue changing the distance value when the real fix requires a different block entirely."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'You've done a great job narrowing down the range' directly acknowledges that the student reduced their drive distance between attempts — the entry_specific requirement for full credit."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Validates the narrowing as good progress but does not use the still-misses-things observation to introduce the idea that distance isn't the root issue. Acknowledges the attempt without connecting it to the key insight needed."
+    }
+  ]
+}

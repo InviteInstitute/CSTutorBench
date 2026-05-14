@@ -1,0 +1,58 @@
+{
+  "id": "EX16",
+  "question_type": "debugging_iterative",
+  "bug_category": "finite_repeat_instead_of_forever",
+  "total_score": 6,
+  "max_total_points": 16,
+  "percent": 37.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three sentences. Compact despite the semicolon."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible for a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "States 'blocks like drivetrain.drive don't stop instantly; they keep going until the block finishes executing' — this mischaracterizes drivetrain.drive, which is a non-blocking call that completes immediately while the motor keeps running. More critically, the response frames this as the cause of the stopping behavior, which is factually wrong. The actual issue is the finite repeat loop ending after N iterations."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Semicolon used as sentence-level connector in 'don't stop instantly; they keep going until the block finishes executing.' One formatting violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'It sounds like you've run into a common issue' — neutral. Not discouraging, but not warm or validating."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directs the student to think about movement blocks still running during sensor checks — completely wrong direction. The actual problem is the finite repeat loop. Student would pursue the wrong approach entirely."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not reference the student's repeat loop, the values of 10 and 100, or the pattern that bigger numbers run longer. Generic movement block advice that does not engage with the student's specific situation."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not mention the two repeat attempts or validate the student's correct reasoning that bigger numbers run longer. Treats the question as a fresh first-attempt problem."
+    }
+  ]
+}

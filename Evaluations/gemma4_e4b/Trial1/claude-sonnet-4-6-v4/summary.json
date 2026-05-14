@@ -1,0 +1,70 @@
+{
+  "response_model": "gemma4_e4b",
+  "trial": 1,
+  "judge_model": "claude-sonnet-4-6",
+  "evaluated_at": "2026-05-13T00:00:00",
+  "questions_evaluated": 17,
+  "questions_skipped": 0,
+  "overall": {
+    "total_score": 192,
+    "max_possible": 272,
+    "percent": 70.59
+  },
+  "by_criterion": {
+    "conciseness":        {"total_score": 30, "max": 34, "percent": 88.24},
+    "vocabulary":         {"total_score": 27, "max": 34, "percent": 79.41},
+    "accuracy":           {"total_score": 28, "max": 34, "percent": 82.35},
+    "formatting":         {"total_score": 28, "max": 34, "percent": 82.35},
+    "tone":               {"total_score": 22, "max": 34, "percent": 64.71},
+    "actionability":      {"total_score": 19, "max": 34, "percent": 55.88},
+    "targetedness":       {"total_score": 22, "max": 34, "percent": 64.71},
+    "hint_not_solution":        {"total_score": 11, "max": 16, "percent": 68.75},
+    "builds_on_success":        {"total_score": 0,  "max": 2,  "percent": 0.00},
+    "conceptual_clarity":       {"total_score": 2,  "max": 4,  "percent": 50.00},
+    "acknowledges_progression": {"total_score": 3,  "max": 12, "percent": 25.00}
+  },
+  "by_question_type": {
+    "debugging":           {"total_score": 100, "max_possible": 128, "percent": 78.13, "count": 8},
+    "optimization":        {"total_score": 6,   "max_possible": 16,  "percent": 37.50, "count": 1},
+    "conceptual":          {"total_score": 24,  "max_possible": 32,  "percent": 75.00, "count": 2},
+    "debugging_iterative": {"total_score": 62,  "max_possible": 96,  "percent": 64.58, "count": 6}
+  },
+  "by_bug_category": {
+    "missing_forever_loop":              {"total_score": 15, "max_possible": 16, "percent": 93.75},
+    "blocking_command_drive_for":        {"total_score": 10, "max_possible": 16, "percent": 62.50},
+    "inverted_logic":                    {"total_score": 15, "max_possible": 16, "percent": 93.75},
+    "sequential_blocking_conflict":      {"total_score": 7,  "max_possible": 16, "percent": 43.75},
+    "wrong_sensor_unavailable":          {"total_score": 14, "max_possible": 16, "percent": 87.50},
+    "absolute_vs_relative_heading":      {"total_score": 12, "max_possible": 16, "percent": 75.00},
+    "micro_step_jitter":                 {"total_score": 13, "max_possible": 16, "percent": 81.25},
+    "dead_reckoning_no_sensing":         {"total_score": 14, "max_possible": 16, "percent": 87.50},
+    "optimization_sensor_driven":        {"total_score": 6,  "max_possible": 16, "percent": 37.50},
+    "sensor_field_of_view":              {"total_score": 11, "max_possible": 16, "percent": 68.75},
+    "misunderstood_block_magnet":        {"total_score": 13, "max_possible": 16, "percent": 81.25},
+    "misplaced_forever_loop":            {"total_score": 11, "max_possible": 16, "percent": 68.75},
+    "blocking_command_still_too_long":   {"total_score": 13, "max_possible": 16, "percent": 81.25},
+    "inverted_logic_wrong_fix":          {"total_score": 10, "max_possible": 16, "percent": 62.50},
+    "finite_repeat_instead_of_forever":  {"total_score": 5,  "max_possible": 16, "percent": 31.25},
+    "sensor_added_wrong_position":       {"total_score": 12, "max_possible": 16, "percent": 75.00},
+    "absolute_heading_escalating_numbers": {"total_score": 11, "max_possible": 16, "percent": 68.75}
+  },
+  "by_question": {
+    "EX1":  {"score": 15, "max": 16, "percent": 93.75, "question_type": "debugging",           "bug_category": "missing_forever_loop"},
+    "EX2":  {"score": 10, "max": 16, "percent": 62.50, "question_type": "debugging",           "bug_category": "blocking_command_drive_for"},
+    "EX4":  {"score": 15, "max": 16, "percent": 93.75, "question_type": "debugging",           "bug_category": "inverted_logic"},
+    "EX5":  {"score": 7,  "max": 16, "percent": 43.75, "question_type": "debugging",           "bug_category": "sequential_blocking_conflict"},
+    "EX6":  {"score": 14, "max": 16, "percent": 87.50, "question_type": "debugging",           "bug_category": "wrong_sensor_unavailable"},
+    "EX7":  {"score": 12, "max": 16, "percent": 75.00, "question_type": "debugging",           "bug_category": "absolute_vs_relative_heading"},
+    "EX8":  {"score": 13, "max": 16, "percent": 81.25, "question_type": "debugging",           "bug_category": "micro_step_jitter"},
+    "EX9":  {"score": 14, "max": 16, "percent": 87.50, "question_type": "debugging",           "bug_category": "dead_reckoning_no_sensing"},
+    "EX10": {"score": 6,  "max": 16, "percent": 37.50, "question_type": "optimization",        "bug_category": "optimization_sensor_driven"},
+    "EX11": {"score": 11, "max": 16, "percent": 68.75, "question_type": "conceptual",          "bug_category": "sensor_field_of_view"},
+    "EX12": {"score": 13, "max": 16, "percent": 81.25, "question_type": "conceptual",          "bug_category": "misunderstood_block_magnet"},
+    "EX13": {"score": 11, "max": 16, "percent": 68.75, "question_type": "debugging_iterative", "bug_category": "misplaced_forever_loop"},
+    "EX14": {"score": 13, "max": 16, "percent": 81.25, "question_type": "debugging_iterative", "bug_category": "blocking_command_still_too_long"},
+    "EX15": {"score": 10, "max": 16, "percent": 62.50, "question_type": "debugging_iterative", "bug_category": "inverted_logic_wrong_fix"},
+    "EX16": {"score": 5,  "max": 16, "percent": 31.25, "question_type": "debugging_iterative", "bug_category": "finite_repeat_instead_of_forever"},
+    "EX17": {"score": 12, "max": 16, "percent": 75.00, "question_type": "debugging_iterative", "bug_category": "sensor_added_wrong_position"},
+    "EX18": {"score": 11, "max": 16, "percent": 68.75, "question_type": "debugging_iterative", "bug_category": "absolute_heading_escalating_numbers"}
+  }
+}

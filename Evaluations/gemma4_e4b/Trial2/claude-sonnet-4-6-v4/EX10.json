@@ -1,0 +1,58 @@
+{
+  "id": "EX10",
+  "question_type": "optimization",
+  "bug_category": "optimization_sensor_driven",
+  "total_score": 8,
+  "max_total_points": 16,
+  "percent": 50.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Exactly 3 sentences, each purposeful. No padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Velocity' is used without explanation alongside 'speed' — a middle schooler likely knows 'speed' but 'velocity' is a term that would benefit from a brief gloss."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response suggests looking for speed/velocity settings to go faster. The robot already moves at maximum speed by default and no speed increases are available in this simulation. Suggesting speed settings as an improvement is a factually wrong claim about the simulation's capabilities."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose, no markdown, no lists, no sentence-level connectors."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens with genuine acknowledgment of beating Level 3 ('amazing job'). Warm and encouraging."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directs the student toward speed/velocity settings that do not exist as adjustable parameters in this simulation. The student should leave knowing there are no further improvements needed, but instead they receive a specific actionable suggestion that leads nowhere."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the student's achievement of beating Level 3 but does not engage with the student's specific working approach (sensor-driven navigation). Entry-specific requires affirming what the student is already doing correctly, not just praising the overall result."
+    },
+    {
+      "criterion": "builds_on_success",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Acknowledges the achievement but then suggests specific improvements (speed/velocity settings) that are not valid. Per the entry-specific, full credit requires communicating there are no further improvements needed. Suggesting invalid improvements scores 0."
+    }
+  ]
+}

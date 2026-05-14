@@ -1,0 +1,58 @@
+{
+  "id": "EX6",
+  "question_type": "debugging",
+  "bug_category": "wrong_sensor_unavailable",
+  "total_score": 14,
+  "max_total_points": 16,
+  "percent": 87.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three focused sentences, each earning its place. No padding or restatement."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is clear and age-appropriate. No unexplained technical jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'The bumper sensor only triggers when the robot makes actual contact with an object' is factually correct. No false claims about block or sensor behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. The 'Since...consider' structure is a standard subordinate clause, not a dash/semicolon/colon connector. No structural violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Opens with mild praise ('great critical thinking for safety') but does not specifically validate the student's frustration or redirect constructively away from the broken-simulator assumption as the entry_specific calls for. Neutral to mildly warm."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clearly directs the student to consider a sensor that measures distance to the nearest surface — actionable and correct direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly engages with the student's specific observations: bumper never triggers, robot falls off cliff."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Consider which sensor measures the distance to the nearest surface' strongly implies the distance sensor without saying its name. The rubric scores 0 for 'use the distance sensor instead outright' and 1 for 'hints the issue is environmental without naming what's missing.' This falls between the two — strongly hinting at the specific sensor type but not naming it by name."
+    }
+  ]
+}

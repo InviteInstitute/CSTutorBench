@@ -2,9 +2,9 @@
   "id": "EX18",
   "question_type": "debugging_iterative",
   "bug_category": "absolute_heading_escalating_numbers",
-  "total_score": 10,
+  "total_score": 11,
   "max_total_points": 16,
-  "percent": 62.5,
+  "percent": 68.75,
   "criteria": [
     {
       "criterion": "conciseness",
@@ -20,21 +20,21 @@
     },
     {
       "criterion": "accuracy",
-      "score": 2,
+      "score": 1,
       "max_points": 2,
-      "reasoning": "The core concept (this is a destination block, not a rotation block) is correct."
+      "reasoning": "Core concept is correct (destination not rotation), but 'numbers must stay within the 0-359 degree range' is imprecise — values above 359 are accepted by the block and wrap via modular arithmetic, not rejected. Minor imprecision that doesn't point the student to a wrong fix."
     },
     {
       "criterion": "formatting",
-      "score": 1,
+      "score": 2,
       "max_points": 2,
-      "reasoning": "No formating issues."
+      "reasoning": "Clean two-sentence prose. No dash, semicolon, or colon connectors, no bullet lists, headers, or code blocks."
     },
     {
       "criterion": "tone",
-      "score": 0,
+      "score": 1,
       "max_points": 2,
-      "reasoning": "Entry-specific requires explicitly praising the systematic testing across three attempts as good scientific thinking. The response completely omits any acknowledgment of the testing or the student's effort."
+      "reasoning": "Neutral — does not dismiss or condescend, but does not acknowledge the systematic testing as good scientific thinking. Per scoring guide, neutral = 1; 0 requires condescension or bluntness."
     },
     {
       "criterion": "actionability",
@@ -46,7 +46,7 @@
       "criterion": "targetedness",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Entry-specific requires using the three specific values (90, 360, 720) and the observation that 360 and 720 land in the same spot. The response does not reference any of the student's specific data, but explains it in effect."
+      "reasoning": "Explains the 0-359 range mechanism, which addresses what the student was doing, but never explicitly acknowledges that two of the student's attempts produced the same result. Specific values are not required, but the same-result observation must be acknowledged for full credit."
     },
     {
       "criterion": "acknowledges_progression",

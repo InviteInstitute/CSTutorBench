@@ -2,9 +2,9 @@
   "id": "EX5",
   "question_type": "debugging",
   "bug_category": "sequential_blocking_conflict",
-  "total_score": 14,
+  "total_score": 15,
   "max_total_points": 16,
-  "percent": 87.5,
+  "percent": 93.75,
   "criteria": [
     {
       "criterion": "conciseness",
@@ -20,9 +20,9 @@
     },
     {
       "criterion": "accuracy",
-      "score": 1,
+      "score": 2,
       "max_points": 2,
-      "reasoning": "Says blocks execute 'one by one' which is not outright wrong, but implies a blocking-override model rather than the correct diagnosis: drive FORWARD is non-blocking, so both commands fire in rapid succession each loop iteration causing a tight circle. The response does not accurately frame that the robot IS moving (in a tiny circle) rather than truly vibrating. Minor imprecision but nothing stated is outright factually wrong."
+      "reasoning": "All factual claims are correct: blocks execute one by one (accurate), drive is described as a continuous/non-stopping block (accurate), and the rapid-succession mechanism is correctly implied. No false claims made."
     },
     {
       "criterion": "formatting",
@@ -40,7 +40,7 @@
       "criterion": "actionability",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Student is prompted to think about whether two movement commands can run at the same moment — correct direction."
+      "reasoning": "Student is prompted to think about whether two movement commands can run at the same moment \u2014 correct direction."
     },
     {
       "criterion": "targetedness",
@@ -52,7 +52,7 @@
       "criterion": "hint_not_solution",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Asks what happens to the first command when the second is reached — hints at the concept without naming a specific fix."
+      "reasoning": "Asks what happens to the first command when the second is reached \u2014 hints at the concept without naming a specific fix."
     }
   ]
 }

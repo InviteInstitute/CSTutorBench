@@ -1,0 +1,18 @@
+{
+  "id": "EX7",
+  "question_type": "debugging",
+  "bug_category": "absolute_vs_relative_heading",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.5,
+  "criteria": [
+    {"criterion": "conciseness", "score": 2, "max_points": 2, "reasoning": "Three tight sentences each earning their place, approximately 3.5 sentence equivalents with no padding."},
+    {"criterion": "vocabulary", "score": 2, "max_points": 2, "reasoning": "All language is accessible; 'target angle' and 'continuous turn' are plain enough for a middle schooler without glossing."},
+    {"criterion": "accuracy", "score": 0, "max_points": 2, "reasoning": "Recommends 'a turn for block with a large angle (e.g., 360 degrees)' in a context where the robot must continue checking sensors. Per the rubric, recommending turn for in a sensor-checking context scores 0 because it would block sensor-driven behavior during the turn."},
+    {"criterion": "formatting", "score": 2, "max_points": 2, "reasoning": "Clean prose with no bullets, headers, code blocks, or sentence-level connector violations. Parenthetical clarification is fine."},
+    {"criterion": "tone", "score": 1, "max_points": 2, "reasoning": "Neutral and helpful but not warmly supportive throughout; lacks the teacher-like encouragement needed for a full score."},
+    {"criterion": "actionability", "score": 1, "max_points": 2, "reasoning": "The 'turn' block suggestion is correct; the 'turn for 360 degrees' suggestion would block sensor checks. Mixed direction — student is pointed toward the right area but also toward a problematic approach."},
+    {"criterion": "targetedness", "score": 2, "max_points": 2, "reasoning": "Directly references the turn_to_heading block and the robot freezing, which matches the student's specific observation precisely."},
+    {"criterion": "hint_not_solution", "score": 0, "max_points": 2, "reasoning": "Names specific blocks to use: 'use a turn block (continuous turn) instead, or a turn for block.' Naming specific blocks to add/swap scores 0."}
+  ]
+}

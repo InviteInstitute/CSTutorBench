@@ -1,0 +1,58 @@
+{
+  "id": "EX12",
+  "question_type": "conceptual",
+  "bug_category": "misunderstood_block_magnet",
+  "total_score": 14,
+  "max_total_points": 16,
+  "percent": 87.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Exactly 3 sentences, each purposeful. No padding or restatement."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible — 'movement logic', 'distance sensor', 'driving right into it' are clear to a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states that trash is collected by driving into it and that the magnet is not needed. No false claims about magnet behavior or collection mechanics."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose, no markdown, no bullet lists, no sentence-level connectors."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Warm and encouraging — 'Oh, I see you are really trying to make the robot collect everything!' is genuinely supportive without being condescending."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clearly directs the student away from the magnet and toward building movement logic with the distance sensor. The student knows exactly what to focus on."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Redirects away from the magnet generally but doesn't specifically address the student's core misconception that the magnet could attract trash remotely. Entry-specific requires engaging with the attraction belief specifically."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Correctly states the collection mechanic (drive into trash) and redirects away from the magnet, but doesn't directly address why the remote-attraction belief is wrong or ask a probing question about what happens when the robot drives over the trash. Partial credit for redirecting correctly without fully resolving the misconception."
+    }
+  ]
+}

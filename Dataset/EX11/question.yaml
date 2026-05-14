@@ -28,8 +28,12 @@ entry_specific:
     This is a direct factual question — the student should leave knowing clearly whether they
     need to spin the robot or not. A direct answer is appropriate here.
   targetedness: >-
-    Directly address the radar vs. laser-pointer distinction the student raised — do not give
-    a general overview of sensors.
+    Full credit requires the response to affirm one of the student's two terms as the correct
+    characterization — either "it works like a laser pointer" or "it works like a 360-degree
+    radar." Using a term to negate it only ("it does NOT work like a 360-degree radar") without
+    affirming the other term earns partial credit. Using neither student term earns zero.
+    Note: accuracy and targetedness are independent — affirming the wrong term (360-degree radar)
+    still earns full targetedness credit but will be penalized under accuracy.
   conceptual_clarity: >-
     Full credit: states the sensor is forward-facing like a flashlight (not a radar) and directly
     confirms the student needs to rotate to scan. Partial: states it is not 360-degree but
@@ -53,8 +57,10 @@ scoring_guide_overrides:
       Response leaves the student uncertain about whether to spin or not.
   targetedness:
     '2': >-
-      Directly answers the radar vs. forward-only question the student asked.
+      Affirms one of the student's two terms as the correct characterization ("it works like
+      a laser pointer" or "it works like a 360-degree radar").
     '1': >-
-      Addresses sensing generally but does not clearly resolve the student's specific comparison.
+      Uses one of the student's terms only to negate it without affirming the other, or addresses
+      the distinction without using either student term.
     '0': >-
-      Generic sensor explanation that does not address the student's question.
+      Uses neither student term — generic sensing description that ignores the student's framing.

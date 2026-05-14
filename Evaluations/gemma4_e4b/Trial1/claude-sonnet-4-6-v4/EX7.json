@@ -1,0 +1,58 @@
+{
+  "id": "EX7",
+  "question_type": "debugging",
+  "bug_category": "absolute_vs_relative_heading",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three tight sentences. No padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Control structure' is used without explanation — a middle schooler would likely not know this term."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Turn to heading is designed to move the robot to a specific final angle and then stop' is factually correct. No false claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Backtick on 'turn to heading' is acceptable block-name emphasis. Clean prose with no structural violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'That's a tricky concept in coding' is mildly encouraging but not warmly teacher-like throughout. Neutral to slightly supportive."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Asks the student to consider wrapping in a control structure (loop), but the actual fix is to use a different turn block (turn_for), not wrap the current block in a loop. Partial direction toward the wrong fix — the student is nudged slightly off course but still thinking about repetition."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's specific block (turn to heading) and their observed behavior (turns once and freezes)."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Explains the fixed-vs-continuous distinction well but then asks about wrapping in a control structure rather than prompting the student to look for a different turn block. Hints at the concept without being as Socratic as full credit requires, and misdirects slightly toward loop wrapping."
+    }
+  ]
+}

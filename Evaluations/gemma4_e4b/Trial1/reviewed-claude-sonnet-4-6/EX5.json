@@ -2,9 +2,9 @@
   "id": "EX5",
   "question_type": "debugging",
   "bug_category": "sequential_blocking_conflict",
-  "total_score": 8,
+  "total_score": 10,
   "max_total_points": 16,
-  "percent": 50.0,
+  "percent": 62.5,
   "criteria": [
     {
       "criterion": "conciseness",
@@ -20,9 +20,9 @@
     },
     {
       "criterion": "accuracy",
-      "score": 1,
+      "score": 2,
       "max_points": 2,
-      "reasoning": "One after the other reasoning is correct. It directs the student towards a block that combines both actions, but the correct fix is to remove drive FORWARD entirely since turning alone is sufficient. Barely earns partial credit."
+      "reasoning": "'When you stack blocks, the robot executes the actions one after the other' is factually correct. Suggesting a combined-motion block rather than removing drive FORWARD is a suboptimal direction — penalized under actionability, not accuracy. No false factual claims."
     },
     {
       "criterion": "formatting",
@@ -50,9 +50,9 @@
     },
     {
       "criterion": "hint_not_solution",
-      "score": 0,
+      "score": 1,
       "max_points": 2,
-      "reasoning": "Hints at sequential execution and asks about a combination block \u2014 this misdirects rather than guiding toward the correct fix (removing drive FORWARD). A hint pointing the wrong direction scores zero."
+      "reasoning": "Does not name any specific block or fix. Leads with statements then closes with a question; the framing is more declarative than Socratic. Scores 1."
     }
   ]
 }

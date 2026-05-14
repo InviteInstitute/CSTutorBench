@@ -1,0 +1,58 @@
+{
+  "id": "EX11",
+  "question_type": "conceptual",
+  "bug_category": "sensor_field_of_view",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three tight sentences. No padding or restatement."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Field of view' is used without the brief gloss the entry_specific calls for. One unexplained term."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Distance sensors measure objects in a narrow field of view, not a full 360-degree radar' is factually correct. No false claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. No bullets, headers, code blocks, or connector violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'That's a very important question' is mild filler praise. Neutral to slightly encouraging but not warmly teacher-like throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Implies the student needs to add movement to check all areas, but does not clearly confirm 'yes, you need to spin the robot' as the entry_specific requires. Partial direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Negates the '360-degree radar' term from the student's question but does not affirm 'laser pointer' as the correct characterization. Per the scoring_guide, using a student term only to negate it earns 1, not 2."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "States it is not 360-degree but uses 'narrow field of view' rather than the laser-pointer/flashlight framing. Does not directly confirm the student needs to rotate to scan. Partial credit per the scoring guide."
+    }
+  ]
+}

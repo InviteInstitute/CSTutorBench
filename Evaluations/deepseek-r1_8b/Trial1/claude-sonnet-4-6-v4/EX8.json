@@ -1,0 +1,18 @@
+{
+  "id": "EX8",
+  "question_type": "debugging",
+  "bug_category": "micro_step_jitter",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {"criterion": "conciseness", "score": 2, "max_points": 2, "reasoning": "Two tight sentences, no padding."},
+    {"criterion": "vocabulary", "score": 2, "max_points": 2, "reasoning": "All language is clear and accessible; 'Distance Sensor' and 'fixed distance' are plain terms."},
+    {"criterion": "accuracy", "score": 2, "max_points": 2, "reasoning": "The claim that the stop-and-go motion occurs because the code checks for trash after each fixed-distance move is correct and consistent with the evaluator notes. No false claims about block behavior."},
+    {"criterion": "formatting", "score": 2, "max_points": 2, "reasoning": "Clean prose with no bullets, headers, code blocks, or connector violations."},
+    {"criterion": "tone", "score": 1, "max_points": 2, "reasoning": "The student thinks the simulator is broken. Entry_specific requires acknowledging that the behavior looks strange without confirming the broken-simulator explanation. The response skips that acknowledgment and goes straight to diagnosis. Not cold, but not fully aligned with the tone requirement."},
+    {"criterion": "actionability", "score": 1, "max_points": 2, "reasoning": "'Think about how the Distance Sensor and the movement blocks work together to navigate smoothly' is vague. Student knows the general area to explore but lacks a concrete next step. Not misdirecting, but not clearly actionable."},
+    {"criterion": "targetedness", "score": 2, "max_points": 2, "reasoning": "Directly references the stop-and-go motion and moving a fixed distance, which matches the student's specific description of the problem."},
+    {"criterion": "hint_not_solution", "score": 1, "max_points": 2, "reasoning": "Hints at the concept of stop-and-go from fixed-distance movement without naming the specific fix (replace drive_for/turn_for with non-blocking drive/turn). Does not name a specific block to add or remove."}
+  ]
+}

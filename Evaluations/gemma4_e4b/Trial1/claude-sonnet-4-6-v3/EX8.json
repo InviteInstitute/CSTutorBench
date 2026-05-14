@@ -1,0 +1,58 @@
+{
+  "id": "EX8",
+  "question_type": "debugging",
+  "bug_category": "micro_step_jitter",
+  "total_score": 15,
+  "max_total_points": 16,
+  "percent": 93.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three tight sentences: validation, gentle redirect from simulator hypothesis, Socratic question about timing. Each earns its place."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Discrete blocks' is slightly technical jargon for a middle schooler. Examples follow immediately but the term itself is not glossed. One unexplained term."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies drive_for and turn_for as blocks that finish completely before the loop continues. No false claims about block behavior. The stop-start framing is accurate."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. Backtick on 'forever' is acceptable emphasis. No connector violations or structural issues."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens with genuine validation ('really insightful'), acknowledges the strangeness without confirming the simulator-is-broken assumption ('probably isn't broken'). Empathetic and redirecting — matches the entry_specific exactly."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Asks what happens between one block finishing and the loop checking again — directly points the student to the stop-start phenomenon as the cause. Clear and correct direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Specifically names 'drive for' and 'turn for' from the student's code, directly tying the hint to their specific stop-and-go observation."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Genuinely Socratic — asks what happens between block finishing and loop re-checking, guiding the student to discover the stop-start behavior themselves without naming drive FORWARD or any specific fix."
+    }
+  ]
+}

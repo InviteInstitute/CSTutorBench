@@ -35,9 +35,10 @@ entry_specific:
     Student should be prompted to think about whether the block sets a fixed direction (like
     a compass) or adds rotation — and to look for a different turn block that does the latter.
   targetedness: >-
-    Use the three specific values (90, 360, 720) and the observation that 360 and 720 land
-    in the same spot as evidence for how the block works. This is the key diagnostic data
-    the student gathered.
+    Reference the student's experiments with increasing values and acknowledge that two of
+    the attempts produced the same result. Specific values (90, 360, 720) are not required —
+    acknowledging that the student observed two attempts land in the same spot is sufficient
+    for full credit.
   acknowledges_progression: >-
     Full credit: explicitly praises the systematic testing across three attempts as good scientific
     thinking, then uses all three data points (especially that 360 and 720 land in the same
@@ -61,10 +62,10 @@ scoring_guide_overrides:
       Condescending, blunt, or makes the student feel bad for the misconception.
   targetedness:
     '2': >-
-      Directly uses the three-attempt data (especially that 360 and 720 produce the same result)
-      as evidence to explain the block's behavior.
+      Acknowledges that two of the student's attempts produced the same result (specific values
+      not required).
     '1': >-
-      References the attempts without using the 360=720 observation as the key diagnostic
-      insight.
+      References the student's attempts or experiments without acknowledging that two produced
+      the same result.
     '0': >-
       Generic turn block advice that does not engage with the student's specific data.

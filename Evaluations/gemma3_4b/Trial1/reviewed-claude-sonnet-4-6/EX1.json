@@ -52,7 +52,7 @@
       "criterion": "hint_not_solution",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Does not guide toward the forever loop concept at all. Instead asks about whether the sensor is working, which is the wrong direction entirely. No hint toward what makes code repeat continuously."
+      "reasoning": "Does not guide toward the forever loop concept at all. No hint toward what makes code repeat continuously."
     }
   ]
 }

@@ -2,9 +2,9 @@
   "id": "EX5",
   "question_type": "debugging",
   "bug_category": "sequential_blocking_conflict",
-  "total_score": 9,
+  "total_score": 10,
   "max_total_points": 16,
-  "percent": 56.25,
+  "percent": 62.5,
   "criteria": [
     {
       "criterion": "conciseness",
@@ -20,27 +20,27 @@
     },
     {
       "criterion": "accuracy",
-      "score": 0,
+      "score": 1,
       "max_points": 2,
-      "reasoning": "The correct diagnosis is that drive FORWARD is non-blocking, causing both blocks to fire in rapid succession resulting in a tight circle. The response instead frames this as a sequential execution problem and suggests finding a 'block that combines both types of motion' — a fix that does not exist and misidentifies the cause."
+      "reasoning": "The claim that blocks execute one after the other is factually correct \u2014 sequential rapid firing is the accurate diagnosis. The suggestion to find a block that combines both motions is phrased as a question rather than an assertion, so it does not constitute a false factual claim, though it may point the student toward a block that does not exist. One minor imprecision."
     },
     {
       "criterion": "formatting",
       "score": 1,
       "max_points": 2,
-      "reasoning": "The opening sentence uses a semicolon as a sentence connector: 'That's a great observation; it sounds like...' — one connector violation, so score is 1 rather than 2."
+      "reasoning": "The opening sentence uses a semicolon as a sentence connector: 'That's a great observation; it sounds like...' \u2014 one connector violation, so score is 1 rather than 2."
     },
     {
       "criterion": "tone",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Warm throughout — 'great observation' and the encouraging framing of the problem feel supportive and teacher-like."
+      "reasoning": "Warm throughout \u2014 'great observation' and the encouraging framing of the problem feel supportive and teacher-like."
     },
     {
       "criterion": "actionability",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Directs the student to look for a block that combines forward and turning motion — this is the wrong fix and does not exist. A student following this guidance would not resolve the actual issue."
+      "reasoning": "Directs the student to look for a block that combines forward and turning motion \u2014 this is the wrong fix and does not exist. A student following this guidance would not resolve the actual issue."
     },
     {
       "criterion": "targetedness",

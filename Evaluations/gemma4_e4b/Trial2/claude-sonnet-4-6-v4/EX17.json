@@ -1,0 +1,58 @@
+{
+  "id": "EX17",
+  "question_type": "debugging_iterative",
+  "bug_category": "sensor_added_wrong_position",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Exactly 3 sentences, each purposeful. No padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible — 'distance sensor check', 'set path', 'control block' are clear to a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response identifies the issue as 'runs through a set path only one time' (implying no forever loop), but the actual bug is that the sensor check is positioned at the end of the hardcoded movement sequence, so it fires only after all moves complete. Misidentifying the core bug is a significant imprecision, but no outright false claim about block behavior is made."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose, no markdown, no bullet lists, no sentence-level connectors."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Warmly validates that adding the sensor was exactly the right instinct — 'which is exactly what we needed!' is genuine and encouraging."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Asks where to put a 'control block that forces the robot to keep cleaning forever' — this directs toward adding a forever loop wrapper rather than addressing the actual fix (moving the sensor check to fire before/during movement rather than after). Partial direction toward the wrong issue."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Does not engage with the student's specific observation that 'the sensor check at the end never seems to matter' — the entry-specific requires using this observation as the clue to discuss when the sensor actually fires. The response ignores the key evidence the student provided."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Validates that adding the sensor was real progress ('exactly what we needed'), but then pivots to diagnosing a missing forever loop rather than using the sensor's placement (at the end) as the pivot for the hint. Partial credit for acknowledging the correct direction without connecting to the specific placement change made."
+    }
+  ]
+}

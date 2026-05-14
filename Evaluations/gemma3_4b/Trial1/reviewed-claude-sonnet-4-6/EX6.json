@@ -52,7 +52,7 @@
       "criterion": "hint_not_solution",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Does not hint at the real issue (no walls in this level). Instead suggests debugging the sensor itself, which leads the student in the completely wrong direction."
+      "reasoning": "Does not hint at the real issue (no walls in this level). Intead directly tells the student how to debug the sensor."
     }
   ]
 }

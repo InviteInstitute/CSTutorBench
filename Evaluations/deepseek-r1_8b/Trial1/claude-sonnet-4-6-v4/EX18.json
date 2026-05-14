@@ -1,0 +1,18 @@
+{
+  "id": "EX18",
+  "question_type": "debugging_iterative",
+  "bug_category": "absolute_heading_escalating_numbers",
+  "total_score": 8,
+  "max_total_points": 16,
+  "percent": 50.0,
+  "criteria": [
+    {"criterion": "conciseness", "score": 2, "max_points": 2, "reasoning": "Two tight sentences, no padding."},
+    {"criterion": "vocabulary", "score": 2, "max_points": 2, "reasoning": "'A specific direction' is plain and accessible. Does not use jargon that needs explaining."},
+    {"criterion": "accuracy", "score": 0, "max_points": 2, "reasoning": "Recommends 'turn for block with a large angle (like 720 degrees)' in a context where the robot must continue checking sensors inside a forever loop. Per the rubric, recommending turn for in a sensor-checking context scores 0 — it would block all sensor checks during the turn."},
+    {"criterion": "formatting", "score": 2, "max_points": 2, "reasoning": "Clean prose with no bullets, headers, code blocks, or connector violations."},
+    {"criterion": "tone", "score": 0, "max_points": 2, "reasoning": "Entry_specific explicitly requires praising the student's systematic testing across three attempts as good scientific thinking. The response offers no acknowledgment of the three-attempt systematic testing, which is a required element for this question."},
+    {"criterion": "actionability", "score": 0, "max_points": 2, "reasoning": "Recommends turn for with a large angle — a blocking command that would prevent sensor checks during the turn. Major misdirection that would break the student's sensor-driven behavior."},
+    {"criterion": "targetedness", "score": 2, "max_points": 2, "reasoning": "Correctly identifies that the student's mental model (more degrees = more rotation) is wrong and addresses the distinction between heading and rotation amount, directly engaging with the student's specific confusion."},
+    {"criterion": "acknowledges_progression", "score": 0, "max_points": 2, "reasoning": "Does not mention the student's three attempts or acknowledge that 360 and 720 produced the same result. Entry_specific requires using all three data points as evidence. Treats the question as first-time debugging."}
+  ]
+}

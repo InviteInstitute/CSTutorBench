@@ -1,0 +1,58 @@
+{
+  "id": "EX10",
+  "question_type": "optimization",
+  "bug_category": "optimization_sensor_driven",
+  "total_score": 6,
+  "max_total_points": 16,
+  "percent": 37.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The em-dash in the second sentence creates a connector, counting as ~2 sentence equivalents. Total is about 4 equivalents — slightly over but still focused."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Motor speed settings' and 'systematic search pattern' are accessible. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Suggests 'maximizing motor speed settings' — the evaluator notes state the robot moves at maximum speed by default and speed increases are not available. This is a factually incorrect claim about available functionality."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The em-dash in 'think about the actual speed of your movements—are you maximizing' is a sentence-level connector violation. One minor issue."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'That's awesome progress!' opens with genuine acknowledgment of beating Level 3 as the entry_specific calls for."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Entry_specific says the student should leave with a clear message that their approach is already optimal. Instead, the response sends the student to check speed settings (which don't exist) and redesign the search pattern — the opposite of what is needed."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Entry_specific requires affirming the sensor-driven approach is already complete. The response instead suggests changes to an already-optimal solution, failing to engage with what the student is doing correctly."
+    },
+    {
+      "criterion": "builds_on_success",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Suggests specific improvements (speed settings, search pattern) that are not valid — the code is already optimal. Per the scoring guide, suggesting specific (non-valid) improvements earns 0."
+    }
+  ]
+}

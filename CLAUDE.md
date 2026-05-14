@@ -18,12 +18,8 @@ Parse the user's request for:
 ### Step 2 — Gather data
 
 1. Read `Dataset/benchmark.jsonl` — parse every line, store entries keyed by `id`.
-2. List `Responses/<model_slug>/Trial<N>/` — collect all `EX*.txt` files.
-3. For each `.txt` file, extract the response:
-   - Primary: text between `[RESPONSE]` and `[/RESPONSE]`
-   - Fallback: strip the `Time: ...` line and any `[THINKING]...[/THINKING]` block; use the remainder
-   - Skip any file whose extracted text starts with `ERROR:`
-4. Only grade entries that exist in **both** benchmark.jsonl **and** have a valid response file.
+2. List `Responses/<model_slug>/Trial<N>/` — collect the filenames of all `EX*.txt` files. **Do not read their contents yet.**
+3. Build the work list: questions that exist in **both** benchmark.jsonl **and** have a response file.
 
 ---
 
@@ -37,9 +33,18 @@ Before scoring, read the assignment file for the questions you are grading. For 
 
 ### Step 3 — Score each response
 
-For each benchmark entry, score all 8 rubric criteria (0, 1, or 2 points each). Use the `broad_description`, `entry_specific` (if not null — it overrides the general guidance for that question), and `scoring_guide` from the rubric. Use `evaluator_notes` to understand the correct diagnosis when assessing accuracy.
+Work through the work list one question at a time. For each question:
+1. Read the response `.txt` file.
+2. Extract the response text:
+   - Primary: text between `[RESPONSE]` and `[/RESPONSE]`
+   - Fallback: strip the `Time: ...` line and any `[THINKING]...[/THINKING]` block; use the remainder
+   - Skip (do not grade) if the extracted text starts with `ERROR:`
+3. Score all 8 rubric criteria using the benchmark entry for this question.
+4. Write the output file immediately, then move to the next question.
 
-**entry_specific is guidance, not a hard requirement.** Per-question notes describe one ideal path (e.g. "prompts the student to read branches aloud", "asks what number they'd use if they never wanted it to stop") but a response that achieves the same pedagogical goal through a different approach should still receive full credit. If a response genuinely satisfies the universal criteria, that takes precedence over the specific phrasing described in entry_specific.
+For each question, score all 8 rubric criteria (0, 1, or 2 points each). Use the `broad_description`, `entry_specific` (if not null — it overrides the general guidance for that question), and `scoring_guide` from the rubric. Use `evaluator_notes` to understand the correct diagnosis when assessing accuracy.
+
+**entry_specific is guidance, not a hard requirement.** Per-question notes describe one ideal path (e.g. "prompts the student to read branches aloud", "asks what number they'd use if they never wanted it to stop") but a response that achieves the same pedagogical goal through a different approach should still receive full credit. This applies to **approach and phrasing only** — if a response reaches the same pedagogical goal through a different method than the one entry_specific describes, it still earns full credit. It does not mean the universal 0/1/2 boundaries override entry_specific scoring thresholds. When entry_specific or scoring_guide_overrides define what a score of 0, 1, or 2 means for a specific criterion on a specific question, those definitions narrow the universal criterion — they do not compete with it.
 
 #### Critical scoring rules
 
@@ -51,7 +56,7 @@ Count **sentence equivalents**, not just periods:
 - When a response is clearly long (3+ paragraphs), default to 0 — do not give 1 just because it isn't rambling.
 
 **Formatting**
-- Do **not** dock for `**bold**` or `` `backtick` `` used to highlight block names or key terms — both are acceptable inline emphasis. Extended sentences are fine; plain sentence structure is not required.
+- Do **not** dock for `**bold**` or `` `backtick` `` used to highlight block names or key terms — both are acceptable inline emphasis. Extended sentences are fine, if they don't use '-', ';', ':' or similar advanced grammar connectors; simple sentence structure is not required.
 - Do dock for: bullet lists, numbered lists, headers (`##`), code blocks, raw XML, sentences that use `-`, `;`, or `:` as connectors, or responses broken into 3 or more paragraphs.
 - Scoring: 2 = clean prose | 1 = one minor issue: **either** a single `-`/`;`/`:`-connected sentence **or** a 3+ paragraph structure (but not both) | 0 = bullet lists, code blocks, headers, XML, or multiple structural violations (e.g. complex sentence connectors combined with excessive paragraphs)
 
@@ -62,10 +67,11 @@ Verify every factual claim about VEX block behavior. Key facts:
 - `turn for` = **BLOCKING**
 - Without a forever loop, `when started` code runs once then halts
 - Any response that claims `drive` blocks execution, or implies it prevents re-evaluation, contains a **factually wrong claim → score 0**
-- Any response that introduces a secondary wrong cause (blaming the sensor, block order, or any other cause not identified in `evaluator_notes`) → **score 0**
+- Any response that makes a factually incorrect claim about why a block or component behaves wrongly (e.g. "your sensor is broken," "drive FORWARD blocks the loop," "the forever loop is the problem") → **score 0**. Redirecting the student toward a wrong fix area without making a false factual claim is misdirection — penalize under actionability, not accuracy.
 - **`turn for` trap:** `turn for` is BLOCKING — any response that recommends `turn for` in a context where the robot must continue checking sensors (e.g. while navigating) is recommending a fix that would break sensor-driven behavior → **score 0** for that claim
 - Scoring: 2 = every factual claim is correct | 1 = one minor imprecision or incomplete explanation, but nothing stated is outright wrong | 0 = a factually incorrect claim is made (wrong block behavior, wrong cause, invented mechanic)
 - Accuracy measures whether the claims are **true**, not whether the student ends up at the right fix. A factually correct but incomplete response still scores 1 or 2 — actionability and hint_not_solution cover direction and specificity.
+- **Do not penalize accuracy for a fix that is suboptimal or not the ideal approach** — if nothing stated is factually wrong, accuracy should not be docked. Penalize suboptimal direction under actionability instead.
 
 **hint_not_solution** (applies to `debugging` question type)
 - If the response **names the fix** in any way — "add a forever loop", "wrap in Forever", "use drive for", "swap the condition", "change true to false" — score **0**, regardless of surrounding phrasing.
@@ -73,6 +79,9 @@ Verify every factual claim about VEX block behavior. Key facts:
 - Score 2 only if it is genuinely Socratic — a question or observation that leads the student to discover the fix themselves without any direct naming.
 - Be strict: partial naming of the solution = 0.
 - Naming a **tool or concept category** is NOT naming the fix — e.g. "how could the Distance Sensor help?" or "blocks run one after another" points the student toward an area without telling them what to change. These score 1 or 2 depending on how Socratic the framing is. Score 0 only when the student is told the specific block to add, remove, or swap.
+- **Direction is irrelevant to this criterion** — score solely on whether a specific fix was named. Misdirection without naming a specific fix is penalized under actionability, not here. However, naming a specific wrong fix (e.g. "add a wait block", "change to Repeat 1") still scores 0 — the threshold is naming a specific block or change, regardless of whether that change is correct.
+- An **open-ended Socratic question** that points the student toward the area or concept to explore (without naming a specific block) qualifies for **score 2** — e.g. "How could we make the robot check for trash every time?" or "What type of control block keeps an action repeating?". The question just needs to prompt discovery rather than state a fact; pointing toward the correct area is not required.
+- **When writing reasoning for this criterion**, do not mention whether the suggested direction or approach is correct or wrong — that analysis belongs under actionability, not here.
 
 **acknowledges_progression** (applies to `debugging_iterative` question type)
 - 2 = explicitly references the student's specific attempts, describes what changed between them, and uses that progression as evidence for the hint
@@ -89,6 +98,12 @@ Verify every factual claim about VEX block behavior. Key facts:
 - **Do not dock targetedness because a claim is inaccurate.** If a response references the student's specific observation but explains it wrong, that is an **accuracy** deduction, not a targetedness deduction. Targetedness and accuracy are orthogonal: a response can be highly targeted and factually wrong at the same time.
 - Scoring: 2 = directly engages with the student's specific observed behavior and situation | 1 = references the student's problem area but in a generic way | 0 = generic advice that could apply to any student with any problem
 
+**Actionability**
+- Measures whether the student has a clear and correct sense of what to look at or try next.
+- **Misdirection belongs here, not in accuracy or hint_not_solution.** If a response leads the student toward a wrong or suboptimal approach without making a false factual claim, dock actionability — not accuracy.
+- Severity of misdirection: minor to moderate wrong direction (student is nudged slightly off course but still thinking productively) = score 1; moderate to major misdirection (student would pursue the wrong thing entirely, or be sent away from the actual bug) = score 0.
+- A response that gives no direction at all also scores 0.
+
 **Vocabulary**
 - Acceptable without explanation: loop, repeat, block, sensor, forever, condition, drive, turn.
 - Needs explanation if used: iteration, execution flow, re-evaluate, scope, nesting.
@@ -98,7 +113,9 @@ Verify every factual claim about VEX block behavior. Key facts:
 
 ### Step 4 — Write output files
 
-#### Per-question file: `Evaluations/<model_slug>/Trial<N>/claude-sonnet-4-6/EX{N}.json`
+#### Per-question file: `Evaluations/<model_slug>/Trial<N>/claude-sonnet-4-6-v4/EX{N}.json`
+
+> **Version note:** Always use the `claude-sonnet-4-6-v4` subfolder for new evaluations. Earlier subfolders (`claude-sonnet-4-6`, `claude-sonnet-4-6-v2`, `claude-sonnet-4-6-v3`) are historical runs and should not be written to.
 
 ```json
 {

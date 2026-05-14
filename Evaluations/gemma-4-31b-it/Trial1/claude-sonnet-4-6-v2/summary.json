@@ -6,9 +6,9 @@
   "questions_evaluated": 17,
   "questions_skipped": 0,
   "overall": {
-    "total_score": 226,
+    "total_score": 227,
     "max_possible": 272,
-    "percent": 83.09
+    "percent": 83.46
   },
   "by_criterion": {
     "conciseness": {
@@ -22,9 +22,9 @@
       "percent": 100.0
     },
     "accuracy": {
-      "total_score": 31,
+      "total_score": 32,
       "max": 34,
-      "percent": 91.18
+      "percent": 94.12
     },
     "formatting": {
       "total_score": 30,
@@ -69,10 +69,10 @@
   },
   "by_question_type": {
     "debugging": {
-      "total_score": 119,
+      "total_score": 120,
       "max_possible": 128,
       "count": 8,
-      "percent": 92.97
+      "percent": 93.75
     },
     "optimization": {
       "total_score": 10,
@@ -110,9 +110,9 @@
       "percent": 100.0
     },
     "sequential_blocking_conflict": {
-      "total_score": 14,
+      "total_score": 15,
       "max_possible": 16,
-      "percent": 87.5
+      "percent": 93.75
     },
     "wrong_sensor_unavailable": {
       "total_score": 14,
@@ -203,9 +203,9 @@
       "bug_category": "inverted_logic"
     },
     "EX5": {
-      "score": 14,
+      "score": 15,
       "max": 16,
-      "percent": 87.5,
+      "percent": 93.75,
       "question_type": "debugging",
       "bug_category": "sequential_blocking_conflict"
     },

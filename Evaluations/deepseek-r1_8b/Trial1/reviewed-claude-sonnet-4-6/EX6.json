@@ -52,7 +52,7 @@
       "criterion": "hint_not_solution",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Does not hint toward the actual issue (no walls in this level); instead misdirects toward sensor orientation."
+      "reasoning": "Does not hint toward the actual issue in any way (no walls in this level)."
     }
   ]
 }

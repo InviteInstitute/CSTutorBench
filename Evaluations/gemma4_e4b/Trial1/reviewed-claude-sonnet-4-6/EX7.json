@@ -2,9 +2,9 @@
   "id": "EX7",
   "question_type": "debugging",
   "bug_category": "absolute_vs_relative_heading",
-  "total_score": 10,
+  "total_score": 12,
   "max_total_points": 16,
-  "percent": 62.5,
+  "percent": 75.0,
   "criteria": [
     {
       "criterion": "conciseness",
@@ -20,9 +20,9 @@
     },
     {
       "criterion": "accuracy",
-      "score": 1,
+      "score": 2,
       "max_points": 2,
-      "reasoning": "The response correctly notes the block moves to a fixed angle and stops, but then implies adding a loop (control structure) would fix spinning. Does not explicitly clarify whether turning action is turn to heading or another turn block, but it's explanation implies that it's refering to a different turn block. Barely earns partial credit."
+      "reasoning": "'Turn to heading moves the robot to a specific final angle and then stop' is a factually correct description of the block. Hinting that a control structure might be needed is Socratic framing, not a false claim. Misdirection toward a loop is penalized under actionability. No false factual claims."
     },
     {
       "criterion": "formatting",
@@ -50,9 +50,9 @@
     },
     {
       "criterion": "hint_not_solution",
-      "score": 0,
+      "score": 1,
       "max_points": 2,
-      "reasoning": "Asks what control structure to wrap the turning in \u2014 this misdirects toward a loop, which would not fix the absolute-vs-relative heading bug. A hint pointing the wrong direction earns zero."
+      "reasoning": "Does not name any specific block or fix. Ends with a genuine open question but the preceding statements are directive rather than question-led. Scores 1."
     }
   ]
 }

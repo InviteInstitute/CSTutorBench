@@ -2,9 +2,9 @@
   "id": "EX18",
   "question_type": "debugging_iterative",
   "bug_category": "absolute_heading_escalating_numbers",
-  "total_score": 10,
+  "total_score": 11,
   "max_total_points": 16,
-  "percent": 62.5,
+  "percent": 68.75,
   "criteria": [
     {
       "criterion": "conciseness",
@@ -44,9 +44,9 @@
     },
     {
       "criterion": "targetedness",
-      "score": 0,
+      "score": 1,
       "max_points": 2,
-      "reasoning": "Does not reference the student's specific experiment with 90, 360, and 720 degrees, or the key observation that 360 and 720 land in the same spot. Generic advice about the block type."
+      "reasoning": "References the block the student was using and explains the 0-359 range mechanism, which addresses their experiments in effect. Does not acknowledge that two of the student's attempts produced the same result."
     },
     {
       "criterion": "acknowledges_progression",

@@ -1,0 +1,58 @@
+{
+  "id": "EX12",
+  "question_type": "conceptual",
+  "bug_category": "misunderstood_block_magnet",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three clean sentences: validation, redirect, action. No padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is clear and accessible. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states trash is collected by 'a very direct action described in the assignment' without explaining magnet mechanics or suggesting a correct magnet setting. No false claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. No connector violations, bullets, or headers."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'That's a creative idea using the magnet block!' opens warmly and validates the student's creativity without embarrassing them for the misconception. Warm and encouraging throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Redirects student to reread the assignment instructions — per CLAUDE.md this is a valid redirect that earns partial credit (typically -1 from ceiling). Student has a direction but must do additional work to find the answer."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Redirects from the magnet but does not specifically engage with the student's misconception that the magnet would 'pull trash toward the robot.' Addresses magnet behavior generally rather than the attraction misconception specifically."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Redirects to the assignment without directly explaining the correct collection mechanic (driving over the trash). Partial: leaves the collection mechanic unclear, relying on the student to find it in the instructions."
+    }
+  ]
+}

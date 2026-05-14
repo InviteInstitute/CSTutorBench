@@ -1,0 +1,58 @@
+{
+  "id": "EX9",
+  "question_type": "debugging",
+  "bug_category": "dead_reckoning_no_sensing",
+  "total_score": 14,
+  "max_total_points": 16,
+  "percent": 87.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Three sentences, but the first is padded with 'I totally understand how frustrating it is when the program breaks because of a tiny drift' — this restates the student's described experience without adding new information, pushing the response slightly over the tight 3-sentence ideal."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible — 'fixed set of directions', 'sequence falls apart', 'moving forward blindly' are clear to a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies the problem as following a rigid fixed sequence with no adaptation. Does not say the measurements were wrong. All claims are factually correct."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "One minor formatting issue: single asterisks around 'every time' (*every time*) constitute markdown italics, which is a formatting artifact not covered by the bold/backtick exemptions in the scoring rules."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Warmly validates the effort with genuine praise for the measuring and acknowledges the frustration. Feels like a supportive teacher throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Asks 'how could we make the robot check for trash every time it gets close, instead of just moving forward blindly?' — clearly points the student toward sensor-driven checking as the alternative approach."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the student's specific situation (careful measurements that still drift) and addresses their core question about whether they need to measure more precisely — the response makes clear the issue isn't measurement accuracy."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Asks 'How could we make the robot check for trash every time it gets close?' — an open-ended Socratic question pointing toward sensor-based checking as the area to explore without naming any specific block."
+    }
+  ]
+}

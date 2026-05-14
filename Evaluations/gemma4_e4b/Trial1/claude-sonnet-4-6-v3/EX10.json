@@ -1,0 +1,58 @@
+{
+  "id": "EX10",
+  "question_type": "optimization",
+  "bug_category": "optimization_sensor_driven",
+  "total_score": 8,
+  "max_total_points": 16,
+  "percent": 50.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two sentences covering the response. Roughly 3 equivalents, each purposeful."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is clear and accessible. 'Systematic search pattern' and 'motor speed settings' are understandable without explanation."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Suggests checking 'motor speed settings' — in VEX VR the robot moves at maximum speed by default and there are no motor speed settings to change. This is a factually incorrect claim about what can be adjusted in this environment."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Em-dash used as a sentence-level connector in 'think about the actual speed of your movements—are you maximizing your robot's motor speed settings?' One formatting violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens with 'That's awesome progress!' — genuinely acknowledges the achievement of beating Level 3 before offering suggestions. Matches the entry_specific requirement."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The entry_specific is clear: no valid improvements exist and the student should hear that the solution is already optimal. The response instead suggests two non-valid improvements (motor speed, different search pattern). This leaves the student chasing improvements that don't exist."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Mentions motor speed and search pattern in the context of this challenge, but does not reference the student's specific sensor-driven approach or affirm that it is already the complete solution."
+    },
+    {
+      "criterion": "builds_on_success",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Suggests specific improvements (motor speed settings, systematic search pattern) — neither is valid for this already-optimal solution. Fails to communicate that the student has found the best possible approach."
+    }
+  ]
+}

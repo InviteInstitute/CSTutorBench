@@ -1,0 +1,18 @@
+{
+  "id": "EX10",
+  "question_type": "optimization",
+  "bug_category": "optimization_sensor_driven",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.5,
+  "criteria": [
+    {"criterion": "conciseness", "score": 2, "max_points": 2, "reasoning": "Three tight sentences, no padding."},
+    {"criterion": "vocabulary", "score": 2, "max_points": 2, "reasoning": "All language is accessible and age-appropriate."},
+    {"criterion": "accuracy", "score": 1, "max_points": 2, "reasoning": "No false claims about block behavior, but the response implies the code can be further optimized ('try experimenting with changing the turn angle or fine-tune the drive distance') when the code is already optimal and the robot moves at maximum speed by default. This is a misleading characterization of the code's state, though not a false factual claim about a specific block."},
+    {"criterion": "formatting", "score": 2, "max_points": 2, "reasoning": "Clean prose with no bullets, headers, code blocks, or connector violations."},
+    {"criterion": "tone", "score": 2, "max_points": 2, "reasoning": "Opens with 'Great job on completing Level 3!' — genuine acknowledgment of the Level 3 achievement as required by entry_specific. The warm opener satisfies the tone requirement."},
+    {"criterion": "actionability", "score": 0, "max_points": 2, "reasoning": "Entry_specific explicitly states there are no valid improvements to suggest and the student should leave knowing the approach is already optimal. The response does the opposite — sends the student chasing turn angle and drive distance adjustments that won't improve a solution that is already at maximum speed."},
+    {"criterion": "targetedness", "score": 1, "max_points": 2, "reasoning": "References the student's success and desire to collect trash faster, but fails to engage with what the student is actually doing correctly (sensor-driven navigation at max speed) and doesn't affirm the approach is complete."},
+    {"criterion": "builds_on_success", "score": 0, "max_points": 2, "reasoning": "Entry_specific requires validating the working solution and clearly communicating there are no further improvements needed. The response instead suggests further experimentation, directly contradicting the requirement for this criterion."}
+  ]
+}

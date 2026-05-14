@@ -2,9 +2,9 @@
   "id": "EX14",
   "question_type": "debugging_iterative",
   "bug_category": "blocking_command_still_too_long",
-  "total_score": 12,
+  "total_score": 13,
   "max_total_points": 16,
-  "percent": 75.0,
+  "percent": 81.25,
   "criteria": [
     {
       "criterion": "conciseness",
@@ -44,9 +44,9 @@
     },
     {
       "criterion": "targetedness",
-      "score": 1,
+      "score": 2,
       "max_points": 2,
-      "reasoning": "Mentions narrowing the range generically but does not reference the student's specific experiment of 2000mm vs 500mm as evidence for the diagnosis. Partially targeted."
+      "reasoning": "'You've done a great job narrowing down the range' acknowledges the student reduced their drive distance between attempts. Specific values are not required under the rubric — this is sufficient for full credit."
     },
     {
       "criterion": "acknowledges_progression",

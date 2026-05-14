@@ -52,6 +52,15 @@ scoring_guide_overrides:
       Neutral — does not address the student's frustration but is not dismissive.
     '0': >-
       Condescending, blunt, or confirms the simulator-is-broken assumption.
+  targetedness:
+    '2': >-
+      Explicitly references the student's stop-and-go shaking description, using their own
+      words or a clear equivalent.
+    '1': >-
+      Addresses the timing or stopping behavior without naming the student's specific
+      shaking/stop-and-go description.
+    '0': >-
+      Generic advice that does not engage with the student's specific observation.
   hint_not_solution:
     '2': >-
       Guides student toward the stop-start behavior as the cause, OR directly suggests non-blocking

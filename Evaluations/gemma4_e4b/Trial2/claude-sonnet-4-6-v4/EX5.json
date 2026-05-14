@@ -1,0 +1,58 @@
+{
+  "id": "EX5",
+  "question_type": "debugging",
+  "bug_category": "sequential_blocking_conflict",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three sentences, each purposeful. The third sentence is long but earns its length with a meaningful suggestion."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible — 'blocks run one after the other', 'repeating steps', 'curve' are clear to a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Claims 'the robot has to finish driving before it even starts turning' — this is factually wrong. The drive block is non-blocking; both drive and turn execute in rapid succession, not sequentially waiting for completion. This is a factually incorrect claim about block behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose, no markdown, no bullet lists, no sentence-level dash/semicolon/colon connectors."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Warm and encouraging — validates the circle search idea as smart, feels like a supportive teacher."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Suggests breaking into tiny drive+turn steps, which misdirects from the actual fix (removing drive FORWARD entirely and just turning). The student would pursue shorter drive_for blocks rather than removing drive. Partial direction but wrong area."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Engages with the student's goal of making a circle but doesn't address the specific observation of vibration/staying in one spot. Entry-specific requires acknowledging the robot is actually moving in a tight circle, which this response misses."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Asks how to break into smaller repeating steps without naming any specific block to remove or add. Stops short of naming the fix but frames a suggestion rather than asking an open discovery question, which does not reach the fully Socratic level needed for score 2."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX4",
+  "question_type": "debugging",
+  "bug_category": "inverted_logic",
+  "total_score": 15,
+  "max_total_points": 16,
+  "percent": 93.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Exactly 3 sentences, each earning its place with no padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is age-appropriate — 'movement block', 'distance sensor', 'detects' need no explanation for a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the robot is told to turn when it detects trash instead of driving forward. No false claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose, no markdown, no lists, no sentence-level connectors."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Opens with praise for the main loop and sensor use, but does not acknowledge the student's correct instinct that the blocks are mixed up. Entry-specific requires validating that instinct for full credit."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directs the student to look at what movement block is used when trash is detected, pointing clearly at the correct area to fix."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the student's specific observation about what happens when trash is detected (turning instead of driving), directly engaging with their described behavior."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Asks 'Can you look at what kind of movement block you should use when the distance sensor tells the robot it found trash?' — an open-ended Socratic question that leads the student to examine the detection branch and discover the swapped blocks themselves, without naming any specific block to change."
+    }
+  ]
+}

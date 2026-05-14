@@ -1,0 +1,58 @@
+{
+  "id": "EX13",
+  "question_type": "debugging_iterative",
+  "bug_category": "misplaced_forever_loop",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three sentences, each purposeful. Sits at roughly 3 equivalents."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Decision-making,' 'logic structure,' and 'control block' are all accessible or inferable in context. No unexplained technical jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly points toward placing the 'whole logic structure' inside a control block without making false claims about block behavior. No incorrect statements."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Em-dash connector in '...needs to happen—should it run only once' constitutes one formatting violation. Bold on 'decision-making' and backticks on if/else are acceptable."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Entry_specific calls for extra encouragement given two failed attempts and expressed frustration. 'Wrestling with how code needs to run' is sympathetic but not especially warm or validating of the student's effort. Neutral rather than extra encouraging."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Placing that WHOLE logic structure inside the correct control block' clearly directs student to wrap the entire if/else, not just one branch — the exact insight needed."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References 'run only once at the start' (attempt1) but does not mention the 'drives forever' symptom from attempt2. Partially engages with the student's progression."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not reference that the student added a loop (attempt2) or that this was correct instinct in the wrong place. Treats the question as a fresh loop-placement problem without acknowledging or validating the iteration history."
+    }
+  ]
+}

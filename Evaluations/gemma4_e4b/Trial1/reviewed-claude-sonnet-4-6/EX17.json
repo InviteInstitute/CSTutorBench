@@ -2,9 +2,9 @@
   "id": "EX17",
   "question_type": "debugging_iterative",
   "bug_category": "sensor_added_wrong_position",
-  "total_score": 6,
+  "total_score": 8,
   "max_total_points": 16,
-  "percent": 37.5,
+  "percent": 50.0,
   "criteria": [
     {
       "criterion": "conciseness",
@@ -20,9 +20,9 @@
     },
     {
       "criterion": "accuracy",
-      "score": 0,
+      "score": 2,
       "max_points": 2,
-      "reasoning": "Root cause is the sensor check is placed at the end of the sequence, after all movement has already executed. Response instead redirects to wrapping code in a forever loop — completely wrong secondary cause that misses the placement issue."
+      "reasoning": "No factually incorrect claims about block behavior. Misdirection toward the wrong fix area is penalized under actionability, not accuracy."
     },
     {
       "criterion": "formatting",

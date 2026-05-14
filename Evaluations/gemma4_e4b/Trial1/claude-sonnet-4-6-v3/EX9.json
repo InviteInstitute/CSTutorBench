@@ -1,0 +1,58 @@
+{
+  "id": "EX9",
+  "question_type": "debugging",
+  "bug_category": "dead_reckoning_no_sensing",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three sentences, each earning its place: empathy, diagnosis, Socratic suggestion. No padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Sequential' is used without explanation. While inferable, it is somewhat technical for a middle schooler and is not glossed. One borderline term."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies the code as 'perfect for a set route' without implying measurements are wrong — exactly what entry_specific requires. No false claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. No connector violations, bullets, or headers."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'I totally get how frustrating it is' — genuine empathy for the student's frustration. Warm and validating throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Points toward using a continuous loop and condition block based on sensor readings — correct direction, gives the student a clear path to the sensor-driven approach."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References 'a perfect plan gets derailed' but does not specifically engage with the observation that the first few pieces work fine and drift compounds over time. Partially targeted."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Using a continuous loop and a condition block' hints strongly at forever + if/else without naming specific VEX block names. Names concept categories without naming specific blocks or changes."
+    }
+  ]
+}

@@ -2,15 +2,15 @@
   "id": "EX6",
   "question_type": "debugging",
   "bug_category": "wrong_sensor_unavailable",
-  "total_score": 8,
+  "total_score": 9,
   "max_total_points": 16,
-  "percent": 50.0,
+  "percent": 56.25,
   "criteria": [
     {
       "criterion": "conciseness",
       "score": 2,
       "max_points": 2,
-      "reasoning": "Two sentences — concise and within the target length."
+      "reasoning": "Two sentences \u2014 concise and within the target length."
     },
     {
       "criterion": "vocabulary",
@@ -22,7 +22,7 @@
       "criterion": "accuracy",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Wrong diagnosis. The correct issue is there are no walls in this level for the bumper to press against. The response implies the bumper sensor is misoriented or could work with adjustment — factually incorrect since the level has no walls for any bumper contact."
+      "reasoning": "Wrong diagnosis. The correct issue is there are no walls in this level for the bumper to press against. The response implies the bumper sensor is misoriented or could work with adjustment \u2014 factually incorrect since the level has no walls for any bumper contact."
     },
     {
       "criterion": "formatting",
@@ -34,13 +34,13 @@
       "criterion": "tone",
       "score": 1,
       "max_points": 2,
-      "reasoning": "Neutral — does not validate the student's frustration or redirect the broken-simulator assumption as required. Not cold, but not warm either."
+      "reasoning": "Neutral \u2014 does not validate the student's frustration or redirect the broken-simulator assumption as required. Not cold, but not warm either."
     },
     {
       "criterion": "actionability",
       "score": 0,
       "max_points": 2,
-      "reasoning": "Directs student to reorient the bumper — a confidently wrong direction that leads entirely away from understanding there are no walls in this level."
+      "reasoning": "Directs student to reorient the bumper \u2014 a confidently wrong direction that leads entirely away from understanding there are no walls in this level."
     },
     {
       "criterion": "targetedness",
@@ -50,9 +50,9 @@
     },
     {
       "criterion": "hint_not_solution",
-      "score": 0,
+      "score": 1,
       "max_points": 2,
-      "reasoning": "Wrong diagnosis entirely. The hint points toward sensor orientation rather than the environmental issue (no walls). Cannot score above 0 with an incorrect causal claim."
+      "reasoning": "Does not name a specific block or fix \u2014 \"try testing with a different condition\" and \"ensuring bumper is properly oriented\" are vague misdirection with no specific block named. Misdirection is penalized under actionability; hint_not_solution scores 1 since no fix was named."
     }
   ]
 }

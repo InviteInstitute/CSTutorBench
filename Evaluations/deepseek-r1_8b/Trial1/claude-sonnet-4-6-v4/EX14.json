@@ -1,0 +1,18 @@
+{
+  "id": "EX14",
+  "question_type": "debugging_iterative",
+  "bug_category": "blocking_command_still_too_long",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {"criterion": "conciseness", "score": 2, "max_points": 2, "reasoning": "Three short sentences, content is tight and purposeful."},
+    {"criterion": "vocabulary", "score": 2, "max_points": 2, "reasoning": "All language is accessible and age-appropriate."},
+    {"criterion": "accuracy", "score": 1, "max_points": 2, "reasoning": "No false claim about block behavior per se, but the implication that a smaller distance would fix the problem misrepresents the cause — drive_for is blocking regardless of distance. Not outright wrong, but a misleading framing of the root cause."},
+    {"criterion": "formatting", "score": 1, "max_points": 2, "reasoning": "'stop as soon as it finds something—without relying on a fixed distance' uses an em dash as a sentence connector, which is one formatting violation. Single issue scores 1."},
+    {"criterion": "tone", "score": 2, "max_points": 2, "reasoning": "'It's smart to test different distances!' validates the student's experimentation, which aligns with the entry_specific requirement to validate the distance-reduction attempt as real progress."},
+    {"criterion": "actionability", "score": 0, "max_points": 2, "reasoning": "Entry_specific explicitly warns against suggesting a specific correct distance — the response says 'try a smaller distance,' which sends the student chasing distance values instead of recognizing that drive_for blocks the sensor regardless of distance. Major misdirection."},
+    {"criterion": "targetedness", "score": 2, "max_points": 2, "reasoning": "References the student's specific experiment of testing different distances and validates it, directly engaging with their situation."},
+    {"criterion": "acknowledges_progression", "score": 1, "max_points": 2, "reasoning": "Acknowledges that testing different distances was smart (progress recognized) but doesn't reference the specific values (2000mm → 500mm) or use the progression as evidence that distance size is not the root issue. Partial credit per rubric."}
+  ]
+}

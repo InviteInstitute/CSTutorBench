@@ -1,0 +1,58 @@
+{
+  "id": "EX17",
+  "question_type": "debugging_iterative",
+  "bug_category": "sensor_added_wrong_position",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three sentences, each purposeful. No padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is clear and accessible for a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "No false factual claims are made. However, the response focuses on loop structure rather than sensor placement within the sequence — incomplete but not wrong. Score 1 for no outright wrong claims but incomplete diagnosis."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. No connector violations, bullets, or headers."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Making great progress' is somewhat validating but does not specifically acknowledge that adding a sensor was the right instinct. Entry_specific calls for warmly validating that specific insight before redirecting."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Points toward continuous loop structure rather than toward when the sensor check fires relative to the movement blocks. Partial direction — student would think about loop structure but not sensor timing/placement."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not reference the student's specific observation that 'the sensor check at the end never seems to matter' — the key clue for discussing when it runs. Generic loop structure advice."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Acknowledges 'making great progress' but does not specifically validate that adding a sensor was the right diagnosis or connect to the specific placement choice (at the end). Partial acknowledgment without using the iteration history as evidence."
+    }
+  ]
+}

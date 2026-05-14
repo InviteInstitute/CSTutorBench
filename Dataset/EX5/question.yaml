@@ -25,7 +25,9 @@ entry_specific:
     Correct diagnosis: drive FORWARD is non-blocking, so both drive FORWARD and turn RIGHT
     execute in rapid succession causing a tight circle — not vibration or motor fighting.
     The fix is to remove drive FORWARD entirely; turning in place is sufficient. Do not describe
-    the behavior as vibration or say the simulator is broken.
+    the behavior as vibration or say the simulator is broken. Describing the mechanism as
+    "sequential," "one after the other," or "one by one" is factually correct and should not
+    be penalized — that is an accurate description of rapid-succession non-blocking execution.
   actionability: >-
     Student should know to think about whether block code can actually do two movement commands
     at the exact same moment.

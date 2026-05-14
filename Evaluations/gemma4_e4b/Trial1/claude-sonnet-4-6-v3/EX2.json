@@ -1,0 +1,58 @@
+{
+  "id": "EX2",
+  "question_type": "debugging",
+  "bug_category": "blocking_command_drive_for",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three sentences, each purposeful. The em-dash question is part of one sentence. Sits at roughly 3.5 equivalents but each sentence earns its place."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is clear and accessible. 'If/Else' in backticks is fine inline emphasis. No jargon unexplained."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "No factually incorrect claims about block behavior are made. However, the response does not address the actual bug (drive_for blocking sensor checks) — it focuses on search pattern instead. This is incomplete but not outright wrong, scoring 1."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Contains an em-dash sentence-level connector ('between finding trash—does it just spin') which counts as a formatting violation. One minor issue, score 1."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and helpful but not particularly warm or encouraging. No opening validation of the student's effort."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response redirects the student to think about search patterns and If/Else structure, entirely away from the actual bug (drive_for blocking sensor checks during execution). This is major misdirection — the student would pursue the wrong thing entirely."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the student's robot and If/Else structure but does not engage with the specific observation that sensors are ignored during the drive. Partially targeted."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "No specific block or fix is named. The response gestures toward search pattern concepts without naming any specific change. Direction is irrelevant to this criterion."
+    }
+  ]
+}

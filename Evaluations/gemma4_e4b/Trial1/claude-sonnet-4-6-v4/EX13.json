@@ -1,0 +1,58 @@
+{
+  "id": "EX13",
+  "question_type": "debugging_iterative",
+  "bug_category": "misplaced_forever_loop",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The em-dash in the second sentence creates a connector, pushing the total to about 4 sentence equivalents — slightly over but still focused."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Decision-making,' 'logic structure,' and 'control block' are accessible to middle schoolers. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The claim that the decision-making logic structure needs to be inside the correct control block is factually correct. No false claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The em-dash in 'needs to happen—should it run' is a sentence-level connector violation. Bold on 'decision-making' is acceptable emphasis. One violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Acknowledges the struggle ('wrestling with how code needs to run constantly') but does not validate the student's progress or express extra encouragement as the entry_specific calls for. Neutral."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Placing that whole logic structure inside the correct control block' clearly hints that the if-then-else needs to be wrapped as a whole — the correct direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References 'runs only once at the start' (attempt1) implicitly but does not reference attempt2's 'drives forever' behavior. Partially engages with the progression."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Does not explicitly acknowledge that adding a loop (attempt2) was the right instinct or reference both attempts. Implicitly references one-time-run behavior but does not use both attempts as evidence for loop placement."
+    }
+  ]
+}

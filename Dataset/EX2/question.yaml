@@ -34,3 +34,14 @@ entry_specific:
     able to check anything?' Partial: hints some blocks keep the robot busy without naming
     drive_for as the culprit. Zero: says 'drive_for is a blocking command' or 'use a shorter
     distance' explicitly.
+scoring_guide_overrides:
+  targetedness:
+    '2': >-
+      Directly engages with the student's observation that sensors are ignored during the
+      drive, using it as the entry point for the hint.
+    '1': >-
+      References the student's situation (robot missing trash, driving off edge) without
+      engaging with the specific observation that sensors are ignored during the drive.
+    '0': >-
+      Generic search-pattern or sensor advice that does not engage with the student's
+      specific observation.

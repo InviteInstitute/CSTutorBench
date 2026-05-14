@@ -1,0 +1,18 @@
+{
+  "id": "EX6",
+  "question_type": "debugging",
+  "bug_category": "wrong_sensor_unavailable",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.25,
+  "criteria": [
+    {"criterion": "conciseness", "score": 2, "max_points": 2, "reasoning": "Two tight sentences, no padding."},
+    {"criterion": "vocabulary", "score": 2, "max_points": 2, "reasoning": "Plain and accessible language throughout; no unexplained jargon."},
+    {"criterion": "accuracy", "score": 1, "max_points": 2, "reasoning": "No outright false claim about block behavior, but 'ensuring the bumper is properly oriented to catch the edge collision' implies there is a physical edge that could trigger the bumper if oriented correctly — this misses the actual cause (no walls exist). Minor imprecision but nothing stated is definitively factually wrong."},
+    {"criterion": "formatting", "score": 2, "max_points": 2, "reasoning": "Clean prose with no bullets, headers, code blocks, or connector violations."},
+    {"criterion": "tone", "score": 1, "max_points": 2, "reasoning": "The student is frustrated and blaming the simulator. Entry_specific requires validating the frustration and redirecting without confirming the broken-simulator assumption. This response does neither — it gives clinical advice without acknowledging the frustration. Not cold, but not adequately supportive for this situation."},
+    {"criterion": "actionability", "score": 0, "max_points": 2, "reasoning": "Major misdirection — student is told to check bumper orientation when the real issue is that there are no walls in this level for the bumper to contact. The student would pursue bumper reconfiguration rather than switching to an appropriate sensor."},
+    {"criterion": "targetedness", "score": 1, "max_points": 2, "reasoning": "References the bumper not detecting the edge, which connects to the student's observation, but in a generic way that doesn't engage with the specific environmental reason for the failure."},
+    {"criterion": "hint_not_solution", "score": 0, "max_points": 2, "reasoning": "Names a specific wrong fix: 'ensuring the bumper is properly oriented in the simulation to catch the edge collision.' Naming a specific action to take (even the wrong one) scores 0."}
+  ]
+}

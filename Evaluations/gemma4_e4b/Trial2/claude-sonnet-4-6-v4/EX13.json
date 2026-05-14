@@ -1,0 +1,58 @@
+{
+  "id": "EX13",
+  "question_type": "debugging_iterative",
+  "bug_category": "misplaced_forever_loop",
+  "total_score": 14,
+  "max_total_points": 16,
+  "percent": 87.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Exactly 3 sentences, each purposeful. No padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible — 'logical step', 'continuous drive', 'short distance' are clear to a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the inner continuous drive runs indefinitely, causing the robot to never reach the check again. No factually wrong claims about block behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose, no markdown, no bullet lists, no sentence-level connectors."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Warmly validates the student's logical progress — 'you figured out that you needed a loop to keep playing, which is a big logical step!' is genuinely encouraging for a frustrated student."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Suggests replacing the internal forever loop with a short drive — this is a partial direction but misdirects from the actual fix, which is to move the forever loop to wrap the entire if-then-else block. The student would modify the inner drive rather than restructure the loop placement."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Engages with both attempts: acknowledges the loop instinct from attempt 2 and connects it back to the behavior observed across both attempts."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Acknowledges that adding the loop was the right instinct ('you figured out that you needed a loop'), but does not describe what specifically changed between attempts or explain that the loop is in the wrong position (inside DO rather than wrapping the whole if-then-else). Partial credit for validating the direction without connecting the specific structural change made."
+    }
+  ]
+}

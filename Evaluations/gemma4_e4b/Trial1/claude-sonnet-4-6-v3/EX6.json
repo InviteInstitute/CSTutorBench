@@ -1,0 +1,58 @@
+{
+  "id": "EX6",
+  "question_type": "debugging",
+  "bug_category": "wrong_sensor_unavailable",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three tight sentences: validation, bumper explanation, redirect. No padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is clear and accessible for a middle schooler. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states the bumper sensor only triggers on actual contact — factually correct. Does not say the bumper is broken or unavailable. Directing toward a distance sensor is the correct action. No false claims made."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. No connector violations, bullets, or headers."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Opens with 'great critical thinking' but does not specifically validate the student's frustration or address whether the bumper is 'broken.' Neutral rather than empathetically redirecting the frustrated assumption."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student is clearly directed to find a sensor that measures distance to the nearest surface — concrete and correct direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References 'stop before falling off' which relates to the student's situation, but does not specifically engage with the observation that 'the bumper never triggers.' Partially targeted."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Consider which sensor measures the distance to the nearest surface' hints very strongly at the distance sensor category without naming it outright. Stops just short of explicit naming, earning partial credit."
+    }
+  ]
+}

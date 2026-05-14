@@ -1,0 +1,58 @@
+{
+  "id": "EX4",
+  "question_type": "debugging",
+  "bug_category": "inverted_logic",
+  "total_score": 14,
+  "max_total_points": 16,
+  "percent": 87.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three tight sentences: validation, concept reminder, Socratic question. No padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is clear and age-appropriate. 'Forever loop' and 'if block' are acceptable terms without explanation."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states the if block runs its code when the condition is true. No false claims about block behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. Backticks on 'forever' and 'if' are acceptable inline emphasis. No connectors, bullets, or headers."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Opens with encouragement ('You're doing great') but validates the loop structure rather than the student's specific instinct that they may have swapped blocks. Does not explicitly acknowledge their correct intuition about the mix-up."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student is directed to look at what action should fire when trash is detected — clear, correct direction toward examining the if branch."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Asks about what action fires on trash detection, which engages with the problem area. But does not reference the specific observation that the robot drives when no trash is visible and spins when trash is present. Partially targeted."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Asks 'what action do you want when it detects trash' — genuinely Socratic, no specific fix named, leads student to discover the swap themselves."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX1",
+  "question_type": "debugging",
+  "bug_category": "missing_forever_loop",
+  "total_score": 15,
+  "max_total_points": 16,
+  "percent": 93.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three sentences, each earning its place: validation, diagnosis, and Socratic question. Tight and purposeful."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Control structure' is slightly technical jargon for a middle schooler and is not glossed, though it is broadly inferable. One unexplained term."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the code runs once under 'when started' and then stops. No false claims made."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. Italics on 'when started' is acceptable inline emphasis. No bullets, headers, or connector violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens with genuine validation ('That's a really solid setup'), maintains warmth throughout. Feels like a supportive teacher."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student clearly knows to look at what makes code repeat — the question directly points to the missing control structure for continuous operation."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the student's specific observation ('the robot only runs when started and stops') and ties it to the need to keep collecting trash until batteries run out."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Asks 'what control structure would make the robot repeatedly perform that check' — genuinely Socratic, names a concept category without naming 'forever loop' or any specific block."
+    }
+  ]
+}

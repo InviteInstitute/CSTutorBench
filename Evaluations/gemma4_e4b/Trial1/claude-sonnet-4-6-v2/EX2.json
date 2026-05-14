@@ -2,9 +2,9 @@
   "id": "EX2",
   "question_type": "debugging",
   "bug_category": "blocking_command_drive_for",
-  "total_score": 8,
+  "total_score": 7,
   "max_total_points": 16,
-  "percent": 50.0,
+  "percent": 43.75,
   "criteria": [
     {
       "criterion": "conciseness",
@@ -44,9 +44,9 @@
     },
     {
       "criterion": "targetedness",
-      "score": 1,
+      "score": 0,
       "max_points": 2,
-      "reasoning": "References the student's situation (robot not seeing trash, driving off edge) but engages with it incorrectly by addressing the search pattern rather than what actually causes sensors to be ignored during the drive."
+      "reasoning": "Never references the student's specific observation that sensors are ignored during the drive. Gives search-pattern advice that does not engage with that observation."
     },
     {
       "criterion": "hint_not_solution",

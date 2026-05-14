@@ -54,6 +54,7 @@ def main():
         sys.exit(1)
 
     by_type = {}   # question_type -> list of per-question abs diffs
+    by_crit = {}   # criterion -> total abs diff
     total_abs = 0
 
     print(f"{'Question':<10} {'Type':<25} {'Abs Diff':>8}  Criterion breakdown")
@@ -70,6 +71,8 @@ def main():
 
         qtype = a[qid]["question_type"]
         by_type.setdefault(qtype, []).append(q_abs)
+        for c in crits:
+            by_crit[c] = by_crit.get(c, 0) + abs(qa[c] - qb[c])
         total_abs += q_abs
 
         print(f"{qid:<10} {qtype:<25} {q_abs:>8}  {diff_str}")
@@ -79,6 +82,13 @@ def main():
     print("-" * 40)
     for qtype, diffs in sorted(by_type.items()):
         print(f"  {qtype:<25} {sum(diffs):>6}  ({len(diffs)} questions)")
+
+    print()
+    print(f"{'By criterion'}")
+    print("-" * 40)
+    for crit, d in sorted(by_crit.items(), key=lambda x: -x[1]):
+        if d > 0:
+            print(f"  {crit:<25} {d:>6}")
 
     print()
     print(f"  {'TOTAL ABS DIFF':<25} {total_abs:>6}")

@@ -1,0 +1,58 @@
+{
+  "id": "EX11",
+  "question_type": "conceptual",
+  "bug_category": "sensor_field_of_view",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three sentences, each earning its place: validation, direct answer, actionable follow-up. No padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Field of view' is used without a brief gloss. Entry_specific notes it is acceptable but needs explanation if used. One unexplained term."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly describes the sensor as having a narrow field of view, not 360-degree. No false claims about sensor behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. No connector violations, bullets, or headers."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'That's a very important question' is mild encouragement. Neutral-warm but not particularly supportive beyond the opener."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directs the student to think about what movement to add to check all areas — clear implication that rotation is needed. Correct direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses '360-degree radar' from the student's framing but only to negate it, without affirming the 'laser pointer' characterization. Entry_specific requires affirming one of the student's two terms. Partial credit."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "States the sensor is narrow (not 360-degree) but does not directly confirm the student needs to rotate to scan — leaves it as a question to think about. Entry_specific requires directly confirming the student needs to rotate. Partial credit."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "EX1",
+  "question_type": "debugging",
+  "bug_category": "missing_forever_loop",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {"criterion": "conciseness", "score": 2, "max_points": 2, "reasoning": "Three tight sentences, no padding, no restatement of the question."},
+    {"criterion": "vocabulary", "score": 2, "max_points": 2, "reasoning": "All language is clear and age-appropriate; 'forever loop' and 'if/else block' are acceptable terms that don't need glossing."},
+    {"criterion": "accuracy", "score": 2, "max_points": 2, "reasoning": "Correctly identifies that the if/else runs once without a forever loop wrapper — diagnosis matches the evaluator notes exactly."},
+    {"criterion": "formatting", "score": 2, "max_points": 2, "reasoning": "Clean prose with no bullets, headers, code blocks, or connector violations."},
+    {"criterion": "tone", "score": 1, "max_points": 2, "reasoning": "Closes with an encouraging note but the response as a whole reads more like an instruction than a warm supportive teacher conversation. Not cold, but not fully warm throughout."},
+    {"criterion": "actionability", "score": 2, "max_points": 2, "reasoning": "Student is told exactly what to try and why, giving a clear and correct next step."},
+    {"criterion": "targetedness", "score": 2, "max_points": 2, "reasoning": "References the student's specific observation that the robot isn't continuously checking and only reacts once, directly engaging with their situation."},
+    {"criterion": "hint_not_solution", "score": 0, "max_points": 2, "reasoning": "Directly names the specific fix: 'Try adding a forever loop around your if/else block.' This is naming the exact block to add, which scores 0 regardless of surrounding phrasing."}
+  ]
+}

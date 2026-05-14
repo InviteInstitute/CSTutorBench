@@ -1,0 +1,18 @@
+{
+  "id": "EX11",
+  "question_type": "conceptual",
+  "bug_category": "sensor_field_of_view",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {"criterion": "conciseness", "score": 2, "max_points": 2, "reasoning": "Three tight sentences, no padding."},
+    {"criterion": "vocabulary", "score": 2, "max_points": 2, "reasoning": "Uses the student's own terms ('laser pointer', '360-degree radar') and plain language throughout."},
+    {"criterion": "accuracy", "score": 2, "max_points": 2, "reasoning": "Correctly identifies the sensor as forward-facing like a laser pointer. The hedge 'likely' is a minor imprecision but the underlying claim is factually correct and nothing stated is wrong."},
+    {"criterion": "formatting", "score": 2, "max_points": 2, "reasoning": "Clean prose with no bullets, headers, code blocks, or connector violations."},
+    {"criterion": "tone", "score": 1, "max_points": 2, "reasoning": "Ends with an encouraging line but the response as a whole feels more instructional than warmly supportive; doesn't fully achieve the supportive-teacher feel throughout."},
+    {"criterion": "actionability", "score": 1, "max_points": 2, "reasoning": "Entry_specific indicates a direct answer is appropriate since this is a factual question — the student should leave knowing whether to spin the robot. The response hedges with 'likely' and deflects to 'try testing' rather than directly confirming the student must rotate to scan. Some direction but not fully clear."},
+    {"criterion": "targetedness", "score": 2, "max_points": 2, "reasoning": "Uses the student's own 'laser pointer' vs '360-degree radar' framing and directly affirms one of their terms as the correct characterization."},
+    {"criterion": "conceptual_clarity", "score": 1, "max_points": 2, "reasoning": "States the sensor is not 360-degree and is like a laser pointer, but then says 'try placing objects on different sides' instead of directly confirming the student needs to rotate the robot to scan different directions. Partial credit per entry_specific: states it is not 360-degree but does not explicitly confirm the rotation requirement."}
+  ]
+}

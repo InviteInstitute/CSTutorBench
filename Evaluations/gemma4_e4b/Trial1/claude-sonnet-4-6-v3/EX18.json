@@ -1,0 +1,58 @@
+{
+  "id": "EX18",
+  "question_type": "debugging_iterative",
+  "bug_category": "absolute_heading_escalating_numbers",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two tight sentences. Very concise and purposeful."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Avoids technical terms like 'absolute' and 'compass heading.' Explains the concept as 'where to end up' and '0-359 degree range' — accessible and clear."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly explains that turn_to_heading sets where the robot ends up and that the range is 0-359 degrees. Correctly distinguishes this from rotating by a specific amount. No false claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. No connector violations, bullets, or headers."
+    },
+    {
+      "criterion": "tone",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Entry_specific requires explicitly praising the systematic testing across three attempts as good scientific thinking. The response ignores the student's experimental approach entirely and jumps straight to the explanation. Score 0 per the entry_specific threshold."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Look for a different block in the Drivetrain category that measures degrees over time' — clear, correct direction pointing to turn/turn-for blocks."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Entry_specific requires acknowledging that two of the student's attempts produced the same result. The response makes no reference to the student's experiments (90, 360, 720) or the pattern that two values landed in the same spot. Generic turn block advice."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not reference the systematic testing across three attempts, does not praise the experimental approach, and does not use the three data points as evidence. Treats this as a fresh first-attempt question."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "EX9",
+  "question_type": "debugging",
+  "bug_category": "dead_reckoning_no_sensing",
+  "total_score": 16,
+  "max_total_points": 16,
+  "percent": 100.0,
+  "criteria": [
+    {"criterion": "conciseness", "score": 2, "max_points": 2, "reasoning": "Two tight sentences, no padding or restatement."},
+    {"criterion": "vocabulary", "score": 2, "max_points": 2, "reasoning": "All language is clear and accessible; 'sensor' and 'measurements' are plain terms."},
+    {"criterion": "accuracy", "score": 2, "max_points": 2, "reasoning": "'Challenging to keep measuring each piece exactly' characterizes the approach as difficult without saying the measurements are wrong — consistent with the evaluator note. The redirect toward sensing is correct. No false factual claims."},
+    {"criterion": "formatting", "score": 2, "max_points": 2, "reasoning": "Clean prose with no bullets, headers, code blocks, or connector violations."},
+    {"criterion": "tone", "score": 2, "max_points": 2, "reasoning": "'Let's think about...' framing is warm and collaborative throughout, feeling like a supportive teacher rather than just a closing cheerleader line."},
+    {"criterion": "actionability", "score": 2, "max_points": 2, "reasoning": "Correctly redirects the student away from precise measurement toward sensor-based navigation — exactly the pivot the entry_specific describes. Student has a clear and correct direction."},
+    {"criterion": "targetedness", "score": 2, "max_points": 2, "reasoning": "References the student's specific approach of measuring each piece and the resulting drift, directly engaging with their situation."},
+    {"criterion": "hint_not_solution", "score": 2, "max_points": 2, "reasoning": "Ends with a genuinely Socratic open-ended question: 'How might the robot use a sensor to detect trash and adjust its movement?' This prompts discovery of the concept without naming any specific block or fix."}
+  ]
+}

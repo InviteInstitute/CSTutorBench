@@ -2,9 +2,9 @@
   "id": "EX2",
   "question_type": "debugging",
   "bug_category": "blocking_command_drive_for",
-  "total_score": 5,
+  "total_score": 8,
   "max_total_points": 16,
-  "percent": 31.25,
+  "percent": 50.0,
   "criteria": [
     {
       "criterion": "conciseness",
@@ -20,9 +20,9 @@
     },
     {
       "criterion": "accuracy",
-      "score": 0,
+      "score": 2,
       "max_points": 2,
-      "reasoning": "The root cause per evaluator notes is drive_for 2000mm being a blocking call that freezes sensor checks. The response ignores this entirely and instead points to search pattern design and if/else structure \u2014 a wrong secondary cause that misleads."
+      "reasoning": "No factually incorrect claim about block behavior. 'The robot only executes one path (the If or the Else) during each cycle' is a correct description of if/else logic. Pointing toward search pattern design and if/else structure instead of the blocking drive_for issue is misdirection \u2014 penalized under actionability, not accuracy."
     },
     {
       "criterion": "formatting",
@@ -50,9 +50,9 @@
     },
     {
       "criterion": "hint_not_solution",
-      "score": 0,
+      "score": 1,
       "max_points": 2,
-      "reasoning": "The hint points in the wrong direction entirely, missing the blocking-command root cause. A hint that misleads earns zero."
+      "reasoning": "Does not name any specific block or fix. Asks a question but also makes direct statements, so the framing is partially Socratic but not purely question-led. Scores 1."
     }
   ]
 }

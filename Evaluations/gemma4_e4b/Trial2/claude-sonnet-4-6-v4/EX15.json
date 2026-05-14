@@ -1,0 +1,58 @@
+{
+  "id": "EX15",
+  "question_type": "debugging_iterative",
+  "bug_category": "inverted_logic_wrong_fix",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Exactly 3 sentences, each purposeful. No padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible — 'distance sensor', 'movement block', 'move toward the object' are clear to a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the robot needs to drive toward the object when trash is detected, not turn. No false claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose, no markdown, no bullet lists, no sentence-level connectors."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Warm and encouraging, but does not acknowledge the student's expressed frustration ('been staring at this forever') or validate that they were right that something is backwards. Entry-specific requires addressing the frustration for full credit."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly asks what movement block to use when trash is detected instead of turning — clearly points toward the correct fix (drive toward the object) and away from the turn direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Addresses the backwards logic generally but doesn't engage with what attempt 2 revealed — that flipping the turn direction only changed which way it went wrong. The two-attempt comparison is the key evidence for diagnosing branch assignment vs. direction, and this response ignores it."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Treats the question as a first-time debugging question. Does not reference that the student flipped the turn direction between attempts, nor does it use the result of attempt 2 (still circles, just the other way) as evidence that direction is not the issue. The iteration history is completely ignored."
+    }
+  ]
+}
