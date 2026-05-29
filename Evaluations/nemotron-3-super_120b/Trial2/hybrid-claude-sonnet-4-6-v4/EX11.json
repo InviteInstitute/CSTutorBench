@@ -1,0 +1,58 @@
+{
+  "id": "EX11",
+  "question_type": "conceptual",
+  "bug_category": "sensor_field_of_view",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Three sentences but sentence 2 is complex ('checks the sensor just once and then stops, so after that check...') making total about 3.5 SE. Slightly over but focused."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Flashlight beam' analogy is clear and accessible. 'Forever loop,' 'sensor' \u2014 all appropriate for a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states the sensor looks straight ahead and the robot needs to turn to scan. No false claims about sensor behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. Sentences use 'so' and 'unless' as conjunctions, not dash/semicolon/colon connectors. No formatting violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Informative but neutral. No encouragement or warm acknowledgment before answering."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Sentence 1 clearly establishes that the sensor is forward-facing and the robot won't see trash to its sides unless it turns \u2014 the student has unambiguous conceptual understanding and knows they need to rotate to scan."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses 'flashlight beam' (same concept as the student's 'laser pointer') to characterize the sensor, but doesn't use either of the student's exact terms ('laser pointer' or '360-degree radar'). Addresses the distinction without affirming one of the student's own framings."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Sentence 1 correctly states the sensor is forward-facing like a flashlight beam and confirms the robot won't see trash to its sides unless it turns, meeting the core conceptual criteria. However, sentences 2-3 entirely describe the student's code execution and give explicit code suggestions \u2014 off-topic for a conceptual question. Docked one point for prominent code reference making up 2/3 of the response."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "EX5",
+  "question_type": "debugging",
+  "bug_category": "sequential_blocking_conflict",
+  "total_score": 7,
+  "max_total_points": 16,
+  "percent": 43.75,
+  "criteria": [
+    {"criterion": "conciseness", "score": 1, "max_points": 2, "reasoning": "The first sentence uses a semicolon connector, making it count as 2 equivalents. With the suggestion sentence and closing, total is approximately 4 equivalents — slightly over 3 but still focused."},
+    {"criterion": "vocabulary", "score": 2, "max_points": 2, "reasoning": "All terms are accessible. 'Set a velocity' and block names are age-appropriate. No unexplained jargon."},
+    {"criterion": "accuracy", "score": 0, "max_points": 2, "reasoning": "The response claims 'drive block keeps motors running until you stop it; it never finishes on its own, so the nested turn block never starts.' This is factually wrong: pg_drivetrain_drive FORWARD is NON-BLOCKING — the turn block runs immediately after in rapid succession. The actual bug is both blocks executing in rapid succession (too fast), not one blocking the other."},
+    {"criterion": "formatting", "score": 1, "max_points": 2, "reasoning": "One semicolon used as a sentence connector in the first sentence. Single minor formatting violation."},
+    {"criterion": "tone", "score": 1, "max_points": 2, "reasoning": "Ends with an encouraging 'Give it a shot!' but the response as a whole is functionally neutral. A closing cheerleader line alone does not earn score 2 per the rubric."},
+    {"criterion": "actionability", "score": 1, "max_points": 2, "reasoning": "Points student toward 'drive forward for' as a fix, but this is misdirection since drive_for is blocking and would not solve the underlying issue. The direction is somewhat productive (thinking about sequential movement) but steers toward the wrong block."},
+    {"criterion": "targetedness", "score": 1, "max_points": 2, "reasoning": "References the movement issue but does not directly engage with the student's specific observation of vibration or explain that the robot is actually spinning in a tight circle. Generic enough to apply to other movement problems."},
+    {"criterion": "hint_not_solution", "score": 0, "max_points": 2, "reasoning": "Names specific blocks to try: 'drive forward for block' and 'turn block.' This is explicit naming of the specific replacement approach."}
+  ]
+}

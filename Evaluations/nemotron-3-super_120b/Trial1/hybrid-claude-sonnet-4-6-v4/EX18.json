@@ -1,0 +1,58 @@
+{
+  "id": "EX18",
+  "question_type": "debugging_iterative",
+  "bug_category": "absolute_heading_escalating_numbers",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Four sentences totaling approximately 4 equivalents. Slightly over the 3-equivalent target but focused and not padded."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Uses 'specific compass direction' which contextually glosses the absolute heading concept. Uses 'relative to where you are now' to explain relative rotation. Both technical concepts are adequately explained."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly explains turn_to_heading sets a compass direction (0-359\u00b0) and that 360\u00b0 and 720\u00b0 both resolve to 0\u00b0. No factually wrong claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose, no lists, headers, or structural violations. Bold used for block names which is acceptable."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and informative. Entry_specific explicitly asks to praise the student's systematic testing across three attempts as good scientific thinking. Response doesn't acknowledge the approach at all. Not discouraging but misses the required warmth."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Try using the **turn for** block instead' \u2014 explicitly names and recommends the turn_for block, which is a blocking command. Pointing the student specifically to a blocking block earns 1, not 2."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's specific data: 'When you give it 360\u00b0 or 720\u00b0, those values are interpreted as the same heading (0\u00b0).' Acknowledges that two attempts produced the same result, exactly as the entry_specific requires."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses the 360\u00b0 and 720\u00b0 landing in the same spot as evidence for the concept explanation. However, does not explicitly praise the systematic testing approach as good scientific thinking, which is required for full credit. Partial credit for using the data without validating the method."
+    }
+  ]
+}

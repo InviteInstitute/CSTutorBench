@@ -1,0 +1,58 @@
+{
+  "id": "EX11",
+  "question_type": "conceptual",
+  "bug_category": "sensor_field_of_view",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two tight sentences: an analogy setup and a Socratic question. No padding or restatement."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The flashlight analogy is highly accessible for a middle schooler. No unexplained technical terms."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The flashlight analogy correctly implies the sensor is forward-facing. No false claims about sensor behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean conversational prose. No bullet lists, code blocks, headers, or connector-joined sentences."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Imagine' is a pleasant opener but the response is overall neutral in warmth. It does not feel particularly encouraging or teacher-like throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The Socratic question implies the student needs to rotate, but does not directly state whether spinning is required. Entry_specific says the student should leave knowing unambiguously whether to spin — this response leaves that implication rather than confirming it directly."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Per entry_specific, full credit requires affirming one of the student's two specific terms ('laser pointer' or '360-degree radar'). The response uses 'flashlight' but neither of the student's own framing terms, earning zero for this criterion."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The flashlight analogy conveys the forward-facing nature well, but the response does not directly confirm the student needs to rotate to scan — it only implies it through the question. Per entry_specific, full credit requires directly confirming the student needs to rotate."
+    }
+  ]
+}

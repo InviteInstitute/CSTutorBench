@@ -1,0 +1,58 @@
+{
+  "id": "EX17",
+  "question_type": "debugging_iterative",
+  "bug_category": "sensor_added_wrong_position",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Four sentence equivalents across two paragraphs \u2014 slightly over the 3-sentence target but focused."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Repeat until' and 'while' loop are block names used without jargon. All language is accessible."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Your code checks after the robot has already driven a set distance' correctly identifies the timing issue \u2014 the sensor check runs after the hardcoded sequence, not during it."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two paragraphs, clean prose with no bullets, headers, or connector-character violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'It's great you're thinking about how to use the sensor!' warmly validates that adding a sensor was the right instinct, fulfilling the entry_specific requirement."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Consider how a repeat until or while loop might help' is moderate misdirection \u2014 the correct fix is restructuring so the sensor check occurs before/inside the drive logic, not adding a different loop type. Still in the right area (sensor timing), so partial credit."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Your code checks after the robot has already driven a set distance / not just at the end' references [2] clearly. [1] \u2014 the robot still drifting or missing pieces \u2014 is never mentioned. Only one element of the two-element framework present = tgt=1."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Validates that adding the sensor was right thinking, but doesn't explicitly reference the two-attempt progression (no sensor \u2192 sensor at end) or use the placement choice as the pivot for the hint."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX17",
+  "question_type": "debugging_iterative",
+  "bug_category": "sensor_added_wrong_position",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Exactly 3 sentence equivalents: (1) only checking distance sensor after all drives are finished, (2) put sensor check before sending robot forward or inside a loop, (3) that way robot will stop and drive toward trash when sensor sees it. Tight and purposeful."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Accessible language: 'distance sensor', 'loop', 'drive forward'. All appropriate."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the sensor check runs only after all the fixed-distance drives complete, making it too late to correct drift. No false claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Uses *before* for inline emphasis on a single word, which is acceptable inline styling similar to bold. Clean prose otherwise. No dash connectors, bullet lists, or headers."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and helpful. No explicit warmth or validation of the student's effort to add a sensor."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student knows clearly where to move the sensor check: before the drives or inside a loop. Correct and actionable."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Only checking the distance sensor after all the drives are finished' references [2] clearly. [1] \u2014 the robot still drifting or missing pieces \u2014 is not explicitly named. 'Instead of driving past it' implies missing a piece but does not directly reference the drifting/missing symptom. One element clearly referenced = tgt=1."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not acknowledge that adding a sensor was the right instinct or that the student made real progress from attempt 1 (no sensing) to attempt 2 (sensing added). Treats it as a fresh debugging question."
+    }
+  ]
+}

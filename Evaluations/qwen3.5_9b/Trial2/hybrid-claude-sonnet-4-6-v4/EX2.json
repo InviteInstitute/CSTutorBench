@@ -1,0 +1,58 @@
+{
+  "id": "EX2",
+  "question_type": "debugging",
+  "bug_category": "blocking_command_drive_for",
+  "total_score": 8,
+  "max_total_points": 16,
+  "percent": 50.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Three focused sentences, no padding or restating of the question."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Language is accessible. 'Forever loop' is on the acceptable list. No unexplained technical jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response says 'after the drive block finishes moving forward, it moves right back to checking the sensor again without stopping' — this implies the code already checks the sensor properly and the issue is just block order. The actual bug is that drive_for 2000mm is blocking: the forever loop cannot iterate and sensors cannot be checked AT ALL while the robot is executing that drive. The response never identifies the blocking nature of drive_for and points the student at 'order of blocks' instead, which is a factually incorrect framing of the bug."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses a hyphen as a connector in 'the 2000mm - do you want your robot', which is a sentence-level connector violation. One issue only, so score 1."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and functional but not particularly warm or encouraging. No coldness, but no genuine supportiveness either."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directs the student to 'look at the order of blocks inside your forever loop' — this is the wrong area entirely. The bug is not about order but about drive_for blocking the loop during the full 2000mm. This misdirection would send the student away from the actual fix."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the student's 2000mm driving situation and mentions sensor checks, but does not engage with the specific observation that sensors are ignored DURING the drive — it reframes the problem generically as an ordering issue."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Does not name any specific fix (doesn't say 'use drive instead of drive_for' or 'replace the block'). The hints are conceptual and open-ended, qualifying for score 2 on this criterion alone regardless of whether the direction is correct."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX12",
+  "question_type": "conceptual",
+  "bug_category": "misunderstood_block_magnet",
+  "total_score": 5,
+  "max_total_points": 16,
+  "percent": 31.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Five sentences including a closing question, exceeding the three-sentence target with an unnecessary tangent about drive vs drive_for."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Accessible language throughout."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response claims that using 'drive' (continuous) 'might stop too soon.' This is factually wrong \u2014 'drive' is non-blocking and moves continuously until stopped; it does not stop too soon. The advice about checking drive vs drive_for contains a false claim about 'drive' behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Two connector violations: an em-dash between clauses ('necessary for this task\u2014trash is collected') and a colon after 'Check your drive block:'. Also references 'the example solution,' an LLM-only resource the student cannot see \u2014 same severity as referencing XML."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral \u2014 not discouraging but no warmth or encouragement."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Correctly directs the student away from the magnet, which is the right move. But the additional advice about the drive block is misdirected and confusing, partially undermining the actionable direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Your magnet block might not be necessary for this task' is a general redirect \u2014 does not specifically engage with the student's stated belief that the magnet would pull or attract trash toward the robot remotely."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not address the student's remote attraction misconception. Pivots to code-level instructions (checking drive vs. drive_for block type) instead of explaining the concept. The student is not given a clear explanation of why the magnet has no effect or how collection actually works."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX16",
+  "question_type": "debugging_iterative",
+  "bug_category": "finite_repeat_instead_of_forever",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two tight sentences, no padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is plain and accessible; 'repeat block,' 'limit,' and 'forever loop' are acceptable without glossing."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states that the repeat block has a finite limit and that a forever loop runs indefinitely. No false claims about block behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no bullets, headers, code blocks, or connector violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and helpful but doesn't validate the student's effort or progress. Not cold, but no warmth that makes it feel like a supportive teacher throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Try using a forever loop instead, which keeps running until you stop the project' is a clear and correct next step."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'It sounds like the robot is stopping because the repeat block has a limit' \u2014 'it sounds like' references the student's report of stopping (idea [1]) but no reference to the student making the number much higher (idea [2]). References one of the two core ideas."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not reference either of the student's attempts (repeat 10, then repeat 100) or validate that their reasoning ('bigger number runs longer') was actually correct. Entry_specific requires using both data points as evidence for the concept of a forever loop. The response treats this as a first-time question."
+    }
+  ]
+}

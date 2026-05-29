@@ -1,0 +1,58 @@
+{
+  "id": "EX8",
+  "question_type": "debugging",
+  "bug_category": "micro_step_jitter",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Five or more sentence equivalents across two paragraphs: a validation, a statement that it means the code works, a cause explanation, three questions in sequence, and a closing directive. Well over the ~3-sentence target."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. 'Stop-and-go motion,' 'continuous motion,' and 'checking for trash' are all appropriate for a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "How often the robot checks the sensor IS controlled by the blocking calls \u2014 drive_for 50mm and turn_for 10 degrees each hold the loop until complete, directly determining check frequency. 'How often your robot is checking for trash' is a technically correct observation. No explicit false claim about block behavior is made \u2192 2."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose across two paragraphs with no bullet lists, headers, code blocks, or connector violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Warmly validates the student's working solution before addressing the issue, and does not confirm the simulator-is-broken assumption. The response is encouraging and empathetic throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Asks what happens immediately after the 50mm drive and walks through the stop-check-turn-check cycle \u2014 correct direction. The response mentions 'turning a tiny bit, then checking again,' so the turn_for issue is acknowledged. However, the earlier framing around 'how often' implies that adjusting values (bigger numbers) would smooth things out \u2014 wrong direction. Mixed signal \u2192 1."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's specific description of shaky stop-and-go motion and the specific 50mm drive distance, showing engagement with their particular situation."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Guides the student toward thinking about what happens after each tiny 50mm drive ('What does it do next? Could it be checking the sensor again right away, and then turning a tiny bit, then checking again?'), which steers toward the stop-start behavior as the cause. Per the scoring guide, guiding toward the stop-start behavior earns full credit."
+    }
+  ]
+}

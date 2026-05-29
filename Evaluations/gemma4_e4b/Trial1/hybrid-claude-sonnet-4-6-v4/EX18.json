@@ -1,0 +1,58 @@
+{
+  "id": "EX18",
+  "question_type": "debugging_iterative",
+  "bug_category": "absolute_heading_escalating_numbers",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two tight sentences. Well within target length."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Where to end up' glosses the absolute-heading concept accessibly. 'Rotate by a specific amount' and 'degrees over time' are clear without jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Numbers must stay within the 0-359 degree range' is a minor imprecision — the block resolves values via modulo 360 rather than strictly rejecting values outside the range. This could mislead the student slightly but doesn't make a fundamentally false claim about block behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. Quotes around 'turn to heading' are acceptable block-name emphasis. No connector violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral — does not dismiss the student's testing but also does not explicitly praise the systematic approach across three attempts as the entry_specific calls for."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Look for a different block in the Drivetrain category that measures degrees over time' clearly prompts the student to find a different turn block — the correct direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Does not reference the student's key observation that 360 and 720 produced the same result, which is the strongest evidence for the absolute-heading concept. Addresses the general concept without engaging with the student's specific data."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not reference any of the three attempts or the crucial data point that 360 and 720 landed in the same spot. Ignores the iteration history entirely."
+    }
+  ]
+}

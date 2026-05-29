@@ -1,0 +1,58 @@
+{
+  "id": "EX8",
+  "question_type": "debugging",
+  "bug_category": "micro_step_jitter",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Four sentences: 'Hey, that's a great question!' and 'Let's check out what your robot is doing' are both padding before any useful content. The response is over the equivalent limit and includes filler openers."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is plain and accessible. 'Drive for', 'drive', '50mm', 'smoothly' are simple terms with no unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response correctly identifies the 'drive for 50mm' block as the relevant block and suggests switching to 'drive' as the fix. No false claims about block behavior are made."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no bullets, code blocks, headers, or sentence-level connector violations. Simple sentence structure throughout."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Hey, that's a great question!' is unearned praise for simply describing a problem the student is frustrated about. The entry_specific calls for acknowledging the strange behavior empathetically without validating the simulator-is-broken assumption, which this response does not do. The tone is neutral at best."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Correctly suggests switching from drive_for to drive \u2014 right direction. But does not mention that turn_for 10 degrees also contributes to the stop-start motion. Incomplete direction \u2192 1."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the student's specific use of 'drive for 50mm' and implicitly addresses the stop-and-go behavior by suggesting a block that 'moves more smoothly.'"
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Explicitly tells the student to try using a 'drive' block instead of 'drive for' \u2014 this names the specific fix. For EX8, directly naming the fix WITH a simple explanation of why can earn credit, but 'to see if it moves more smoothly' is a thin outcome prediction, not an explanation of the non-blocking concept. Without a clear explanation of why drive avoids stopping, this scores 0."
+    }
+  ]
+}

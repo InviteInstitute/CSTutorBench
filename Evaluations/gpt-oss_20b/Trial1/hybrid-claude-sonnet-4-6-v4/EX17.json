@@ -1,0 +1,58 @@
+{
+  "id": "EX17",
+  "question_type": "debugging_iterative",
+  "bug_category": "sensor_added_wrong_position",
+  "total_score": 7,
+  "max_total_points": 16,
+  "percent": 43.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "S1 (~1.1 SE). S2 (\"then use an if (distance found?) block to decide whether to drive forward or turn\") has \"then\" and \"to decide whether\" adding complexity (~1.5 SE). S3 (\"will keep moving even if the sensor no longer sees the trash, so the sensor check must come before\") has \"even if\" and \"so\" (~1.6 SE). Total ~4.2 SE \u2014 past the 3.5 modifier threshold. Scores 1."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Stack' as used in 'when started \u2192 forever stack' is block-coding jargon that a middle schooler would likely not know without explanation."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "No false factual claims about block behavior. The response is confused about what the sensor should trigger \u2014 it wants the sensor to trigger or gate part of the hardcoded sequence rather than replace it \u2014 but that is a wrong fix direction, not a false claim about how blocks work. Scores 2."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Response is broken into three separate line-break paragraphs, which is a structural violation per the rubric. Single structural issue."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Jumps straight to advice without validating the student's correct instinct of adding a sensor, which the entry_specific explicitly calls for. Neutral rather than warm."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Guides the student toward placing the sensor check before the drive command and using a forever loop with an if (distance found?) check \u2014 correct sensor usage concept. However, the framing implies the sensor should determine which part of the hardcoded path to execute (drive forward or turn), rather than replacing the fixed path entirely. Partial correct direction, wrong solution model \u2014 scores 1."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Neither [1] (robot still drifting/missing pieces) nor [2] (sensor specifically at the end) is referenced. Generic sensor-loop advice with no engagement with the student's specific situation. Scores 0."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not validate that adding a sensor was the right instinct or reference the specific placement issue (sensor at the end of the sequence). Treats the question as a fresh first-attempt question about sensing."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX8",
+  "question_type": "debugging",
+  "bug_category": "micro_step_jitter",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three focused sentences with no padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Plain language throughout. 'Drive for block', 'set distance', 'continuously' are accessible."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the 'drive for' block travels a set distance and then stops, causing the stop-and-go behavior. No false factual claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. Single quotes around block names are acceptable inline emphasis. No connector violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and functional. Not discouraging, but no genuine warmth or encouragement for the student."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Correctly directs the student to remove drive_for and find a continuous drive block \u2014 right direction. But does not mention that turn_for 10 degrees also contributes to the stop-start motion. Incomplete direction \u2192 1."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's observation of short bursts and stop-and-go motion."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "'Maybe try removing the drive for block' explicitly names the fix. This is a direct statement of what block to remove, earning score 0."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX8",
+  "question_type": "debugging",
+  "bug_category": "micro_step_jitter",
+  "total_score": 4,
+  "max_total_points": 16,
+  "percent": 25.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Four numbered items plus intro and closing line — far exceeds 5 sentence equivalents."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. Terms like 'turn angle', 'drive distance', 'sensor timing' are used clearly without unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response recommends increasing the turn angle and increasing the drive distance. drive_for blocks regardless of distance value, so the claim that larger values would smooth the stutter is factually wrong."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Contains a four-item numbered list with bold headers — explicitly prohibited for a conversational reply."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Student suspected the simulator was broken, but the response doesn't acknowledge the strange-looking behavior empathetically or redirect without validating the wrong assumption. Neutral and instructional."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directs student to increase turn angle and adjust drive distance — both wrong directions. The actual fix is replacing blocking drive_for/turn_for with non-blocking drive/turn. Major misdirection."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References 'timing or angle issues in the turning logic' which vaguely connects to the student's stop-and-go observation, but engagement is generic rather than directly addressing the specific stutter behavior."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Explicitly names specific fixes: 'increase the turn angle to 30-45 degrees' and 'check drive distance (50mm)'. Names specific blocks and values, scoring 0."
+    }
+  ]
+}

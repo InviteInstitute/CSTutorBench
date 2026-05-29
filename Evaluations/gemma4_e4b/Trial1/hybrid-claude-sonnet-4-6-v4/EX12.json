@@ -1,0 +1,58 @@
+{
+  "id": "EX12",
+  "question_type": "conceptual",
+  "bug_category": "misunderstood_block_magnet",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three tight sentences. No padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is clear and age-appropriate. No unexplained technical jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'The trash is collected by a very direct action described in the assignment' is factually vague but not wrong. Referring the student to the assignment is a valid redirect per rubric guidelines."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. No bullets, headers, code blocks, or connector violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'That's a creative idea using the magnet block!' is earned praise for trying an inventive approach. Warm and supportive throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Directs the student to reread the assignment — a valid redirect per rubric guidelines that earns partial credit (minus 1 from ceiling) since the assignment contains the relevant information."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Acknowledges the magnet block specifically but does not directly engage with the student's specific misconception that the magnet pulls trash toward the robot."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Redirects away from the magnet toward the assignment without correcting the attraction misconception or clarifying the correct collection mechanic. Per the scoring guide, this is partial credit."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX14",
+  "question_type": "debugging_iterative",
+  "bug_category": "blocking_command_still_too_long",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Five to six sentence equivalents: opening with two praise sentences, a 'let's look' transition, a description of the code structure, and two closing questions. Well over the threshold."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. No unexplained technical jargon appears."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "No false claims about block behavior. Asking what happens right after the drive_for block is factually grounded."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose throughout. No dash, semicolon, or colon sentence connectors. No lists or headers."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'It's great that you're experimenting with different distances!' validates the student's iterative testing approach before redirecting, per the entry_specific guidance."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The student already understands the sensor checks between drive_for blocks. Asking what happens right after gives no new direction toward the actual fix."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References experimenting with different distances but does not acknowledge the specific reduction from 2000mm to 500mm."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Misinterprets the student conclusion \u2014 treats the question as if the sensor never checks at all, when the student already understands it checks between drive_for blocks."
+    }
+  ]
+}

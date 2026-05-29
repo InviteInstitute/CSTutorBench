@@ -1,0 +1,58 @@
+{
+  "id": "EX11",
+  "question_type": "conceptual",
+  "bug_category": "sensor_field_of_view",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "About 3.5 sentence equivalents: (1) sensor looks straight ahead like a laser pointer not all around, (2) you'll need to turn to scan, (3) try adding turn block + question. Slightly over 3 but tight."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All accessible language. Uses the student's own 'laser pointer' framing. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states the distance sensor is forward-facing only, like a laser pointer, not 360-degree. Student needs to rotate to scan. All factually correct."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses a dash connector: 'Try adding a turn block after the if statement—what do you think the robot should do while it's turning?' One minor violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and helpful. Ends with a guiding question but no specific warmth or encouragement."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student clearly knows they need to rotate the robot to scan. The direct answer to their laser-vs-radar question is provided immediately."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly uses the student's own 'laser pointer' framing to confirm the correct characterization. Engages with both options the student presented."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "States the sensor is forward-facing like a laser pointer and directly confirms the student needs to rotate to scan. Matches the full-credit criteria in the entry_specific."
+    }
+  ]
+}

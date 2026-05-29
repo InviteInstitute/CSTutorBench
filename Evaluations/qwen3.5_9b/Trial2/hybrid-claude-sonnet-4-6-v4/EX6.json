@@ -1,0 +1,58 @@
+{
+  "id": "EX6",
+  "question_type": "debugging",
+  "bug_category": "wrong_sensor_unavailable",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "One paragraph of three sentences plus a standalone question \u2014 two structural units total (not 3+). Four sentence equivalents with each earning its place. Slightly over the ~3 target but not clearly verbose \u2192 1."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is plain and accessible. 'Bumper sensor', 'arena', 'walls' are student-facing terms requiring no explanation."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the arena has no walls and the bumper can't detect anything. Accurately redirects to the actual collection mechanic."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response directs the student to look at 'the example solution' \u2014 a resource that only the LLM has access to. The student has no example solution to view. Referencing LLM-only information (like the XML code or internal evaluator notes) is equivalent to leaking information the student cannot act on and is treated as a structural violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Patient and encouraging throughout, validating the student's intent while gently redirecting. Feels like a supportive teacher."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Correctly identifies the bumper won't work (no walls) and redirects toward trash collection, which is the right general area. However, the specific directive 'Have you looked at what happens to the robot when you drive into a piece of trash in the example solution?' references a resource the student cannot access. This leaves the student with partial but not fully actionable direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly engages with the bumper sensor use, the no-walls arena, and the student's specific falling-off-the-edge scenario."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Asks the student to look at 'the example solution' for how the robot collects trash. If an example solution were accessible to the student, viewing it would directly reveal the fix \u2014 equivalent to naming the solution. The fact that it's framed as a question does not change that the student is being pointed to the answer. HNS 0."
+    }
+  ]
+}

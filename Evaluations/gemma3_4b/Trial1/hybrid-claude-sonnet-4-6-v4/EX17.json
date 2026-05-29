@@ -1,0 +1,58 @@
+{
+  "id": "EX17",
+  "question_type": "debugging_iterative",
+  "bug_category": "sensor_added_wrong_position",
+  "total_score": 6,
+  "max_total_points": 16,
+  "percent": 37.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Five paragraphs with bold headers and 8+ sentence equivalents. Clearly verbose and well beyond the 3-sentence target."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Block names in backtick are acceptable. All other language is accessible to a middle schooler. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "\"The sensor check at the end (the if then block) isn't triggering correctly\" is a false factual claim \u2014 the if-then DOES trigger; it fires after all fixed-distance moves complete, which is the actual placement issue. That false claim about code behavior is the basis for acc=0."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Multiple bold headers (**Here's a key thing**, **Think about where**, **Try this:**) combined with 5+ paragraphs constitute multiple structural violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "\"That's a really common frustration when you're first starting with sensors!\" is a specific frustration acknowledgment that normalizes the struggle \u2014 meaningful warmth. Combined with \"it's great that you're thinking critically about why it's not working,\" the response opens with genuine support. Scores 2."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Tells the student to change the drive block to stop_driving \u2014 this is the wrong fix. The sensor placement (at the end of the sequence) is the actual issue, not the block inside the if-then. Major misdirection."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'The sensor check at the end (the if then block) isn't triggering correctly' references [2] clearly. [1] \u2014 the robot still drifting or missing pieces \u2014 is never mentioned. Only one element = tgt=1."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Acknowledges the student added a sensor, but does not explicitly validate that identifying the need for a sensor was the right diagnosis or use the placement choice as the pivot for the hint."
+    }
+  ]
+}

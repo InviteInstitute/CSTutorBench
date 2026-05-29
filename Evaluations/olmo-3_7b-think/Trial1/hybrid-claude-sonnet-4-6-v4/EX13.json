@@ -1,0 +1,58 @@
+{
+  "id": "EX13",
+  "question_type": "debugging_iterative",
+  "bug_category": "misplaced_forever_loop",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Extremely long response with four headers, a code block, numbered list, and multiple paragraph sections — far exceeds any reasonable sentence-equivalent count."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Language is accessible. 'DO branch', 'wrap', 'Forever loop', 'condition' are all understandable without explanation. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly diagnoses that the Forever loop is inside the DO branch of the If-Else rather than wrapping it. The explanation of why the robot drives forever when condition is true is accurate. No false claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Contains four section headers (### Key Fix, ### Why This Works, ### Common Pitfalls, ### Try This), a code block, and a numbered list — multiple major formatting violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Student is frustrated after two failed attempts. The response does not acknowledge their effort or validate their progress; it jumps straight into the fix. Not discouraging, but not extra encouraging as the rubric calls for."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Very clear direction: move the Forever loop outside the If-Else block to wrap the entire behavior. Provides the correct structure and explains why it works."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References both attempts specifically — first attempt ran once (no outer loop), second attempt drives forever because Forever is inside the DO branch. Both observations are used to diagnose the problem."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Notes the student placed Forever inside the DO branch (referencing their attempt2) but does not explicitly validate that adding a loop was the right instinct. Does not affirm their direction. Acknowledges the iteration without using it as evidence to praise the correct thinking."
+    }
+  ]
+}

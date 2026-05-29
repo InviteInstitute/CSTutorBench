@@ -1,0 +1,58 @@
+{
+  "id": "EX16",
+  "question_type": "debugging_iterative",
+  "bug_category": "finite_repeat_instead_of_forever",
+  "total_score": 5,
+  "max_total_points": 16,
+  "percent": 31.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Five or more sentence equivalents: (1) good job adding repeat and if-then-else, (2) drive block keeps moving forever so loop starts another drive immediately, (3) try seeing what happens after robot starts driving, (4) does it keep moving after loop finishes, (5) consider using drive for or waiting until done. Verbose."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Accessible language: 'repeat', 'drive block', 'drive for'. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response diagnoses the problem as the drive block keeping the robot moving forever, causing conflicting commands in successive loop iterations. This completely misses the actual bug: the student is using a finite 'repeat N' loop that stops after N iterations. The response never mentions that repeat is a counting loop that terminates — instead it focuses on drive block behavior, which is wrong for this question."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses a dash connector: 'Try seeing what happens after the robot starts driving—does it keep moving after the loop finishes?' One minor violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'You did a good job adding the repeat and if-then-else blocks' — opens with genuine validation of the student's work."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Sends the student to investigate drive block behavior when the actual problem is the finite repeat loop. The student would follow entirely the wrong direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not reference the student's specific experiments (repeat 10 then repeat 100 both stopping eventually). Gives generic advice about drive block behavior that does not engage with the student's actual situation."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not mention the student's two attempts (repeat 10 and repeat 100) at all. Does not validate that bigger numbers run longer. Ignores the iteration history entirely."
+    }
+  ]
+}

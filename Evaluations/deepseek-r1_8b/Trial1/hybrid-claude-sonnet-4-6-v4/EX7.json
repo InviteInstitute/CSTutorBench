@@ -1,0 +1,58 @@
+{
+  "id": "EX7",
+  "question_type": "debugging",
+  "bug_category": "absolute_vs_relative_heading",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three tight sentences each earning their place, approximately 3.5 sentence equivalents with no padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible; 'target angle' and 'continuous turn' are plain enough for a middle schooler without glossing."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Sentences 1\u20132 make no false claims. Sentence 3 implies the current forever loop alone isn't sufficient to keep the robot turning until it finds trash, which is misleading \u2014 the forever loop already handles re-checking. The implication is imprecise rather than an explicit false claim about block behavior \u2192 1."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no bullets, headers, code blocks, or sentence-level connector violations. Parenthetical clarification is fine."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and helpful but not warmly supportive throughout; lacks the teacher-like encouragement needed for a full score."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The 'turn' block suggestion is correct; the 'turn for 360 degrees' suggestion would block sensor checks. Mixed direction \u2014 student is pointed toward the right area but also toward a problematic approach."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the turn_to_heading block and the robot freezing, which matches the student's specific observation precisely."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Names specific blocks to use: 'use a turn block (continuous turn) instead, or a turn for block.' Naming specific blocks to add/swap scores 0."
+    }
+  ]
+}

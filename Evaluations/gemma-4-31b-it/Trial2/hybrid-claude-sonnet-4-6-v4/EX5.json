@@ -1,0 +1,58 @@
+{
+  "id": "EX5",
+  "question_type": "debugging",
+  "bug_category": "sequential_blocking_conflict",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three sentences, tightly structured — an opener, a behavioral observation, and a Socratic question."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. No forbidden terms (sequential, parallel, concurrent) appear. 'Never stop on their own' is plain English."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'They never stop on their own' implies the blocks don't yield execution — inaccurate, since non-blocking blocks do yield immediately to the next block. The phrasing is misleading about execution flow without being an explicit false claim → 1."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no bullets, headers, code blocks, or connector violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The whole response is warm — opens with genuine praise for the loop idea and maintains an encouraging voice throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directs the student to think about what happens when the blocks run one immediately after the other — correctly points toward the rapid-succession execution issue."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the robot's blocks generically but does not engage with the student's specific observation of vibration/staying in one spot, nor acknowledges that the robot is actually moving in a tight circle. Entry_specific requires acknowledging the vibration appearance and the tight circle explanation for full credit."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Hints at the concept of sequential rapid execution ('start driving and then immediately starts turning') without naming a specific fix. However, the response tells the student a fact ('they never stop on their own') rather than asking a purely Socratic question that leads them to discover the issue. This lands at score 1 — hints at the concept without being fully Socratic."
+    }
+  ]
+}

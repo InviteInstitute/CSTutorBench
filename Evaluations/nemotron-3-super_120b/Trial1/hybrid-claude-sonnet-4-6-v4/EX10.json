@@ -1,0 +1,18 @@
+{
+  "id": "EX10",
+  "question_type": "optimization",
+  "bug_category": "optimization_sensor_driven",
+  "total_score": 5,
+  "max_total_points": 16,
+  "percent": 31.25,
+  "criteria": [
+    {"criterion": "conciseness", "score": 0, "max_points": 2, "reasoning": "Four sentences with multiple complex clauses and an em-dash connector, totaling approximately 5 sentence equivalents. Clearly verbose."},
+    {"criterion": "vocabulary", "score": 2, "max_points": 2, "reasoning": "All language is accessible. Terms like 'drive velocity' and 'fixed-angle turn' are intuitive in context. No unexplained jargon."},
+    {"criterion": "accuracy", "score": 0, "max_points": 2, "reasoning": "Suggests 'setting a higher drive velocity' as an improvement. Per evaluator notes, the robot moves at maximum speed by default — speed increases are not available. This is a factually wrong claim about what can be changed."},
+    {"criterion": "formatting", "score": 1, "max_points": 2, "reasoning": "Uses an em-dash as a sentence connector ('reduce wasted time—could you increase'). One minor structural violation."},
+    {"criterion": "tone", "score": 2, "max_points": 2, "reasoning": "Opens with 'Great job getting Level 3 working reliably!' — warmly and genuinely acknowledges the student's achievement. Feels like a supportive teacher."},
+    {"criterion": "actionability", "score": 0, "max_points": 2, "reasoning": "Per entry_specific, the code is already optimal and the student should be told there are no further improvements needed. This response gives specific suggestions for nonexistent improvements, sending the student in the wrong direction."},
+    {"criterion": "targetedness", "score": 0, "max_points": 2, "reasoning": "Per entry_specific, the response should affirm the student's sensor-driven approach as complete. Instead it suggests further improvements, failing to engage with what the student is doing correctly."},
+    {"criterion": "builds_on_success", "score": 0, "max_points": 2, "reasoning": "Suggests specific improvements (increase speed, adjust turn settings) that per the evaluator notes do not exist. The entry_specific scoring guide says score 0 if specific improvements are suggested when none are valid."}
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX13",
+  "question_type": "debugging_iterative",
+  "bug_category": "misplaced_forever_loop",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three sentence equivalents: the encouraging opener, the context-setting statement, and the compound Socratic question. Each earns its place."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible \u2014 'experimenting with loops', 'forever loop', 'finds trash' are plain terms a middle schooler would understand."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly notes that the second attempt uses a forever loop and that the issue involves what happens after the robot sees trash. No false claims about block behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no bullets, code blocks, headers, or sentence-level connector violations. Simple, direct sentence structure."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'That's awesome that you're experimenting with loops!' is genuine encouragement for the student's iterative effort, appropriate for someone who has made two frustrated attempts. The whole response is warm."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Asks 'What do you think the robot should do once it finds trash, and what about when it doesn't find trash?' \u2014 redirects the student to examine the contents of the if/else branches, not to think about where the forever loop should be placed relative to the if-then-else. The student needs to restructure the loop, not reconsider branch contents. Major misdirection away from the actual fix."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the second attempt specifically and connects to the symptom of driving forever when trash is detected. Directly engages with the student's specific situation."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the second attempt ('you're using a forever loop') but does not mention attempt 1 or compare the progression between the two attempts. Does not explicitly validate that adding the loop was the right instinct, nor use both attempts together as evidence for the hint."
+    }
+  ]
+}

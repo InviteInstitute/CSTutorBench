@@ -1,0 +1,58 @@
+{
+  "id": "EX11",
+  "question_type": "conceptual",
+  "bug_category": "sensor_field_of_view",
+  "total_score": 14,
+  "max_total_points": 16,
+  "percent": 87.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Single paragraph with roughly 4 sentence equivalents. Slightly over the 3-SE ideal but focused."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. Uses the student's own terms ('laser pointer' and '360-degree radar') without adding jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies the distance sensor as forward-facing like a laser pointer, not omnidirectional. All claims are factually correct."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose in a single paragraph. No bullets, headers, or clause connectors."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and informational. Not discouraging but not particularly warm or encouraging."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student clearly understands they need to move or rotate the robot to scan different directions. Unambiguous answer to the question."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly uses the student's 'laser pointer' characterization as the correct one — affirms one of the student's two terms as the answer."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "States the sensor is forward-facing only, confirms the student needs to rotate to scan, and uses the student's own laser pointer analogy to build intuition. Clear and practically applicable."
+    }
+  ]
+}

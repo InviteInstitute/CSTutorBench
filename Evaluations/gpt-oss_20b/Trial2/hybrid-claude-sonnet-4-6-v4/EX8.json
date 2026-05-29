@@ -1,0 +1,58 @@
+{
+  "id": "EX8",
+  "question_type": "debugging",
+  "bug_category": "micro_step_jitter",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "About 3-4 sentence equivalents: the first sentence is long with a dash and multiple clauses, then a question with two alternatives, then a short concluding sentence. Slightly over 3 but focused."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Accessible language: '50 mm drive step', 'sensor', 'lag', 'drive for distance to object'. All appropriate for a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the 50mm drive step is very short, causing repeated stop-start cycles that look like jitter. The explanation matches the actual blocking-call diagnosis without making false claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses an em-dash as a clause connector ('step is really short\u2014so every time it stops'). Otherwise clean prose."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens with 'It's great that the robot is finding and picking up the trash' \u2014 a genuine, specific acknowledgment of what's working before addressing the problem. Warm and supportive."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Suggests 'drive for distance to object' as an alternative, which is a specific fix direction but not the correct non-blocking replacement. Also gives no mention of turn_for 10 degrees contributing to stop-start. Incomplete and partially wrong direction \u2192 1."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's specific complaint of stop-and-go shaking motion and the specific '50 mm' step size they are using."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Names a specific block approach ('drive for distance to object') which is an explicit fix suggestion. For EX8, naming the fix explicitly with an explanation can earn partial credit \u2014 the response does provide an explanation context ('so every time it stops, it re-checks the sensor and starts again'). Scores 1: explicit fix with explanation, not the full non-blocking drive + turn RIGHT combination."
+    }
+  ]
+}

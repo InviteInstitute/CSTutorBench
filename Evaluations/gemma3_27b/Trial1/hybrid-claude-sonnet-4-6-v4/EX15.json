@@ -1,0 +1,58 @@
+{
+  "id": "EX15",
+  "question_type": "debugging_iterative",
+  "bug_category": "inverted_logic_wrong_fix",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Five sentence equivalents in one paragraph \u2014 exceeds the 3-sentence target and the 5+ threshold for a score of 0."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is clear and accessible. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "No false claims. The framing correctly points toward the if/then/else branches without mischaracterizing block behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Single paragraph prose with no bullets, headers, or connector-character violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'It sounds frustrating' directly addresses the student's expressed frustration ('been staring at this forever') and 'you're on the right track' warmly validates their instinct."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Take a close look at what your code is telling the robot to do when it does see trash, and when it doesn't' clearly directs the student to re-examine the branch assignments \u2014 the correct area."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the backwards behavior ('robot does the opposite of what you expect') but does not reference the student's attempted fix of flipping the turn direction. Full credit requires engaging with both the observed opposite behavior and the direction-flip attempt."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "'You're on the right track with thinking about the if/then/else' validates approach direction but is too vague to constitute acknowledging a specific attempted fix. Does not reference that the student tried changing the turn direction or use the result as evidence."
+    }
+  ]
+}

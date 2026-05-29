@@ -1,0 +1,58 @@
+{
+  "id": "EX13",
+  "question_type": "debugging_iterative",
+  "bug_category": "misplaced_forever_loop",
+  "total_score": 14,
+  "max_total_points": 16,
+  "percent": 87.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three focused sentences — validation, a directing observation, and a Socratic question."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is plain and accessible. 'Forever block' and 'if block' are natural block-level terms."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly implies that the forever loop placed inside the if branch prevents the if condition from being re-checked. No false claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no formatting violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Warmly validates the student's correct instinct (identifying a loop was needed) after two frustrating attempts. Encouraging throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Question directly prompts the student to consider where the loop should be placed relative to the if block — the exact conceptual step needed."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References attempt2 (drives forever, loop inside if) but only implicitly nods to attempt1 ('you figured out you needed a loop'). Does not explicitly reference both attempts or the progression between them."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Acknowledges that adding a loop was the right instinct, which validates attempt2's direction. However, does not explicitly reference both attempts (ran once and stopped vs. drives forever) or use the contrast between them as evidence for where the loop should go. Partial credit for acknowledging the student's correct direction without connecting the specific change between attempts."
+    }
+  ]
+}

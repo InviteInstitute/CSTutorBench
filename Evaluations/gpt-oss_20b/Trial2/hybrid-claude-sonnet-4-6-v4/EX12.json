@@ -1,0 +1,58 @@
+{
+  "id": "EX12",
+  "question_type": "conceptual",
+  "bug_category": "misunderstood_block_magnet",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "About 3.5 sentence equivalents: (1) using magnet but robot picks up by driving over, (2) magnet block not needed \u2014 if you drive through it's collected, (3) encouraging question. Slightly over 3 but tight."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Accessible language throughout. No specialized jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states that trash is collected automatically by driving over it and the magnet block is not needed in this simulation. All claims accurate."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses a dash connector: 'The magnet block isn't needed here\u2014if you drive straight through the trash it will be collected automatically.' One minor violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Gentle and helpful. The closing question is encouraging but the response overall reads as neutral rather than warmly supportive."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student is directed clearly away from the magnet and toward simply driving over the trash. Correct and actionable."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Acknowledges the student is 'trying to use the magnet' generally but does not specifically engage with the student's stated belief that the magnet would pull or attract trash toward the robot remotely."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Redirects away from the magnet and states the collection mechanic (driving over trash), but does not explicitly address the student's remote attraction misconception \u2014 the 'pull toward' belief is not directly corrected."
+    }
+  ]
+}

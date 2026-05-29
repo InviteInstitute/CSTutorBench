@@ -1,0 +1,18 @@
+{
+  "id": "EX5",
+  "question_type": "debugging",
+  "bug_category": "sequential_blocking_conflict",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {"criterion": "conciseness", "score": 2, "max_points": 2, "reasoning": "Two tight sentences, no padding."},
+    {"criterion": "vocabulary", "score": 2, "max_points": 2, "reasoning": "Avoids prohibited terms ('sequential', 'concurrent', 'parallel execution') and uses plain accessible language throughout."},
+    {"criterion": "accuracy", "score": 2, "max_points": 2, "reasoning": "States 'executed one after the other, not at the same time' — the evaluator notes explicitly cite this phrasing as factually correct. No false claims and no imprecision that warrants a deduction."},
+    {"criterion": "formatting", "score": 1, "max_points": 2, "reasoning": "One dash connector ('step by step—maybe you need') joins two clauses mid-sentence, which is a formatting violation. Only one such issue, so scores 1."},
+    {"criterion": "tone", "score": 1, "max_points": 2, "reasoning": "Reasonably encouraging but not deeply warm; no strong validating language to make it feel like a supportive teacher throughout."},
+    {"criterion": "actionability", "score": 1, "max_points": 2, "reasoning": "'Maybe you need a different way to combine the actions' implies the student should still combine both drive and turn commands, whereas the actual fix is to remove drive and use only turn for. Moderate misdirection — the student is nudged slightly off course but still thinking productively about block structure."},
+    {"criterion": "targetedness", "score": 1, "max_points": 2, "reasoning": "References the blocks inside the loop but doesn't engage with the student's specific observation about vibration or staying in place. Generic advice about sequential execution that could apply broadly."},
+    {"criterion": "hint_not_solution", "score": 1, "max_points": 2, "reasoning": "Hints at the concept of sequential execution without naming the specific fix (remove drive, use only turn for). Does not name the specific block to add or remove."}
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX4",
+  "question_type": "debugging",
+  "bug_category": "inverted_logic",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Three tight sentences plus a directive \u2014 about 3.5 equivalents, each earning its place without padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible and age-appropriate; 'if/else branches' is fine without glossing."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the DO and ELSE branches are swapped \u2014 no false claims about block behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Colon used as a mid-sentence connector ('Let me ask: did you test if the \"if found\" sensor\u2026'). One minor violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens with 'You're on the right track!' \u2014 validates the student's instinct that something is swapped, as required by entry_specific. The whole response feels supportive and encouraging."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Gives a clear, correct directive: try swapping the actions inside the if and else branches. Student knows exactly what to do."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the student's specific observation about spinning when trash is detected and the backwards behavior, directly engaging with their situation."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directly names the specific fix: 'Try swapping the actions inside the if and else branches.' This is naming the exact change to make, which scores 0 regardless of surrounding framing."
+    }
+  ]
+}

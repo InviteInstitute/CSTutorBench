@@ -1,0 +1,58 @@
+{
+  "id": "EX15",
+  "question_type": "debugging_iterative",
+  "bug_category": "inverted_logic_wrong_fix",
+  "total_score": 8,
+  "max_total_points": 16,
+  "percent": 50.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Colon connector in sentence 1 with parenthetical and 'and' clause (~2.5 SE) + parenthetical and 'and' in sentence 2 (~1.5 SE) + 'and' in sentence 3 (~1.2 SE) = approximately 5.2 SE. The parenthetical in sentence 2 ('or using a distance in check to drive until you're close to the trash') adds significant content that crosses the 5+ threshold."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. Block names and logic concepts are age-appropriate with no unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the logic is flipped and that the drive block should be in the 'if found' branch. No factually wrong claims about block behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Colon used as a sentence connector in the first sentence ('is flipped: the block that runs'). Single minor formatting violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Does not acknowledge that the student has been stuck for a while or validate their frustration, which the entry_specific explicitly calls for. Neutral rather than empathetic."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Try swapping those two blocks' \u2014 clear, correct, and immediately actionable direction pointing at the branch assignment issue."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Describes the inverted code behavior as a diagnostic observation without referencing that the student themselves noticed and reported this behavior. Does not reference the student's fix attempt of flipping the turn direction or the student's frustration. Describing what the code does \u2260 engaging with what the student experienced."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not reference either attempt. Does not use attempt2's result (still circles, just the other way) as evidence that direction was never the issue. Treats the question as a fresh first-attempt debugging question."
+    }
+  ]
+}

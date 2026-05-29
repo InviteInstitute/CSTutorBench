@@ -1,0 +1,58 @@
+{
+  "id": "EX14",
+  "question_type": "debugging_iterative",
+  "bug_category": "blocking_command_still_too_long",
+  "total_score": 8,
+  "max_total_points": 16,
+  "percent": 50.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "S1 counts as ~2 SE (compound with so), S2 counts as ~2 SE (two alternatives with or), S3 counts as ~1 SE \u2014 at least 5 SE total."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. 'Sampled' in 'sensor is sampled often enough' is mildly technical but understandable in context. No clearly unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Suggests 'very short steps (e.g., drive forward 50mm)' as if shorter blocking distance helps \u2014 per evaluator notes drive_for blocks regardless of distance. The fundamental issue is the blocking nature, not the distance value. This is a minor inaccuracy that partially misleads. However, also correctly suggests 'continuous drive forward block' as an alternative, so not completely wrong."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose, no lists, headers, or structural violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and informative. Entry_specific asks to validate the student's progress of reducing distance before redirecting \u2014 this response doesn't acknowledge that effort. Not cold but misses the supportive opportunity."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Suggests both short drive_for steps (suboptimal \u2014 still blocks) and a continuous drive forward block (correct fix). The correct fix is mentioned but alongside a less ideal approach, leaving some uncertainty."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References 'the set distance' and movement in general but does not acknowledge the student's specific reduction from 2000mm to 500mm. Partially engages with the situation without referencing the specific change made."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not reference the two attempts (2000mm then 500mm) at all. Treats the question as a fresh debugging problem without engaging with the iteration history. Scores 0 for ignoring both attempts."
+    }
+  ]
+}

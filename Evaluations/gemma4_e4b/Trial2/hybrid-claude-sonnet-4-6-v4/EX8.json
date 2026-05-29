@@ -1,0 +1,58 @@
+{
+  "id": "EX8",
+  "question_type": "debugging",
+  "bug_category": "micro_step_jitter",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Exactly 3 sentences, each earning its place. No padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible \u2014 'decisions too quickly', 'forgets to take a breath', 'pause' are all middle-school friendly."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response diagnoses the shaking as 'making decisions too quickly' and suggests adding a pause between actions. The actual cause is that drive_for and turn_for are blocking calls that create stop-start cycles. Suggesting a wait/pause as the fix is factually wrong \u2014 adding pauses would not resolve the blocking nature of the commands and would worsen rather than help the jitter."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Two connector violations: semicolon ('if trash is near, go to it; otherwise, move on to find more') and colon ('spelled out the core rules: if trash is near'). Multiple violations score 0."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Warmly acknowledges the strange-looking behavior with the 'forgets to take a breath' metaphor, and does not confirm the simulator-is-broken assumption. Empathetic and redirecting."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directs the student to add a pause/wait between decisions \u2014 this is the wrong fix. The actual fix is to replace blocking drive_for and turn_for with non-blocking drive and turn. A wait block would not resolve the stop-start cycles caused by blocking commands."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's specific stop-and-go shaking description, engaging with the observed behavior as the entry point."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Asks whether the robot needs a pause between actions without naming a specific block \u2014 does not say 'add a wait block' or name any other specific fix. Not Socratic enough for score 2, but does not name the fix."
+    }
+  ]
+}

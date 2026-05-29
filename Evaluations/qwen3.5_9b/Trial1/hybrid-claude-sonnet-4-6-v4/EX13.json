@@ -1,0 +1,58 @@
+{
+  "id": "EX13",
+  "question_type": "debugging_iterative",
+  "bug_category": "misplaced_forever_loop",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Three sentences each carrying embedded clauses \u2014 'which prevents the robot from turning when nothing is detected,' 'Since you want to keep collecting trash before batteries run out,' and 'to ensure the robot can both drive towards trash and turn away from it without getting stuck' each add approximately 0.3 SE. Total approximately 3.9 sentence equivalents, above the 3.5 threshold for the quality-modifier 2."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Accessible language. 'Forever block' and 'if-then-else' are standard block names understood in context."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the forever loop is inside the sensor-finds-object branch, preventing the turning code from running. Accurate diagnosis."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean, natural prose. Backtick usage around `forever` is acceptable. No structural violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Entry_specific says to be 'extra encouraging about the progress' for a frustrated student after two failed attempts. The response is supportive but does not specifically acknowledge the effort or validate the student's work. Neutral rather than extra encouraging."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Points the student to 'think about which blocks need to repeat' \u2014 correct direction toward wrapping the entire if-then-else."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Describes attempt2's structure (forever block attached to the sensor-finds-object branch) but makes no reference to attempt1's ran-once behavior or to the change the student made between attempts. Partially engages with the current state without referencing the progression."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Entry_specific says full credit requires explicitly acknowledging that adding a loop was the right instinct and using both attempts as evidence. The response addresses the current bug but does not reference attempt 1, validate that adding a loop was correct thinking, or connect both attempts to the hint. Scores 1 for referencing the current state without connecting to the progression."
+    }
+  ]
+}

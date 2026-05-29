@@ -1,0 +1,58 @@
+{
+  "id": "EX7",
+  "question_type": "debugging",
+  "bug_category": "absolute_vs_relative_heading",
+  "total_score": 14,
+  "max_total_points": 16,
+  "percent": 87.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Four sentence equivalents: an opener, an explanation of turn-to-heading behavior, an elaboration on why the full scan fails, and a closing question. Slightly over the ~3-sentence ideal but focused and not padded."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Turn to heading' is glossed as 'meant to turn to a specific angle and then stop,' making it accessible. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly describes turn_to_heading as turning to a specific angle and stopping. The explanation that repeated calls after reaching 90 degrees do nothing is factually correct. No false claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no bullet lists, headers, code blocks, or connector violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Warmly validates the student's approach ('that's a great idea!') before redirecting. Encouraging throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clearly directs the student to look for a block that turns continuously rather than to a fixed angle. Student knows exactly where to look next."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's specific observation that the robot turns to 90 degrees and stops, and addresses why the full scan cannot complete."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Hints that 'a different block to make it turn continuously instead of to a specific heading' would solve the problem — this identifies the category of block needed without naming a specific block. Per the scoring guide this earns partial credit: hints at what a different block might do without naming turn_for or any specific alternative."
+    }
+  ]
+}

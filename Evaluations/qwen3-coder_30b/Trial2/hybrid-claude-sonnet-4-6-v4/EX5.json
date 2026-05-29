@@ -1,0 +1,58 @@
+{
+  "id": "EX5",
+  "question_type": "debugging",
+  "bug_category": "sequential_blocking_conflict",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Three paragraphs with approximately 5 sentence equivalents. Default to 0 for 3+ paragraph responses."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible and age-appropriate. Uses analogy of walking in a circle. Does not use banned terms like 'parallel execution,' 'concurrent,' or 'sequential.'"
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response correctly notes the blocks execute one after the other rather than simultaneously, which is true. However, framing the issue as needing them to run 'together' is slightly misleading about what the fix involves. No outright false claims, but imprecise in its implication."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Three paragraphs plus two dash clause connectors ('at once - drive forward and turn right' and 'right - but it's not quite set up'). Multiple violations score 0."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Warm and encouraging throughout. Opens with 'That's a smart plan' and uses a relatable analogy about walking. Feels like a supportive teacher."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Student is directed to compare how drive forward and turn work, which is partially helpful. However, framing the goal as making them run 'together' rather than understanding that drive is non-blocking leaves the student with partial and slightly misdirected guidance."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the student's circle-making goal but does not engage with the specific observed behavior of vibration or jitter that the student described. Partially targeted."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Ends with a genuinely Socratic question: 'Does one stop when it's done, or do they both keep going?' This prompts the student to discover the non-blocking nature without naming any specific fix or block to change."
+    }
+  ]
+}

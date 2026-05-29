@@ -1,0 +1,58 @@
+{
+  "id": "EX17",
+  "question_type": "debugging_iterative",
+  "bug_category": "sensor_added_wrong_position",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Four sentence equivalents: a warm validation opener, a placement observation, a two-option question, and a closing observation about sequential execution. Slightly over the ~3-sentence ideal but focused."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. 'If found an object block,' 'driven a set distance,' and 'run one after another' are all appropriate for a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the sensor check runs after the robot has already driven, which is the root cause. No false claims about block behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no bullet lists, headers, code blocks, or connector violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens by warmly validating the sensor instinct ('It's great that you're thinking about how to use the distance sensor') before addressing the placement issue \u2014 exactly what the entry_specific calls for."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "\"Will your robot keep checking for objects, or will it just finish the program? Think about how the blocks run one after another.\" addresses whether the sensor check repeats \u2014 not whether the sensor can replace the hardcoded sequence as the basis for navigation. Guides toward repetition of existing check structure = act=1."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Addresses sensor placement timing but does not directly reference the student's specific observation that the sensor check 'never seems to matter.' Per the entry_specific, using that observation as the entry point for the timing discussion is needed for full credit."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Validates that identifying the need for a sensor was the right instinct ('It's great that you're thinking about how to use the distance sensor... I see you've added a check') and immediately uses the placement at the end as the pivot for the hint. This meets the full-credit requirement."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX17",
+  "question_type": "debugging_iterative",
+  "bug_category": "sensor_added_wrong_position",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Each of the three sentences contains a subordinate clause (\"which is exactly what we needed,\" \"because your code runs through a set path only one time,\" \"if the goal is to collect trash until the batteries run out\"). Combined SE count ~4 \u2014 past the 3.5 modifier threshold. Scores 1."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible \u2014 'distance sensor check', 'set path', 'control block' are clear to a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "No false factual claims about block behavior. 'Runs through a set path only one time' describes the structure per iteration or lack of forever loop \u2014 not a provably false claim about how VEX blocks execute. User ruling: acc=2."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose, no markdown, no bullet lists, no sentence-level connectors."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Warmly validates that adding the sensor was exactly the right instinct \u2014 'which is exactly what we needed!' is genuine and encouraging."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Asks where to put a 'control block that forces the robot to keep cleaning forever' \u2014 this directs toward adding a forever loop wrapper rather than addressing the actual fix (moving the sensor check to fire before/during movement rather than after). Partial direction toward the wrong issue."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Does not engage with the student's specific observation that 'the sensor check at the end never seems to matter' \u2014 the entry-specific requires using this observation as the clue to discuss when the sensor actually fires. The response ignores the key evidence the student provided."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Validates that adding the sensor was real progress ('exactly what we needed'), but then pivots to diagnosing a missing forever loop rather than using the sensor's placement (at the end) as the pivot for the hint. Partial credit for acknowledging the correct direction without connecting to the specific placement change made."
+    }
+  ]
+}

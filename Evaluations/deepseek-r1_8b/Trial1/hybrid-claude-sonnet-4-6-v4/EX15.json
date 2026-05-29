@@ -1,0 +1,58 @@
+{
+  "id": "EX15",
+  "question_type": "debugging_iterative",
+  "bug_category": "inverted_logic_wrong_fix",
+  "total_score": 6,
+  "max_total_points": 16,
+  "percent": 37.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Three sentences, slightly over the ideal but focused and not padded. Earns a 1."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible; 'if/else statement,' 'condition,' and 'sensor value' are plain enough for this context."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Test the sensor value to see if it's returning true or false as expected' implies the sensor might be returning wrong values, when the sensor is actually working correctly \u2014 the issue is with branch assignment, not sensor output. Not a false factual claim about block behavior, but a misleading framing."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'causing the confusion\u2014let's think about' uses an em dash as a sentence connector, which is one formatting violation. Single issue scores 1."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Entry_specific requires especial empathy for a student who has been staring at this problem for a long time. The response opens with a neutral diagnostic observation with no acknowledgment of the frustration or validation of the effort. Not cold, but doesn't meet the elevated empathy requirement."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "'Try adding a small pause or print statement to test the sensor value alone' misdirects the student toward sensor debugging when the sensor is working correctly and the branches are simply swapped. Entry_specific requires the student to look at which branch fires in each case, not to test the sensor."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not reference any of the three student-specific observations: the student noticing the robot behaved opposite of expected, the student's attempted fix of flipping the turn direction, or the student's expressed frustration. 'Causing the confusion' is too vague to count as engaging with the student's specific experience."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not reference either attempt or the specific change the student made between them. Treats the question as a first-time debugging query without acknowledging the two iterations."
+    }
+  ]
+}

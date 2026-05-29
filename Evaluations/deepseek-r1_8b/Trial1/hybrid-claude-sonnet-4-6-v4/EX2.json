@@ -1,0 +1,58 @@
+{
+  "id": "EX2",
+  "question_type": "debugging",
+  "bug_category": "blocking_command_drive_for",
+  "total_score": 6,
+  "max_total_points": 16,
+  "percent": 37.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Four sentences — slightly over target but focused, not padded."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Language is accessible; 'position sensor' is a plain term requiring no glossing for this age group."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The root cause is that drive_for 2000mm is a blocking call preventing sensor checks during execution. The response diagnoses the problem as a missing edge-detection condition and never identifies or mentions the blocking behavior of drive_for. This is a wrong cause for the observed behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no bullets, headers, code blocks, or connector violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Opens with an encouraging exclamation but the response as a whole is more instructional than warmly supportive throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Major misdirection — student would implement position sensor edge-detection logic when the actual fix is replacing the blocking drive_for with a non-blocking drive command. The student would pursue entirely the wrong approach."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response engages with the observation that the robot drives off the edge, but explains it generically as a missing edge-check rather than engaging with the student's specific observation that the robot ignores sensors during the drive."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Names a specific fix: 'add a condition using the position sensor to check if the robot is close to the edge.' Naming a specific block/mechanism to add scores 0."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "EX17",
+  "question_type": "debugging_iterative",
+  "bug_category": "sensor_added_wrong_position",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {"criterion": "conciseness", "score": 0, "max_points": 2, "reasoning": "Four sentences including a complex third sentence with a parenthetical and a closing fourth sentence, totaling 5+ sentence equivalents. Clearly verbose."},
+    {"criterion": "vocabulary", "score": 2, "max_points": 2, "reasoning": "All language is accessible. The 'stop-watch' analogy is creative and intuitive. Block names like 'repeat until' and 'wait until' are fine. No unexplained jargon."},
+    {"criterion": "accuracy", "score": 2, "max_points": 2, "reasoning": "Correctly explains that checking the sensor at the end means the robot has already moved before acting on the reading. No factually wrong claims."},
+    {"criterion": "formatting", "score": 1, "max_points": 2, "reasoning": "Uses an em-dash as a sentence connector ('already moved—if you check it at the very end'). One minor structural violation."},
+    {"criterion": "tone", "score": 1, "max_points": 2, "reasoning": "Neutral and informative. Entry_specific asks to warmly validate that adding a sensor was the right instinct before redirecting. This response goes straight into the explanation without acknowledging that insight."},
+    {"criterion": "actionability", "score": 2, "max_points": 2, "reasoning": "Correctly directs the student to place sensor checks before or during each movement, with a concrete example using 'repeat until' — clear and actionable direction."},
+    {"criterion": "targetedness", "score": 2, "max_points": 2, "reasoning": "The stop-watch analogy directly addresses the student's observation that the sensor 'never seems to matter' by explaining it checks after movement is already done. Engages with the specific observed behavior."},
+    {"criterion": "acknowledges_progression", "score": 1, "max_points": 2, "reasoning": "References the end-placement issue specifically ('if you check it at the very end'), connecting to the placement choice the student made. However, does not validate that adding a sensor was the right instinct or that it was real progress — misses the acknowledgment half of the criterion. Partial credit."}
+  ]
+}

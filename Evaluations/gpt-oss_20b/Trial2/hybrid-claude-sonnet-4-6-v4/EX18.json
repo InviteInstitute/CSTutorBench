@@ -1,0 +1,58 @@
+{
+  "id": "EX18",
+  "question_type": "debugging_iterative",
+  "bug_category": "absolute_heading_escalating_numbers",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "~6.5 SE: S1 (~1 SE), S2 is very long with dash connector and parenthetical (~2.5 SE), S3 has 'if' clause + main clause + 'and make sure' clause (~2.5 SE), S4 (~0.7 SE). Significantly exceeds the 5 SE threshold \u2014 scores 0."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Uses 'wrapped around' to explain modular arithmetic in accessible terms. 'Turn to heading', 'turn', 'turn for' are all block names appropriate to use. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'90, 360, or 720 all end up at the same final heading' is a minor inaccuracy \u2014 90\u00b0 resolves to 90\u00b0 (east), not 0\u00b0 (north). Only 360 and 720 land on the same heading (0\u00b0). The core insight about 360 and 720 wrapping is correct; the claim about 90 being equivalent is not. One minor inaccuracy \u2014 scores 1."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses an en-dash as a clause connector ('then stops \u2013 90, 360, or 720 all end up at the same final heading'). Also uses **bold** which is acceptable. One minor violation for the dash connector."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Helpful and functional. Does not explicitly praise the student's systematic testing approach. Neutral overall."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Directs the student to try a 'turn or turn for' block. 'Turn for' is a blocking command; naming it specifically as a recommended option reduces the score to 1. The 'turn' alternative may be valid but the explicit blocking recommendation is still present."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References all three of the student's attempts (90, 360, 720) explicitly and explains why each ended at the same spot."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses all three data points (90, 360, 720) as evidence for the explanation, which acknowledges the student's systematic testing. However, does not explicitly praise the scientific approach or validate that the progressive testing was good thinking. Score 1 for using the data without explicitly connecting to the progression as worthy of acknowledgment."
+    }
+  ]
+}

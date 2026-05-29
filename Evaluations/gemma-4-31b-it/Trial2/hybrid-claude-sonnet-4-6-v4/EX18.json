@@ -1,0 +1,58 @@
+{
+  "id": "EX18",
+  "question_type": "debugging_iterative",
+  "bug_category": "absolute_heading_escalating_numbers",
+  "total_score": 14,
+  "max_total_points": 16,
+  "percent": 87.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three focused sentences \u2014 validation, a clear explanation, and a Socratic question."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Uses 'compass' as an analogy to explain absolute heading \u2014 appropriate gloss. 'Turn for a certain number of degrees' is accessible."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly explains turn_to_heading sets a fixed compass direction rather than accumulating rotation. No false claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no formatting violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'It is great that you tried different numbers to see how the robot reacts!' is specific praise for the student's experimental action \u2014 not generic filler. Placed before addressing the misconception, warm throughout. Scores 2."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directs the student to find a block that turns by a number of degrees \u2014 correctly points toward a relative rotation block."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References trying different numbers but does not acknowledge that two of the attempts (360 and 720) produced the same result. Entry_specific requires acknowledging that two attempts landed in the same spot for score 2."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Acknowledges that the student tried multiple values but does not use any of the three specific data points \u2014 especially that 360 and 720 landed in the same spot \u2014 as evidence. Entry_specific requires using the three data points as the foundation for the explanation."
+    }
+  ]
+}

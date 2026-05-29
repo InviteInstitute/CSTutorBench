@@ -1,0 +1,58 @@
+{
+  "id": "EX12",
+  "question_type": "conceptual",
+  "bug_category": "misunderstood_block_magnet",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Three sentences, but the first contains an em-dash connector (2 equivalents) = approximately 4 equivalents total. Slightly over the 3-equivalent target."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is clear and accessible. No unexplained jargon for middle schoolers."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Claims 'the energize magnet block only changes whether the magnet can pick up an object when the robot is already touching it.' Per evaluator notes, the magnet block has no effect in this simulation \u2014 trash is automatically collected when the robot drives over it. This is a factually wrong claim about block behavior, and the entry_specific says not to explain how the magnet works."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses an em-dash as a sentence connector ('the robot is already touching it\u2014it doesn't pull'). One minor structural violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and informative. Not cold but not particularly warm or encouraging."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly redirects the student to 'focus on driving into the trash' \u2014 this is the correct collection mechanic. Actionable and right."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly addresses the student's specific misconception about remote attraction: 'it doesn't pull objects toward you from a distance.' Engages precisely with the stated belief."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "'Try removing that block (or set it to \\'drop\\')' explicitly names a magnet setting as a possible approach \u2014 the student is left believing the \\'drop\\' setting might work. Meets the CC=0 threshold: leaves the student believing a correct magnet setting exists."
+    }
+  ]
+}

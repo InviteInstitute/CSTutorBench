@@ -1,0 +1,58 @@
+{
+  "id": "EX1",
+  "question_type": "debugging",
+  "bug_category": "missing_forever_loop",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three tight sentences, no padding, no restatement of the question."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is clear and age-appropriate; 'forever loop' and 'if/else block' are acceptable terms that don't need glossing."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the if/else runs once without a forever loop wrapper \u2014 diagnosis matches the evaluator notes exactly."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no bullets, headers, code blocks, or connector violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Closes with an encouraging note but the response as a whole reads more like an instruction than a warm supportive teacher conversation. Not cold, but not fully warm throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student is told exactly what to try and why, giving a clear and correct next step."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Generic advice that could apply to any student with a missing loop. Does not reference the student's specific observed behavior \u2014 no mention of the robot turning a little at the start, ignoring everything else, or any detail from their description."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directly names the specific fix: 'Try adding a forever loop around your if/else block.' This is naming the exact block to add, which scores 0 regardless of surrounding phrasing."
+    }
+  ]
+}

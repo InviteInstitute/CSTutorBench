@@ -1,0 +1,58 @@
+{
+  "id": "EX4",
+  "question_type": "debugging",
+  "bug_category": "inverted_logic",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Five to six sentence equivalents: opening compliment, reassurance with dash-joined clause, 'Let's look' transition, a description of the code behavior, and two closing questions. Well over the three-equivalent threshold."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is clear and age-appropriate. No unexplained technical terms."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'If it does, it makes the robot spin instead of drive forward' correctly identifies the swapped behavior. All factual claims are correct."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "One dash connector: 'so don't worry \u2013 we can figure this out together.' Single violation; no lists, headers, or code blocks."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens warmly and explicitly acknowledges that 'things feeling backwards' is a common and understandable experience, which validates the student's correct instinct about a swap."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Asks 'what happens after the if block finishes running?' \u2014 this focuses on execution after the block rather than on which action fires inside each branch. Partially correct direction but students may examine the wrong aspect."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Explicitly references the student's observation that the robot spins when it detects trash instead of driving forward."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Asks 'Does it go straight, or does it keep spinning?' after the if block \u2014 prompts the student to think about code flow without naming 'swap the DO and ELSE branches.' Not fully Socratic toward the branch-swap concept, but does not name the specific fix."
+    }
+  ]
+}

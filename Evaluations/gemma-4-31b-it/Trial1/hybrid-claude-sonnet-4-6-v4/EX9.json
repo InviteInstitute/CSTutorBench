@@ -1,0 +1,58 @@
+{
+  "id": "EX9",
+  "question_type": "debugging",
+  "bug_category": "dead_reckoning_no_sensing",
+  "total_score": 14,
+  "max_total_points": 16,
+  "percent": 87.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two focused sentences: a brief empathetic acknowledgment and a Socratic question. No padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. 'Distance Sensor' is a named block/component the student is already aware of. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Makes no false claims. Correctly redirects toward the Level 2 sensor requirement without stating anything factually wrong about block behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "One formatting issue: 'Level 2 requirements—how' uses an em-dash as a sentence-level connector, which the rules identify as a dock-worthy issue. One minor violation earns a 1."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'It can be frustrating when the robot drifts!' directly validates the student's frustration at the start, making the whole response feel warm and supportive throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Redirects the student to check the Level 2 requirements and consider the Distance Sensor — a valid and correct next step. Per CLAUDE.md, redirecting to re-read the assignment is valid and earns partial credit at minimum; here the direction is clear and correct."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'When the robot drifts' references the student's experience, but does not engage with the specific observation that the first few pieces work perfectly and only later drift compounds. Entry_specific calls for referencing that specific detail."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Asks 'how could the Distance Sensor help the robot find the trash without needing exact measurements?' — mentions the Distance Sensor in the context of the Level 2 assignment requirements, not as an explicit fix instruction. Framed as a Socratic question about the assignment, this earns full credit."
+    }
+  ]
+}

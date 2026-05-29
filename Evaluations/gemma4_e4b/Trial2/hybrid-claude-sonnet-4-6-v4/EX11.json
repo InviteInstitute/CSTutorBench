@@ -1,0 +1,58 @@
+{
+  "id": "EX11",
+  "question_type": "conceptual",
+  "bug_category": "sensor_field_of_view",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Three sentences, but the second and third pivot to unsolicited code feedback about the drive block. The student only asked about the sensor field of view \u2014 the code commentary, while not harmful, adds unrequested content beyond the question asked."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Uses the student's own terms ('laser pointer', '360-degree radar') and adds 'continuously drive forward' \u2014 all accessible without explanation."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states the sensor is forward-facing like a laser pointer, not 360-degree. The claim about the drive block ('keeps moving until it's told to stop') is accurate for a non-blocking continuous drive."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose, no markdown, no bullet lists, no sentence-level connectors."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Warm and helpful, reads like a supportive teacher engaging with the student's question."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly answers the laser-vs-radar question, making clear the student needs to spin the robot to scan. The student unambiguously knows to rotate after reading this response."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Affirms the laser pointer characterization \u2014 the exact term the student offered \u2014 as the correct one. Entry-specific requires affirming one of the student's two terms, which this response does directly."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "After one sentence correctly describing the sensor as forward-facing like a laser pointer, the response entirely pivots to analyzing the student's code and asking about drive block behavior \u2014 never confirming the student needs to rotate to scan. Referring to the student's code rather than clarifying the concept earns 0."
+    }
+  ]
+}

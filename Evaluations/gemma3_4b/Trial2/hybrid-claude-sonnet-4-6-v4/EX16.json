@@ -1,0 +1,58 @@
+{
+  "id": "EX16",
+  "question_type": "debugging_iterative",
+  "bug_category": "finite_repeat_instead_of_forever",
+  "total_score": 6,
+  "max_total_points": 16,
+  "percent": 37.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Five sentence equivalents: opener, a statement about the robot getting stuck in a loop, a 'let's look' transition, a description of the loop issue, and a closing question. Over the threshold."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. No unexplained technical terms."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "'The problem might be that something inside that loop isn't finishing correctly, causing it to keep running' is factually wrong. The problem is the opposite: the repeat loop STOPS after N iterations. There is no stuck-inside-the-loop issue. This is an incorrect description of the bug's cause."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "One dash connector: 'Let's look at how your loop is set up \u2013 you're using a repeat block.' Single violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Warm and empathetic. 'That's a really good question, and it's frustrating when your code stops working!' is appropriately supportive."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "'Could you double-check that the drive forward block finishes its movement before the loop runs again?' sends the student to check whether drive_for completes \u2014 a completely wrong direction that does not address the finite-vs-infinite loop issue."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Increasing the number of repetitions doesn't solve the problem' references idea [2] weakly (no 'much higher' specificity). Idea [1] described as 'robot is getting stuck in a loop' \u2014 wrong description of student's observation (robot stops, not gets stuck). Only one idea meaningfully referenced."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "'Increasing the number of repetitions doesn't solve the problem because it's still running the same code repeatedly' does not validate that bigger=longer was the correct reasoning. Frames the approach as ineffective without validating the student's correct insight."
+    }
+  ]
+}

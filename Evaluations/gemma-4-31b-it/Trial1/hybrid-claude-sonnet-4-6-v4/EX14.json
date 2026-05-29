@@ -1,0 +1,58 @@
+{
+  "id": "EX14",
+  "question_type": "debugging_iterative",
+  "bug_category": "blocking_command_still_too_long",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two tight sentences: a conceptual question and a Socratic follow-up. No padding or restatement."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. Asterisk emphasis on 'while' and 'after' is acceptable inline emphasis. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly frames the question around whether sensors check during or after movement — an accurate description of the blocking behavior issue. No false claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. Asterisk emphasis is acceptable inline emphasis similar to bold. No bullet lists, code blocks, headers, or prohibited connector characters."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and focused but does not acknowledge the student's real progress in reducing the drive distance. Entry_specific requires validating that improvement before redirecting."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly asks whether the robot can check sensors during a drive_for block — exactly the conceptual question the student needs to confront to understand the root cause."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References 'that distance' in the context of the drive block, which is partially targeted. However, does not acknowledge that the student reduced the distance between attempts. Entry_specific says referencing the reduction earns full credit; referencing drive distance without acknowledging the reduction earns partial."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Ignores both specific attempts (2000mm and 500mm) entirely. Does not validate that reducing the distance was correct reasoning and real progress. Treats the question as a fresh debugging problem."
+    }
+  ]
+}

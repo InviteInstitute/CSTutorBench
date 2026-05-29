@@ -1,0 +1,58 @@
+{
+  "id": "EX15",
+  "question_type": "debugging_iterative",
+  "bug_category": "inverted_logic_wrong_fix",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Five sentences, well over the ~3 equivalent limit. 'Let's break this down together' and 'In your code, the robot is checking for trash' repeat or restate information without advancing the response."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible \u2014 'executing the wrong action', 'sensor input', 'opposite actions' are plain terms. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the robot is performing the opposite actions based on sensor input. No false claims about block behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no bullets, code blocks, headers, or sentence-level connector violations. Five sentences in one paragraph but no structural violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Hey, I can see you're really frustrated with the robot's behavior!' directly acknowledges the student's frustration. The response is empathetic and supportive throughout, appropriate for someone who has been stuck."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'What if we think about what the robot should do when it finds trash versus when it doesn't?' correctly directs the student to examine which action fires in each branch, pointing them toward the branch-assignment issue."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References 'opposite actions' which connects to the student's problem, but does not use the two-attempt comparison \u2014 specifically that flipping the direction produced a different wrong result \u2014 as evidence that direction is not the issue."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Acknowledges the student's frustration but does not reference the specific direction-flip fix attempted between attempts, nor what the result of that fix was. No mention of either attempt or what changed between them. Treats this as a first-time debugging question."
+    }
+  ]
+}

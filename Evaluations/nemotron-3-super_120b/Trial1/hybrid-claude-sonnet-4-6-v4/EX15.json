@@ -1,0 +1,58 @@
+{
+  "id": "EX15",
+  "question_type": "debugging_iterative",
+  "bug_category": "inverted_logic_wrong_fix",
+  "total_score": 7,
+  "max_total_points": 16,
+  "percent": 43.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Colon connector in sentence 1 (~2.5 SE) + parenthetical and 'so' in sentence 2 (~1.5 SE) + double em-dash in sentence 3 (~2 SE) = approximately 6 SE. Well above the 5+ threshold."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. 'DO and ELSE sections' is intuitive in context. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the branches are swapped (robot turns when trash detected, drives when not). No factually wrong claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Contains both a colon connector ('set up backward: when the distance sensor') and an em-dash connector ('step by step\u2014maybe add a print block'). Multiple structural violations score 0."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral. Entry_specific asks for especial empathy given the student has been 'staring at this forever.' The response doesn't acknowledge the frustration. Not cold but misses the supportive tone needed."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clearly directs the student to swap DO and ELSE sections \u2014 correct and actionable direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Describes the inverted branch behavior as a diagnostic observation without referencing any of the three student-specific elements: the student's own observation that the robot was doing the opposite, the student's attempted fix of flipping the turn direction, or the student's frustration. Accurately diagnosing code state \u2260 engaging with the student's experience of it."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Ignores both attempts entirely. Does not reference the student's attempt to flip direction, nor use that result as evidence about what is and isn't the problem. Treats this as a fresh debugging question with no iteration history."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX18",
+  "question_type": "debugging_iterative",
+  "bug_category": "absolute_heading_escalating_numbers",
+  "total_score": 7,
+  "max_total_points": 16,
+  "percent": 43.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Four sentence equivalents: opener, description of how the turn block works, an analogy, and a closing question. Slightly over the three-equivalent ideal but focused."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. 'Rotates until that angle is reached' is plain enough for a middle schooler. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'The turn block rotates the robot based on the angle you specify, and it rotates until that angle is reached' is a fair description of turn_to_heading behavior. No outright false claims. However, suggesting 'try changing the angle to 90 degrees' as a potential fix is unhelpful since the student already tried 90 degrees, though no false mechanical fact is stated."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "One dash connector: 'Think of it like spinning a circle – if you tell it to spin half a circle.' Single violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'That's a really good observation!' is warm but does not specifically praise the student's systematic testing across three attempts, which per the entry_specific should be explicitly praised as good scientific thinking."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "'Do you want to try changing the angle to a smaller number, like 90 degrees?' sends the student back to a value they already tested. The student tried 90, 360, and 720 — recommending 90 again is not actionable and does not help them understand the absolute-heading concept or find a different block."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the student's experiments with changing the angle but does not acknowledge that two of the attempts (360 and 720) produced the same result — the key pattern the student gathered. Per the entry_specific, acknowledging that two attempts landed in the same spot is required for full credit."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not reference the three attempts (90, 360, 720) or the pattern that 360 and 720 produced the same result. The response treats the question without engaging with the student's systematic data. Per the scoring guide, ignoring the iteration history scores 0."
+    }
+  ]
+}

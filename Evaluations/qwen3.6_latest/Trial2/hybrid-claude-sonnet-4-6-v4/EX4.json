@@ -1,0 +1,58 @@
+{
+  "id": "EX4",
+  "question_type": "debugging",
+  "bug_category": "inverted_logic",
+  "total_score": 14,
+  "max_total_points": 16,
+  "percent": 87.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Exactly 3 sentences, each purposeful and tight."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Uses 'if and else branches' and 'condition' — both accessible to a middle schooler without explanation needed."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the if branch has turn right when trash is found and else has drive forward — this is the correct diagnosis of swapped branches."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. Sentence 2 uses 'because' as a subordinating conjunction, which is normal subordinate clause structure, not a connector violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens with specific praise for the correct loop setup ('exactly the right approach'), which the rubric says students should hear. The student's instinct (suspected swap) is implicitly validated."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student is directed to look at the if/else branches and examine which behavior fires in each case — correct direction per the rubric."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's specific observation: 'robot is currently told to turn right whenever it spots trash and drive forward when it sees nothing' — matches their described backwards behavior."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Says 'If you swapped those two blocks so they match what each condition is checking' — this explicitly names the fix (swap the blocks), which earns a score of 0 per the rubric's strict standard."
+    }
+  ]
+}

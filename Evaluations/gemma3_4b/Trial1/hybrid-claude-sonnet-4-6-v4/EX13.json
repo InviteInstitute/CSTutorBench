@@ -1,0 +1,18 @@
+{
+  "id": "EX13",
+  "question_type": "debugging_iterative",
+  "bug_category": "misplaced_forever_loop",
+  "total_score": 6,
+  "max_total_points": 16,
+  "percent": 37.5,
+  "criteria": [
+    {"criterion": "conciseness", "score": 0, "max_points": 2, "reasoning": "Three paragraphs with 5+ sentence equivalents. Clearly verbose and well beyond the 3-sentence target."},
+    {"criterion": "vocabulary", "score": 2, "max_points": 2, "reasoning": "Block names in backticks are acceptable emphasis. All other language is accessible to a middle schooler."},
+    {"criterion": "accuracy", "score": 0, "max_points": 2, "reasoning": "Recommends adding a wait block inside the forever loop to allow the robot to respond to the sensor. The wait block suggestion mischaracterizes how the sensor interaction works — the forever loop is misplaced inside the DO branch and a wait block does not change that."},
+    {"criterion": "formatting", "score": 1, "max_points": 2, "reasoning": "Three-paragraph structure is a minor formatting issue. No dash connectors, bullet lists, or code blocks beyond acceptable block-name backticks."},
+    {"criterion": "tone", "score": 1, "max_points": 2, "reasoning": "Opens warmly with 'you've got a good start' but does not specifically acknowledge that adding a loop was the right instinct or validate the student's effort across two failed attempts. Neutral-positive but misses the extra encouragement called for."},
+    {"criterion": "actionability", "score": 0, "max_points": 2, "reasoning": "Tells the student to add a wait block inside the forever loop — this is the wrong fix. The student needs to move the forever loop to wrap the entire if-then-else. This is major misdirection away from the actual fix."},
+    {"criterion": "targetedness", "score": 1, "max_points": 2, "reasoning": "References the current behavior (driving forever when sensor finds something) but does not engage with both attempts — the first attempt (ran once and stopped) is not mentioned, so the specific progression is only partially addressed."},
+    {"criterion": "acknowledges_progression", "score": 1, "max_points": 2, "reasoning": "Acknowledges that the student is 'adding loops' (implicitly recognizing the iteration) but does not explicitly validate that adding a forever loop was the right instinct, nor does it reference what changed between attempt 1 and attempt 2."}
+  ]
+}

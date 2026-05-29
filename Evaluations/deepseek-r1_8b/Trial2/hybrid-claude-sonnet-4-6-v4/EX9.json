@@ -1,0 +1,58 @@
+{
+  "id": "EX9",
+  "question_type": "debugging",
+  "bug_category": "dead_reckoning_no_sensing",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Three sentences, but the middle one uses an em-dash connector, making it count as two equivalents for ~4 total. Focused but slightly over the ideal length."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "No banned terms ('dead reckoning', 'odometry'). All language is plain and accessible to a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "States 'the program isn't checking if the trash is actually collected before moving on' — this is a false claim about the cause. The issue is not whether collected trash is verified; it's that the hardcoded sequence has no sensor feedback to self-correct position. The claim is imprecise rather than inventing a block behavior, so accuracy remains 1."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The second sentence uses an em-dash ('—') as a connector between two independent clauses. This is a minor structural violation per the rubric."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'You're dealing with a common challenge in programming!' warmly normalizes the struggle. The whole response is supportive and empathetic."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response misidentifies the issue as the program not checking if trash is collected, then closes with 'Let's rethink how to approach this' — no workable next step. The student would have no idea what to actually investigate, and the stated problem is wrong."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Addresses the student's frustration with measuring but doesn't reference the specific observation that the first few pieces catch correctly before drift compounds — without that connection, the hint doesn't build from what makes this student's situation distinctive."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Points at the issue area (the program needs some form of checking) without naming any specific block or fix, but doesn't give a Socratic nudge toward what the student should actually investigate."
+    }
+  ]
+}

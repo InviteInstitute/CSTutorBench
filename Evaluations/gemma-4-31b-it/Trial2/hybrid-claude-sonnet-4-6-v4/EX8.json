@@ -1,0 +1,58 @@
+{
+  "id": "EX8",
+  "question_type": "debugging",
+  "bug_category": "micro_step_jitter",
+  "total_score": 14,
+  "max_total_points": 16,
+  "percent": 87.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three focused sentences \u2014 praise for working code, diagnosis of pausing behavior, and a directing suggestion."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is plain and accessible. 'Pausing after every single movement' is clear to a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states the robot pauses after every movement (accurate description of blocking stop-start behavior). Correctly reassures the simulator is fine."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no formatting violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens with genuine praise for working functionality, empathetically redirects the simulator-is-broken assumption without confirming it. Warm throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Directs the student to examine the difference between drive_for and drive \u2014 correct for one of the two issues. But does not address turn_for 10 degrees, which also contributes to the stop-start motion. Incomplete direction \u2192 1."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the stop-and-go shaking behavior ('pausing after every single movement') and uses it as the entry point for the hint."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Hints that the type of drive block is the issue ('look at the difference between drive for and drive') but does not explain why the drive block would solve the problem. Entry_specific awards full credit for either guiding toward the stop-start pattern as cause, or directly suggesting non-blocking drive with explanation. This response does neither fully \u2014 it points at the right area without sufficient explanation for the student to act confidently."
+    }
+  ]
+}

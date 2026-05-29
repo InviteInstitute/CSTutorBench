@@ -1,0 +1,58 @@
+{
+  "id": "EX10",
+  "question_type": "optimization",
+  "bug_category": "optimization_sensor_driven",
+  "total_score": 6,
+  "max_total_points": 16,
+  "percent": 37.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "About 4 sentence equivalents: (1) great job, (2) raise drive speed with set drive velocity block, (3) try turning less sharply, (4) closing question. Slightly over 3 but focused."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Accessible language: 'drive velocity', 'when started', 'turn for'. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response suggests raising the drive speed with a 'set drive velocity' block. The evaluator notes state the robot moves at maximum speed by default, making speed increases unavailable. This is a factually wrong claim about what is possible in the simulation."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses an em-dash as a clause connector ('raise the drive speed\u2014add a set drive velocity block'). Otherwise clean prose."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Great job beating Level 3!' opens with genuine acknowledgment of the student's achievement, matching the entry_specific expectation."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The entire response directs the student toward improvements that don't exist. The robot is already optimal \u2014 there are no valid changes to make. The student is sent looking for a speed block that will not help."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Acknowledges the Level 3 achievement but immediately pivots to speed and turn-angle suggestions with no mention of the sensor-driven approach, distance sensor, or what the student is doing correctly in their current code. Component 1 fails."
+    },
+    {
+      "criterion": "builds_on_success",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Suggests specific improvements (raising speed, different turn blocks) that are not valid \u2014 the robot runs at maximum speed by default and the solution is already optimal. Fails to validate the student's solution as the best possible approach."
+    }
+  ]
+}

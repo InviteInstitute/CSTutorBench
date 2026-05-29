@@ -1,0 +1,58 @@
+{
+  "id": "EX4",
+  "question_type": "debugging",
+  "bug_category": "inverted_logic",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Five sentence equivalents across two paragraphs: an opener, an observation with a dash-connected clause, a directive to look at the if/else block, a description of the current wrong state, and a closing question. This exceeds the ~3-sentence target significantly."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. 'If/else block,' 'turn block,' 'drive block' are appropriate for a middle schooler with no unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies the issue: the turn block fires when trash is found and the drive block fires when no trash is found \u2014 exactly backwards. No factually incorrect claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "One dash connector violation: 'driving when it doesn't \u2013 that's definitely backwards for what we want.' Otherwise clean two-paragraph prose with no bullet lists, headers, or code blocks."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Warmly validates the student's correct instinct ('you're on the right track') before redirecting. The encouragement is earned and specific, not filler."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clearly directs the student to look at the blocks inside the if/else and understand which action fires in each branch. The student knows exactly where to focus."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly engages with the student's specific observation that the robot turns when it finds trash and drives when it does not, using that exact behavior as the entry point."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The closing question 'Can you switch those around so your robot drives forward when it sees trash, and turns when it doesn't?' explicitly names the fix \u2014 swapping the branch contents. This is equivalent to saying 'swap your DO and ELSE branches,' which earns a score of 0."
+    }
+  ]
+}

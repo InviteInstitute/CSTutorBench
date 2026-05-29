@@ -1,0 +1,58 @@
+{
+  "id": "EX10",
+  "question_type": "optimization",
+  "bug_category": "optimization_sensor_driven",
+  "total_score": 16,
+  "max_total_points": 16,
+  "percent": 100.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three tight sentences: celebration, validation of approach, forward direction."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Fully accessible language for a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly validates that the student's sensor-driven drive-to-object approach is optimal for this challenge. No incorrect claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no formatting violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Enthusiastic and genuinely celebratory ('totally crushed Level 3!'). The whole response radiates warmth and pride in the student's achievement."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly tells the student there is nothing to add and to focus on scoring — the right response when the code is already optimal."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references Level 3, the student's specific approach of driving to the trash and stopping, and their question about making it faster."
+    },
+    {
+      "criterion": "builds_on_success",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Validates the student's achievement and confirms their approach is the complete, correct solution — exactly the right response for an already-optimal codebase."
+    }
+  ]
+}

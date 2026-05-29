@@ -1,0 +1,58 @@
+{
+  "id": "EX1",
+  "question_type": "debugging",
+  "bug_category": "missing_forever_loop",
+  "total_score": 6,
+  "max_total_points": 16,
+  "percent": 37.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Five sentence equivalents: diagnosis sentence, wrap-in-loop directive, complex 'also remember' sentence with a semicolon clause (counts as 2 equivalents), and closing encouragement. Exceeds the 5+ threshold."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. 're-evaluate' is clear enough in context ('check again while moving'). No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Correctly states that the drive block keeps moving forward continuously \u2014 that part is accurate. However, the response then implies this means the sensor cannot be re-evaluated without switching blocks, which is wrong (drive is non-blocking). The incorrect implication is not stated as an explicit fact about drive's function, so this is a minor inaccuracy rather than an outright false claim."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Two violations: 3-paragraph structure split by line breaks, and a semicolon clause connector ('the drive block makes the robot keep moving forward continuously; if you want it to re-evaluate'). Having both drops the score to 0."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Ends with an encouraging 'Give that a try!' but the overall response reads more like instructions than a supportive teacher. Neutral-to-warm but not consistently warm throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Correctly directs student toward a forever loop (the right fix). However, the additional suggestion to 'drive for a short distance or stop and check again' is a mild side-track that could confuse the student about what the core fix is. Correct main direction with minor misdirection."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Decision-making code' barely references the student's if/else, which is literally their entire program. 'Keep re-checking the sensor over and over' references their concern but none of this meaningfully builds guidance from the student's specific observation."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directly names the fix: 'Try wrapping the if/else inside a Forever loop (or a Repeat Until).' This explicitly tells the student what block to add, scoring 0 regardless of surrounding phrasing."
+    }
+  ]
+}

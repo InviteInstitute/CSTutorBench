@@ -1,0 +1,58 @@
+{
+  "id": "EX17",
+  "question_type": "debugging_iterative",
+  "bug_category": "sensor_added_wrong_position",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "S1 (\"making great progress, but thinking about how the robot operates over time\") is compound with \"but\" (~1.5 SE). S2 opens with a \"since\" subordinate clause (~1.5 SE). S3 (~1 SE). Total ~4 SE \u2014 past the 3.5 quality modifier threshold. Scores 1."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is clear and accessible. 'Continuously' and 'code structure' are understandable without explanation."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the sensor needs to check continuously rather than once at the end. No false claims about block behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. No bullets, headers, code blocks, or connector violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Making great progress' is vague warmth. Entry_specific calls for warmly validating that adding a sensor was the right instinct specifically \u2014 this response doesn't single that out."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "\"What kind of code structure lets the robot continuously check for and react to objects instead of following a fixed path?\" explicitly frames sensor-driven behavior as the alternative to a fixed path \u2014 directly guides the student toward understanding that the sensor can replace hardcoded navigation. Scores 2."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Does not reference the student's specific observation that the sensor check 'never seems to matter' \u2014 which is the key clue to when it actually fires. Addresses continuous operation generically."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "No acknowledgment that the sensor was added or that adding one was the right diagnosis. 'Making great progress' is generic effort praise with no specific reference to the sensor addition or the progression from Attempt1 to Attempt2. AP=0."
+    }
+  ]
+}

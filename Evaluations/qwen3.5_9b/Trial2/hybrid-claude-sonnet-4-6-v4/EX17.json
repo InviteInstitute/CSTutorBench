@@ -1,0 +1,58 @@
+{
+  "id": "EX17",
+  "question_type": "debugging_iterative",
+  "bug_category": "sensor_added_wrong_position",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "S1 has a \"which\" relative clause (~1.3 SE). S2 chains \"after\" and \"so\" subordinates (~1.5 SE). S3 opens with \"since\" and closes with \"until\" (~1.5 SE). Total ~4.3 SE \u2014 past the 3.5 modifier threshold. Scores 1."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Fully accessible language throughout."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the sensor check only runs once after the robot finishes driving. No incorrect factual claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no formatting violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'A great step from your first attempt' genuinely validates the sensor addition. Warm and encouraging."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Suggests the sensor check needs to run more often ('over and over') but doesn't address the key placement issue \u2014 the sensor check fires only after all fixed-distance moves, not interleaved with them. A student following this guidance might add a forever loop without realizing the check needs to happen before/during the movement, not after."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'That check only runs once after your robot finishes driving' references [2] clearly. [1] \u2014 the robot still drifting or missing pieces \u2014 is only implied by 'to find more trash,' which is not an explicit reference to the drifting/missing symptom. One element clearly referenced = tgt=1."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Explicitly references the specific change (adding a sensor to check for trash) and uses the Attempt 2 behavior (check only runs once after driving) as evidence to frame the guidance."
+    }
+  ]
+}

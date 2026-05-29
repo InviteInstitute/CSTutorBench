@@ -1,0 +1,58 @@
+{
+  "id": "EX8",
+  "question_type": "debugging",
+  "bug_category": "micro_step_jitter",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Three paragraphs with approximately 5 sentence equivalents. Default to 0."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is clear and age-appropriate. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The claim that the robot is 'not giving itself enough time' because it is 'constantly checking... and then moving a little bit' is technically accurate \u2014 blocking calls (drive_for and turn_for) hold the loop and determine check frequency. No explicit false claim about any block's behavior is made. The wrong direction is an actionability issue, not an accuracy issue \u2192 2."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Clean prose with no bullets or headers. Three paragraphs is one structural violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens warmly with 'You're doing a great job getting the robot to find and pick up the trash!' and acknowledges the strange-looking behavior empathetically without confirming it is a simulator glitch."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Suggests having the robot drive forward until it finds something rather than stopping to check. This is partially in the right direction but based on a wrong diagnosis about the loop being the problem. The student is given some direction but it is grounded in a misdirected explanation."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's specific description of shaking and slow movement, using it as the entry point for the response."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response first explains why the current behavior happens (loop frequency affected by how the robot moves), then asks 'What happens if you try using a different approach where the robot keeps driving forward until it finds something?' \u2014 this Socratic question directly guides the student toward using continuous forward motion (drive) and implicitly points toward the 'drive for distance to object' concept. Gives the explanation AND socratically leads the student to the non-blocking fix \u2192 2."
+    }
+  ]
+}

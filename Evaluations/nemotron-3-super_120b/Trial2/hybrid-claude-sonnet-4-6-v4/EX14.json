@@ -1,0 +1,58 @@
+{
+  "id": "EX14",
+  "question_type": "debugging_iterative",
+  "bug_category": "blocking_command_still_too_long",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Three sentences but sentence 2 is complex with 'when' and 'so' clauses making it roughly 2 SE. Total is around 4 SE — slightly over target."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Drive for block,' 'distance sensor,' 'forever loop' — all clear and accessible."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states that drive for blocks sensor checking for the entire move, regardless of distance. No false claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. 'So' used as a conjunction — not a dash/semicolon/colon connector. No formatting violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Which is a good start' is mildly encouraging but doesn't explicitly validate that reducing the distance was correct reasoning and real progress — the key emotional beat this student needed."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'What if you made the robot drive a tiny bit at a time, or kept it driving continuously' — correctly points toward the root issue that distance isn't the fix, checking must happen continuously."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the 500mm move (attempt2's value) but doesn't acknowledge the student reduced from 2000mm — only describes the current state, not the student's progression."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response only describes the current code (500mm); it doesn't acknowledge that the student tried 2000mm first, reduced to 500mm, or validate that reducing the distance was correct reasoning. The iteration history is ignored entirely."
+    }
+  ]
+}

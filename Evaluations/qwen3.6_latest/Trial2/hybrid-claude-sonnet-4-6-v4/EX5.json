@@ -1,0 +1,58 @@
+{
+  "id": "EX5",
+  "question_type": "debugging",
+  "bug_category": "sequential_blocking_conflict",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Exactly 3 sentences, each purposeful."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Uses 'side-by-side', 'single path', 'step by step' — fully accessible to a middle schooler with no unexplained technical terms."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "States 'each block finishes before the next one begins' — this implies the drive block is blocking, but drive (pg_drivetrain_drive) is non-blocking. The correct diagnosis is that drive and turn execute in rapid succession because drive is non-blocking, not because drive finishes and then turn runs. This is a factually incorrect claim about block behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. No markdown, bullets, headers, or sentence-level connector violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens with warm acknowledgment of the student's effort to create a curve and their loop setup. Encouraging throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Directs student to think about sequential execution, which is a partially useful direction. The misdirection (implying drive is blocking) sends the student slightly off course about the mechanism, but thinking about what happens between drive and turn commands is still somewhat productive. Minor misdirection rather than major."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's setup (forever loop and combining movement blocks to create a curve) and engages with the vibration problem they described."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Asks 'how do you think that affects the drive command you just sent?' — genuinely Socratic, does not name any specific fix or block change."
+    }
+  ]
+}

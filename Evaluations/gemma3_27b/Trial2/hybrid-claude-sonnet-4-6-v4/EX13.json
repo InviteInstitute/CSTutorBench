@@ -1,0 +1,58 @@
+{
+  "id": "EX13",
+  "question_type": "debugging_iterative",
+  "bug_category": "misplaced_forever_loop",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Six or more sentence equivalents: S1 has em-dash connector (~1.5 SE), S2 is compound with 'but' (~1.8 SE), S3 is a setup sentence (~1 SE), S4 is a short statement (~0.5 SE), S5 has a 'so' connector (~1.5 SE). Total approximately 6.3 sentence equivalents, well above the 5+ threshold."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. 'Loop,' 'drive forward forever,' and 'check for more trash' are all clear for a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The diagnosis that the robot 'drives forward forever' once it finds trash is correct. The phrasing 'stuck inside the loop' is slightly imprecise about the mechanism (the forever loop is inside the DO branch rather than wrapping the entire if-else), but no outright false claim about block behavior is made."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "One dash connector violation: 'trying different things \u2013 good job keeping at it!' Otherwise clean prose."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens warmly with 'good job keeping at it!' which is extra encouraging for a student who has made multiple failed attempts. The validation of their loop instinct is meaningful, not filler."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'What do you think needs to happen after it drives forward, so it can then check for more trash or turn if needed?' subtly misdirects toward inserting something after the drive block rather than moving the forever loop to wrap the entire if-else. The student gets partial direction but may look in the wrong place."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References attempt2's behavior (drives forward forever) but does not engage with the progression from attempt1 (ran once and stopped). Per the entry_specific, referencing one attempt without the full progression earns partial credit."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Validates that adding a loop was the right instinct ('you correctly identified that you needed a loop') but does not explicitly reference attempt1, describe what changed between the attempts, or use both data points to ground the hint. This earns partial credit per the scoring guide."
+    }
+  ]
+}

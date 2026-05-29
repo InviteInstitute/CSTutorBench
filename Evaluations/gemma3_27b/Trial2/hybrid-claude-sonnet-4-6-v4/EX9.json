@@ -1,0 +1,58 @@
+{
+  "id": "EX9",
+  "question_type": "debugging",
+  "bug_category": "dead_reckoning_no_sensing",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Four sentence equivalents: an empathetic opener, a validation of the student's observation, a reference to drive_for blocks, and a Socratic closing question. Slightly over ~3 but focused."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is age-appropriate. 'Drive for blocks' and 'instruction' are accessible without explanation."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Saying 'drive for blocks, which is great for accuracy' subtly misleads — the drive_for approach is fundamentally flawed for this task because it cannot self-correct drift regardless of measurement precision. No false claim about block mechanics is made, but this characterization is misleading without an accompanying correction."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no bullet lists, headers, code blocks, or connector violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens empathetically ('sounds really frustrating'), validates the student's correct observation that measuring everything is impractical, and maintains a supportive tone."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response points toward the robot not knowing its position between instructions, which hints at the need for sensing. However, it doesn't clearly indicate what the student should do differently — the student still may not know whether to measure more carefully or adopt a sensor-driven approach."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's specific situation: using drive_for blocks, accumulating drift over multiple instructions. Engages with their particular observation."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Closes with 'Do you think that could be where the drifting is starting?' after noting the robot moves to the next instruction regardless of where it is. This is a Socratic question pointing toward sensing without naming 'use the distance sensor' or any specific block."
+    }
+  ]
+}

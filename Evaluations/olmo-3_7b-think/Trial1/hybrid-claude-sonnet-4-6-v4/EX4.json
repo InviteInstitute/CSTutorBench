@@ -1,0 +1,58 @@
+{
+  "id": "EX4",
+  "question_type": "debugging",
+  "bug_category": "inverted_logic",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Intro sentence + bullet with code snippet + two additional sentences = more than 5 sentence equivalents. Verbosity exceeds the 3-sentence target."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. 'Drive forward', 'turn right', 'branch', and 'heading' are used clearly in context. No unexplained technical jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the Then clause contains a turn right (when trash is detected) and the Else clause drives forward — exactly the swap that is the root cause. No false claims about block behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Contains a bullet list item and an inline code block (`pg_drivetrain_drive`). Bullet lists are explicitly prohibited for conversational replies."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral, instructional tone. The student explicitly stated they suspected a swap — a good response would validate that instinct — but this response ignores it. Not discouraging but not warmly supportive."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clearly directs the student to replace the turn right block in the Then clause with drive forward. Student knows exactly where to look and what to change."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's specific observation — spinning when trash is detected, driving when no trash — and diagnoses that the branches are swapped."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Explicitly names the specific fix: 'Try replacing the turn right block in the Then clause with a drive forward block.' This names the exact block to remove and replace, scoring 0."
+    }
+  ]
+}

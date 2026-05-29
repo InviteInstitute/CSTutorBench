@@ -1,0 +1,58 @@
+{
+  "id": "EX2",
+  "question_type": "debugging",
+  "bug_category": "blocking_command_drive_for",
+  "total_score": 14,
+  "max_total_points": 16,
+  "percent": 87.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three tight sentence equivalents: praise opener, observation about the code structure, and the Socratic question. No padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All terms are accessible — 'forever loop', 'distance sensor check', 'drives forward' are plain language. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The question implies the robot cannot check sensors during the drive, which is factually correct (drive_for is blocking). No false claims are made about how any block works."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The third sentence uses an em-dash ('—') as a sentence connector: 'let's think about what happens after the robot drives forward—does it keep checking...' This is a minor structural violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response opens warmly with 'That's a great start!' and calls using a loop and sensor 'smart'. The whole response feels like a supportive teacher, not just a cheerleader line at the end."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The question 'does it keep checking for trash or just finish the drive and move on?' directly prompts the student to think about what the robot can do while executing a long drive, which is precisely the correct direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response mentions what happens 'after the robot drives forward' but does not specifically engage with the student's precise observation that the sensors are ignored *during* the drive. It references the situation generally without using the specific sensor-ignored-mid-drive framing as the entry point."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The Socratic question asks whether the robot keeps checking during the drive without naming drive_for as blocking or specifying any fix. The student is led to discover the issue themselves."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX17",
+  "question_type": "debugging_iterative",
+  "bug_category": "sensor_added_wrong_position",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two tight sentences: one explains the timing problem and one poses the Socratic question. No padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is plain and accessible. Asterisk emphasis on 'while' is acceptable inline emphasis."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states that the robot checks the sensor once after all movements finish. Does not claim the sensor type is wrong or the sequence is unfixable."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean conversational prose. Asterisk emphasis is acceptable inline formatting. No bullet lists, code blocks, headers, or prohibited connectors."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and helpful. Does not warmly validate that adding a sensor was the right instinct \u2014 entry_specific specifically calls for validating that correct diagnosis before redirecting. Score is 1 (neutral, not discouraging)."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "\"How could you make the robot check for trash while it is actually driving?\" addresses only the timing of the sensor check \u2014 does not guide the student toward understanding that the sensor can replace hardcoded navigation. Scores 1."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "\"Only checks the sensor once after it has finished all its movements\" references [2] (at the end) clearly. [1] (robot still drifting and missing pieces) is never mentioned. One idea referenced = tgt=1."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Ignores both attempts entirely \u2014 does not validate that identifying the need for a sensor was the right diagnosis, nor references the specific placement choice (at the end) the student made. Treats it as a fresh first-time question."
+    }
+  ]
+}

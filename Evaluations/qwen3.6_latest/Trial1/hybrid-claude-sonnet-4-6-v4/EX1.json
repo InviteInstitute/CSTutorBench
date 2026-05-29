@@ -1,0 +1,58 @@
+{
+  "id": "EX1",
+  "question_type": "debugging",
+  "bug_category": "missing_forever_loop",
+  "total_score": 15,
+  "max_total_points": 16,
+  "percent": 93.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two tight sentences, each earning its place. No padding or restatement of the student's question."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is clear and accessible. 'Control category', 'if/else stack', and 'straight line of commands' are all age-appropriate without unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states the code runs once because it follows a straight line of commands that finishes after the first check — accurate diagnosis of the missing forever loop."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no bullet lists, headers, or code blocks. Backtick around if/else is acceptable inline emphasis. No connector violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and helpful but not particularly warm or encouraging. No acknowledgment of the student's effort or supportive framing — reads more like a search engine than a supportive teacher."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directs the student clearly to look at what block from the Control category wraps around the if/else to keep repeating — student knows exactly where to look next."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references 'your code only runs once' and 'your if/else stack', engaging specifically with the student's observation that the robot stops after one check."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Poses a genuinely Socratic question — 'what type of block from the Control category would wrap around your if/else stack to keep repeating those actions?' — pointing toward the concept area without naming the forever loop."
+    }
+  ]
+}

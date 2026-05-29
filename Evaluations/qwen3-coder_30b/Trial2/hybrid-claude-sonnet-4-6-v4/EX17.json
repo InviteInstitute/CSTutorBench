@@ -1,0 +1,58 @@
+{
+  "id": "EX17",
+  "question_type": "debugging_iterative",
+  "bug_category": "sensor_added_wrong_position",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Four paragraphs with approximately 6 sentence equivalents. Default to 0."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible and age-appropriate. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the sensor check runs only after the entire sequence completes \u2014 by then the robot has already drifted. All claims are factually correct."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Uses a dash as a clause connector: 'Think about it like this - if you're walking through a room...' Combined with a 4-paragraph structure, there are multiple formatting violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Warmly validates that adding a sensor was the right instinct: 'You're on the right track by adding the sensor check.' Supportive and encouraging throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "\"Put your sensor check right after each drive movement so it can react immediately when trash is found\" repositions the sensor check within the existing hardcoded sequence \u2014 does not guide the student toward using the sensor to replace fixed-distance navigation. Scores 1."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's observation that the sensor check at the end 'never seems to matter' and uses it as evidence about timing."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Acknowledges that adding the sensor was the right instinct, but does not explicitly compare the two attempts or ground the hint in both data points (no sensing vs. sensor added at end). Acknowledges progress without fully leveraging the iteration history."
+    }
+  ]
+}

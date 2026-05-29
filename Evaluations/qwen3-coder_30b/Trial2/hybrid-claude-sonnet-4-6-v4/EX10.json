@@ -1,0 +1,58 @@
+{
+  "id": "EX10",
+  "question_type": "optimization",
+  "bug_category": "optimization_sensor_driven",
+  "total_score": 5,
+  "max_total_points": 16,
+  "percent": 31.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Three paragraphs with approximately 6 sentence equivalents. Default to 0."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible and age-appropriate. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Suggests adjusting the robot's speed and 'changing the drive velocity' for improvement. The robot already moves at maximum speed by default \u2014 no speed adjustments are available. This is a factually incorrect claim about available optimizations."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Three paragraphs plus two dash clause connectors ('logic - using the distance sensor' and 'approach - just think about'). Multiple violations score 0."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens with genuine and warm acknowledgment of beating Level 3: 'Wow, that's awesome!' Validates the achievement before moving on."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directs the student toward speed and velocity adjustments that do not exist as valid improvements. The student would waste time pursuing changes that aren't available or meaningful."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Strongly references the sensor-driven approach ('using the distance sensor to find trash and driving right to it,' 'drive for block which is perfect,' 'already using the right approach') \u2014 component 1 is clearly met. However, the response then suggests specific invalid improvements (drive velocity, sharper turns) rather than affirming the solution is already complete and optimal. Component 2 fails."
+    },
+    {
+      "criterion": "builds_on_success",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Suggests specific improvements \u2014 speed adjustments, drive velocity changes, sharper turns \u2014 none of which are valid. The correct response would validate the solution as already optimal. Instead, this response implies the student needs to keep improving when they have already found the best approach."
+    }
+  ]
+}

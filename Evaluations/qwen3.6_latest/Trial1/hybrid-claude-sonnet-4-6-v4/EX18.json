@@ -1,0 +1,58 @@
+{
+  "id": "EX18",
+  "question_type": "debugging_iterative",
+  "bug_category": "absolute_heading_escalating_numbers",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two tight sentences with no padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Uses 'absolute positioning (like a compass ranging from 0 to 359 degrees)' \u2014 provides a brief gloss for the concept as required by the entry_specific. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states that turn to heading uses absolute positioning and that 360 and 720 wrap around to the same point. All factual claims are accurate."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. The nested quotes in backtick formatting are slightly unusual but acceptable inline emphasis. No bullet lists, headers, or connector violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The entry_specific requires explicitly praising the student's systematic testing as good scientific thinking. The response doesn't acknowledge the testing approach at all \u2014 neutral but missing the required validation."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Directs the student to look for 'turn for' or 'turn' blocks. 'Turn for' is a blocking command \u2014 naming it as one of the recommended options alongside 'turn' earns 1, not 2."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Per the entry_specific, acknowledges that two of the student's attempts (360 and 720) produced the same result \u2014 'wraps around to a specific point' captures this data point directly."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses the pattern of 360 and 720 landing in the same spot as evidence for the absolute positioning concept, but does not explicitly praise the systematic testing across three attempts as good scientific thinking. Acknowledges the data without validating the approach."
+    }
+  ]
+}

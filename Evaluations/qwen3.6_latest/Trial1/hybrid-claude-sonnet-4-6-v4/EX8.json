@@ -1,0 +1,58 @@
+{
+  "id": "EX8",
+  "question_type": "debugging",
+  "bug_category": "micro_step_jitter",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three tight sentences including an opening exclamation, each earning its place."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is clear and accessible. 'Continuous movement block' is age-appropriate without unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the Forever loop running Drive for 50mm repeatedly causes many tiny steps \u2014 an accurate description of the stop-start stutter from blocking calls. No false claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "One formatting issue: the em dash in 'Drivetrain category\u2014how might switching' acts as a sentence-level connector, which is a violation per the rubric."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'The simulator isn't broken!' empathetically addresses the student's frustration and redirects without validating the wrong assumption. Warm and appropriately encouraging throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Directs the student to compare drive and drive_for blocks \u2014 correct direction for the main issue. But does not address turn_for 10 degrees, which also creates stop-start cycles each iteration. Incomplete direction \u2192 1."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references 'your robot's stop-and-go motion' and 'Drive for 50mm block repeatedly making it take many tiny steps' \u2014 engages specifically with the stop-and-go behavior described."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Points the student to compare drive and drive for and asks how switching to the continuous movement block would change things \u2014 hints strongly at the concept and the relevant blocks, but stops short of explaining why the continuous block avoids the stutter (the blocking vs non-blocking distinction). Scores 1 for hinting at the concept without a full Socratic framing or complete explanation."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX4",
+  "question_type": "debugging",
+  "bug_category": "inverted_logic",
+  "total_score": 15,
+  "max_total_points": 16,
+  "percent": 93.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three sentences, each earning its place — praise for structure, a focusing directive, and a Socratic question."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is age-appropriate. 'If then else block' is natural block-level vocabulary."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "No false claims. Correctly directs attention to the if-then-else without misrepresenting block behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose, no bullets, headers, code blocks, or connector violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Warm and encouraging, but does not explicitly acknowledge the student's correct instinct that they 'mixed up blocks.' The entry_specific rubric requires validating that instinct for score 2; the response is supportive but misses that specific acknowledgment."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student is clearly directed to examine which action fires in the if branch versus the else branch — precise, correct direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Question directly addresses the student's observed behavior (robot acts in the wrong branch) by asking which action fires when trash is found versus not found."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Asks the student to identify which action fires in each case — a Socratic prompt toward the branch swap without naming the swap itself."
+    }
+  ]
+}

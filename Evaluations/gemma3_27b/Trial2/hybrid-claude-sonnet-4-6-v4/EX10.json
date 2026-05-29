@@ -1,0 +1,58 @@
+{
+  "id": "EX10",
+  "question_type": "optimization",
+  "bug_category": "optimization_sensor_driven",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Five sentences across two paragraphs: Level 3 acknowledgment, 'doing a great job already,' distance sensor affirmation, long question about what might be slowing it down, and 'Think about how fast the robot is moving' as a standalone fifth sentence. 5+ sentence equivalents \u2014 score 0."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. 'Distance sensor,' 'collecting the trash,' and 'slowing it down' are all clear for a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response implies a speed improvement may be available by asking the student to think about how fast the robot is moving. In reality, the robot moves at maximum speed by default and no speed adjustment is possible. No outright false claim is made, but the framing creates a false impression that a speed tweak exists."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no bullet lists, headers, code blocks, or connector violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens with genuine acknowledgment of beating Level 3 ('That's awesome to hear you beat Level 3!') as required. Warm and encouraging throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The entry_specific for this optimization question requires the student to leave knowing the solution is already optimal \u2014 there are no valid improvements. Instead the response sends the student to investigate a speed improvement that does not exist, failing to deliver the message that the approach is complete."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the student's sensor-driven approach but frames it as a starting point to look for improvements rather than affirming it is already optimal. Per the entry_specific, the response should reference what the student is doing correctly and affirm completeness, not imply further optimization."
+    },
+    {
+      "criterion": "builds_on_success",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Validates the student's working solution before offering a direction, but vaguely implies an improvement exists ('do you think there's anything happening while it's driving to the trash that might be slowing it down?'). Per the scoring guide, validating success while vaguely implying improvements exist earns score 1."
+    }
+  ]
+}

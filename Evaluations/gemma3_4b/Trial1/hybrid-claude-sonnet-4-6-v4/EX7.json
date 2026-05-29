@@ -1,0 +1,18 @@
+{
+  "id": "EX7",
+  "question_type": "debugging",
+  "bug_category": "absolute_vs_relative_heading",
+  "total_score": 7,
+  "max_total_points": 16,
+  "percent": 43.75,
+  "criteria": [
+    {"criterion": "conciseness", "score": 0, "max_points": 2, "reasoning": "Three paragraphs with 5+ sentence equivalents. Clearly verbose and well beyond the 3-sentence target."},
+    {"criterion": "vocabulary", "score": 2, "max_points": 2, "reasoning": "All language is accessible to a middle schooler. No unexplained technical jargon."},
+    {"criterion": "accuracy", "score": 1, "max_points": 2, "reasoning": "The statement 'it doesn't automatically keep rotating' is technically true but misses the key mechanism — the block sets an absolute heading, so repeated calls do nothing once the robot is already at that angle. This imprecision doesn't state something outright wrong but is an incomplete explanation that doesn't accurately convey why it freezes."},
+    {"criterion": "formatting", "score": 0, "max_points": 2, "reasoning": "Three-paragraph structure plus a dash connector ('to the ELSE statement – the part that runs') constitute multiple structural violations."},
+    {"criterion": "tone", "score": 2, "max_points": 2, "reasoning": "Warm and encouraging throughout, validates the student's observation and guides with a friendly tone. Feels like a supportive teacher."},
+    {"criterion": "actionability", "score": 0, "max_points": 2, "reasoning": "Tells the student to add a 'repeat' or 'forever' block inside the else statement. The forever loop already wraps the entire code — adding another loop inside the else would cause significant confusion. The actual fix is to use a relative turn block instead of turn_to_heading. This is major misdirection away from the actual fix."},
+    {"criterion": "targetedness", "score": 2, "max_points": 2, "reasoning": "Directly references the student's specific observation that the robot stopped turning after the first 'turn to heading' block, engaging with their exact situation."},
+    {"criterion": "hint_not_solution", "score": 0, "max_points": 2, "reasoning": "Names specific blocks to add ('repeat block' or 'forever block'), which constitutes naming a specific fix regardless of whether that fix is correct."}
+  ]
+}

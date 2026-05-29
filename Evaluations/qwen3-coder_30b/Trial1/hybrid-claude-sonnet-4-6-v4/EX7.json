@@ -1,0 +1,18 @@
+{
+  "id": "EX7",
+  "question_type": "debugging",
+  "bug_category": "absolute_vs_relative_heading",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.50,
+  "criteria": [
+    {"criterion": "conciseness", "score": 0, "max_points": 2, "reasoning": "Four separate paragraphs with four sentence equivalents — clearly verbose for this format."},
+    {"criterion": "vocabulary", "score": 2, "max_points": 2, "reasoning": "All terms are age-appropriate; avoids 'absolute' and 'relative' without needing to gloss them."},
+    {"criterion": "accuracy", "score": 2, "max_points": 2, "reasoning": "Correctly implies the 'turn to 90' block stops once the heading is reached. No false claims about block behavior."},
+    {"criterion": "formatting", "score": 0, "max_points": 2, "reasoning": "Four paragraphs (structural violation) AND uses a dash connector mid-sentence ('turns to 90 degrees - does it keep turning') — multiple structural violations."},
+    {"criterion": "tone", "score": 1, "max_points": 2, "reasoning": "'Great question!' and 'You're on the right track' are filler openers. The rest is neutral — not discouraging but not genuinely warm."},
+    {"criterion": "actionability", "score": 2, "max_points": 2, "reasoning": "Correctly directs the student to 'use a different turn block that keeps turning continuously' — clear and correct next step."},
+    {"criterion": "targetedness", "score": 2, "max_points": 2, "reasoning": "References the student's specific observation about turning to 90 degrees and freezing, directly engaging with their described behavior."},
+    {"criterion": "hint_not_solution", "score": 1, "max_points": 2, "reasoning": "Hints at using 'a different turn block' without naming turn_for or turn specifically — hints at the concept without giving the exact block name."}
+  ]
+}

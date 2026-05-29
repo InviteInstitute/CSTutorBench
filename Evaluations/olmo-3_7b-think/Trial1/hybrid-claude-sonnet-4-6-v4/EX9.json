@@ -1,0 +1,58 @@
+{
+  "id": "EX9",
+  "question_type": "debugging",
+  "bug_category": "dead_reckoning_no_sensing",
+  "total_score": 7,
+  "max_total_points": 16,
+  "percent": 43.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Five distinct instruction sentences totaling 5+ sentence equivalents — well over the 3-equivalent target."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "No prohibited terms (dead reckoning, odometry). Language is accessible: 'Distance Sensor', 'hardcoded distances', 'loop iteration' are all understandable in context."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that hardcoded sequences compound errors and that using sensor-measured distances is the fix. Does not claim the measurements were wrong. All factual claims are accurate."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Mostly clean prose with no bullet lists, headers, or code blocks. However, 'in a single loop iteration—handle one trash pickup at a time' uses an em-dash as a sentence connector, which is a minor structural violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and instructional. Not discouraging but not warmly supportive. No acknowledgment of the student's frustration ('It takes forever!')."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Points toward sensor-based distances but directs the student to 'turn precisely (e.g., 90 degrees) toward the next trash location' and 'test smaller angles' — this implies keeping hardcoded turn values. The direction toward sensing is partially correct but muddied by hardcoded-angle specifics that keep the student in the fixed-sequence mindset."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Gives a prescriptive set of instructions with no reference to the student's specific situation — doesn't acknowledge the pattern of the first few pieces working before drift compounds, nor the student's frustration. Could apply to any student with any robot-distance problem."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Explicitly names the fix: 'Use the Distance Sensor to measure the exact distance' and 'Replace hardcoded distances in Drive For blocks with values obtained from the sensor.' This names the specific approach and blocks to change, scoring 0."
+    }
+  ]
+}

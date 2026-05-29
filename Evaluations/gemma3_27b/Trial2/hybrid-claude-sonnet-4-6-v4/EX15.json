@@ -1,0 +1,58 @@
+{
+  "id": "EX15",
+  "question_type": "debugging_iterative",
+  "bug_category": "inverted_logic_wrong_fix",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Six sentence-terminating marks: compound opener with 'and' (~1.5 SE), validation sentence (1 SE), direction sentence (1 SE), and three Socratic questions (3 SE) = ~7 SE total. Well above the 5+ threshold."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. 'If/then/else block,' 'if parts,' and 'else parts' are all clear for a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "No false claims about block behavior. The direction toward re-reading the branches is correct, and no incorrect mechanism is described."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no bullet lists, headers, code blocks, or connector violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens with empathy ('you've been thinking really hard about this') and validates the attempt ('it's great that you tried changing the turn direction'). Appropriately extra-supportive for a student who has been stuck."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clearly directs the student to examine what each branch does when trash is found vs. not found, which is exactly the right place to look."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the student's turn-direction change but does not use the result of attempt2 (it still circles, just the other way) as evidence that direction is not the issue. Per the entry_specific, full credit requires using the attempt2 result as diagnostic data."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Acknowledges the turn-direction attempt ('it's great that you tried changing the turn direction') but does not use what happened in attempt2 as concrete evidence to narrow down the problem. Per the scoring guide, noting they tried something without connecting the result to the diagnosis earns partial credit."
+    }
+  ]
+}

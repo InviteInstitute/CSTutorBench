@@ -1,0 +1,58 @@
+{
+  "id": "EX17",
+  "question_type": "debugging_iterative",
+  "bug_category": "sensor_added_wrong_position",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "S1 (~1.1 SE). S2 \u2014 'runs from top to bottom just once, so that check only happens after all your pre-set driving is completely finished' \u2014 'so' and 'after' subordinate (~1.7 SE). S3 \u2014 'once that sensor check finishes, and what control block could you wrap... to make the robot keep looking' \u2014 'once,' 'and,' 'to make' (~2 SE). Total ~4.8 SE \u2014 past the 3.5 quality modifier threshold. Scores 1."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Fully accessible language. 'Top to bottom', 'pre-set driving', 'control block' \u2014 all appropriate for a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the code runs top-to-bottom once and the sensor check only fires after all pre-set driving finishes. Matches the evaluator notes diagnosis."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. Sentence 2 uses ', so' and sentence 3 uses ', and' \u2014 both standard coordinating conjunctions, not connector violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens with 'You did a great job experimenting with where to place your sensor!' \u2014 warmly validates the sensor insight per the entry_specific note."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "\"What control block could you wrap around your movement steps to make the robot keep looking for trash on its own?\" suggests adding a loop wrapper around existing movement steps, not replacing the hardcoded sequence with sensor-driven navigation. \"On its own\" implies autonomous behavior but the framing keeps fixed movement steps intact. Scores 1."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'That check only happens after all your pre-set driving is completely finished' references [2] clearly. [1] \u2014 the robot still drifting or missing pieces \u2014 is never mentioned. One element clearly referenced = tgt=1."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "\"You did a great job experimenting with where to place your sensor!\" validates the placement experiment in attempt 2 but does not explicitly say adding a sensor was the right diagnosis. Entry_specific requires validating that identifying the need for a sensor was the right diagnosis and that adding one was real progress. Validates placement choice, not the decision to add a sensor. Scores 1."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX12",
+  "question_type": "conceptual",
+  "bug_category": "misunderstood_block_magnet",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three tight sentences: validation opener with redirect, the collection mechanic statement, and an actionable prompt. No padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is plain and accessible. 'Driving into it', 'magnet', 'trash' are simple terms. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states trash is collected by driving into it and that the magnet isn't needed. No false claims about block behavior or simulation mechanics."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no bullets, code blocks, headers, or sentence-level connector violations. The 'but' in the first sentence is a simple conjunction, not a disqualifying connector."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'You're right to think about how to collect trash' provides mild validation, but the response is generally neutral and matter-of-fact rather than warmly supportive throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Let's try driving forward until you hit trash instead of using the magnet' is a clear and correct direction — the student knows to stop focusing on the magnet and start driving into trash."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response redirects from the magnet generally but does not specifically engage with the student's belief that the magnet would pull trash *toward* the robot remotely. It dismisses the magnet without addressing the specific remote-attraction misconception."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "States 'Trash is collected by driving into it' which reframes the correct mechanic, and directs the student away from the magnet. However, it does not explicitly correct the misconception that the magnet attracts trash remotely, leaving the student without a clear understanding of why the magnet failed."
+    }
+  ]
+}

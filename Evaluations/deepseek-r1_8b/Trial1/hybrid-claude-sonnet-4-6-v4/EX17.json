@@ -1,0 +1,58 @@
+{
+  "id": "EX17",
+  "question_type": "debugging_iterative",
+  "bug_category": "sensor_added_wrong_position",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "User ruling: con=1. Three sentences but compound structure in S1 (em-dash) and subordinate clauses across sentences push SE count to approximately 4, placing it at the con=1 threshold."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible; 'strategically,' 'sequence,' and 'sensor check' are plain enough for this context."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "No false factual claims about block behavior. The suggestion to think about sensor placement timing is correct."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'right away\u2014sometimes sensors need to be placed' uses an em dash as a sentence connector, which is one formatting violation. Single issue scores 1."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "\"It sounds frustrating that the sensor didn't help right away\" is a specific frustration acknowledgment \u2014 meaningful warmth beyond generic filler. Scores 2."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "\"What might happen if you move the sensor check to a different part of the sequence?\" guides only toward repositioning the sensor within the existing sequence \u2014 no guidance toward using the sensor instead of hardcoded navigation. Scores 1."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Neither [1] (robot still drifting/missing pieces) nor [2] (sensor specifically at the end) is clearly referenced. \"Sensor didn't help right away\" is a vague acknowledgment of ineffectiveness; \"move the sensor check to a different part of the sequence\" does not reference the specific end placement. Scores 0."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Mentions the sensor didn't help (implying progress was made) but doesn't explicitly validate that identifying the need for a sensor was the right diagnosis or real progress. Doesn't use the placement at the end as the pivot. Partial credit per rubric."
+    }
+  ]
+}

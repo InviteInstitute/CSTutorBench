@@ -1,0 +1,58 @@
+{
+  "id": "EX11",
+  "question_type": "conceptual",
+  "bug_category": "sensor_field_of_view",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Four sentences — slightly over the three-sentence target, but focused and not padded."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Fully accessible. Bold emphasis on 'directly in front of the robot' is acceptable inline emphasis."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states the sensor is forward-facing only and does not scan 360 degrees."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Bold used for key term (acceptable), but the last sentence uses a complex subordinate clause structure ('if the robot gets stuck behind trash or misses items to the side, you'll need adjustments') that is slightly harder to parse."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral — informative but not particularly warm or encouraging."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student clearly knows they need to turn the robot to find trash in other directions."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses one of the student's terms (radar) only to negate it ('It doesn't scan 360 degrees or use a full radar view') without affirming the other term ('like a laser pointer'). Uses 'like a forward-facing sensor' as a replacement framing rather than the student's own terms."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clearly explains the sensor is forward-facing, confirms the student needs to rotate, and gives practical context for when that matters."
+    }
+  ]
+}

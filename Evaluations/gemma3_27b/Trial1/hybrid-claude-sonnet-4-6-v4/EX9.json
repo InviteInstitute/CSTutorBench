@@ -1,0 +1,58 @@
+{
+  "id": "EX9",
+  "question_type": "debugging",
+  "bug_category": "dead_reckoning_no_sensing",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Five or more sentence equivalents across two paragraphs \u2014 exceeds the 3-sentence target and crosses into verbose territory."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is clear and accessible to a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The framing that small errors accumulate is generally correct for the hardcoded approach. No false claims about block behavior, but 'there's a block that can help correct your heading' points toward a heading-correction mechanism rather than sensor-driven navigation \u2014 a minor imprecision in diagnosis that doesn't reach a factually wrong claim."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Two em-dash connectors: 'measuring *every* piece of trash \u2013 that wouldn't be very efficient' and 'help correct your heading - take a look at the Drivetrain options'. Multiple connector violations score 0."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'It sounds frustrating' opens with genuine empathy, and the overall response feels warm and encouraging throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Suggests looking at Drivetrain options for a heading correction block \u2014 this is moderate misdirection away from the actual fix (sensor-driven navigation). The student is still thinking about drift correction rather than the fundamental approach change needed. Partial credit for keeping the student in the Drivetrain area."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly engages with the student's specific observation that the first few pieces work correctly but drift compounds over subsequent moves."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Asks Socratic questions about drift direction and notes that small errors in turns might add up, then says 'there's a block that can help correct your heading \u2014 take a look at the Drivetrain options' \u2014 pointing toward a block category without naming a specific block. The directive statement form rather than a Socratic question holds this at partial credit."
+    }
+  ]
+}

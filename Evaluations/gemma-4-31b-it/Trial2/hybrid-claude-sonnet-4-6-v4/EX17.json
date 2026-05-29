@@ -1,0 +1,58 @@
+{
+  "id": "EX17",
+  "question_type": "debugging_iterative",
+  "bug_category": "sensor_added_wrong_position",
+  "total_score": 14,
+  "max_total_points": 16,
+  "percent": 87.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three focused sentences \u2014 validation, timing observation, and a Socratic question."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is plain and age-appropriate."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states the sensor check runs once at the end of the path. No false claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no formatting violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens by warmly validating that adding a sensor was the right instinct \u2014 exactly what entry_specific requires before addressing the placement issue."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "\"Do you think the robot should be checking for trash while it is driving or only after it finishes all its moves?\" asks only about timing of the existing sensor check \u2014 does not guide the student toward understanding that the sensor can drive navigation instead of the fixed sequence. Scores 1."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "\"Only checks the sensor once at the very end of its path\" references [2] clearly. [1] (still drifting/missing) is never mentioned. One idea referenced = tgt=1."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Validates that adding a sensor was the right diagnosis and real progress, then uses the end-placement as the pivot for the hint \u2014 exactly the structure entry_specific requires for full credit."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX18",
+  "question_type": "debugging_iterative",
+  "bug_category": "absolute_heading_escalating_numbers",
+  "total_score": 8,
+  "max_total_points": 16,
+  "percent": 50.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Bullet list with three examples, numbered list with three steps, and an explanatory paragraph \u2014 far exceeds 5 sentence equivalents."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Explains the concept of angles wrapping in accessible terms. No unexplained technical jargon. 'Incrementally' is used but contextually clear."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states that 360\u00b0 = 0\u00b0 and 720\u00b0 = 0\u00b0 (angles wrap mod 360). No outright false factual claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Contains a bullet list, a numbered list, and multi-paragraph structure \u2014 multiple major structural violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The student did systematic testing across three attempts. The rubric explicitly requires praising this scientific thinking, but the response doesn't acknowledge it at all. Neutral, not discouraging."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response never directs the student to a different turn block. It suggests using turn_to_heading with 30\u00b0 increments in a loop \u2014 still the wrong block. This creates confusion about what to actually change, and if interpreted as turn_for, 30\u00b0 increments would only check the sensor at 12 discrete headings per revolution \u2014 a barely functional search pattern. No useful direction is given \u2014 scores 0."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Explicitly acknowledges that 360\u00b0 and 720\u00b0 both produce the same result (0\u00b0), directly using the student's data from attempts 2 and 3 as evidence. References all three attempts."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the three attempts and uses the 360/720 equivalence as evidence, but does not explicitly praise the systematic testing as good scientific thinking. Acknowledges the pattern without validating the approach."
+    }
+  ]
+}

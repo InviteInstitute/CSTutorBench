@@ -1,0 +1,58 @@
+{
+  "id": "EX2",
+  "question_type": "debugging",
+  "bug_category": "blocking_command_drive_for",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Exactly 3 sentences, each purposeful. No padding or restatement of the student's question."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible — 'fixed distance', 'drive for block', 'close enough to the object' need no glossing for a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Attributes the problem to the 'fixed, huge distance' rather than to the blocking nature of drive_for. Nothing stated is outright false — a 2000mm drive does cause the robot to fly off the map — but the core cause (blocking execution that prevents sensor checks regardless of distance) is not mentioned, which is a significant imprecision."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose, no markdown, no lists, no sentence-level connectors. Natural conversational style."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens with genuine praise for the if-then-else structure, warm and encouraging throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Sends the student to 'change that section so the robot knows when to stop once close enough' — this nudges toward adjusting drive distance rather than replacing drive_for with a non-blocking drive block. Moderate misdirection, but the student is at least looking at the drive section."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the student's specific situation — driving off the map because of the long drive — engaging with the observed behavior directly. Targetedness is independent of accuracy, so the mis-framing of cause doesn't reduce this score."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Hints at the drive section without naming the specific fix (does not say 'replace drive_for with drive' or 'use a non-blocking command'). Stops short of explicit solution but is not Socratic — asks how to change the section rather than prompting discovery through observation."
+    }
+  ]
+}

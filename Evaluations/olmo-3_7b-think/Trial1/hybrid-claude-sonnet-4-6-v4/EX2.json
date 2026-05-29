@@ -1,0 +1,58 @@
+{
+  "id": "EX2",
+  "question_type": "debugging",
+  "bug_category": "blocking_command_drive_for",
+  "total_score": 7,
+  "max_total_points": 16,
+  "percent": 43.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response contains three numbered bullet points each with sub-sentences, an intro line, and a closing line — far exceeding 5 sentence equivalents."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All terms used (sensor-guided movement, loop, distance) are accessible for a middle schooler. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response correctly identifies that the fixed 2000mm distance is problematic (the arena is only 2000mm across), but misses the core issue: drive_for is a blocking command that prevents sensor checks during execution. No outright false claim is made about block behavior, but the explanation is incomplete."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Contains three numbered bullet items — explicitly prohibited for a conversational reply. Multiple structural violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Closing 'Test with shorter distances first!' is friendly, and 'Your loop structure is good' is mildly encouraging, but the overall tone is more instructional than warmly supportive throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The student is directed to shorten distances and add wall checks, which partially addresses the symptom but misses the core fix (replacing blocking drive_for with non-blocking drive). The misdirection is moderate — the student would spend time on distance tuning rather than the actual blocking issue."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Directly references the student's specific observation — the robot drives off the edge and ignores sensors while driving — making it clearly tailored to this student's situation."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Does not name the specific fix (replacing drive_for with non-blocking drive). Hints at the concept of distance/movement control without explicitly naming the block swap. Partial credit as the concept is gestured at but no specific block is named."
+    }
+  ]
+}

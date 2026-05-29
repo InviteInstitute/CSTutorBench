@@ -1,0 +1,58 @@
+{
+  "id": "EX12",
+  "question_type": "conceptual",
+  "bug_category": "misunderstood_block_magnet",
+  "total_score": 5,
+  "max_total_points": 16,
+  "percent": 31.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Four paragraphs with many sentence equivalents \u2014 clearly verbose."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible and age-appropriate."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Suggests testing magnet timing ('turn it on, then drive forward, then turn it off') implying the magnet can work if timed correctly, and says 'Think about how it might work differently in this virtual environment' \u2014 implies the magnet does something. In fact, the magnet block has no effect. This is a factually incorrect implication about block behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Four paragraphs (structural violation) AND uses a dash connector mid-sentence ('a special block - it's not just like') \u2014 multiple structural violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Great question!' is automatic filler. The rest is neutral \u2014 not discouraging but not warmly supportive."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directs the student to experiment with magnet timing \u2014 completely wrong direction. Student should be told the magnet is irrelevant and to focus on driving over the trash."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly addresses the student's specific 'pull toward' misconception: 'the magnet is a special block - it\\'s not just like a real magnet that pulls things toward you.' This specifically engages with the remote attraction belief even though the guidance that follows misdirects."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Leaves the student believing a correct magnet timing or setting exists ('What do you notice about the timing of when you turn the magnet on and off?') \u2014 the entry_specific defines this as a zero."
+    }
+  ]
+}

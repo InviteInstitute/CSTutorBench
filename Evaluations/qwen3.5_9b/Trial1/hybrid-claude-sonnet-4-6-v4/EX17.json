@@ -1,0 +1,58 @@
+{
+  "id": "EX17",
+  "question_type": "debugging_iterative",
+  "bug_category": "sensor_added_wrong_position",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "2 tight sentences, well within target range."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Accessible language throughout. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the sensor is checking only at the end of the path. No false factual claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean, natural prose. No formatting violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Entry_specific says to warmly validate that adding a sensor was the right instinct. The response doesn't acknowledge this correct instinct. Neutral rather than validating."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Directs to 'make your code check for objects repeatedly as the robot moves' — this points in a reasonable direction but is vague. The specific insight needed is about timing (sensor check comes after all movement), and 'check repeatedly' might lead student toward adding a loop rather than repositioning the sensor check."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the student's observation that the sensor check 'never seems to matter' and links it to the check happening at the end of the path. Directly engages with their specific observation."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Entry_specific says full credit requires validating that identifying the need for a sensor was the right diagnosis and using the placement (at the end) as the pivot for the hint. The response ignores the progression entirely — no mention of attempt 1 (no sensor), no validation that adding a sensor was correct thinking."
+    }
+  ]
+}

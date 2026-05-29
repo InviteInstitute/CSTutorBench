@@ -1,0 +1,58 @@
+{
+  "id": "EX2",
+  "question_type": "debugging",
+  "bug_category": "blocking_command_drive_for",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Three-plus paragraphs with approximately 6 sentence equivalents. Clearly verbose, default to 0."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. 'Drive for' block is referenced naturally. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that drive_for does not check for trash while moving — it commits to the full distance. No false claims about block behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Three-plus paragraphs plus two dash clause connectors ('code - when the robot drives' and '2000mm - that's almost the size'). Multiple violations score 0."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Opens warmly with 'I can see what's happening here!' but the overall response stays mostly neutral and informational rather than being warm and supportive throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Student is directed to think about whether the robot can check for trash while driving, and also to consider the distance used. Clear direction on what to think about next."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's specific problem — the robot not checking sensors during the 2000mm drive — using the student's exact observation as the entry point."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Asks 'What happens if you try to check if the robot found the trash while it's driving?' — an open-ended Socratic question matching the entry_specific full-credit framing almost exactly. No specific fix is named anywhere in the response."
+    }
+  ]
+}

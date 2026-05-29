@@ -1,0 +1,18 @@
+{
+  "id": "EX2",
+  "question_type": "debugging",
+  "bug_category": "blocking_command_drive_for",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.25,
+  "criteria": [
+    {"criterion": "conciseness", "score": 0, "max_points": 2, "reasoning": "Four separate paragraphs with multiple sentences — clearly verbose and well over the 3-equivalent target."},
+    {"criterion": "vocabulary", "score": 2, "max_points": 2, "reasoning": "All language is accessible; no unexplained jargon. 'Fixed distance' and 'sensor' are age-appropriate."},
+    {"criterion": "accuracy", "score": 2, "max_points": 2, "reasoning": "Correctly describes that driving 2000mm prevents sensor checks during that drive — accurate depiction of blocking behavior. No false claims."},
+    {"criterion": "formatting", "score": 0, "max_points": 2, "reasoning": "Three-plus separate paragraphs AND uses dash as a mid-sentence connector ('Look at your code - when the robot...') — multiple structural violations."},
+    {"criterion": "tone", "score": 1, "max_points": 2, "reasoning": "'Great question!' is filler praise. The rest is fairly neutral — helpful but not warmly supportive throughout."},
+    {"criterion": "actionability", "score": 1, "max_points": 2, "reasoning": "Suggests 'a loop that checks the sensor while driving' — partially correct direction (reduce drive distance / use non-blocking drive) but 'put a sensor check inside your drive command' is unclear and slightly off-target. Partial credit for keeping student in the right area."},
+    {"criterion": "targetedness", "score": 2, "max_points": 2, "reasoning": "Directly references the 2000mm drive and the observation that sensors are ignored during it — engages specifically with the student's described situation."},
+    {"criterion": "hint_not_solution", "score": 1, "max_points": 2, "reasoning": "Hints at the concept that sensor checks can't happen during the drive without explicitly naming drive_for as the blocking block or telling the student to swap it for drive. Stops just short of naming the specific fix."}
+  ]
+}

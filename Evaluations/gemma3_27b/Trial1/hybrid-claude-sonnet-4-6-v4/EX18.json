@@ -1,0 +1,58 @@
+{
+  "id": "EX18",
+  "question_type": "debugging_iterative",
+  "bug_category": "absolute_heading_escalating_numbers",
+  "total_score": 7,
+  "max_total_points": 16,
+  "percent": 43.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Four sentence equivalents across two paragraphs \u2014 slightly over the 3-sentence target but focused."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Absolute heading' is used with a brief compass gloss, which helps. 'Relative' is implied but not explained. One borderline term requiring more explicit explanation."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'The turn to heading block sets the robot to a specific angle, like a compass' \u2014 correctly and accurately describes absolute heading behavior with no false claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Two connector violations: em-dash ('like a compass \u2013 it always points') and semicolon ('doesn't add up the turns; it *sets* the robot'). Multiple violations score 0."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'That's a great observation!' is generic praise that doesn't specifically acknowledge the systematic testing across three attempts as good scientific thinking, which the entry_specific requires for full credit."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'What would happen if you used the `turn` block instead?' points toward a different block but is too vague \u2014 'the turn block' does not specify which turn block in the Drivetrain category to look for, and does not distinguish between blocking and non-blocking options. Partial direction scores 1."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Addresses the general concept of absolute vs. relative heading but does not reference the student's specific data point that 360 and 720 produced the same result \u2014 missing the key evidence from the student's experiments."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not reference the three attempts (90, 360, 720), does not acknowledge that 360 and 720 produced the same spot, and does not use the pattern as evidence for the absolute heading concept. Treats the question as a general explanation rather than grounding it in the student's iteration history."
+    }
+  ]
+}

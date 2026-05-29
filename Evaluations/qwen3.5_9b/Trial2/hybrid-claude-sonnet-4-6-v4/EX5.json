@@ -1,0 +1,58 @@
+{
+  "id": "EX5",
+  "question_type": "debugging",
+  "bug_category": "sequential_blocking_conflict",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three tight sentences with no padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All terms are accessible to a middle schooler. 'Drive block', 'turn block', 'loop', 'stack' are student-facing."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response states 'the drive block keeps moving without stopping. Because it never stops, the turn block after it never gets a chance to run.' This is factually wrong: 'drive' is NON-BLOCKING \u2014 it starts continuous motion and immediately yields to the next block. Both drive and turn DO execute in rapid succession each loop iteration, causing the tight-circle/vibration behavior. The claim that turn never runs is incorrect."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses an em-dash as a sentence connector: 'your stack\u2014what do you think'. One connector violation, so score 1."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens with 'creative way to try and drive in a circle' \u2014 warm and affirming throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Based on the wrong diagnosis (drive blocks the turn), the student is directed to think about why turn never runs. This sends the student on a completely wrong path \u2014 the actual fix is to remove the drive block entirely, and the actual behavior is that both blocks do run."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the drive/turn combination but does not engage with the student's specific observation of vibration. Mentions the problem setup generically without building guidance from the observed behavior."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Does not name a specific block to add or remove. Asks a leading question about what happens after the drive block runs. However, it does not reach score 2 because it asserts a factual claim about the block (drive never stops) rather than posing a genuinely open Socratic question."
+    }
+  ]
+}

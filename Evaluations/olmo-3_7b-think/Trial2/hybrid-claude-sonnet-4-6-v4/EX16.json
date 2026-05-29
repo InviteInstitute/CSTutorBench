@@ -1,0 +1,58 @@
+{
+  "id": "EX16",
+  "question_type": "debugging_iterative",
+  "bug_category": "finite_repeat_instead_of_forever",
+  "total_score": 5,
+  "max_total_points": 16,
+  "percent": 31.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Four sentences totaling approximately 5.1 sentence equivalents. S3 has a subordinate 'to ensure' clause and S4 has 'and' \u2014 collectively exceeds the 5+ threshold for 0."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Accessible language throughout."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Completely wrong diagnosis. The bug is that the student is using a repeat block with a finite count \u2014 it stops when it runs out of iterations. The response instead blames using the continuous 'drive' block, which is unrelated to why the robot stops after a set number of cycles."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral \u2014 not discouraging but no warmth."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directs the student to switch to 'drive for distance,' which is the wrong fix and does not address the finite repeat loop problem."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Entire response is about the 'continuous drive block causing the robot to exit the playground' \u2014 a completely wrong diagnosis. Never references the repeat loop or the student's repetition experimentation. Neither core idea from the student's question is present."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not reference the student's two attempts with different repetition counts at all. Treats the question as a first-time issue."
+    }
+  ]
+}

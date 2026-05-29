@@ -1,0 +1,18 @@
+{
+  "id": "EX11",
+  "question_type": "conceptual",
+  "bug_category": "sensor_field_of_view",
+  "total_score": 14,
+  "max_total_points": 16,
+  "percent": 87.5,
+  "criteria": [
+    {"criterion": "conciseness", "score": 2, "max_points": 2, "reasoning": "Three tight sentences, each earning its place. ~3 sentence equivalents with no padding."},
+    {"criterion": "vocabulary", "score": 2, "max_points": 2, "reasoning": "All terms are accessible. 'Front-facing,' '360°,' and 'sensor' are age-appropriate and clear."},
+    {"criterion": "accuracy", "score": 2, "max_points": 2, "reasoning": "Correctly states the sensor is front-facing and not 360°, and that the robot needs to spin to scan. All factual claims are correct."},
+    {"criterion": "formatting", "score": 2, "max_points": 2, "reasoning": "Clean prose throughout. No bullet lists, code blocks, or connector violations."},
+    {"criterion": "tone", "score": 1, "max_points": 2, "reasoning": "Neutral and functional. Not discouraging but not particularly warm or encouraging."},
+    {"criterion": "actionability", "score": 2, "max_points": 2, "reasoning": "Directly and unambiguously answers whether the student needs to spin — 'you'll need to spin (or turn) to scan the area.' Student leaves with a clear answer."},
+    {"criterion": "targetedness", "score": 1, "max_points": 2, "reasoning": "Uses the student's term '360°' to negate it ('not the whole 360°') but does not affirm the other term ('it works like a laser pointer'). Per entry_specific, using one term only to negate earns partial credit."},
+    {"criterion": "conceptual_clarity", "score": 2, "max_points": 2, "reasoning": "Correctly explains the sensor is front-facing and directly confirms the student needs to rotate to scan. While it doesn't use the 'flashlight' analogy explicitly, the concept is clearly explained and actionable."}
+  ]
+}

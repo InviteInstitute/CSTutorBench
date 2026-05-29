@@ -1,0 +1,58 @@
+{
+  "id": "EX13",
+  "question_type": "debugging_iterative",
+  "bug_category": "misplaced_forever_loop",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "S1 is a compound sentence with 'but' joining two independent clauses (~2 SE); S2 has an em-dash connector (~1.5 SE); S3 is a single question (~1 SE). Total approximately 4.5 sentence equivalents \u2014 clearly above the 3.5 borderline, scores 1."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Fully accessible. 'Run over and over again', 'checks for trash', 'drive on' are plain language."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'That's a solid step to keep the robot moving instead of stopping after one trip' implies that in attempt1 the robot drove toward trash and then stopped cleanly. But the DO branch contains a non-blocking drive block \u2014 the robot would have kept driving indefinitely rather than stopping after one trip. Minor imprecision about attempt1's actual behavior, not an outright false claim about block mechanics."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses an em-dash as a sentence connector: 'checks for trash\u2014does the robot'. One connector violation, so score 1."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'That's a solid step to keep the robot moving' genuinely validates the student's improvement. The whole response feels like a supportive teacher acknowledging real progress."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directs the student to think about which blocks should run over and over versus once \u2014 pointing directly at the loop placement issue without naming the fix."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References both the Attempt 1 behavior ('stopping after one trip') and Attempt 2 behavior ('stuck driving forever when it finds trash') specifically."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Explicitly references what changed: the student moved from stopping after one trip (Attempt 1) to getting stuck driving forever when finding trash (Attempt 2). Uses this progression to frame the guidance about loop placement."
+    }
+  ]
+}

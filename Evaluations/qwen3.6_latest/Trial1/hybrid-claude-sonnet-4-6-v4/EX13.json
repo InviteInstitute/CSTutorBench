@@ -1,0 +1,58 @@
+{
+  "id": "EX13",
+  "question_type": "debugging_iterative",
+  "bug_category": "misplaced_forever_loop",
+  "total_score": 16,
+  "max_total_points": 16,
+  "percent": 100.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three tight sentences with no padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is clear and accessible. No use of scope or nesting jargon that would require explanation."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states that the if/then/else block only runs once when the program starts, causing the robot to lock into one action — accurate diagnosis of the missing outer forever loop."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with acceptable backtick emphasis. No bullet lists, headers, or connector violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'You're on the right track by using a loop for repeating actions!' — warmly validates the student's effort and instinct. Appropriately extra encouraging for a frustrated student on their second attempt."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Where should your forever loop be placed relative to the if/then/else structure?' — clearly and correctly directs the student to think about loop placement relative to the if-then-else."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References both the loop attempt and the one-run issue, directly engaging with both attempts the student described."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Explicitly validates that using a loop was the right instinct ('you're on the right track by using a loop'), connects to attempt 1's problem (if/then/else runs once), and asks where the forever loop should be placed — using both attempts as evidence for the placement question."
+    }
+  ]
+}

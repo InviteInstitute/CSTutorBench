@@ -1,0 +1,58 @@
+{
+  "id": "EX11",
+  "question_type": "conceptual",
+  "bug_category": "sensor_field_of_view",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Four sentences \u2014 approximately 4 sentence equivalents, scoring 1."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. '360 degrees', 'straight ahead', 'sides', 'behind' are all intuitive terms for a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states the sensor detects objects in front of the robot, not 360 degrees. Confirms the student needs to turn to scan. All claims are factually correct."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no lists, headers, or code blocks."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and helpful but not warmly supportive. No discouragement, but no particular warmth either."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "\"Likely detects\" hedges a known fact on a direct factual question where a clear answer is appropriate. The student is not left with unambiguous direction about whether to spin."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses '360 degrees' to negate it (saying it's NOT 360) but does not affirm the student's other term ('like a laser pointer'). The entry_specific requires affirming one of the two student terms \u2014 only negating one without affirming the other earns partial credit."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Three compounding issues: \"likely\" makes the answer uncertain (minor); no analogy is used and the student's own laser pointer framing is not confirmed, leaving the concept weakly explained (moderate); specific block suggestions (\"add a turn right or turn left block after driving forward\") go beyond clarifying the concept \u2014 simply stating the robot needs to turn would have been appropriate (moderate)."
+    }
+  ]
+}

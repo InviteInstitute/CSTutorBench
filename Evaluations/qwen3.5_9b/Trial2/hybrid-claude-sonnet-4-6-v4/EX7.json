@@ -1,0 +1,58 @@
+{
+  "id": "EX7",
+  "question_type": "debugging",
+  "bug_category": "absolute_vs_relative_heading",
+  "total_score": 14,
+  "max_total_points": 16,
+  "percent": 87.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three tight sentences: context acknowledgment, behavior explanation, Socratic question."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Fully accessible. 'Turns until it faces 90 degrees', 'reached that goal', 'different direction' are all plain language."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly explains that turn_to_heading sets an absolute target and stops once reached. No factually incorrect claims about block behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. No bullets, headers, code blocks, or sentence-level connector punctuation violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Opens with 'It sounds like you wanted your robot to scan' — acknowledges intent but is neutral rather than genuinely warm. Not discouraging, but not the full supportive teacher tone."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Hints at changing the direction value each time, which is a partial approach but not the clean fix (using a different block like 'turn' or 'turn for'). Student would still be thinking in the right area but with a suboptimal approach."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the student's specific 90-degree observation and the freezing behavior after one turn."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Asks what would happen if the robot tried to reach a different direction each time — genuinely Socratic, does not name any specific block to add or change."
+    }
+  ]
+}

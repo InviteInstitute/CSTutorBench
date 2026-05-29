@@ -1,0 +1,58 @@
+{
+  "id": "EX18",
+  "question_type": "debugging_iterative",
+  "bug_category": "absolute_heading_escalating_numbers",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two tight sentences, no padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'A specific direction' is plain and accessible. Does not use jargon that needs explaining."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The claim 'Try using the turn for block with a large angle (like 720 degrees) to make it spin multiple times' is factually accurate \u2014 turn_for 720\u00b0 does rotate the robot 720\u00b0. No false claim is made about block mechanics."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no bullets, headers, code blocks, or connector violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Response is neutral and functional with no warmth or encouragement. Does not praise the student's systematic testing. Neutral \u2014 scores 1, not 0; tone=0 requires active negativity or condescension."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Recommends turn for with a large angle \u2014 a blocking command that would prevent sensor checks during the turn. Major misdirection that would break the student's sensor-driven behavior."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "[2] is addressed \u2014 the response explains the block moves to a specific direction rather than turning a certain amount, directly engaging with the student's confusion about bigger numbers. [1] (the robot turns once and freezes) is never explicitly mentioned. One element clearly referenced \u2014 scores 1."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not mention the student's three attempts or acknowledge that 360 and 720 produced the same result. Entry_specific requires using all three data points as evidence. Treats the question as first-time debugging."
+    }
+  ]
+}

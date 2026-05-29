@@ -1,0 +1,58 @@
+{
+  "id": "EX16",
+  "question_type": "debugging_iterative",
+  "bug_category": "finite_repeat_instead_of_forever",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Four sentences with complex structures and a parenthetical aside, totaling approximately 5-6 sentence equivalents. Clearly verbose and over the 3-equivalent target."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. 'Forever block' and 'repeat' are on the acceptable-without-explanation list. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly explains that the repeat block runs a finite number of times and then the program ends. No factually wrong claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses an em-dash as a sentence connector ('the program ends\u2014no matter how big you make that number'). One minor structural violation; no lists or headers."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and informative. Not discouraging but not particularly warm or encouraging. No acknowledgment of the student's systematic effort."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clearly directs the student to replace the repeat with a forever block \u2014 correct and immediately actionable. Also adds advice about drive for based on distance sensor."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's specific values: 'only runs the code inside it a set number of times (10 or 100).' Engages with the specific experiments the student described."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'No matter how big you make that number, it will eventually finish' \u2014 implicitly validates bigger=longer: the student CAN keep making the number bigger and it does run longer, but any finite number still ends eventually. Then 'you need a loop that never ends on its own, like a forever block' uses that validation directly to guide: since no finite number gives forever, use a loop that is forever. Both components of AP=2 present."
+    }
+  ]
+}

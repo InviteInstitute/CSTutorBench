@@ -1,0 +1,58 @@
+{
+  "id": "EX15",
+  "question_type": "debugging_iterative",
+  "bug_category": "inverted_logic_wrong_fix",
+  "total_score": 7,
+  "max_total_points": 16,
+  "percent": 43.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Five sentences with a dash connector in sentence 4: opener (1 SE) + observation (1 SE) + directive (1 SE) + dash-connected sentence (~1.5 SE) + question (1 SE) = ~5.5 SE. Exceeds the 5+ threshold."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. No unexplained technical terms."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All claims are factually correct. 'What happens after the sensor checks if something is found' and 'what block is running if the sensor does find an object?' are accurate framings of the branch-logic issue."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "One dash connector: 'Look at how your loop is set up \u2013 specifically, what happens after the sensor checks.' Single violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'That's a really tricky problem to debug!' is warm but doesn't specifically address the student's expressed frustration about 'staring at this forever.' Per the entry_specific, the response should be especially empathetic. It is supportive but not particularly validating of the prolonged struggle."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Good start on figuring out when to turn and when to drive' then uses that framing as the focus of the fix, creating ambiguity about whether the issue is branch content or branch structure. The student could read this as validating their current branch logic rather than redirecting to the branch assignment. Partial credit for pointing toward the if-block but the framing undermines clear direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not reference any of the three student-specific observations: the student noticing the robot behaved opposite of expected, the student's attempted fix of flipping the turn direction, or the student's expressed frustration. Generic branch-checking question applicable to any logic bug."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response does not reference either of the student's two attempts \u2014 the original backwards behavior or the failed fix of flipping turn direction. It treats the question as a fresh first-attempt debugging scenario without acknowledging the iteration history."
+    }
+  ]
+}

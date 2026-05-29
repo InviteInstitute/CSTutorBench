@@ -1,0 +1,58 @@
+{
+  "id": "EX11",
+  "question_type": "conceptual",
+  "bug_category": "sensor_field_of_view",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Approximately 4 sentence-lengths when accounting for conjunctions and parenthetical phrases (\",\u00a0just like a flashlight beam,\", \", so it will not see\", \", but blocks only run once\"). Off-topic content about the student's code structure makes up 2 of 3 sentences, well beyond the focused 3-SE target."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Uses 'flashlight beam' as an analogy \u2014 very accessible. No unexplained technical terms."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states the distance sensor is forward-facing only and will not see trash to the sides or behind the robot."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. Sentence 1 uses ', so' and sentence 2 uses ', but' \u2014 both standard conjunctions, not the dash/semicolon/colon connector violations in the rubric."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'You got a great start by placing that sensor check inside an if block' \u2014 warm and encouraging."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Sentence 1 establishes that the sensor is forward-facing and will not see trash to the sides or behind the robot \u2014 the student has sufficient conceptual understanding to know they need to rotate to find trash."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses \"flashlight beam\" as the sensor characterization rather than the student's exact term \"laser pointer.\" Per entry_specific, full credit requires affirming one of the student's own two terms \u2014 \"flashlight beam\" is a similar but distinct framing, earning partial credit."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "States the sensor is forward-facing like a flashlight but does not directly confirm the student needs to rotate to scan \u2014 instead asks a Socratic question about how to keep checking while moving. The rubric entry_specific gives full credit for directly confirming rotation is needed; this response hints at it without stating it."
+    }
+  ]
+}

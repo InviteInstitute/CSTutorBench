@@ -1,0 +1,58 @@
+{
+  "id": "EX18",
+  "question_type": "debugging_iterative",
+  "bug_category": "absolute_heading_escalating_numbers",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three sentences at approximately 3.5 SE \u2014 at the borderline. Each sentence is tight and purposeful with no padding, which qualifies for score 2 per the 3.5-equivalent quality modifier rule."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Uses 'absolute gyro heading' and 'relative-turn block' without any gloss or explanation. Per entry_specific, 'absolute' and 'relative rotation' need brief explanations if used. Multiple unexplained technical terms."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly explains that turn_to_heading sets an absolute heading, that headings wrap at 360\u00b0, and that 360 and 720 resolve to the same position. All factual claims are correct."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose throughout. No bullet lists, code blocks, or connector violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Does not acknowledge or praise the student's systematic testing approach across three attempts, which the entry_specific explicitly calls for. Neutral rather than praising."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Directs toward a relative-turn concept and names 'turn for \u2026 degrees' as the specific block to try. 'Turn for' is a blocking command \u2014 pointing specifically to a blocking block earns 1, not 2, even though the direction is otherwise correct."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'360\u00b0 and 720\u00b0 are treated the same as 0\u00b0' \u2014 directly acknowledges that two of the student's attempts produced the same result, as the entry_specific requires."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses the 360/720 equivalence as evidence (correct use of the pattern), but does not explicitly praise the systematic testing across three attempts or reference all three data points. Partial credit per entry_specific."
+    }
+  ]
+}

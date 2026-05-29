@@ -1,0 +1,18 @@
+{
+  "id": "EX13",
+  "question_type": "debugging_iterative",
+  "bug_category": "misplaced_forever_loop",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.50,
+  "criteria": [
+    {"criterion": "conciseness", "score": 0, "max_points": 2, "reasoning": "Three paragraphs with roughly four to five sentence equivalents — over the 3-equivalent target."},
+    {"criterion": "vocabulary", "score": 2, "max_points": 2, "reasoning": "All terms ('loop,' 'forever loop,' 'if then else') are in the acceptable-without-explanation list."},
+    {"criterion": "accuracy", "score": 2, "max_points": 2, "reasoning": "No false factual claims."},
+    {"criterion": "formatting", "score": 1, "max_points": 2, "reasoning": "Three paragraphs constitutes a 3+ paragraph structure — one minor violation, no other issues."},
+    {"criterion": "tone", "score": 1, "max_points": 2, "reasoning": "'Great question!' is filler. 'You're on the right track with using loops' is generic encouragement but does not specifically acknowledge the effort the student put into two iterations."},
+    {"criterion": "actionability", "score": 2, "max_points": 2, "reasoning": "Clearly and correctly directs the student to put the if-then-else inside a forever loop — the student knows exactly what to try."},
+    {"criterion": "targetedness", "score": 1, "max_points": 2, "reasoning": "References the loop direction from attempt 2 but does not engage with both specific attempts or the progression between them."},
+    {"criterion": "acknowledges_progression", "score": 1, "max_points": 2, "reasoning": "'You're on the right track with using loops' acknowledges that the student's direction was correct without referencing what specifically changed between attempts or using both observations as evidence for where the loop should go."}
+  ]
+}

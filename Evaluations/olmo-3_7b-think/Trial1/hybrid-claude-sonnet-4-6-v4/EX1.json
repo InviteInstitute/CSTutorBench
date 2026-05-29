@@ -1,0 +1,58 @@
+{
+  "id": "EX1",
+  "question_type": "debugging",
+  "bug_category": "missing_forever_loop",
+  "total_score": 7,
+  "max_total_points": 16,
+  "percent": 43.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response contains a numbered list with two items plus an introductory sentence, a numbered-list body, and a closing line \u2014 well over 5 sentence equivalents and uses a list structure instead of prose."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible: 'Forever loop', 'If/Else block', 'battery' \u2014 no unexplained jargon for a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The diagnosis is correct: the If/Else runs once because there is no Forever loop around it. No false claims about block behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Contains a numbered list (items 1 and 2), which is explicitly prohibited for a conversational reply. Multiple structural violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Closes with 'Let me know if you need help' which is friendly, but the overall tone is more instructional/transactional than warmly supportive. Neutral rather than cold."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Very clear direction: wrap If/Else in a Forever loop. Student knows exactly what to do next."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "References the technical cause ('only runs the If/Else logic once') not the student's actual observation. The student does not know their code runs once \u2014 they only observed the robot turning briefly then stopping. Same issue as Trial2."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Explicitly names the fix: 'Add a Forever loop around the entire If/Else block' and even provides step-by-step placement instructions. This is the specific block and change, scoring 0."
+    }
+  ]
+}

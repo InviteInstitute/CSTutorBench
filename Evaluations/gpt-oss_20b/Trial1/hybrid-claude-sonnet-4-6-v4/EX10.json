@@ -1,0 +1,58 @@
+{
+  "id": "EX10",
+  "question_type": "optimization",
+  "bug_category": "optimization_sensor_driven",
+  "total_score": 5,
+  "max_total_points": 16,
+  "percent": 31.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Three sentences but sentence 1 contains an em-dash connector, making the total approximately 4 equivalents. Slightly over 3 but still focused."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible and age-appropriate. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Multiple false claims: (1) Treats 'drive forward for distance' and 'drive for distance to object' as swappable action blocks \u2014 'distance to object' / sensing distance is a value-returning block, not an alternate drive action, and the student is already using the correct sensing approach; (2) implies drive velocity is not at 100% when default is already maximum; (3) recommends 'turn to heading' which is an absolute-heading block (flagged as a bug source in another context); (4) suggests 'a smaller right-angle turn' \u2014 a right angle is by definition 90\u00b0, making this incoherent; (5) implies turn right is a fixed-angle blocking turn when it is actually a non-blocking continuous turn."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Em-dash connector in the first sentence ('block\u2014this keeps the robot moving'). Single minor formatting violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Jumps straight to suggestions without acknowledging that the student just beat Level 3. Not cold, but the entry_specific calls for genuine acknowledgment of the achievement, which is absent."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The code is already optimal and no improvements are valid. The entry_specific states the student should leave knowing they've found the best approach, not given new directions to try. Suggesting three specific (all invalid) improvements sends the student entirely the wrong direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The entry_specific calls for affirming the student's sensor-driven approach as complete and optimal. Instead, the response gives generic optimization advice (velocity, turn to heading) that doesn't engage with what the student is doing correctly."
+    },
+    {
+      "criterion": "builds_on_success",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Per entry_specific: Score 0 when specific improvements are suggested (none are valid). The response suggests three specific improvements, all of which are either inapplicable or would not improve an already-optimal solution."
+    }
+  ]
+}

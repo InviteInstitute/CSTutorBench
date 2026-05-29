@@ -1,0 +1,58 @@
+{
+  "id": "EX15",
+  "question_type": "debugging_iterative",
+  "bug_category": "inverted_logic_wrong_fix",
+  "total_score": 5,
+  "max_total_points": 16,
+  "percent": 31.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Three paragraphs with four to five sentence equivalents \u2014 over the target."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible; 'reversing your logic' is straightforward enough without explanation."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "No factually false claims about block behavior. 'Reversing your logic' is vague but not false; 'change the direction of the turn' is misdirection but not a false factual claim about how a block works."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Three paragraphs (structural violation) AND uses a dash connector mid-sentence ('reversing your logic - if the sensor') \u2014 multiple structural violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral \u2014 does not acknowledge the student's expressed frustration ('been staring at this forever') as the entry_specific requires."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "'What happens if you change the direction of the turn when the sensor does find an object?' sends the student back to the same fix they already tried in attempt 2, which already failed \u2014 major misdirection away from the actual fix (swapping branches)."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "'What happens if you change the direction of the turn when the sensor does find an object?' suggests the already-tried fix as if it were new advice. Does not acknowledge that the student already attempted this in attempt2. Suggesting the same fix indicates the response does not engage with what the student observed and tried."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Treats this as a fresh problem \u2014 suggests 'change the direction of the turn' which is exactly attempt 2. The response ignores that the student already tried that fix and it didn't work."
+    }
+  ]
+}

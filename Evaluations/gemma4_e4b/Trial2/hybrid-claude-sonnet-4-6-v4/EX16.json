@@ -1,0 +1,58 @@
+{
+  "id": "EX16",
+  "question_type": "debugging_iterative",
+  "bug_category": "finite_repeat_instead_of_forever",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Exactly 3 sentences, each purposeful. No padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Indefinitely' appears without explanation \u2014 a middle schooler may not know this word and a brief gloss like 'forever, without stopping' would be needed."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the repeat block runs a fixed number of times and that the robot needs to keep running until batteries run out. No factually wrong claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose, no markdown, no bullet lists, no sentence-level connectors."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Warmly acknowledges the effort to increase repetitions before redirecting. Encouraging throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly suggests 'swapping out the repeat block for a control block that keeps the code running all the time' \u2014 clearly points toward the forever loop as the fix. The student knows exactly what to change."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the student increasing repetitions (idea [2]) which is student-specific. Does not reference the robot stopping after a while (idea [1] absent). One of the two core ideas from the student question is present."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "'Great job keeping the structure going and increasing the repetitions!' is effort praise. Does not state or imply that bigger=longer was the correct direction. AP requires validating the student's reasoning that increasing was the right path."
+    }
+  ]
+}

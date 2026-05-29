@@ -1,0 +1,58 @@
+{
+  "id": "EX14",
+  "question_type": "debugging_iterative",
+  "bug_category": "blocking_command_still_too_long",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three tight sentence equivalents in a single paragraph \u2014 on target with no padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is clear and age-appropriate with no unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Could it be overshooting the trash even at that shorter distance?' implies the problem is physical overshoot, which is imprecise \u2014 the real issue is drive_for is categorically blocking regardless of distance. No explicit false claim about block behavior, but the framing slightly misrepresents the root cause."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Em-dash used as a sentence connector ('your robot is moving \u2013 could it be overshooting'). One minor violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Reducing it to 500mm was a good step' warmly and specifically validates the student's improvement, fulfilling the entry_specific requirement to acknowledge the progress before redirecting."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'What other blocks could help ensure it stops right when it finds an object' \u2014 vague direction toward sensing that leaves the student uncertain about what specifically to change. Partial credit for pointing toward thinking about detection during the drive."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the student's specific reduction to 500mm, directly acknowledging the distance change between attempts."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Reducing it to 500mm was a good step' validates the progress. However, the response doesn't explicitly reference both attempts (2000mm then 500mm) or use the pattern of both still failing to introduce the key insight that distance is not the root issue."
+    }
+  ]
+}

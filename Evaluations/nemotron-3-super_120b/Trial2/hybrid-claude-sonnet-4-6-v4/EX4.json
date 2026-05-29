@@ -1,0 +1,58 @@
+{
+  "id": "EX4",
+  "question_type": "debugging",
+  "bug_category": "inverted_logic",
+  "total_score": 14,
+  "max_total_points": 16,
+  "percent": 87.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three sentences: one stating the inverted behavior, one asking what each branch does, one asking which block belongs in the if. Tight and purposeful."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible: 'if and else parts,' 'forever loop,' 'sensor.' No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies the inverted branches (turning when trash detected, driving when not). No false factual claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Second sentence uses an em dash as a clause connector: '...forever loop—what action is each one telling the robot to do?' This is one connector violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and guiding. 'Take a close look' is directive but not particularly warm or encouraging for a struggling student."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Asks which block should be in the 'if' section when the sensor sees trash — clearly points the student toward examining and swapping the branch contents."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's observed behavior — turning when it detects trash and driving when it doesn't — as the specific thing to investigate."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Asks 'which block should be in the if section?' without saying 'swap your blocks' or naming the specific fix. The student must work out that the branches need to be exchanged."
+    }
+  ]
+}

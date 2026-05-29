@@ -1,0 +1,58 @@
+{
+  "id": "EX12",
+  "question_type": "conceptual",
+  "bug_category": "misunderstood_block_magnet",
+  "total_score": 15,
+  "max_total_points": 16,
+  "percent": 93.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Exactly 3 sentences, each earning its place."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Fully accessible language. 'Contact' is a common word. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states that trash is collected automatically by driving into it and that the magnet block will not affect trash collection. All claims are accurate."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. Sentence 2 uses ', so' as a standard coordinating conjunction — not a dash/semicolon/colon connector violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Acknowledges the student's attempt ('You tried using the energize magnet block to pull the trash toward your robot') in a neutral way, but does not offer warmth or encouragement. The tone is functional rather than particularly supportive."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clearly redirects the student away from the magnet and toward the actual collection mechanic (driving into trash), then asks what the code should check to know when the robot reaches a piece of trash — correct direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the student's specific belief that the magnet would attract trash and gently redirects toward how collection actually works."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clearly corrects the misconception that the magnet attracts trash and reframes how collection actually works (driving into it). Meets the full credit standard per entry_specific."
+    }
+  ]
+}

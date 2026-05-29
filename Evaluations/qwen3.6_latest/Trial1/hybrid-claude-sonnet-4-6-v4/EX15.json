@@ -1,0 +1,58 @@
+{
+  "id": "EX15",
+  "question_type": "debugging_iterative",
+  "bug_category": "inverted_logic_wrong_fix",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three focused sentences with no padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. 'Condition evaluates to true' is slightly technical but understandable in context."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "No false claims about block behavior. The tracing approach and branch assignment concept are factually sound."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with bold emphasis (acceptable per rubric). No bullet lists, headers, or sentence-level connector violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The entry_specific requires empathy for a student who has been 'staring at this forever'. The response provides no emotional acknowledgment and jumps straight to the debugging task."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Asks the student to trace what happens in each condition and match actions to the correct branch \u2014 clear, correct direction toward fixing the branch assignment."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "'Should the robot drive into it or turn away when the condition evaluates to true?' frames the backwards behavior as a rhetorical question rather than directly engaging with the student's specific observation of it. Does not reference the student's fix attempt of flipping the turn direction or the student's frustration. Question-form references to implied behavior do not score as meaningful engagement."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The entry_specific requires using the result of attempt 2 (still circles the other way) as concrete evidence that direction is not the issue. The response ignores both attempts entirely and treats this as a first-time debugging question."
+    }
+  ]
+}

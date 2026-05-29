@@ -1,0 +1,58 @@
+{
+  "id": "EX7",
+  "question_type": "debugging",
+  "bug_category": "absolute_vs_relative_heading",
+  "total_score": 16,
+  "max_total_points": 16,
+  "percent": 100.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three focused sentences \u2014 validation, a situational question, and a Socratic prompt."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'A turn block that moves the robot relative to where it is currently facing' provides in-context explanation of 'relative' through the phrase 'where it is currently facing' \u2014 same standard as other responses that received 2 for equivalent contextual glossing. 'Relative' is understandable in context \u2192 2."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly describes that calling turn to heading 90 when already at 90 does nothing. No false claims about block behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no formatting violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens with warm validation of the forever loop and logic setup; supportive throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student is clearly directed toward looking for a turn block that rotates by an amount rather than sets a fixed heading \u2014 correct direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly engages with the student's observation of freezing by asking what happens when the robot is already at 90 degrees and is told to face 90 again."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Asks 'do you think there is a turn block that moves the robot relative to where it is currently facing?' \u2014 a Socratic question pointing toward the concept category without naming the specific block (turn_for or turn right)."
+    }
+  ]
+}

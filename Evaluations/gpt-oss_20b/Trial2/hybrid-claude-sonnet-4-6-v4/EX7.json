@@ -1,0 +1,58 @@
+{
+  "id": "EX7",
+  "question_type": "debugging",
+  "bug_category": "absolute_vs_relative_heading",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "About 4 sentence equivalents: (1) 'Nice try!', (2) long explanation of turn to heading as absolute so robot stays at 90°, (3) question about regular turn block, (4) 'That way it can keep spinning.' Slightly over 3 but focused."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses 'absolute heading' without adequately explaining what 'absolute' means. Entry_specific notes that 'absolute' and 'relative' are key but need a brief gloss. The response says 'absolute heading of 90°' without clarifying this means a fixed compass direction, and uses 'relative amount' without explanation."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that turn to heading sets a fixed compass heading and once the robot is there, repeated calls do nothing. No false claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. No dash connectors, bullet lists, or headers. The structure is natural and conversational."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Nice try!' opens warmly and the response maintains an encouraging, supportive tone throughout with a guiding question."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student knows to look for a turn block that rotates a relative amount rather than turning to a fixed heading. Clear and correct direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's use of 'turn to heading 90°' and their specific observation that the robot turns once and then stays frozen."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "'Have you thought about using a regular turn block that turns a relative amount instead?' names the specific block to switch to. The fix is directly identified."
+    }
+  ]
+}

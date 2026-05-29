@@ -1,0 +1,58 @@
+{
+  "id": "EX13",
+  "question_type": "debugging_iterative",
+  "bug_category": "misplaced_forever_loop",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "About 4 sentence equivalents: (1) forever loop inside the if, once driving never checks else, (2) try putting if-then-else inside forever loop instead, (3) remember plain drive forward goes forever, (4) adding a stop or drive-for-distance lets robot pause to check again. Slightly over 3 but focused."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Accessible language: 'forever loop', 'if-then-else', 'drive for distance', 'sensor'. All appropriate."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the forever loop is inside the if branch, so the if-then-else runs once, enters the drive loop, and never returns to check the else branch. No false claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses an em-dash as a clause connector ('drive forward keeps going forever\u2014adding a stop or using a drive-for-distance block'). One minor violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and functional. No warmth or specific encouragement for the student's iterative attempts."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student clearly knows what to try: put the entire if-then-else inside a forever loop and use drive-for or stop to allow sensor rechecking."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Describes attempt2's structure (forever loop inside the if branch) but does not reference the specific change the student made between attempts \u2014 no mention of the loop being added or attempt1's ran-once behavior. Partially engages with the current broken state without referencing the progression."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not acknowledge the student's iterative attempts at all. Does not validate that adding a loop was the right instinct or use the two attempts as evidence. Treats the problem as a fresh debugging question."
+    }
+  ]
+}

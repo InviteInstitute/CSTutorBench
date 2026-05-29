@@ -1,0 +1,58 @@
+{
+  "id": "EX9",
+  "question_type": "debugging",
+  "bug_category": "dead_reckoning_no_sensing",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three focused sentences with no padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. 'Hard-coding' and 'react dynamically' are slightly advanced but used in context with enough clarity for a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Frames the problem as 'tiny measurement errors add up over time', which slightly misrepresents the issue — the evaluator notes say the measurements may have been accurate initially and the core problem is lack of sensing to self-correct. This is a minor imprecision rather than an outright false claim, so scores 1."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with acceptable backtick emphasis on block names. No bullet lists, headers, or connector violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'It's completely normal to feel frustrated when tiny measurement errors add up over time!' — warmly validates the student's frustration before redirecting. Feels like a supportive teacher throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly directs the student toward using the Distance Sensor with a forever loop and sensor check — the right approach for Level 2."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References measurement errors adding up over time but doesn't connect this to the student's specific observation that the first few pieces catch correctly before things go wrong — almost there, but the hint doesn't build from that specific detail."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directly names the solution: 'combining a forever loop with a distance found object? check so it automatically drives until it finds trash, then turns to scan for the next one' — this describes the complete solution pattern explicitly."
+    }
+  ]
+}

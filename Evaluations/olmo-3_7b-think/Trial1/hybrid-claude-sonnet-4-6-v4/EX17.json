@@ -1,0 +1,58 @@
+{
+  "id": "EX17",
+  "question_type": "debugging_iterative",
+  "bug_category": "sensor_added_wrong_position",
+  "total_score": 4,
+  "max_total_points": 16,
+  "percent": 25.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Four-item numbered list plus an 'Example tweak' section and closing line \u2014 far exceeds 5 sentence equivalents."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Language is accessible. No unexplained jargon for a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Multiple false claims: (1) 'adjust turning angles/velocities to avoid overshooting' \u2014 velocity adjustment does not address overshoot caused by sensor placement, which is not the problem here; (2) 'reset between iterations if needed' implies the sensor can be reset, which it cannot; (3) the overall framing is inconsistent with actual VEX block behavior. Factually incorrect claims present \u2014 scores 0."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Contains a four-item numbered list with bold headers \u2014 explicitly prohibited for a conversational reply."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response is entirely neutral \u2014 jumps straight to a numbered list of fixes with no warmth, frustration acknowledgment, or encouragement. Neither validates the student's instinct nor acknowledges their frustration. Scores 1."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The list is too confusing to act on: three of the four items suggest modifying the hardcoded sequence (dynamic distances, adjusted velocities, sensor alignment) rather than addressing the placement bug. The example tweak at the end points toward the right idea but is buried under contradictory guidance. Net effect is that the student would not know what to actually try \u2014 scores 0."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "[1] is referenced (the response addresses drifting and overshooting). [2] \u2014 sensor specifically at the end \u2014 is only implied by \"place sensor-based conditions earlier in your loop\"; the response never says the sensor check is currently at the end. One idea clearly referenced = tgt=1."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Treats the question as a first-time debugging problem. No reference to Attempt1 vs Attempt2, no acknowledgment that adding a sensor was the right diagnosis, no use of the iteration history to explain the current issue."
+    }
+  ]
+}

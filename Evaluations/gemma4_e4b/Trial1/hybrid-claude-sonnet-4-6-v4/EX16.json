@@ -1,0 +1,58 @@
+{
+  "id": "EX16",
+  "question_type": "debugging_iterative",
+  "bug_category": "finite_repeat_instead_of_forever",
+  "total_score": 4,
+  "max_total_points": 16,
+  "percent": 25.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three tight sentences. No padding or restatement."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Executing' is somewhat technical for a middle schooler. One borderline unexplained term."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "'Blocks like drivetrain.drive don't stop instantly; they keep going until the block finishes executing' \u2014 this mischaracterizes the drive block. drive (non-blocking) starts motion and the program continues; it does not 'keep going until the block finishes.' This conflates drive with drive_for. The actual root cause is the finite repeat loop, which the response never addresses. Factually incorrect claim about block behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Two violations: (1) `drivetrain.drive` in backticks is a system-level internal API name, not a user-facing block name \u2014 student cannot see or use this reference. (2) Semicolon connector 'don't stop instantly; they keep going until the block finishes executing.' Two violations = 0."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'It sounds like you've run into a common issue' \u2014 neutral, not particularly warm or discouraging."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Sends the student to examine movement block behavior and sensor timing \u2014 entirely wrong direction. The actual fix is to replace the finite repeat loop with a forever loop. Entry_specific calls for prompting the student to think about what number they would never want to stop at."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not reference the student's specific attempts (10 then 100 repetitions) or the pattern they observed. Generic advice about continuous movement blocks."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not reference either attempt or validate that the student's reasoning (bigger number = longer) was correct. Ignores the iteration history entirely."
+    }
+  ]
+}

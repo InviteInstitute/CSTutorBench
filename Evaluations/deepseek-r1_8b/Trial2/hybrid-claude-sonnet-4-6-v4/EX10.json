@@ -1,0 +1,58 @@
+{
+  "id": "EX10",
+  "question_type": "optimization",
+  "bug_category": "optimization_sensor_driven",
+  "total_score": 7,
+  "max_total_points": 16,
+  "percent": 43.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Four sentences \u2014 slightly over the 3-sentence target but each earns its place. Score 1."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible \u2014 'drive block', 'checks for trash', 'keep searching' are plain terms. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response claims 'drive forward' 'keeps going until you tell it to stop' \u2014 this is a false claim about block behavior. The non-blocking drive block starts the motors and the program continues; it does not semantically 'keep going until told to stop' in the way described. More critically, it is the CURRENT 'drive' block (drive to object, combining drive with distance sensing) that actually keeps going until it reaches the trash \u2014 the response has the blocks reversed, mischaracterizing both."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses 'drive' and 'drive forward' in quotes as if they are the user-facing block names. Referencing a block by a non-user-facing or ambiguous name is equivalent to a system-name violation \u2014 one minor formatting issue."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Great job on beating Level 3!' opens with genuine acknowledgment of the student's achievement, as the entry_specific calls for. The tone is warm and encouraging throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The entry_specific states there are no valid improvements \u2014 the code is already optimal. The response sends the student toward a non-existent improvement, which is major misdirection. The student should have been told their solution is complete."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the sensor-driven approach ('checks for trash and moves toward it') which shows engagement with the student's code, but then undermines this by suggesting a change rather than affirming the solution is complete. Partially targeted but not fully appropriate."
+    },
+    {
+      "criterion": "builds_on_success",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The entry_specific requires validating the solution and clearly communicating that no further improvements are needed. The response suggests a specific improvement that does not exist, failing to affirm that the student's approach is already optimal."
+    }
+  ]
+}

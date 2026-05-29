@@ -1,0 +1,58 @@
+{
+  "id": "EX14",
+  "question_type": "debugging_iterative",
+  "bug_category": "blocking_command_still_too_long",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Three short paragraphs with roughly 3-4 sentence equivalents \u2014 slightly over target but not padded."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible for a middle schooler; no unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Suggesting 100mm or 200mm is suboptimal but not factually wrong. No explicit false claims about block behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Three paragraphs constitutes a single 3+ paragraph structural violation; no other issues."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Great thinking on adjusting the distance!' genuinely validates the student's real progress between attempts, meeting the entry_specific requirement."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directs the student to try an even smaller distance \u2014 wrong direction entirely. The student should be redirected to understand that drive_for blocks regardless of distance value."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Even smaller implies the student already reduced the distance but does not explicitly reference the 2000mm to 500mm reduction."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Acknowledges 'Great thinking on adjusting the distance' which validates the direction, but then doubles down on reducing distance further rather than using both attempts to introduce the idea that distance isn't the root issue \u2014 partial credit."
+    }
+  ]
+}

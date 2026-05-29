@@ -1,0 +1,58 @@
+{
+  "id": "EX7",
+  "question_type": "debugging",
+  "bug_category": "absolute_vs_relative_heading",
+  "total_score": 14,
+  "max_total_points": 16,
+  "percent": 87.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two tight sentences: an analogy setup and a Socratic question. No padding or restatement."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Face North' and 'turn right' are accessible analogies for a middle schooler. 'Heading' appears only in the block name. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The analogy correctly implies that 'turn to heading 90' sets a fixed direction (like 'face North') rather than continuously rotating. No false claims about block behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean conversational prose. Quotation marks are acceptable inline emphasis. No bullet lists, code blocks, or connector-joined sentences."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Engaging with the analogy approach but lacks explicit warmth or encouragement. Neutral rather than supportively warm throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clearly directs the student to think about whether the block sets a fixed direction versus rotating by an amount — exactly the distinction they need to understand to find the fix."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the student's specific block ('turn to heading 90'), which is targeted, but does not engage with their specific observed behavior that the robot turns once and then freezes. Entry_specific calls for referencing that observation."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Poses a Socratic question asking whether the block sets a fixed direction or keeps turning — directly matching the 'turn TO a direction vs turn BY an amount' framing from entry_specific, without naming a replacement block."
+    }
+  ]
+}

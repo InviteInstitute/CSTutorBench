@@ -1,0 +1,58 @@
+{
+  "id": "EX8",
+  "question_type": "debugging",
+  "bug_category": "micro_step_jitter",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three tight sentences. No padding or restatement."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Discrete blocks' — 'discrete' is an unexplained term that a middle schooler would likely not know."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies drive_for and turn_for as causing the stop-start behavior. The question about what happens after a block finishes correctly points to the blocking nature. No false claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. Backtick on 'forever' is acceptable block-name emphasis. Quote marks around 'drive for' and 'turn for' are acceptable inline emphasis. No structural violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Your observation is really insightful' is mild filler praise for describing the robot acting weird. Appropriately redirects the simulator-broken assumption but does not warmly empathize with the strange-looking behavior as the entry_specific calls for."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Asks what happens between blocks — partial direction. Entry_specific calls for thinking about how far 50mm actually is, which this does not address. The student has some direction but not the most targeted one."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the student's specific stop-and-go shaking description and their specific blocks (drive for, turn for)."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Asks 'what happens to the robot after one block finishes and before the forever loop checks again' — this guides the student toward understanding the stop-start behavior without naming the fix (switching to non-blocking drive FORWARD and turn RIGHT)."
+    }
+  ]
+}

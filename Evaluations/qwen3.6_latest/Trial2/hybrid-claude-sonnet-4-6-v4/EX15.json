@@ -1,0 +1,58 @@
+{
+  "id": "EX15",
+  "question_type": "debugging_iterative",
+  "bug_category": "inverted_logic_wrong_fix",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Three sentences with heavy compound structure: sentence 1 with 'so' (~1 SE), sentence 2 with 'and' (~1.5 SE), sentence 3 with 'and' + 'then' (~2.5 SE) = approximately 5 SE total, crossing the 5+ threshold."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Fully accessible language. 'If then else block', 'distance sensor', 'condition' \u2014 no unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the DO and ELSE branches are swapped \u2014 the robot should drive when it finds trash and turn when it doesn't. All factual claims are accurate."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. Sentence 3 uses 'then' as a coordinating connector in a compound imperative \u2014 standard usage, not a dash/semicolon/colon violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Acknowledges the student's attempts but the entry_specific notes the student has been stuck and should receive 'especially empathetic and validating' treatment. The response is encouraging but does not explicitly address the frustration or validate their persistence."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directs student to examine which behavior should fire in each branch and to try swapping them \u2014 correct and actionable direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the student's specific experience: first the opposite behavior, then the attempt to fix by flipping the turn direction."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Acknowledges that the student tried flipping the turn direction but does not use the result of attempt 2 (still circles, just the other way) as diagnostic evidence that direction is not the issue. The entry_specific requires that the outcome of attempt 2 be used to show direction wasn't the variable to change."
+    }
+  ]
+}

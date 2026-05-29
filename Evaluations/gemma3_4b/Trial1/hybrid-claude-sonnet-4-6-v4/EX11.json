@@ -1,0 +1,58 @@
+{
+  "id": "EX11",
+  "question_type": "conceptual",
+  "bug_category": "sensor_field_of_view",
+  "total_score": 3,
+  "max_total_points": 16,
+  "percent": 18.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Three paragraphs with 5+ sentence equivalents. Clearly verbose and well beyond the 3-sentence target."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses 'field of view' without a brief gloss. The rubric allows it with an explanation, but it is used without one here."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Tells the student to 'move the robot forward to find objects' rather than spin/rotate to scan. This is factually wrong \u2014 the student needs to rotate, not drive forward, to scan for trash with a forward-facing sensor. Also implies the sensor has a cone-shaped field that reduces in range at angles, which mischaracterizes a laser-pointer-like sensor."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Three-paragraph structure plus a dash connector ('like a radar or a laser pointer \u2013 it's a bit smarter') constitute multiple structural violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "\"That's a really good question!\" is generic filler praise. The body is warm and uses relatable analogies, but a generic opener holds tone at 1 regardless of body warmth."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Tells the student to 'move the robot forward to find objects' \u2014 this is wrong. The student needs to rotate/spin the robot to scan. This would leave the student uncertain or pointed in the wrong direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses the student's 'radar' and 'laser pointer' framing but negates both without affirming one as the correct characterization. The rubric requires affirming one of the student's two terms \u2014 using them only to negate earns partial credit."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "States the sensor is forward-facing but then incorrectly tells the student to move forward rather than spin to scan. Fails to clearly confirm that the student needs to rotate, which is the core question. The explanation does not build accurate intuition."
+    }
+  ]
+}

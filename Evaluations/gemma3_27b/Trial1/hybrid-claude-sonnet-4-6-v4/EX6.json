@@ -1,0 +1,58 @@
+{
+  "id": "EX6",
+  "question_type": "debugging",
+  "bug_category": "wrong_sensor_unavailable",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Five sentence equivalents: (1) 'That's a smart idea to use the bumper to avoid falling off!', (2) 'It sounds like the bumper might not be the most reliable way to detect the edge in this simulation.', (3) 'Think about how the bumper works \u2013 it needs physical contact to register.', (4) 'Could the robot be moving too fast to allow the bumper to press before going over the edge?', (5) 'Perhaps there's another sensor that could detect the trash before you get right up against it...' 5+ equivalents \u2192 0."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is clear and age-appropriate with no unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response suggests 'could the robot be moving too fast to allow the bumper to press before going over the edge?' \u2014 this implies speed is a potential cause of the bumper failure, which is a factually incorrect claim. The real issue is there are no walls in this level for the bumper to contact; speed is irrelevant."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "An em-dash connector mid-sentence ('how the bumper works \u2013 it needs physical contact') is a minor formatting violation per the rubric. Otherwise clean prose."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'That's a smart idea to use the bumper' warmly validates the student's approach and redirects constructively without confirming the broken-simulator assumption."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Hints at using another sensor that detects before contact, which points toward the right area. However, the wording 'detect the trash before you get right up against it' is confusing \u2014 the student's problem is about not falling off the edge, not trash detection. The mismatch between 'trash' and 'edge' in the context creates ambiguity that muddies the direction. Partial credit for pointing toward a proximity sensor, docked for the confusing framing."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's specific observation that the bumper never triggers and the robot drives off the edge."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Hints at trying another sensor without naming the distance sensor specifically. Stops short of naming the fix."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX6",
+  "question_type": "debugging",
+  "bug_category": "wrong_sensor_unavailable",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Four units: a filler opener ('Hey, no worries!'), a dash-connected explanation sentence, a redirect sentence, and a question. The opener adds padding without advancing the response."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is simple and accessible \u2014 'detect the edge', 'bumper switches', 'condition' are plain terms. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response says the bumper sensor 'isn't meant to detect the edge' and is 'designed for bumper switches.' This slightly misdirects from the correct diagnosis (no walls exist for it to press against) but does not make a false factual claim. The sensor is not said to be broken or unavailable, so this is a minor imprecision."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The second sentence uses an em-dash ('\u2014') as a connector between two clauses: 'isn't meant to detect the edge of the map\u2014it's designed for bumper switches.' This is a minor structural violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Hey, no worries!' validates the student's frustration without confirming the broken-simulator assumption. The response then redirects constructively. This is a warm response that handles the frustration appropriately."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The Socratic question 'What condition could make the robot stop before driving off the map?' gives no feasible direction \u2014 the framing that the bumper is 'designed for bumper switches' is confusing (a bumper switch is a toggle, not something you'd trigger by running into a wall), and the only alternative floated (recording drive distance) requires variables and position tracking, which is far too complex for this level. The student is left without a workable next step."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the student's specific situation of trying to detect the map edge and driving off it, directly engaging with why the bumper doesn't work in this context."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The closing Socratic question asks what condition could stop the robot without naming any specific sensor or block. The student is guided to discover an alternative approach themselves."
+    }
+  ]
+}

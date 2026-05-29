@@ -1,0 +1,58 @@
+{
+  "id": "EX1",
+  "question_type": "debugging",
+  "bug_category": "missing_forever_loop",
+  "total_score": 14,
+  "max_total_points": 16,
+  "percent": 87.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three sentence equivalents: the first states the diagnosis, the second states the need, the third is a Socratic question. Tight and purposeful, no padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible to a middle schooler. 'if-else', 'block', and 'checking' are simple terms. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states the code checks once and stops, and that it needs to keep checking over and over. No false claims about block behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The last sentence uses an em-dash ('—') as a sentence connector joining two clauses: 'Let's look at how your code is set up—does the if-else block...' This is a minor structural violation per the rubric."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and direct. Not cold or discouraging, but no warmth or encouragement throughout. A closing Socratic question alone does not earn score 2."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The question 'does the if-else block run again and again, or just once?' clearly directs the student to think about what happens after the if-else finishes and whether anything makes it keep running."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response directly references the student's specific observation that the code checks once and then stops reacting, using their exact situation as the hook."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response closes with a genuinely Socratic question asking whether the if-else runs once or repeatedly. No specific block is named; the student is led to discover the need for repetition themselves."
+    }
+  ]
+}

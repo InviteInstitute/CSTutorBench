@@ -1,0 +1,58 @@
+{
+  "id": "EX14",
+  "question_type": "debugging_iterative",
+  "bug_category": "blocking_command_still_too_long",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Two long compound sentences each carrying multiple clauses \u2014 well over 3 SE equivalent."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Sensing block', 'fixed distance' \u2014 accessible to a middle schooler. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Claims the trash moves around on the playground (it does not \u2014 it is fixed), and implies plugging the distance-to-object value before drive_for rather than replacing the fixed value inside it. Both are false claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no markdown or connector violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens with genuine validation ('You have done a great job testing different distances') before redirecting \u2014 matches the entry_specific note about validating before redirecting."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Asks the student to consider using a sensing block to measure distance dynamically \u2014 the correct direction toward 'drive for distance to object'."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References testing different distances generically but does not acknowledge the specific reduction from 2000mm to 500mm."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Only mentions testing different distances generically \u2014 no acknowledgment of the reduction direction or validation that shorter was correct reasoning."
+    }
+  ]
+}

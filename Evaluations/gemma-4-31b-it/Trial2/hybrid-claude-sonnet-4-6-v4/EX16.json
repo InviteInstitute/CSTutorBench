@@ -1,0 +1,58 @@
+{
+  "id": "EX16",
+  "question_type": "debugging_iterative",
+  "bug_category": "finite_repeat_instead_of_forever",
+  "total_score": 16,
+  "max_total_points": 16,
+  "percent": 100.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three focused sentences \u2014 validation, explanation of stopping behavior, and a Socratic question."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Repetitions' is used contextually and clearly. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states the robot stops because it finishes all its repetitions. No false claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no formatting violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Opens warmly by acknowledging the attempt to increase repetitions. Encouraging throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Asks 'can you think of a loop block that would let your robot keep searching without ever stopping?' \u2014 directly prompts thinking about an infinite/forever loop."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Tried increasing the repetitions to 100 to keep the robot going' = idea [2] with specific value, student-specific. 'The robot stops because it eventually finishes all the repetitions you gave it' = idea [1] with 'you gave it' making it student-specific. Both ideas directly referenced."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Great that you tried increasing the repetitions to 100 to keep the robot going' validates that increasing was the correct path (going longer = right direction). 'The robot stops because it eventually finishes all the repetitions you gave it' uses that understanding to lead directly to: what loop never finishes? Both components of AP=2 present."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX5",
+  "question_type": "debugging",
+  "bug_category": "sequential_blocking_conflict",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two tight sentences: one explains sequential execution and one poses the Socratic question. No padding or restatement."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The prohibited terms ('sequential', 'concurrent', 'parallel execution') are avoided. 'One by one, from top to bottom' is plain and accessible for a middle schooler. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Stating blocks execute one by one is factually accurate per the evaluator notes. No false claims about block behavior are made. The response avoids describing the behavior as vibration or motor fighting."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. Quotation marks around 'continuously' are fine inline emphasis. No bullet lists, code blocks, headers, or connector-joined sentences."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and patient. 'Remember that' is a gentle opener but the response lacks the warmth and encouragement of a supportive teacher throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directs the student to think about what happens when the second command immediately overrides the first — clear, correct next-step thinking that leads toward the fix."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the student's 'continuously' moving blocks, which is somewhat targeted, but does not engage with the student's specific observed behavior (vibration, expectation of curving). Entry_specific calls for referencing those specific observations."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Hints that blocks run one after another ('one by one') without naming a specific fix block or replacement. Per entry_specific, hinting that blocks run one after another earns partial credit (1)."
+    }
+  ]
+}

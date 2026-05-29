@@ -1,0 +1,58 @@
+{
+  "id": "EX4",
+  "question_type": "debugging",
+  "bug_category": "inverted_logic",
+  "total_score": 15,
+  "max_total_points": 16,
+  "percent": 93.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two sentences: one warm acknowledgment and one focused Socratic question. No padding or restatement."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. 'Condition is true versus when it is false' is plain and clear for a middle schooler. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "No factually incorrect claims about block behavior or how the code runs."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean conversational prose. No bullet lists, headers, code blocks, or connector-joined sentences."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'It sounds like you've already spotted the problem!' directly validates the student's correct instinct, which is exactly what the entry_specific calls for. The whole response feels warm and encouraging."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clearly directs the student to re-examine the if-then-else block and identify which action fires in each branch — the correct and specific place to look."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the student's if-then-else block, which is on target, but does not mention the specific observed behavior (drives when no trash is visible, spins when trash is detected). The entry_specific calls for referencing that specific observation."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Poses a genuinely Socratic question — asking the student to identify which action fires when the condition is true versus false — without naming the swap or telling the student what to change."
+    }
+  ]
+}

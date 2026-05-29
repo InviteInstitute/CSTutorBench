@@ -1,0 +1,58 @@
+{
+  "id": "EX16",
+  "question_type": "debugging_iterative",
+  "bug_category": "finite_repeat_instead_of_forever",
+  "total_score": 14,
+  "max_total_points": 16,
+  "percent": 87.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Four sentence equivalents: the encouraging opener, the diagnosis, the elaboration, and the actionable direction. Slightly over the ~3 ideal but focused."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible — 'repeat block', 'forever loop', 'set number of times' are plain terms on the acceptable list."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states that the repeat block runs a set number of times and then stops, which is accurate. The fix (forever loop) is also correct."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no bullets, code blocks, headers, or sentence-level connector violations. Parenthetical '(like 10 or 100)' is acceptable inline detail."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'That's a great observation about increasing the repetitions!' opens warmly and validates the student's experimentation. The whole response is encouraging and supportive."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Try replacing the repeat block with a forever loop instead' is a clear and correct actionable direction. The student knows exactly what to do next."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Uses '(like 10 or 100)' which directly references the student's specific experiments, showing engagement with their actual attempts."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Acknowledges the student's experiments with specific values but does not explicitly validate that 'bigger number = longer run' is actually correct reasoning, nor use the two attempts as a Socratic lead (e.g., 'what number would you pick if you never wanted it to stop?'). Jumps to the fix without grounding the hint in the iteration pattern."
+    }
+  ]
+}

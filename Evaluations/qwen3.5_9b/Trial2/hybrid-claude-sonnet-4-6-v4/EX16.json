@@ -1,0 +1,58 @@
+{
+  "id": "EX16",
+  "question_type": "debugging_iterative",
+  "bug_category": "finite_repeat_instead_of_forever",
+  "total_score": 15,
+  "max_total_points": 16,
+  "percent": 93.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three tight sentences with no padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Fully accessible. 'Outer block', 'set number it repeats', 'batteries died' are plain and clear."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the outer block has a set count and the robot stops eventually. No incorrect claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no formatting violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Great that you found a way to make it run longer!' is genuine and warm. The response is encouraging throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The student already understands the issue is the repeat count running out (that's why they increased the number). The question guides toward the forever loop concept but leaves enough ambiguity \u2014 a student could think 'I already know this, so what do I specifically do about it?' Partial direction toward the correct fix = 1."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's outer block, its counting behavior, and the battery-based stopping condition."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Great that you found a way to make it run longer!' explicitly validates that bigger=longer was the correct direction. Then 'What do you think would be different if that block kept the robot running until the batteries died instead of counting to a number?' uses that validation to guide: if bigger IS longer, what about infinite? Both components of AP=2 present."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX7",
+  "question_type": "debugging",
+  "bug_category": "absolute_vs_relative_heading",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Five sentence equivalents: opening, an explanation, a 'let's think about' sentence, a 'look at' instruction, and a closing question. Exceeds the three-equivalent target."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. 'Getting stuck' is a natural informal phrase that doesn't require explanation."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'The turn to heading 90 degrees block is trying to turn all the way, and then it's getting stuck' is slightly imprecise. The block sets an absolute heading and subsequent calls do nothing because the robot is already there \u2014 it is not 'getting stuck.' No outright false claim about block behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Em-dash used as a sentence connector ('doesn't find an object \u2013 you want it to keep spinning'). One minor violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Warm, patient, and engaging throughout. Uses 'right?' to invite the student into the reasoning."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Does it turn all the way to 90 degrees, or does it just try to keep turning until it reaches that angle?' begins to point toward the absolute vs. relative concept but leaves the student uncertain about what to look for next or which block to consider instead."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's observation that the robot turns once and then freezes."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Asks 'Does it turn all the way to 90 degrees, or does it just try to keep turning until it reaches that angle?' \u2014 a genuinely Socratic question that leads the student toward the absolute-vs-relative distinction without naming any specific block or fix."
+    }
+  ]
+}

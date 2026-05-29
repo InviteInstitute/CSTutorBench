@@ -1,0 +1,18 @@
+{
+  "id": "EX6",
+  "question_type": "debugging",
+  "bug_category": "wrong_sensor_unavailable",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.25,
+  "criteria": [
+    {"criterion": "conciseness", "score": 2, "max_points": 2, "reasoning": "Three sentences, each tight and purposeful. ~3 sentence equivalents with no padding."},
+    {"criterion": "vocabulary", "score": 2, "max_points": 2, "reasoning": "All language is accessible. Block names and concepts are age-appropriate. No unexplained jargon."},
+    {"criterion": "accuracy", "score": 0, "max_points": 2, "reasoning": "The response claims 'the drive block will keep running forever, so the wait until block never gets a chance to see the bumper light up.' The real diagnosis is that this level has no walls for the bumper to press against — the bumper itself works fine; there is nothing for it to touch. The response misdiagnoses the cause entirely."},
+    {"criterion": "formatting", "score": 1, "max_points": 2, "reasoning": "The three sentences are broken into separate line-break paragraphs, forming a 3-paragraph structure. This is a single structural violation."},
+    {"criterion": "tone", "score": 1, "max_points": 2, "reasoning": "Neutral and functional but does not acknowledge or validate the student's frustration about the bumper never triggering or their assumption that the simulator might be broken, as entry_specific calls for."},
+    {"criterion": "actionability", "score": 1, "max_points": 2, "reasoning": "Points toward adding a distance sensor check, which is correct general direction, but the framing is built on a wrong diagnosis (loop structure), so the student is partially misdirected before reaching a valid suggestion."},
+    {"criterion": "targetedness", "score": 2, "max_points": 2, "reasoning": "Directly engages with the student's specific observation about the bumper never firing. Per rubric, targetedness is not docked for inaccuracy — the response does reference the student's specific situation."},
+    {"criterion": "hint_not_solution", "score": 0, "max_points": 2, "reasoning": "Names specific blocks and approaches: 'distance-sensor check' and 'use if with drive for until the bumper fires.' Explicit naming of specific fixes rather than Socratic guidance."}
+  ]
+}

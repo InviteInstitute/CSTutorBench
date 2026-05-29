@@ -1,0 +1,58 @@
+{
+  "id": "EX16",
+  "question_type": "debugging_iterative",
+  "bug_category": "finite_repeat_instead_of_forever",
+  "total_score": 5,
+  "max_total_points": 16,
+  "percent": 31.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Three paragraphs with 5+ sentence equivalents. Clearly verbose and well beyond the 3-sentence target."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Block name in backtick is acceptable. All other language is accessible to a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Calls pg_control_repeat a 'forever loop' \u2014 this is factually wrong. It is a finite repeat loop, not a forever loop. This misidentification is the core error the student needs to understand, so labeling the wrong block as 'forever' actively misleads the student."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Two violations: (1) `pg_control_repeat` is a system-level internal block name not visible to the student \u2014 same violation category as internal system names. (2) Three-paragraph structure. Three paragraphs alone would score 1, but system-level name + three paragraphs = two violations = 0."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'That's a really common problem when building up code like this!' \u2014 generic opening praise not tied to anything specific the student did. The supportiveness does not extend to validating the student's approach or effort. Generic rather than earned warmth."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Asks what the student wants the robot to do when it finds an object, which does not direct the student toward the fix (switching from finite repeat to forever loop). This leaves the student without actionable direction toward the actual problem."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's specific values ('increasing from 10 to 100') as part of the explanation, engaging with their exact experiment."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "'Increasing from 10 to 100 doesn't solve the problem if the robot doesn't have a way to know when to stop' \u2014 references the specific values but frames the student's approach as incorrect. Does not validate that bigger=longer was the correct direction."
+    }
+  ]
+}

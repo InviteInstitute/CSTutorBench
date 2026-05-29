@@ -1,0 +1,58 @@
+{
+  "id": "EX12",
+  "question_type": "conceptual",
+  "bug_category": "misunderstood_block_magnet",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "~4 sentence equivalents: sentence 1 uses an em-dash connector and a 'so' clause making it longer than a single SE, sentence 2 joins two clauses with 'then...so', and sentence 3 is a standard sentence \u2014 approximately 4 SEs total. Still focused."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. 'Magnetic,' 'sensor,' and block names are age-appropriate with no unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response claims 'trash isn't magnetic' as the reason the block doesn't work, when the actual reason is the magnet block simply has no effect in this simulation. Minor inaccuracy in the explanation."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Em-dash used as a sentence connector in the first sentence ('magnet\u2014trash in the Coral Reef game'). Single connector violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and functional. Not discouraging but not particularly warm or encouraging."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clearly redirects the student away from the magnet and toward sensor detection + driving over trash. Correct and clear direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly addresses the student's specific misconception about remote magnetic attraction and redirects toward the actual collection mechanic."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Corrects the misconception and clearly reframes collection: 'drive straight into it so the drivetrain automatically collects it.' This matches the entry_specific requirement of reframing how collection actually works."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX16",
+  "question_type": "debugging_iterative",
+  "bug_category": "finite_repeat_instead_of_forever",
+  "total_score": 7,
+  "max_total_points": 16,
+  "percent": 43.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Six sentences across two paragraphs totaling approximately 8 sentence equivalents. Evaluator grouped S3-S6 as 'a two-question pair = 1 SE' \u2014 invalid grouping. Each sentence adds approximately 1 SE regardless of idea grouping."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. 'Repetitions,' 'checking for trash,' and 'move on to the next repeat' are clear for a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Increasing the number of repetitions doesn't seem to be fixing it' implies increasing was no help at all, when the student's insight (bigger = runs longer) was actually correct. Minor inaccuracy by implication \u2014 no outright wrong claim, but misleads about whether the student's direction was valid."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no bullet lists, headers, code blocks, or connector violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The opener is encouraging but does not explicitly praise the student's systematic testing across two different repetition values. The entry_specific calls for explicit acknowledgment of the good experimental thinking, which is absent here."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Asks 'Does it keep checking for trash, or does it just move on to the next repeat?' \u2014 questions about loop-internal behavior after a turn. Gives no direction toward the actual fix (switching to a forever loop) and redirects the student toward examining what happens inside the loop rather than changing the loop type."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References that increasing repetitions isn't fixing it, but does not engage with the specific values the student tried (10 and 100). Per the entry_specific, referencing the specific comparison is needed for full credit."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "'Increasing the number of repetitions doesn't seem to be fixing it' does not validate that bigger=longer was the correct direction \u2014 it suggests the approach was futile. AP requires validating that the student's increasing was the correct path (bigger IS longer, right idea, just not the complete fix)."
+    }
+  ]
+}

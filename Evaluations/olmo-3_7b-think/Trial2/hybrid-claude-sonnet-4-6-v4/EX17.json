@@ -1,0 +1,58 @@
+{
+  "id": "EX17",
+  "question_type": "debugging_iterative",
+  "bug_category": "sensor_added_wrong_position",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "S1 (~1 SE). S2 \u2014 'Move it earlier in the sequence, like after a shorter drive, so you can adjust direction immediately when you detect an object instead of waiting until the end' \u2014 'so,' 'when,' 'like,' 'instead of' (~2 SE). S3 (~1.2 SE). Total ~4.2 SE \u2014 past the 3.5 quality modifier threshold. Scores 1."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Fully accessible language."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies the sensor check runs at the end of the loop, after all fixed-distance moves complete. The suggestion to move it earlier is directionally correct."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no formatting artifacts."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral \u2014 does not warmly validate that adding a sensor was the right instinct before addressing placement."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Points toward moving the sensor check earlier, which is the right direction. However, the advice to simply place it 'after 300mm' is a partial fix and leaves the student somewhat uncertain about the deeper restructuring needed."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Your sensor check is at the end of each main loop iteration' references [2] clearly. [1] \u2014 the robot still drifting or missing pieces \u2014 is never explicitly named. 'So you can adjust direction immediately' is a fix direction, not a reference to the student's symptom. One element clearly referenced = tgt=1."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "No acknowledgment that the student added a sensor or that doing so was the right instinct. References 'your sensor check' only as a code state description, not as a student action or progression. Treats the question as a first-time debugging problem. AP=0."
+    }
+  ]
+}

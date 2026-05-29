@@ -1,0 +1,58 @@
+{
+  "id": "EX10",
+  "question_type": "optimization",
+  "bug_category": "optimization_sensor_driven",
+  "total_score": 7,
+  "max_total_points": 16,
+  "percent": 43.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Five sentence equivalents: achievement acknowledgment, praise of strategy with dash-joined clause, 'let's see if we can' transition, description of the loop, and a closing question. Well over the threshold."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is clear and accessible. No unexplained technical terms."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "No false claims about block behavior. However, 'let's see if we can make it even faster' implies the code is improvable when the evaluator notes confirm the solution is already optimal. This is misleading but not a false mechanical fact."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Two em-dash connectors: 'you've got a solid strategy \u2013 it's really smart' and 'forever loop is set up \u2013 it keeps checking if an object is found'. Multiple violations score 0."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'That's awesome that you beat Level 3!' warmly acknowledges the achievement before moving on. Per the entry_specific, the response should open with genuine acknowledgment, which it does."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Per the entry_specific, there are no valid improvements \u2014 the code is already optimal. The student should leave knowing this. Instead, the response asks 'What happens after the drive for block finishes?' directing the student to pursue a change that is not needed. Wrong direction for an already-optimal solution."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the student's specific code structure (forever loop, object detection, drive for block) \u2014 component 1 is met. However, the response uses these details to direct the student toward investigation ('What happens after the drive for block finishes?') rather than affirming the approach is already optimal. Component 2 fails."
+    },
+    {
+      "criterion": "builds_on_success",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'That's awesome that you beat Level 3! It's great you've got a solid strategy' validates the working solution, but 'let's see if we can make it even faster' implies improvements exist. Per the scoring guide, validating the solution while vaguely implying improvements exist scores 1."
+    }
+  ]
+}

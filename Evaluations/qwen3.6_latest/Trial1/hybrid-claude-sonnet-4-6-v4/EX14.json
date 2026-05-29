@@ -1,0 +1,58 @@
+{
+  "id": "EX14",
+  "question_type": "debugging_iterative",
+  "bug_category": "blocking_command_still_too_long",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two tight sentences with no padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Uses 'pauses all other code to finish that exact distance' as an accessible gloss for blocking behavior. The term 'polling' is not used. All language is age-appropriate."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly and accurately describes that drive_for pauses all other code until the distance is complete — an accurate description of the blocking behavior. No false claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with acceptable backtick emphasis. No bullet lists, headers, or connector violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The entry_specific requires validating the student's progress in reducing from 2000mm to 500mm before redirecting. The response skips this acknowledgment and goes straight to explaining the blocking concept."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Directs the student to plug in the live distance value from the sensor — a valid approach per the assignment note but not the primary fix (replacing drive_for with non-blocking drive). The student gets partial direction toward a workable but non-ideal approach."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The entry_specific requires referencing the student's reduction in drive distance between attempts. The response discusses the blocking concept without acknowledging the 2000mm to 500mm change the student made."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The entry_specific requires validating that reducing from 2000mm to 500mm was correct reasoning and using that progression to explain why distance isn't the root issue. The response ignores both values and the iteration entirely, treating this as a first-time question about blocking commands."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX4",
+  "question_type": "debugging",
+  "bug_category": "inverted_logic",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "About 3-4 sentence equivalents: (1) turning right when sensor sees trash, robot keeps spinning, (2) very long sentence detailing what to put in each branch, (3) analogy for the true branch. Slightly over 3 SEs but focused."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible: 'if block', 'else part', 'drive forward', 'distance to object'. Appropriate for a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the turn fires when trash is detected and drive fires when nothing is detected \u2014 the branches are swapped. No false factual claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose throughout. No dash connectors, bullet lists, or headers. The parenthetical example is inline and readable."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and helpful but no explicit warmth or encouragement. The analogy 'think of the true branch as...' is friendly but the overall response reads functionally."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student clearly knows what to do next: put the drive block in the if branch and the turn block in the else branch."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's observation that the robot turns when it sees trash and the specific branch configuration."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directly names the fix: 'Inside the if block, put the block that moves toward the trash... and move the turn block into the else part.' This tells the student exactly what to swap and where."
+    }
+  ]
+}

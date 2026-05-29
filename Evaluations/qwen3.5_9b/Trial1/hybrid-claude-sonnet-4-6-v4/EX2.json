@@ -1,0 +1,58 @@
+{
+  "id": "EX2",
+  "question_type": "debugging",
+  "bug_category": "blocking_command_drive_for",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "2 tight sentences, focused with no padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Accessible language throughout. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "No outright false claims about block behavior. The response focuses on the distance value rather than the blocking mechanism, which is misdirection but not a factually incorrect statement about how a block works."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. Backtick around `drive for` is acceptable inline emphasis. No structural violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral tone with 'I'd suggest' — helpful but not particularly warm or encouraging."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Major misdirection: sends the student to reduce the distance value, but the real fix is that `drive for` is blocking regardless of distance. A student following this advice would still have the same blocking problem."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the student's specific scenario of driving off the edge and the 2000mm value, directly engaging with their observed situation."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Hints at a concept (the distance value in the drive for block) without naming a specific block to add, remove, or change. Does not name the blocking mechanism or any specific fix — stops short of the Socratic framing needed for score 2."
+    }
+  ]
+}

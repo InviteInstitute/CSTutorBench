@@ -1,0 +1,58 @@
+{
+  "id": "EX8",
+  "question_type": "debugging",
+  "bug_category": "micro_step_jitter",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three sentences that each earn their place: diagnosis, suggested fix, and the expected outcome. Tight and on-target."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. 'Continuous drive block' is intuitive in context. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "A larger drive_for distance would reduce the frequency of stop-start cycles \u2014 fewer, longer bursts produce less visible jitter. This is a suboptimal fix (drive_for still blocks), but the claim that larger distance helps is not factually wrong. No false claims about block behavior \u2192 2."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses an em-dash as a sentence connector ('and repeat\u2014over and over in the forever loop'). One minor structural violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral tone. The student suspects the simulator is broken \u2014 the entry_specific asks to acknowledge the strange behavior without confirming that assumption. The response doesn't address this. Not cold but not warmly supportive either."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Suggests a continuous drive block (correct concept) alongside a larger distance (suboptimal but not wrong). However, does not address turn_for 10 degrees at all \u2014 'adjust the turn amount so the robot doesn't constantly overshoot' is framed as a detection issue, not the stop-start issue. Two blocking calls cause the jitter; only one is partially addressed, and the turn guidance points the wrong direction entirely \u2192 0."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's specific 'stop-and-go motion' observation and explains it in terms of the 50mm steps. Fully engages with the described behavior."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response provides a substantive explanation of the stop-start mechanism ('you're telling the robot to move only 50mm, then stop, re-check the sensor, and repeat\u2014over and over') before suggesting 'a continuous drive block (or a larger distance).' Per EX8 override, an explicit fix suggestion WITH a clear mechanical explanation earns 1, not 0. Stops short of 2 because it does not address the turn_for replacement."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX10",
+  "question_type": "optimization",
+  "bug_category": "optimization_sensor_driven",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two sentences: a warm acknowledgment and a Socratic question. Tight and focused."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. 'Drivetrain category' is a plain reference. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Makes no outright false claims about block behavior. VEX Blockly does have velocity-related blocks in the Drivetrain category — the response implies they exist, which is not factually wrong. The issue is actionability, not accuracy."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Drivetrain category—are there' uses an em-dash as a sentence-level connector, which the rules flag as a minor formatting issue. One violation earns a 1."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Great job beating Level 3!' warmly and genuinely acknowledges the student's achievement at the top, exactly as the entry_specific requires."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Per the evaluator notes, the code is already optimal and the robot runs at maximum speed by default — there are no valid speed improvements to suggest. Directing the student to look for speed blocks is misdirection toward a non-existent fix. The student should have been told the approach is already optimal."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not reference the student's sensor-driven approach or affirm it as complete and correct. Per entry_specific, the response should engage with what the student is doing correctly and affirm the solution is optimal — this response instead sends them looking for more improvements."
+    },
+    {
+      "criterion": "builds_on_success",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Acknowledges the achievement but then suggests looking for speed improvement blocks — implying valid improvements exist when none do. Per entry_specific, suggesting specific improvements that are not valid scores 0."
+    }
+  ]
+}

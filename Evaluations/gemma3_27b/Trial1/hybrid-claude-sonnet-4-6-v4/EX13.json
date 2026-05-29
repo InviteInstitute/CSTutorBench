@@ -1,0 +1,58 @@
+{
+  "id": "EX13",
+  "question_type": "debugging_iterative",
+  "bug_category": "misplaced_forever_loop",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Five or more sentence equivalents: S1 is compound with 'but' (~1.8 SE), S2 has an em-dash clause connector (~1.5 SE), S3 is a direct instruction (~1 SE), S4 has parallel 'and' clauses (~1 SE). Total approximately 5.3 sentence equivalents, above the 5+ threshold."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Forever loop' is listed as acceptable without explanation. All other language is clear and age-appropriate."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the forever loop being inside the if block is causing continuous driving \u2014 accurate diagnosis of the misplaced loop bug."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Em-dash used as a sentence connector ('repeat driving forward \u2013 only when it sees trash'). One minor violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'It sounds like you're on the right track with the loop' warmly validates the student's frustrated iteration effort and acknowledges they had the right instinct."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clearly directs the student to move the forever loop outside the if statement and think about what should happen continuously vs. conditionally \u2014 correct and clear guidance."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Addresses the loop being inside the if block but does not reference the student's specific progression \u2014 no mention of attempt1's ran-once behavior or that something changed between attempts. Partially engages with the current broken state without referencing the iteration history."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Acknowledges 'you're on the right track with the loop' \u2014 validates the direction but does not explicitly reference both attempts (attempt1 ran once and stopped, attempt2 drives forever) or use the contrast between them as evidence for where the loop should go."
+    }
+  ]
+}

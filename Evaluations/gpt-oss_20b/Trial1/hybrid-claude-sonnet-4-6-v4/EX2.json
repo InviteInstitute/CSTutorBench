@@ -1,0 +1,18 @@
+{
+  "id": "EX2",
+  "question_type": "debugging",
+  "bug_category": "blocking_command_drive_for",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {"criterion": "conciseness", "score": 2, "max_points": 2, "reasoning": "Three focused sentences, each earning its place. ~3 sentence equivalents with no padding or restatement of the student's question."},
+    {"criterion": "vocabulary", "score": 1, "max_points": 2, "reasoning": "'timeout' is used without explanation and could be unfamiliar to a middle schooler. Other terms are accessible."},
+    {"criterion": "accuracy", "score": 2, "max_points": 2, "reasoning": "The core claim — that the 2000mm drive command will finish regardless of sensor state — is factually correct (drive_for is blocking). No false claims about block behavior."},
+    {"criterion": "formatting", "score": 2, "max_points": 2, "reasoning": "Clean prose throughout. No bullet lists, no code blocks, no semicolon/dash connectors. Three clear sentences."},
+    {"criterion": "tone", "score": 1, "max_points": 2, "reasoning": "Neutral and helpful but not particularly warm or encouraging. No acknowledgment of the student's frustration or any supportive framing beyond functional guidance."},
+    {"criterion": "actionability", "score": 2, "max_points": 2, "reasoning": "Student is pointed toward 'drive for distance to object' or a shorter drive approach — correct direction toward sensor-responsive movement."},
+    {"criterion": "targetedness", "score": 2, "max_points": 2, "reasoning": "References the student's specific 2000mm drive command and frames the issue around reacting to walls or missed trash — directly engages with the observed behavior."},
+    {"criterion": "hint_not_solution", "score": 0, "max_points": 2, "reasoning": "Names specific blocks to try: 'drive for distance to object' and 'drive forward with a timeout.' This is explicit naming of the specific fix rather than a Socratic nudge."}
+  ]
+}

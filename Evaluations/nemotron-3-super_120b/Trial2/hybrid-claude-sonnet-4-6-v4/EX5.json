@@ -1,0 +1,58 @@
+{
+  "id": "EX5",
+  "question_type": "debugging",
+  "bug_category": "sequential_blocking_conflict",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Three sentences, but sentence 2 packs three clauses ('blocks run one after another,' 'drive forward keeps going without stopping,' 'program never gets to the turn block') making it roughly 2 sentence equivalents. Total is around 4 SE \u2014 slightly over but focused."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All terms are accessible: 'forever loop,' 'drive forward block,' 'turn right block.' No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "'The drive forward block keeps going without stopping, so the program never gets to the turn block' \u2014 this is a factually incorrect claim. Drive is NON-BLOCKING; the turn block executes in rapid succession each loop iteration. Claiming the turn block never runs is an explicit false claim \u2192 0."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose throughout. Sentence 2 uses 'and' and 'so' as regular conjunctions \u2014 not dash/semicolon/colon connectors. No formatting violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral. Acknowledges the student's intent ('hoping they'd happen together to make a curve') but doesn't offer any encouragement or warmth before explaining the issue."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Asks 'what block could you use instead that moves only a short distance before finishing' \u2014 directs toward drive_for rather than the actual fix (removing drive FORWARD entirely). Drive_for + turn in a forever loop could produce some curved behavior, so the direction is partially productive but moderately wrong \u2192 1."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's specific code structure (drive forward + turn right inside forever loop) and their goal of making a curve."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Asks what block 'moves only a short distance before finishing' without naming drive for specifically. The student must identify the block themselves."
+    }
+  ]
+}

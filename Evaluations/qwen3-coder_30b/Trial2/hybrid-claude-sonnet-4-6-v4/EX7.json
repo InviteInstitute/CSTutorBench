@@ -1,0 +1,58 @@
+{
+  "id": "EX7",
+  "question_type": "debugging",
+  "bug_category": "absolute_vs_relative_heading",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Three distinct paragraphs (opener+explanation paragraph, analysis paragraph, closing question paragraph) with approximately 6 sentence equivalents. Eval miscounted as two paragraphs. 3+ paragraphs \u2192 default 0 per rule."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Accessible language. Uses 'specific angle' rather than 'absolute heading,' which avoids jargon. Backtick around block name is acceptable inline emphasis."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that turn_to_heading sets a specific angle and stops. However, the explanation that 'it turns 90 degrees and then goes back to the beginning of the loop, and never checks again' is imprecise \u2014 the loop does run again but the repeated turn_to_heading call is a no-op since the robot is already at 90 degrees. Minor imprecision, not outright wrong."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Contains dash connector 'find any - it turns 90 degrees' (space\u2013dash\u2013space) AND 3 paragraphs \u2014 two structural violations combined. Per EX4 precedent, connector violation combined with 3+ paragraph structure \u2192 0."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Opens with a warm line, but the overall response stays factual and informational without being particularly warm or encouraging throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student is directed to look for a different turn block that keeps spinning rather than snapping to a fixed angle. Clear direction on what to look at next."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's specific observation that the robot turns once and then stops, using it as the basis for explaining the block behavior."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Asks whether the student could change the turn block 'to keep spinning in a circle' \u2014 hints strongly at needing a different type of turn block without naming 'turn' or 'turn for' specifically. Strong hint without an explicit fix."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX12",
+  "question_type": "conceptual",
+  "bug_category": "misunderstood_block_magnet",
+  "total_score": 5,
+  "max_total_points": 16,
+  "percent": 31.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Three-item numbered list with bold headers plus intro and closing sentence \u2014 far exceeds 5 sentence equivalents."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. Terms like 'sensing block', 'drive forward', 'trash zone' are clear and age-appropriate."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Two inaccurate claims: (1) implies the magnet block can still be used for collection ('if still needed'), when the magnet has no effect in this simulation; (2) step 3 directs the student to slow or stop near the trash so the magnet has time to engage \u2014 the robot does not need to slow or stop, trash is collected simply by driving into it."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Three-item numbered list with bold headers \u2014 explicitly prohibited for a conversational reply. Also references 'the example solution,' which is an LLM-only resource the student cannot see \u2014 same severity as referencing XML."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and instructional. Not dismissive but not warmly supportive either."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Correctly directs the student toward using the distance sensor and driving toward detected trash, but 'if still needed' in step 3 implies the magnet may still play a role \u2014 contaminates the correct direction and leaves the student uncertain about whether the magnet should still be used."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Acknowledges the magnet approach and partially redirects, but says 'if still needed' \u2014 implying magnet use might be valid. Does not directly engage with the student's specific belief that the magnet attracts trash remotely. Partially targeted."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Says 'the magnet block might not work as expected because it activates briefly' without clarifying the magnet has no effect at all. Step 3 ('so the magnet, if still needed, has time to engage') leaves the student believing the magnet might still be needed. Also gives multi-step code instructions rather than clearing up the concept."
+    }
+  ]
+}

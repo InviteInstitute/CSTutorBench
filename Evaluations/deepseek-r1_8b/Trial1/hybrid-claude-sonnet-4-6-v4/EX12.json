@@ -1,0 +1,58 @@
+{
+  "id": "EX12",
+  "question_type": "conceptual",
+  "bug_category": "misunderstood_block_magnet",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three tight sentences, no padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is plain and accessible; 'drivetrain blocks' is a known term in this context."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states that trash is collected by driving into it, not by the magnet. 'The magnet block is designed to pick up objects with magnetic force' describes its general design without making a false claim about this simulation's mechanics."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose with no bullets, headers, code blocks, or connector violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Ends with an encouraging line ('Try experimenting...') but the overall response feels more instructional than warmly supportive throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly redirects away from the magnet and toward using drivetrain blocks to navigate and collect trash \u2014 exactly the direction entry_specific requires."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses 'magnetic force' as a general concept framing but does not explicitly address the student's specific belief that the magnet pulls trash toward the robot \u2014 references the magnet's purpose broadly rather than the remote-attraction misconception directly."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Redirects correctly to 'trash collection is done by driving into it' but does not completely rule out that the magnet could affect the trash \u2014 'designed to pick up objects with magnetic force, but in this underwater environment' implies the magnet might work elsewhere, leaving the attraction misconception only partially corrected."
+    }
+  ]
+}

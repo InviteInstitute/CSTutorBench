@@ -1,0 +1,58 @@
+{
+  "id": "EX18",
+  "question_type": "debugging_iterative",
+  "bug_category": "absolute_heading_escalating_numbers",
+  "total_score": 8,
+  "max_total_points": 16,
+  "percent": 50.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Four sentence equivalents in one tight paragraph \u2014 slightly over the 3-equivalent target but not padded."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Block names in backticks are acceptable; 'specific angle' and 'relative to its current position' are accessible without glossing."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly describes turn_to_heading as moving to a specific angle rather than accumulating rotation, and correctly identifies turn_for as the relative-rotation alternative \u2014 no false claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses a dash as a mid-sentence connector ('Try using `turn for` instead - it turns') \u2014 one minor structural violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Great question!' is filler. Does not explicitly praise the systematic testing across three attempts as the entry_specific requires \u2014 neutral."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Try using `turn for` instead' explicitly names the turn_for block, which is a blocking command. Pointing the student to a blocking block earns 1, not 2."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not reference the student's three experiments (90, 360, 720) or acknowledge that 360 and 720 produced the same result \u2014 generic turn block advice per the entry_specific definition of zero."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Ignores all three attempts entirely \u2014 treats this as a first-time question about the turn block without referencing the student's systematic testing."
+    }
+  ]
+}

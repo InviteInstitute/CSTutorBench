@@ -1,0 +1,58 @@
+{
+  "id": "EX5",
+  "question_type": "debugging",
+  "bug_category": "sequential_blocking_conflict",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three focused sentence equivalents \u2014 right on target with no padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible: 'forever loop,' 'command,' 'drive forward,' 'turn right' \u2014 all age-appropriate."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "No factually wrong claims. The implication that blocks run one after the other is accurate. The suggestion about adding a distance is misdirection but not a false factual claim."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Uses a dash as a mid-sentence connector ('turn right - does it make sense') \u2014 one minor structural violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Great question!' is automatic filler. The rest is neutral \u2014 helpful but not warmly supportive throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Suggests 'drive forward for a specific distance before turning' \u2014 this is major misdirection away from the actual fix (removing the drive forward block entirely). The student would pursue a wrong approach."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the drive forward and turn right combination but does not engage with the student's specific observation that the robot vibrates/stays in one spot rather than curving."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "'What would happen if you gave your robot a command to drive forward for a specific distance before turning?' \u2014 'drive forward for a specific distance' maps directly to drive_for and names the specific change to make. Partial naming of the solution \u2192 0."
+    }
+  ]
+}

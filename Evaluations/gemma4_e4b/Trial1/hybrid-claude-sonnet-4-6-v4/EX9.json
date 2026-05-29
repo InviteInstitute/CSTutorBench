@@ -1,0 +1,58 @@
+{
+  "id": "EX9",
+  "question_type": "debugging",
+  "bug_category": "dead_reckoning_no_sensing",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three tight sentences. No padding or restating the question."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Sequential' and 'reactive' are used without explanation. Both could be unfamiliar to a middle schooler. One or two borderline terms."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Describing the failure as 'a perfect plan getting derailed by real-world inconsistencies' implies the simulation has mechanical variability — it does not. The error is from imperfect student measurements in a deterministic block-based environment. No specific block behavior is stated incorrectly, so this is a minor imprecision rather than an outright false claim."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. No bullets, headers, code blocks, or connector violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'I totally get how frustrating it is' — directly validates the student's frustration and feels like a warm, supportive teacher throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Redirects the student toward using a loop and condition block with sensor readings — clearly points away from measuring more precisely and toward sensor-driven navigation."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Validates the student's frustration but doesn't reference the specific observation that the first few pieces catch correctly before errors compound — without that detail, the hint doesn't build from what the student actually observed."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Have you considered using a continuous loop and a condition block' names category concepts (loop, condition block) without naming specific blocks, which per the rubric is not naming the fix. Hints strongly at the concept area but does not reach Socratic question territory."
+    }
+  ]
+}

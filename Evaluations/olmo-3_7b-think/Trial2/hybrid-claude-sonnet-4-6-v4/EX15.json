@@ -1,0 +1,58 @@
+{
+  "id": "EX15",
+  "question_type": "debugging_iterative",
+  "bug_category": "inverted_logic_wrong_fix",
+  "total_score": 7,
+  "max_total_points": 16,
+  "percent": 43.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Multiple sentences including a bullet list structure, well over the three-sentence target."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Fully accessible language."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly diagnoses that the then (trash found) and else (no trash) branches have swapped actions."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Contains a bullet list with arrow notation (If 'then' \u2192 drive forward, Else \u2192 turn), which is a prohibited formatting structure. Bold emphasis is acceptable inline formatting. The bulleted section with surrounding prose creates a 3+ paragraph structure. Multiple violations score 0."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral. Does not acknowledge the student's expressed frustration ('been staring at this forever'), missing an opportunity for empathy."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student clearly knows to swap the drive and turn actions in the if-then-else."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not reference any of the three student-specific observations: the student noticing the robot behaved opposite of expected, the student's fix attempt of flipping the turn direction \u2014 'the turn direction (left/right) might need adjustment' is generic direction advice, not acknowledgment of the specific flip already tried \u2014 or the student's frustration."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Ignores both attempts entirely. Does not reference that flipping the turn direction was the wrong fix, nor use attempt 2's result (still circles the other way) as diagnostic evidence. Treats the question as a fresh first-time debugging question."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX16",
+  "question_type": "debugging_iterative",
+  "bug_category": "finite_repeat_instead_of_forever",
+  "total_score": 5,
+  "max_total_points": 16,
+  "percent": 31.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Colon connector in S1 adds ~1.3 SE, 'so' adds ~0.3 SE; 'and'+'or' in S2 adds ~0.6 SE; 'and' in S3 adds ~0.3 SE. Total approximately 5.2 sentence equivalents \u2014 exceeds the 5+ threshold for 0."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'CPU busy' is a technical term that a middle schooler would not be expected to know without explanation. One unexplained term."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The claim 'a long repeat keeps the CPU busy so the sensor blocks don't update as expected' is factually wrong. The issue is simply that repeat N stops after exactly N iterations \u2014 it is not a CPU timing or sensor update problem. This is an invented technical explanation."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Previous score docked for backtick formatting on block names \u2014 backtick on block names is acceptable per calibration rules. Remaining violation: colon used as a sentence connector in S1 ('loop-timing issue: a long repeat keeps the CPU busy'). Single violation = 1."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and functional. Not discouraging but not particularly warm or encouraging."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Try swapping the repeat for a forever loop' \u2014 correctly identifies and points toward the right fix. Student knows what to try next."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Diagnoses the problem as 'loop-timing issue: long repeat keeps CPU busy so sensor blocks don't update' \u2014 a wrong general diagnosis. No student-specific framing, no reference to the student observing the robot stopping after a while (idea [1]), and no reference to making the number bigger (idea [2])."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not reference either attempt (repeat 10 or repeat 100) and does not validate that the student's reasoning ('bigger number runs longer') was correct. Treats the question as a fresh first-time debugging question."
+    }
+  ]
+}

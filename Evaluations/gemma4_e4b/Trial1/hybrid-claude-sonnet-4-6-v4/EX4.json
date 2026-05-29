@@ -1,0 +1,58 @@
+{
+  "id": "EX4",
+  "question_type": "debugging",
+  "bug_category": "inverted_logic",
+  "total_score": 14,
+  "max_total_points": 16,
+  "percent": 87.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three tight sentences: praise, reminder, targeted question. No padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is clear and age-appropriate. 'Condition' is acceptable without explanation."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'The if block only runs its code when the condition inside it is true' is factually correct. No false claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Backtick emphasis on 'forever' loop and 'if' block is acceptable for block names. Clean prose with no structural violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Opens with praise for the forever loop structure, which is fine, but the entry_specific calls for acknowledging the student's correct instinct that the blocks are swapped. That specific validation is missing."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Asks the student to look at what action they want when trash is detected \u2014 directly points them at the if-true branch, which is exactly where the bug lives."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Engages directly with the student's specific behavior (what happens when trash is detected) rather than giving generic advice."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Asks a Socratic question ('what action do you want when it does detect trash?') that leads the student to examine the if-branch without naming the swap or any specific block change."
+    }
+  ]
+}

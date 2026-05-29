@@ -1,0 +1,58 @@
+{
+  "id": "EX12",
+  "question_type": "conceptual",
+  "bug_category": "misunderstood_block_magnet",
+  "total_score": 5,
+  "max_total_points": 16,
+  "percent": 31.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Three paragraphs with five to six sentence equivalents: opener, explanation of the magnet mechanics, description of BOOST setting, a conclusion, and a prescriptive fix. Well over the threshold."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. No unexplained technical jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "'It turns on a motor that creates a magnetic field' is an invented mechanic \u2014 in this simulation the magnet block has no effect on trash collection. The response also prescribes 'Try changing the magnet's setting to DROP,' implying a correct magnet setting exists, which is false."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Three paragraphs combined with a dash connector ('it's tricky to figure out how the magnet works!') and a semicolon-adjacent structure. Multiple violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Opens with 'That's a really good observation' \u2014 generic filler praise that could apply to any student describing any problem. Warm in body but the opener is unearned."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "'Try changing the magnet's setting to DROP' completely misdirects. The magnet has no effect; the student needs to focus on driving over the trash. This sends the student further into a dead end."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly engages with the student's belief that the magnet pulls trash toward the robot and addresses the specific BOOST setting they mentioned."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Leaves the student believing a correct magnet setting (DROP) exists rather than clarifying that trash is collected by driving over it and the magnet is irrelevant. The core misconception is not resolved."
+    }
+  ]
+}

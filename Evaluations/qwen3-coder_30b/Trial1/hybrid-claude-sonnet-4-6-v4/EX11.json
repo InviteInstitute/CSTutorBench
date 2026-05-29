@@ -1,0 +1,18 @@
+{
+  "id": "EX11",
+  "question_type": "conceptual",
+  "bug_category": "sensor_field_of_view",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {"criterion": "conciseness", "score": 1, "max_points": 2, "reasoning": "Three paragraphs with roughly 3-4 sentence equivalents — slightly over the ideal target but still focused."},
+    {"criterion": "vocabulary", "score": 2, "max_points": 2, "reasoning": "Uses 'flashlight' analogy — perfectly accessible. No unexplained jargon."},
+    {"criterion": "accuracy", "score": 2, "max_points": 2, "reasoning": "Correctly states the sensor only sees things directly in front of the robot, not all around it — matches the forward-facing description."},
+    {"criterion": "formatting", "score": 0, "max_points": 2, "reasoning": "Three paragraphs (structural violation) AND uses a dash connector mid-sentence ('like a flashlight - it only sees') — multiple structural violations."},
+    {"criterion": "tone", "score": 1, "max_points": 2, "reasoning": "'Great question!' is automatic filler. The rest of the response is neutral — helpful but not warmly supportive throughout."},
+    {"criterion": "actionability", "score": 2, "max_points": 2, "reasoning": "The flashlight analogy and dark-room question clearly imply the student needs to rotate to find objects — student leaves with an unambiguous answer about whether to spin."},
+    {"criterion": "targetedness", "score": 1, "max_points": 2, "reasoning": "Addresses the laser-vs-radar distinction but uses 'flashlight' rather than affirming one of the student's own terms ('laser pointer' or '360-degree radar') — partial credit per entry_specific."},
+    {"criterion": "conceptual_clarity", "score": 2, "max_points": 2, "reasoning": "Flashlight analogy builds genuine intuition about forward-facing detection, and the dark-room question implicitly confirms the student must rotate to scan — meets the full-credit threshold."}
+  ]
+}

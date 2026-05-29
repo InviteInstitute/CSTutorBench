@@ -1,0 +1,58 @@
+{
+  "id": "EX4",
+  "question_type": "debugging",
+  "bug_category": "inverted_logic",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Three tight sentences, each earning its place. No padding or restatement."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All terms are accessible. Block names (DO, ELSE, if-then-else) are used clearly. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All claims are factually correct: the action inside 'if' runs when the sensor sees something, and the student is turning right when the sensor detects an object. No false claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. Asterisk emphasis on *DO* and *ELSE* is acceptable bold-equivalent for block names. No bullets, lists, or structural violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response is neutral and functional but does not acknowledge the student's correct instinct about mixed-up blocks, which the entry_specific calls for. Not discouraging, but missing the warm validation."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student is told to double-check which block goes in the DO vs ELSE section \u2014 clear and correct direction toward the inverted branches."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the specific observation: 'when the distance sensor reports true you're turning right.' Engages precisely with the described behavior."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Hints strongly at the concept by telling the student to check which block goes in DO vs ELSE, and reminds them 'drive forward should be the response when the sensor detects an object.' This stops short of explicitly saying 'swap your DO and ELSE branches' but strongly implies what the correct state should be, earning partial credit rather than full Socratic credit."
+    }
+  ]
+}

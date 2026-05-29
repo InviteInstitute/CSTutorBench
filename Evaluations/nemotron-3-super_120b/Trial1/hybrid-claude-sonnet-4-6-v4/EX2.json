@@ -1,0 +1,58 @@
+{
+  "id": "EX2",
+  "question_type": "debugging",
+  "bug_category": "blocking_command_drive_for",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Three tight sentences, each earning its place. The response conveys diagnosis, direction, and payoff without padding or restating the question."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Language is accessible. 'Continuous drive' is intuitive enough in context. 'Loop' is on the acceptable-without-explanation list. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states that drive for executes the full movement before any other conditions are checked — accurately describes the blocking behavior. No factually wrong claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose, single paragraph, no lists, headers, or code blocks. No structural violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and informative — not cold but not warmly encouraging either. Jumps straight to the explanation without acknowledging the student's frustration or effort."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Mentions both 'breaking into smaller steps' (suboptimal — drive_for still blocks at any distance) and 'use a continuous drive' (correct fix). The correct fix is mentioned but mixed with a less ideal approach, leaving the student somewhat uncertain about the right path."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly engages with the student's specific observation that sensors are ignored during the drive: 'the distance sensor isn't looked at while it's moving.' This is exactly the behavior the student described."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Explains the blocking concept clearly ('executes the entire movement before going back to check') and hints at 'continuous drive' as an alternative. Stops short of explicitly saying 'replace drive_for with drive' or naming drive_for as the specific block to change. Hints at the concept/category without naming the specific fix."
+    }
+  ]
+}

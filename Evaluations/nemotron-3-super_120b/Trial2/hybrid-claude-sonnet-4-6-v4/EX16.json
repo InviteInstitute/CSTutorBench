@@ -1,0 +1,58 @@
+{
+  "id": "EX16",
+  "question_type": "debugging_iterative",
+  "bug_category": "finite_repeat_instead_of_forever",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Four sentences totaling roughly 6 SE. Clearly verbose — the response explains two distinct issues and then gives a direct fix, far exceeding the 3 SE target."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Repeat block,' 'forever loop,' 'drive for block' — all clear and accessible without explanation."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the repeat block runs a finite number of times and then ends the project. The secondary observation about the drive block blocking re-checks is also accurate."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. 'And,' 'so,' 'or' used as conjunctions — not dash/semicolon/colon connectors. No formatting violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Which is a great start' warmly acknowledges the student's sensing logic before redirecting to the loop issue."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Try changing the repeat to a forever loop' — very clear and correct next step, even if it names the fix directly."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Describes the repeat block issue correctly but doesn't reference the student's specific experiments (repeat 10 then repeat 100) or use those values as evidence."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Neither the repeat 10 nor repeat 100 attempt is mentioned. The response doesn't validate that 'bigger number runs longer' is correct reasoning, and doesn't use both attempts as evidence for what number would never stop. The iteration history is ignored."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX18",
+  "question_type": "debugging_iterative",
+  "bug_category": "absolute_heading_escalating_numbers",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Three sentences at approximately 4.5 SE. S1 has 'where' clause + 'so' clause (~2 SE), S2 has 'once' clause + 'because' clause (~1.5 SE), S3 has 'if' clause + question (~1.5 SE). All sentences are focused and purposeful but total SE exceeds the 3.5 quality-modifier threshold \u2014 scores 1."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Uses 'like a compass where every number represents a fixed direction on the map' as a natural gloss for the absolute heading concept \u2014 accessible and appropriate."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly explains that turn_to_heading sets a fixed compass direction (360 and 0 face the same way) and the robot stops once it reaches that heading. All claims are factually accurate."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. Sentence 1 uses ', so' as a coordinating conjunction \u2014 standard compound sentence, not a connector violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response launches directly into the explanation without acknowledging or praising the student's systematic testing across three attempts. The entry_specific notes this should be 'explicitly praised.' Neutral tone \u2014 not discouraging but not particularly supportive."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Asks 'which other turn block in the drivetrain menu might be better for counting how many times it rotates?' \u2014 directly prompts the student to look for a relative rotation block, per the entry_specific."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the student's experiments with 360 and 0 pointing the same way \u2014 directly engages with their specific observations about the block behavior."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References that 360 and 0 point the same way (using data from attempts 2 and 3), but does not explicitly praise the systematic testing across three attempts or identify all three data points. The entry_specific requires acknowledging the three-attempt pattern as good scientific thinking."
+    }
+  ]
+}

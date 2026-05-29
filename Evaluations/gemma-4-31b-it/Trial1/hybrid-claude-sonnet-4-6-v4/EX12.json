@@ -1,0 +1,58 @@
+{
+  "id": "EX12",
+  "question_type": "conceptual",
+  "bug_category": "misunderstood_block_magnet",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two focused sentences: a directive to check the assignment and a clarifying question. No padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Plain and accessible language throughout. 'Physical contact' is straightforward for a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The question implies the correct answer (physical contact, not remote attraction). No false claims are made about how the magnet or collection mechanic works."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean conversational prose. No bullet lists, code blocks, headers, or prohibited connector characters."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and matter-of-fact. Not cold or dismissive, but lacks the warmth of a supportive teacher. No encouragement or acknowledgment of the student's effort."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Directs the student to re-read the assignment instructions, a valid redirect earning partial credit. The Socratic question ('Does the magnet pull objects from a distance, or do you need to make physical contact?') is leading, but the primary action is still a self-directed assignment review without a definitive independent answer."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Does the magnet pull objects from a distance?' directly engages with the student's specific misconception about remote attraction, addressing their exact stated belief."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Redirects the student toward re-reading the assignment and raises the right question about physical contact, but does not fully clarify what actually happens when the robot drives over trash. Per entry_specific, this earns partial credit for redirecting without fully explaining the collection mechanic."
+    }
+  ]
+}

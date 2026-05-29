@@ -1,0 +1,58 @@
+{
+  "id": "EX7",
+  "question_type": "debugging",
+  "bug_category": "absolute_vs_relative_heading",
+  "total_score": 7,
+  "max_total_points": 16,
+  "percent": 43.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Five full sentences: (1) the issue diagnosis, (2) need to add movement command after turn, (3) for example include a short forward drive, (4) this way robot changes direction and moves, (5) try adding drive forward for distance block. Eval undercounted at 3.5 SE; actual count is 5 SE \u2192 0."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is clear and accessible. 'Orientation', 'movement command', and 'else clause' are understandable in context."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response attributes the freezing to lack of a movement command after the turn, which is the wrong cause. The actual bug is that 'turn to heading 90' sets an absolute compass heading, so repeated calls do nothing once the robot is already at 90 degrees. The response makes a factually incorrect claim about why the robot stops."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose. A single asterisk emphasis (*after*) is a minor inline marker acceptable under the rules. No bullet lists, headers, or code blocks."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and instructional. Ends with 'Try adding...' which is mildly encouraging but the overall tone is not warmly supportive."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directs student to add 'drive forward for distance (50mm) after the turn' \u2014 this is entirely the wrong fix. The actual fix is replacing 'turn to heading' with a relative turn block. Major misdirection."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's specific observation \u2014 the robot turns once and then stops \u2014 and engages with their specific code (turn to heading in else clause)."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Names a specific fix: 'add a drive forward for distance block (e.g., 50mm) right after the turn in your else block.' Explicitly names the specific block to add and where, scoring 0."
+    }
+  ]
+}

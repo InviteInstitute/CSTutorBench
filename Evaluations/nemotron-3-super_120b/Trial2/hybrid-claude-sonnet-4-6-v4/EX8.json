@@ -1,0 +1,58 @@
+{
+  "id": "EX8",
+  "question_type": "debugging",
+  "bug_category": "micro_step_jitter",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Four sentences plus an 'Also' add-on totaling roughly 6 SE. Clearly verbose \u2014 sentence 3 gives the direct fix and sentence 4 adds further elaboration that adds no new discovery."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Continuous drive block' is explained in context: '(so the robot keeps moving forward while it sees trash).' 'Stop-and-go feel' and 'fluid movement' are colloquial and clear. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly explains that drive for stops after each short move causing the jerky motion. The suggestion of using drive (continuous) is technically sound."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Sentence 3 uses an em dash as a clause connector: '...when no trash is detected\u2014this should make the motion smooth.' One connector violation."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Which is great!' opens warmly. The overall tone is supportive and encouraging throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Suggests replacing drive_for with a continuous drive block \u2014 correct direction. But implies 'keep the turn block as a small continuous turn when no trash is detected' without clarifying that turn_for 10 degrees also contributes to the stop-start. A 10-degree blocking turn still halts the robot each iteration. The response implicitly treats the turn_for as already fine, which is incomplete guidance \u2192 1."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "References the specific 50mm moves and the observed jerky/stop-and-go motion \u2014 directly engages with the student's described problem."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly suggests replacing drive_for with a continuous drive block AND mentions keeping the turn block as a continuous turn \u2014 covers both blocking calls. Provides a clear explanation of why: '(so the robot keeps moving forward while it sees trash).' Per EX8's scoring override, directly suggesting non-blocking drive FORWARD and turn RIGHT with a simple explanation of why earns score 2."
+    }
+  ]
+}

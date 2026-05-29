@@ -1,0 +1,58 @@
+{
+  "id": "EX12",
+  "question_type": "conceptual",
+  "bug_category": "misunderstood_block_magnet",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Four sentence equivalents: a praise opener, a dash-connected explanation of the collection mechanic, a restatement about the magnet block, and a Socratic closing question. Slightly over the ~3-sentence ideal."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible. 'Energize magnet block,' 'driving into it,' and 'attracts the trash' are all clear for a middle schooler."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly states that the robot collects trash by driving into it and that the magnet is not used for attracting trash in this simulation. No false claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "One dash connector violation: 'the robot collects trash by simply driving into it – the magnet isn't used for attracting the trash.' Otherwise clean prose."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Opens with praise for trying the magnet block ('That's a great idea to try'), but this praise is unearned filler — the magnet idea is incorrect and praising it before correcting it weakens the encouragement. The tone is not cold or discouraging, but the praise is not meaningful."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The Socratic question asking what would happen if the magnet block were removed and a drive block used instead clearly directs the student away from the magnet and toward driving over trash."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly addresses the student's specific misconception that the magnet attracts trash ('the magnet isn't used for attracting the trash') and redirects toward the actual collection mechanic."
+    },
+    {
+      "criterion": "conceptual_clarity",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clearly corrects the misconception ('the magnet isn't used for attracting the trash') and reframes how collection actually works ('the robot collects trash by simply driving into it'). Then uses a Socratic question to prompt the student to act on this understanding."
+    }
+  ]
+}

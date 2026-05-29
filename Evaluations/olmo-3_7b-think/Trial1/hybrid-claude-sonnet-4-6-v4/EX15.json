@@ -1,0 +1,58 @@
+{
+  "id": "EX15",
+  "question_type": "debugging_iterative",
+  "bug_category": "inverted_logic_wrong_fix",
+  "total_score": 7,
+  "max_total_points": 16,
+  "percent": 43.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Contains bullet items with backtick code blocks plus a long intro sentence and closing sentence \u2014 exceeds 5 sentence equivalents."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Backtick formatting for block names is acceptable. 'Condition and action logic' is accessible. No unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly diagnoses that the DO and ELSE branches are swapped \u2014 the turn fires when trash is detected and drive fires when it isn't. No false factual claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Contains a bullet list, which is a prohibited formatting structure for a conversational reply. Also uses system-level internal block names (pg_drivetrain_drive, pg_control_wait, pg_drivetrain_turn) not visible to the student \u2014 equivalent to referencing inaccessible resources. Multiple violations score 0."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Student expressed frustration ('been staring at this forever'). The response does not acknowledge this frustration or validate their effort. Neutral, not cold."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clearly directs student to swap the actions \u2014 drive when object is detected, turn/pause when not. Correct direction with specific guidance."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Does not reference any of the three student-specific observations: the student noticing the robot behaved opposite of expected, the student's fix attempt of flipping the turn direction, or the student's frustration. Goes directly to code diagnosis without engaging with the student's experience."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Goes straight to code diagnosis with no reference to either attempt or any change made between them. Does not acknowledge the direction-flip fix attempted or use its result as evidence. Treats this as a first-time debugging question."
+    }
+  ]
+}

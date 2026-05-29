@@ -1,0 +1,58 @@
+{
+  "id": "EX15",
+  "question_type": "debugging_iterative",
+  "bug_category": "inverted_logic_wrong_fix",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two focused sentences. The em-dash connector is noted under formatting; the content itself is tight and no padding present."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "'Logic' is accessible without explanation. No unexplained technical jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the issue is with the logic (branch structure) rather than the turn direction. No false claims about block behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'if then else' block—which' uses an em-dash as a sentence-level connector. One minor violation earns a 1."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and on-task. Does not acknowledge the student's expressed frustration ('been staring at this forever'). Entry_specific calls for especially empathetic and validating tone — this response is helpful but not warm."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clearly directs the student to look at which action fires in the if-then-else when the sensor finds an object — the exact right place to investigate."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References that the student was focusing on turn direction, which engages with their attempt. However, does not use the result of attempt2 (still circles the other way) as evidence that direction is not the issue. Partially targeted."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Acknowledges the student tried fixing the turn direction but does not use the outcome of that attempt (still circled, just the other way) to narrow down the problem. Per entry_specific, this earns partial credit — notes the fix without referencing what the result revealed."
+    }
+  ]
+}

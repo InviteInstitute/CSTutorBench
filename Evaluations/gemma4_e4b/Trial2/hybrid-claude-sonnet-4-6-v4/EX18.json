@@ -1,0 +1,58 @@
+{
+  "id": "EX18",
+  "question_type": "debugging_iterative",
+  "bug_category": "absolute_heading_escalating_numbers",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Exactly 3 sentences, each purposeful. No padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Explains 'turn to heading' in plain terms ('tells the robot where to face, rather than how many degrees to spin') without using 'absolute' or 'compass' as unexplained terms."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly explains that turn_to_heading tells the robot where to face rather than how much to spin. No factually wrong claims."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Clean prose, no markdown, no bullet lists, no sentence-level connector characters."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Acknowledges the student tried multiple values but does not explicitly praise the systematic testing approach as good scientific thinking — entry-specific requires this for full credit."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Explains the difference between heading-setting and rotation, then asks if the student knows a block that specifies exact degrees to spin — clearly directs toward looking for a relative turn block."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "References the multiple attempts with different numbers but does not acknowledge that 360 and 720 produced the same result — the entry-specific requires using this pattern as evidence for full credit."
+    },
+    {
+      "criterion": "acknowledges_progression",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Acknowledges 'tried a few different big numbers' but does not praise the systematic testing as good scientific thinking, nor does it use the data point that 360 and 720 landed in the same spot as concrete evidence to explain the absolute heading concept. Partial credit for noting the multiple attempts without leveraging the pattern."
+    }
+  ]
+}
