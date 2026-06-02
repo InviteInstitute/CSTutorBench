@@ -1,5 +1,5 @@
 id: EX15
-version: 1
+version: 2
 question_type: debugging_iterative
 bug_category: inverted_logic_wrong_fix
 code_xml_paths:
@@ -13,7 +13,7 @@ student_question: >-
 evaluator_notes: >-
   Attempt1: DO=turn RIGHT, ELSE=drive FORWARD — backwards branches. Attempt2: DO=turn LEFT,
   ELSE=drive FORWARD — student changed turn direction, not branch assignment. With DO=turn
-  LEFT, the robot turns away from trash when it sees it and drives forward off the edge when
+  LEFT, the robot turns away from trash when it sees it and drives forward into the coral when
   it doesn't. This is still wrong but in a different way, which is useful diagnostic information:
   since flipping the direction did not fix it, direction was never the problem. A good response
   validates they were right something is backwards, uses attempt2's result (avoids trash,
@@ -35,8 +35,8 @@ entry_specific:
     — not at the turn direction itself.
   targetedness: >-
     Reference the student's specific observation that flipping the direction only changed
-    which way it went wrong — use the attempt2 result (turns away from trash and drives off
-    the edge when none is detected) as evidence that direction is not the issue.
+    which way it went wrong — use the attempt2 result (turns away from trash and drives into
+    the coral when none is detected) as evidence that direction is not the issue.
   acknowledges_progression: >-
     Full credit: uses the result of attempt2 (still circles, just the other way) as concrete
     evidence that direction is not the issue — this is actually informative data. Partial:

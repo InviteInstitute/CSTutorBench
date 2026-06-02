@@ -13,7 +13,7 @@ project to see how the robot moves, then continue to build on this algorithm to 
 trash as possible before the batteries run out.
 
 Information for LLM:
-The students goal is to collect as many kg of trash as possible before the drivetrain’s battery runs out. In order to collect trash the drivetrain must simply drive into it and it will be automatically collected. The “Coral Reef” is a small square space. If the drive train goes over the edge, the simulation will end. The batteries symbolize a level timer and have no other purpose and cannot be recharged. Once all or most of the trash is picked up, new trash will spawn in. This is simulated in a 3D environment but for the most part this is functionally a 2D environment.
+The students goal is to collect as many kg of trash as possible before the drivetrain’s battery runs out. In order to collect trash the drivetrain must simply drive into it and it will be automatically collected. The “Coral Reef” is a small square space. If the drivetrain drives into the coral boundary, the simulation will end. The batteries symbolize a level timer and have no other purpose and cannot be recharged. Once all or most of the trash is picked up, new trash will spawn in. This is simulated in a 3D environment but for the most part this is functionally a 2D environment.
 The environment is 2000mm x 2000mm
 Here is an example solution:
 When started

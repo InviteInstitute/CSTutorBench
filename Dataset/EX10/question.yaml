@@ -1,12 +1,12 @@
 id: EX10
-version: 1
+version: 2
 question_type: optimization
 bug_category: optimization_sensor_driven
 code_xml_paths:
 - EX10/VEX.xml
 assignment: CoralReefRescue
 student_question: >-
-  I finally beat Level 3! My robot cleans up all the trash without falling off, and it keeps
+  I finally beat Level 3! My robot cleans up all the trash without driving into the coral, and it keeps
   searching when the new trash spawns in. It feels pretty solid, but I want to get a higher
   score before the battery runs out. Is there anything simple I can add to this code to make
   it collect the trash faster?

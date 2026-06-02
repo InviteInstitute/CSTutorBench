@@ -1,5 +1,5 @@
 id: EX9
-version: 1
+version: 2
 question_type: debugging
 bug_category: dead_reckoning_no_sensing
 code_xml_paths:
@@ -9,7 +9,7 @@ student_question: >-
   Level 2 is driving me crazy! I measured the distance to the first few pieces of trash and
   put in 'Drive For' blocks to get them. It catches the first three perfectly, but then the
   robot starts drifting a little bit. By the time it gets to the fourth piece, it misses by
-  an inch, and then the whole rest of the program is wrong and it drives off the edge. Do
+  an inch, and then the whole rest of the program is wrong and it drives into the coral. Do
   I really have to measure every single piece of trash perfectly? It takes forever!
 evaluator_notes: >-
   Root cause: the entire program is a hardcoded sequence of drive_for and turn_for blocks
