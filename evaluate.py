@@ -24,6 +24,9 @@ import urllib.error
 import urllib.request
 from datetime import datetime
 
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "EvaluatorTools"))
+from conciseness_analyze import count_stats
+
 
 # ---------------------------------------------------------------------------
 # Paths
@@ -103,7 +106,7 @@ def extract_response_text(filepath):
 # Judge prompt construction
 # ---------------------------------------------------------------------------
 
-def build_judge_message(entry, criterion_obj, response_text):
+def build_judge_message(entry, criterion_obj, response_text, extra_context=""):
     student_question = entry["student_question"]
     evaluator_notes = entry.get("evaluator_notes", "")
     criterion = criterion_obj["criterion"]
@@ -115,10 +118,12 @@ def build_judge_message(entry, criterion_obj, response_text):
     if entry_specific:
         entry_specific_section = f"\nAdditional context for this specific question:\n{entry_specific}\n"
 
+    extra_section = f"\n{extra_context}\n" if extra_context else ""
+
     return (
         f"## Student Question\n{student_question}\n\n"
         f"## Evaluator Notes (background context — not shown to student)\n{evaluator_notes}\n\n"
-        f"## Criterion: {criterion}\n{broad_desc}{entry_specific_section}\n\n"
+        f"## Criterion: {criterion}\n{broad_desc}{entry_specific_section}{extra_section}\n"
         f"Scoring guide:\n"
         f"  2 points: {guide['2']}\n"
         f"  1 point:  {guide['1']}\n"
@@ -408,7 +413,11 @@ def main():
             crit_name = criterion_obj["criterion"]
             max_pts = criterion_obj["max_points"]
 
-            user_message = build_judge_message(entry, criterion_obj, response_text)
+            extra_context = ""
+            if crit_name == "conciseness":
+                stats = count_stats(response_text)
+                extra_context = f"Character count: {stats['characters']}"
+            user_message = build_judge_message(entry, criterion_obj, response_text, extra_context)
 
             try:
                 print(f"    [{datetime.now().strftime('%H:%M:%S')}] Calling judge for {eid}/{crit_name}...", flush=True)

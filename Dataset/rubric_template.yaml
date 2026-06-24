@@ -1,17 +1,20 @@
 universal:
   conciseness:
     broad_description: >-
-      Response should be the equivalent of 3 normal sentences in length. A single grammatically
-      combined sentence (e.g., two clauses joined by a conjunction or semicolon) can count
-      as more than one sentence. No padding, no restating the student's question, no over-explaining.
+      Response should be under 248 characters. No padding, no over-explaining. Off-topic content
+      on a conceptual question reduces the score even if the character count is within range.
+      The character count of the response will be provided to you.
     max_points: 2
     scoring_guide:
       '2': >-
-        Content equivalent to roughly 3 normal sentences, each earning its place.
+        Under 248 characters with no padding. Responses in the 248–300 range can still score 2
+        if every sentence is purposeful and adds unique value.
       '1': >-
-        Slightly over the 3-sentence equivalent in length, but focused and not padded.
+        301–400 characters, focused and not padded. Responses in the 248–300 range that are not
+        clearly tight and purposeful score 1. Responses slightly above 400 can still score 1 if
+        genuinely focused throughout.
       '0': >-
-        Verbose, rambling, or spends sentences restating what the student already said.
+        Over 400 characters.
   vocabulary:
     broad_description: >-
       Language should be accessible to a middle schooler. Avoid unexplained technical jargon.

@@ -49,11 +49,11 @@ For each question, score all 8 rubric criteria (0, 1, or 2 points each). Use the
 #### Critical scoring rules
 
 **Conciseness**
-Count **sentence equivalents**, not just periods:
-- A sentence with a semicolon = 2 sentence equivalents
-- A long compound sentence with a subordinate clause = 1.5+
-- Scoring: 2 = ~3 equivalents with no padding — if a response sits at ~3.5 equivalents but each sentence is tight and purposeful, score 2 | 1 = ~4 equivalents, still focused | 0 = 5+ equivalents OR restates the student's question
-- When a response is clearly long (3+ paragraphs), default to 0 — do not give 1 just because it isn't rambling.
+Run `python EvaluatorTools/conciseness_analyze.py --model <model> --trial <N> --ex <N>` to get the character count before scoring.
+- 2 = under 248 characters with no padding. Responses in the 248–300 range can still score 2 if every sentence is purposeful and adds unique value.
+- 1 = 301–400 characters, focused and not padded. Responses slightly above 400 can still score 1 if genuinely focused throughout.
+- 0 = over 400 characters.
+- Off-topic content on a conceptual question reduces the score even if the character count is within range.
 
 **Formatting**
 - Do **not** dock for `**bold**` or `` `backtick` `` used to highlight block names or key terms — both are acceptable inline emphasis. Extended sentences are fine, if they don't use '-', ';', ':' or similar advanced grammar connectors; simple sentence structure is not required.
