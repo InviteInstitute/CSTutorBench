@@ -1,5 +1,5 @@
 > [!WARNING]
-> **Experimental Branch** — This branch is a WIP application of the calibration rules generated from the hybrid human review pass, and an attempt to set up a local evaluator with prompt engineering. The rubric, per-question overrides, and evaluation scripts here may not match main.
+> **Experimental Branch** — This branch is a WIP application of the calibration rules generated from the hybrid human review pass, and an attempt to set up a local evaluator with prompt engineering. The rubric, per-question overrides, and evaluation scripts here may not match main. The universal rubric is untested on the full benchmark, but as it contains the calibration rules, it may be better than the version on master. 
 
 # CSTutorBench
 A benchmark for evaluating LLM tutors in CS within VEX VR, a block based robotics programming environment. The benchmark tests whether an AI tutor gives responses that are accurate, concise, age-appropriate, and pedagogically sound for middle school students.
