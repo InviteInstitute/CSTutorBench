@@ -1,0 +1,58 @@
+{
+  "id": "EX1",
+  "question_type": "debugging",
+  "bug_category": "missing_forever_loop",
+  "total_score": 14,
+  "max_total_points": 16,
+  "percent": 87.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response is 381 characters, which falls into the 301-400 character range designated for 1 point."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The language used is appropriate for a middle schooler and avoids unexplained technical jargon; 'loop' is an acceptable term."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The tutor correctly identifies that the code executes only once because it lacks a repeating structure."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response contains exactly one violation: using an en-dash as a clause connector."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response is warm and provides earned validation by acknowledging the student's specific observation of the robot's behavior."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The tutor provides clear, actionable questions that guide the student toward thinking about how to make code repeat."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response builds its guidance directly from the student's observation that the robot stops reacting after one action."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The tutor uses Socratic questioning to guide the student toward the concept of looping without explicitly naming the 'forever' block."
+    }
+  ]
+}

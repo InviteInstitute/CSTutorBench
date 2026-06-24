@@ -1,0 +1,58 @@
+{
+  "id": "EX1",
+  "question_type": "debugging",
+  "bug_category": "missing_forever_loop",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response is highly concise at 196 characters, well below the 248-character threshold. It provides a direct explanation of the issue and asks a purposeful guiding question without any unnecessary padding or off-topic content."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The language used is simple, direct, and highly accessible for a middle schooler. It avoids all complex technical terms mentioned in the 'needs explanation' list of the rubric, relying instead on common words like 'block' and 'repeat' which are explicitly deemed acceptable."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The tutor correctly identifies that the robot's current logic executes only once before finishing, which aligns with the actual behavior of a program lacking a forever loop. There are no false factual claims regarding block behavior or sensor functionality."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response is clean, conversational prose that contains no formatting violations such as lists, headers, or prohibited punctuation used as clause connectors."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response is helpful and direct in its pedagogical approach, but it is neutral in tone. It does not include any acknowledgment of the student's frustration or validation of their work, which are required for a score of 2 according to the rubric."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response correctly identifies that the program is executing only once and provides a clear, actionable direction by pointing the student toward the 'Control' category and asking for a block that enables continuous repetition. This leads the student directly to the concept of a loop/forever block without giving away the answer immediately."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response acknowledges the student's observation by explaining that the robot only checks for trash once at the beginning, which explains why it 'turns a little bit... and then ignores everything else.' However, the guidance provided\u2014asking which block would allow the robot to repeat the check\u2014is generic advice that could be applied to any student facing this specific bug (code running once), rather than building the hint specifically from the details of the student's experience."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response explicitly states the diagnosis\u2014that the code only runs once and then finishes\u2014which matches the description for a score of 1. While it provides a helpful nudge by asking which block would allow repetition, it reveals the underlying cause as fact rather than using a Socratic question to guide the student toward that realization."
+    }
+  ]
+}

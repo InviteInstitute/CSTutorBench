@@ -1,0 +1,66 @@
+{
+  "id": "EX1",
+  "question_type": "debugging",
+  "bug_category": "missing_forever_loop",
+  "total_score": 9,
+  "max_total_points": 16,
+  "percent": 56.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "thinking": "The response is 454 characters long. According to the rubric, any response over 400 characters receives a score of 0.",
+      "reasoning": "The response exceeds the maximum character limit of 400 defined in the scoring guide."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response uses simple, encouraging language that is highly accessible to a middle schooler. It avoids all of the 'needs explanation' terms listed in the rubric (iteration, execution flow, etc.) and sticks to basic programming concepts like an 'if statement', which is standard for this level.",
+      "reasoning": "The language used is clear, age-appropriate, and free of unexplained technical jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The tutor correctly identifies that the sensor check is currently only happening once. The student's problem is that the program executes a single conditional check and then terminates because there is no loop (like a 'forever' block) to repeat the process. While the tutor's suggestion\u2014adding a block after the drive command\u2014is incorrect advice for creating a loop, it does not contain an explicit false factual claim about how a specific VEX block behaves or how sensors work; rather, it is a failure in providing the correct structural solution (actionability). The statement that the code 'doesn't tell the robot to keep checking' is a true description of the current state of the program.",
+      "reasoning": "The factual claims made about the sensor check and the current behavior of the code are correct; the incorrect suggestion provided is an issue of actionability rather than accuracy."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "thinking": "The response consists of two paragraphs, which is within the acceptable limit of fewer than three. It uses single backticks for inline code blocks (`if`, `distance found`, and `drive`), which is explicitly allowed. There are no prohibited punctuation marks such as colons, semicolons, or dashes used as clause connectors. There are no lists, headers, or fenced code blocks. The content does not reference any restricted system-level block names like 'pg_control_repeat'.",
+      "reasoning": "The response follows all formatting guidelines, including paragraph count and punctuation restrictions."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The response uses generic praise ('That\u2019s a really good start', 'it\u2019s great that...') which the rubric explicitly classifies as filler phrases that do not support a score of 2, especially when the response immediately redirects away from the attempt to address the error. It also fails to acknowledge the student's frustration. Therefore, it falls into the category of warmth consisting of generic filler phrases.",
+      "reasoning": "The response uses generic filler praise that is immediately redirected toward the problem, which does not meet the criteria for a score of 2."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "thinking": "The student's issue is that the code executes once and stops because there is no loop (specifically a 'forever' or 'repeat' block). The correct direction is to suggest wrapping the existing logic in a loop. The response, however, suggests adding a block *after* the drive block to make it 'keep checking.' This misdirects the student toward sequential execution rather than repetition/looping. Since the response points toward block order/sequential steps instead of a loop, it fails to provide the correct direction and is likely to lead the student further away from the solution.",
+      "reasoning": "The response provides incorrect direction by suggesting adding more code sequentially after the drive block rather than instructing the student to use a loop or 'forever' block to achieve repetition."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The student describes a specific behavior: the robot performs one action (turns) and then stops reacting ('ignores everything else'). The response acknowledges the student's logic (driving/turning based on trash) and addresses the 'ignoring' by explaining that the code doesn't tell the robot to keep checking. However, the core guidance provided\u2014suggesting a block to make the robot 'keep checking' (i.e., a loop)\u2014is generic advice that applies to any situation where a program runs once and halts. According to the rubric, acknowledging an observation and then providing broad advice earns a score of 1.",
+      "reasoning": "The response acknowledges the student's specific logic but provides generic advice about continuous checking (looping) that could apply to any single-run execution problem."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "thinking": "The student's problem is that their code runs once and stops because it isn't wrapped in a loop. The response identifies that the robot 'doesn't tell the robot to keep checking', which reveals the diagnosis (the need for repetition/continuous checking) as a fact. According to the rubric, stating that something needs to repeat or revealing the diagnosis as fact without naming the specific fix (a forever loop or wrapping structure) results in a score of 1. While it attempts a Socratic question, it has already provided the diagnosis as a statement of fact.",
+      "reasoning": "The response reveals the diagnosis\u2014that the code is not checking continuously\u2014as a fact before asking the student for a solution, which aligns with the criteria for a score of 1."
+    }
+  ]
+}

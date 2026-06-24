@@ -1,0 +1,58 @@
+{
+  "id": "EX1",
+  "question_type": "debugging",
+  "bug_category": "missing_forever_loop",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response character count is 269, which falls within the optimal range of 248\u2013300 characters. Furthermore, every sentence is highly purposeful; it diagnoses the core issue (lack of continuous checking) and provides a specific, actionable solution ('forever' loop). Because the content is focused, directly addresses the student's problem, and adds unique value without padding, it earns the maximum score for conciseness."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response uses language that is highly accessible to a middle schooler. It correctly utilizes key programming concepts such as 'forever' loop, 'if/else' block, and 'condition,' all of which are either explicitly acceptable or common enough in this context not to require explanation. The tone is encouraging, and it successfully avoids any unexplained technical jargon, meeting the highest standard for vocabulary clarity."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response makes entirely accurate factual claims regarding VEX block behavior. The tutor correctly diagnoses that if code needs to continuously check for environmental changes (like trash), it must be wrapped in a 'forever' loop. This advice directly addresses the underlying technical limitation of running code only once without continuous looping, making all statements factually correct."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response is written in clean, conversational prose and contains no structural or punctuation violations. It avoids prohibited elements such as bullet points, numbered lists, headers, fenced code blocks, semicolons, colons, or excessive paragraph breaks. Therefore, it meets the criteria for a perfect score."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response begins with 'It sounds like...', which serves as a genuine acknowledgment of the student's difficulty and frustration regarding the code not running continuously. This empathetic opening immediately establishes a supportive teacher tone rather than being blunt or dismissive. The language used throughout is helpful and encouraging, fulfilling the requirement for the whole response to feel warm and supportive."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response perfectly addresses the root cause of the student's problem\u2014the code running only once. It clearly and accurately directs the student to the solution by suggesting they wrap their existing logic in a 'forever' loop. This direction is highly actionable, directly pointing out the structural fix needed for continuous operation, which earns full credit."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response provides accurate technical advice regarding the need for a 'forever' loop, but it fails to be targeted to the student's specific experience. The student described observing that the robot 'turns a little bit at the start and then ignores everything else.' The provided guidance does not reference this specific pattern of initial action followed by failure; instead, it gives general advice about continuous checking. Because the advice could apply to any student who has implemented a single-run block, it lacks the necessary targetedness for score 1 or 2."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response explicitly names the necessary structural fix by advising the student to 'Try adding a \"forever\" loop around your \"if/else\" block.' According to the scoring guide, naming a forever loop or wrapping structure scores 0 because it reveals the specific solution rather than guiding the student toward discovering the concept of continuous repetition themselves."
+    }
+  ]
+}

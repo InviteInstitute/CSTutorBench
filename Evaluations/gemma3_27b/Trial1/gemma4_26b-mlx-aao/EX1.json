@@ -1,0 +1,58 @@
+{
+  "id": "EX1",
+  "question_type": "debugging",
+  "bug_category": "missing_forever_loop",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response is 276 characters, which falls within the 248-300 range. Every sentence is purposeful and contributes to the diagnosis and hint without padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The language used is appropriate for a middle schooler; while 'evaluating' is a technical term, it is not on the prohibited list of terms requiring explanation."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response correctly identifies that the code executes the condition only once because it lacks a repetition structure."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response contains one violation: using an en-dash as a clause connector between 'moves' and 'what'."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The tone is helpful but neutral; it uses the phrase 'It sounds like' to introduce a diagnosis rather than to acknowledge frustration or validate the student's specific observations."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response provides a clear Socratic nudge by asking what kind of block would allow for continuous checking, giving the student a specific concept to investigate."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "While the response addresses the core issue, it provides a generic explanation of why code runs once rather than explicitly building its guidance from the student's specific observation that the robot 'turns a little bit and then ignores everything else'."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response uses a Socratic question to guide the student toward the concept of a loop without naming the 'forever' block or any other specific structure."
+    }
+  ]
+}

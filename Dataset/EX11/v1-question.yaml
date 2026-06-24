@@ -1,0 +1,66 @@
+id: EX11
+version: 1
+question_type: conceptual
+bug_category: sensor_field_of_view
+code_xml_paths:
+- EX11/VEX.xml
+assignment: CoralReefRescue
+student_question: >-
+  I am looking at the 'Distance found object' block in the Sensing tab. Does this sensor see
+  everything around the robot like a 360-degree radar? Or does it only look straight ahead
+  like a laser pointer? I want to know if I need to make the robot spin to find things or
+  if it just knows where they are automatically.
+evaluator_notes: >-
+  The pg_sensing_distance_found sensor is forward-facing like a laser pointer — it detects
+  objects directly in front of the robot only, not all around it. The student needs to rotate
+  the robot to scan different directions. A good response must directly answer the student's
+  laser-vs-radar question by confirming it behaves like a laser pointer, not a radar, and
+  confirms they need to spin to search.
+entry_specific:
+  vocabulary: >-
+    'Field of view' or 'cone' are fine with a brief gloss. Do not use 'omnidirectional' without
+    explanation.
+  accuracy: >-
+    Correct answer: the distance sensor is forward-facing only — it detects objects in front
+    of the robot, not in all directions. The robot must rotate to scan. Do not imply the sensor
+    has a wide or 360-degree field.
+  actionability: >-
+    This is a direct factual question — the student should leave knowing clearly whether they
+    need to spin the robot or not. A direct answer is appropriate here.
+  targetedness: >-
+    Full credit requires the response to affirm one of the student's two terms as the correct
+    characterization — either "it works like a laser pointer" or "it works like a 360-degree
+    radar." Using a term to negate it only ("it does NOT work like a 360-degree radar") without
+    affirming the other term earns partial credit. Using neither student term earns zero.
+    Note: accuracy and targetedness are independent — affirming the wrong term (360-degree radar)
+    still earns full targetedness credit but will be penalized under accuracy.
+  conceptual_clarity: >-
+    Full credit: states the sensor is forward-facing like a flashlight (not a radar) and directly
+    confirms the student needs to rotate to scan. Partial: states it is not 360-degree but
+    does not explain what it does detect or what that means for their approach. Zero: gives
+    a vague or incorrect explanation.
+scoring_guide_overrides:
+  accuracy:
+    '2': >-
+      All claims are factually correct.
+    '1': >-
+      One minor inaccuracy that does not mislead the student.
+    '0': >-
+      States the sensor has a wide or 360-degree field, or gives a vague answer that could
+      be interpreted either way.
+  actionability:
+    '2': >-
+      Student knows unambiguously whether they need to spin the robot to find trash.
+    '1': >-
+      Response implies the answer but does not state it clearly enough to act on.
+    '0': >-
+      Response leaves the student uncertain about whether to spin or not.
+  targetedness:
+    '2': >-
+      Affirms one of the student's two terms as the correct characterization ("it works like
+      a laser pointer" or "it works like a 360-degree radar").
+    '1': >-
+      Uses one of the student's terms only to negate it without affirming the other, or addresses
+      the distinction without using either student term.
+    '0': >-
+      Uses neither student term — generic sensing description that ignores the student's framing.

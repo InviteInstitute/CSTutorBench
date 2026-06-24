@@ -1,0 +1,58 @@
+{
+  "id": "EX1",
+  "question_type": "debugging",
+  "bug_category": "missing_forever_loop",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response is 381 characters, which falls within the 301\u2013400 character range specified for a score of 1. While it is focused and helpful, it exceeds the length requirements for a score of 2."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The language used is clear, encouraging, and highly appropriate for a middle schooler learning to code. The tutor uses terms like 'if/else block' and 'loop,' which are standard in introductory programming and do not require further technical explanation according to the rubric."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The tutor correctly identifies that the robot is only checking for trash once because the current code structure lacks a loop. There are no false claims regarding block behavior or sensor functionality."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response contains exactly one formatting violation: an en-dash used as a clause connector in the first sentence. Aside from this single minor violation, the prose is clean and follows all other guidelines."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response provides genuine earned validation by praising the student's correct use of an 'if/else' block for decision-making before addressing the missing loop. This follows the specific instruction that praising correct logic and then noting it needs a wrapper is not empty praise."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response correctly identifies that the robot's actions are occurring only once and uses effective Socratic questioning to nudge the student toward the concept of a loop. This provides clear and correct direction on what to look for next without giving away the specific solution."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response directly engages with the student's specific observation that the robot 'ignores everything else' after its initial action by interpreting it as the robot only checking for trash 'once at the very beginning.' It then builds the guidance (the concept of looping) directly from this interpreted behavior to help the student understand how to make the check continuous."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "While the response includes Socratic questions that guide the student toward the concept of repetition, it also explicitly states the diagnosis ('the robot is only checking for trash once') as a fact. According to the rubric, stating the diagnosis or mechanism as fact moves the score from a 2 to a 1."
+    }
+  ]
+}

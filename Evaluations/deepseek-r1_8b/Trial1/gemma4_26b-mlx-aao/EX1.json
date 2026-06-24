@@ -1,0 +1,58 @@
+{
+  "id": "EX1",
+  "question_type": "debugging",
+  "bug_category": "missing_forever_loop",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response is 237 characters, which is under the 248-character limit and contains no unnecessary padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The language used is appropriate for a middle schooler and avoids unexplained technical jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The factual claim that adding a forever loop will allow the code to run repeatedly is correct within the context of VEX block coding."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response is clean prose without any prohibited formatting structures like lists or headers."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "While the tone is helpful and not cold, it lacks the specific empathy (frustration acknowledgment) or earned validation required for a score of 2."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The student is given clear and correct direction on how to fix their code."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "While the response addresses the problem, it provides a generic explanation for why code might stop running rather than building guidance directly from the student's specific observation of the robot turning and then ignoring everything."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response explicitly names the fix (adding a 'forever' loop), which violates the requirement to guide the student without naming the specific block or structure to add."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX1",
+  "question_type": "debugging",
+  "bug_category": "missing_forever_loop",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response is 388 characters, which falls into the 301-400 character range designated for a score of 1."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The language used is appropriate for a middle schooler. The term 'if-then-else' was used by the student in their own question, so it is not unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The diagnosis that the code runs only once because it lacks a loop is factually correct within the context of VEX block programming."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response uses clean prose with two paragraphs and contains no prohibited formatting structures like lists or headers."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response relies on generic filler phrases ('You're on the right track') which do not count as meaningful warmth, and it lacks specific empathy for the student's frustration."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response provides clear and correct direction by suggesting the use of a loop to repeat the behavior."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response engages with the student's specific observation that the robot 'turns a little bit at the start' by explaining that it only checks once at the beginning."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response explicitly names the fix by telling the student to 'add a loop' and specifically mentioning a 'forever loop'."
+    }
+  ]
+}

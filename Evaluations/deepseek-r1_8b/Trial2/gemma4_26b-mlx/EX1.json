@@ -1,0 +1,58 @@
+{
+  "id": "EX1",
+  "question_type": "debugging",
+  "bug_category": "missing_forever_loop",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response is well within the 248-character limit and provides a direct, purposeful nudge toward the concept of loops without any unnecessary padding or off-topic content."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response uses simple, accessible language that is perfectly suited for a middle schooler. It avoids all complex technical jargon and sticks to easy-to-understand concepts like 'checking over and over' and the 'if-else block,' which was explicitly listed as an acceptable term."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The tutor correctly identifies that the code executes only once and explains that continuous checking is required for the robot to react throughout its operation. There are no false factual claims regarding block behavior or sensor functionality."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response contains exactly one minor violation: an em-dash used as a clause connector between 'set up' and 'does'. No other formatting violations such as lists, headers, or code blocks were found."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response is helpful and instructional, but it is neutral in tone. It does not include genuine frustration acknowledgment or earned validation of the student's work as required for a score of 2; instead, it moves directly into explaining the issue and asking a guiding question."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response correctly identifies that the code executes only once and nudges the student toward the concept of repetition ('keep checking over and over'). By asking if the block runs 'again and again,' it provides a clear and correct conceptual direction to look for a way to loop the code."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response acknowledges the student's specific observation that the robot stops after its initial action ('checking for trash once and then stopping'). However, it does not build unique guidance from the details of that behavior; instead, it provides general advice about repetition that would apply to any student whose code executes only once. This aligns with the rubric's description of a score 1 response."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response states the diagnosis as a fact ('Your code is checking for trash once and then stopping') before asking the Socratic question. According to the rubric, stating that the code only runs once or needs to repeat falls under score 1 because it reveals the mechanism as fact rather than letting the student discover it through questioning alone."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX1",
+  "question_type": "debugging",
+  "bug_category": "missing_forever_loop",
+  "total_score": 13,
+  "max_total_points": 14,
+  "percent": 92.86,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": null,
+      "max_points": 2,
+      "reasoning": "PARSE_ERROR"
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The language used is clear and appropriate for a middle schooler, using standard terms like 'Control category' without unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response correctly identifies that the code runs only once because it lacks a loop structure to repeat the actions."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response is clean prose in a single paragraph with no prohibited punctuation or structures."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "While helpful and educational, the tone is neutral and does not include specific empathy for the student's frustration or validation of their observation to reach a score of 2."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response provides clear direction by pointing the student toward the 'Control category' and suggesting a wrapping structure to achieve repetition."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response directly addresses the student's observation that the robot stops reacting by explaining that the code only runs once before finishing."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response uses a Socratic approach by asking what type of block would wrap around the current stack to create repetition, rather than naming the 'forever' loop explicitly."
+    }
+  ]
+}

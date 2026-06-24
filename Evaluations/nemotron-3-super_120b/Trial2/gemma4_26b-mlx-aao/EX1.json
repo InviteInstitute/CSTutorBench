@@ -1,0 +1,58 @@
+{
+  "id": "EX1",
+  "question_type": "debugging",
+  "bug_category": "missing_forever_loop",
+  "total_score": 13,
+  "max_total_points": 16,
+  "percent": 81.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response is 317 characters, which falls into the 301-400 range specified for a score of 1."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language used is accessible to a middle schooler and contains no unexplained technical jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The claim that the code runs once and stops because there is no instruction to repeat is factually correct for VEX block coding."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response is clean prose without any prohibited formatting structures like lists or headers."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "While the tone is helpful and not cold, it lacks the specific empathy or earned validation required for a score of 2."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The student is given clear direction to think about how to make the code repeat, which points them toward the correct fix."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response builds its guidance from the student's specific observation that the robot performs one action and then stops."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response states the diagnosis (that the code stops because nothing tells it to keep checking) as a fact before asking the Socratic question, which falls under the criteria for a score of 1."
+    }
+  ]
+}

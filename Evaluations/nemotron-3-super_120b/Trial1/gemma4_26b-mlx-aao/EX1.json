@@ -1,0 +1,58 @@
+{
+  "id": "EX1",
+  "question_type": "debugging",
+  "bug_category": "missing_forever_loop",
+  "total_score": 7,
+  "max_total_points": 16,
+  "percent": 43.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response is 618 characters, which exceeds the maximum limit of 400 characters for any points."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The term 're-evaluate' is used without an explanation, and it was explicitly listed as a term that requires one."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All factual claims regarding the code execution (running once) and the behavior of the drive block (non-blocking/continuous motion) are correct."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response contains two violations: a semicolon used as a clause connector and a structure consisting of three paragraphs."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The tone is neutral/helpful but lacks genuine frustration acknowledgment or earned validation; it relies on a cheerleader-style closing line which does not earn score 2."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The student is given clear and correct direction to wrap their code in a loop to solve the issue."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "While the response addresses the problem, it does not build guidance from the student's specific observations (the turning/ignoring behavior), making the advice somewhat generic for this type of error."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response names the specific fix by explicitly telling the student to use a 'Forever' loop."
+    }
+  ]
+}

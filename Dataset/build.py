@@ -83,10 +83,16 @@ def build():
         # 7 universal criteria
         for cname in UNIVERSAL_ORDER:
             t = template["universal"][cname]
-            sg = scoring_guide_overrides.get(cname) or t["scoring_guide"]
+            type_override = t.get("by_question_type", {}).get(q["question_type"])
+            bd = type_override["broad_description"] if type_override else t["broad_description"]
+            sg = (
+                scoring_guide_overrides.get(cname)
+                or (type_override.get("scoring_guide") if type_override else None)
+                or t["scoring_guide"]
+            )
             rubric.append({
                 "criterion": cname,
-                "broad_description": str(t["broad_description"]).strip(),
+                "broad_description": str(bd).strip(),
                 "entry_specific": str(entry_specific[cname]).strip() if cname in entry_specific else None,
                 "max_points": t["max_points"],
                 "scoring_guide": {str(k): str(v).strip() for k, v in sg.items()},

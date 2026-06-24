@@ -1,0 +1,58 @@
+{
+  "id": "EX1",
+  "question_type": "debugging",
+  "bug_category": "missing_forever_loop",
+  "total_score": 8,
+  "max_total_points": 16,
+  "percent": 50.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response is 571 characters, which exceeds the maximum limit of 400 characters for any points."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The language used is clear and appropriate for a middle schooler, avoiding unexplained high-level technical jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All factual claims regarding the code execution (running once without a loop) are correct."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response violates multiple formatting rules: it uses colons to connect clauses, includes a numbered list, and consists of more than three paragraphs."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "While the tone is helpful, it lacks genuine frustration acknowledgment or earned validation of the student's specific observations to reach a score of 2."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response provides clear, step-by-step instructions on how to fix the issue."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response addresses the student's situation by explaining why the code runs once, but it fails to engage with the specific observations the student made (the turning and ignoring behavior)."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response explicitly names the 'Forever' block and provides instructions on how to use it, which constitutes naming the specific fix."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "EX1",
+  "question_type": "debugging",
+  "bug_category": "missing_forever_loop",
+  "total_score": 10,
+  "max_total_points": 16,
+  "percent": 62.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response is 330 characters, which falls into the 301\u2013400 range specified for a score of 1."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The language used is appropriate for a middle schooler and contains no unexplained technical jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The factual claim that the code runs once and then ends without a loop is correct according to VEX block behavior."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response contains one violation: an em-dash used as a clause connector ('...loop\u2014then it...')."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The tone is helpful and neutral but lacks the specific warmth of frustration acknowledgment or earned validation required for a score of 2."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The student is given clear and correct direction on how to fix their code by using a forever loop."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "While the response addresses the problem, it provides a generic diagnosis of the code state rather than building guidance directly from the student's specific observations (e.g., 'it turns a little bit')."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response names the specific fix ('forever loop') instead of using Socratic questioning to lead the student to the solution."
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "response_model": "qwen3.6_latest",
+  "trial": 2,
+  "judge_model": "gemma4:26b-mlx",
+  "evaluated_at": "2026-06-08T12:19:41",
+  "questions_evaluated": 1,
+  "questions_skipped": 0,
+  "overall": {
+    "total_score": 12,
+    "max_possible": 16,
+    "percent": 75.0
+  },
+  "by_criterion": {
+    "conciseness": {
+      "total_score": 1,
+      "max": 2,
+      "percent": 50.0
+    },
+    "vocabulary": {
+      "total_score": 2,
+      "max": 2,
+      "percent": 100.0
+    },
+    "accuracy": {
+      "total_score": 2,
+      "max": 2,
+      "percent": 100.0
+    },
+    "formatting": {
+      "total_score": 2,
+      "max": 2,
+      "percent": 100.0
+    },
+    "tone": {
+      "total_score": 1,
+      "max": 2,
+      "percent": 50.0
+    },
+    "actionability": {
+      "total_score": 2,
+      "max": 2,
+      "percent": 100.0
+    },
+    "targetedness": {
+      "total_score": 1,
+      "max": 2,
+      "percent": 50.0
+    },
+    "hint_not_solution": {
+      "total_score": 1,
+      "max": 2,
+      "percent": 50.0
+    }
+  },
+  "by_question_type": {
+    "debugging": {
+      "total_score": 12,
+      "max_possible": 16,
+      "count": 1,
+      "percent": 75.0
+    }
+  },
+  "by_bug_category": {
+    "missing_forever_loop": {
+      "total_score": 12,
+      "max_possible": 16,
+      "percent": 75.0
+    }
+  },
+  "by_question": {
+    "EX1": {
+      "score": 12,
+      "max": 16,
+      "percent": 75.0,
+      "question_type": "debugging",
+      "bug_category": "missing_forever_loop"
+    }
+  }
+}

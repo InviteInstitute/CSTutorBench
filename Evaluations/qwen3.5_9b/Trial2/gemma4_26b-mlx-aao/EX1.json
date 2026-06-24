@@ -1,0 +1,58 @@
+{
+  "id": "EX1",
+  "question_type": "debugging",
+  "bug_category": "missing_forever_loop",
+  "total_score": 14,
+  "max_total_points": 16,
+  "percent": 87.5,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response is approximately 315 characters, which falls into the 301\u2013400 character range designated for a score of 1."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The language used is simple and accessible to a middle schooler, with no unexplained technical jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The claim that the code runs once and then stops because it lacks a loop is factually correct for this VEX block structure."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response is clean prose without any prohibited formatting structures like lists, headers, or improper clause connectors."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response provides earned validation by praising the student's specific logic before addressing the missing component, which follows the provided guidelines for a score of 2."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response provides clear direction by asking the student to consider what should happen after the current action finishes, guiding them toward the concept of repetition."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response builds its guidance directly from the student's specific observation about the robot 'turning' and then stopping."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response reveals the diagnosis (that the code runs only once) as a fact, which moves it from a Socratic question to a score of 1, but it stops short of naming the specific 'forever' block."
+    }
+  ]
+}

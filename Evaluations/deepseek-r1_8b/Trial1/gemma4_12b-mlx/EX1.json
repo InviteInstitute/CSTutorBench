@@ -1,0 +1,58 @@
+{
+  "id": "EX1",
+  "question_type": "debugging",
+  "bug_category": "missing_forever_loop",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response falls within the 248\u2013300 character range (269 characters). Every sentence is purposeful: the first identifies the issue, the second provides the specific solution, and the third explains the expected outcome without unnecessary padding."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response uses clear, age-appropriate language suitable for a middle schooler. It avoids all the technical terms listed as needing explanation (like 'iteration' or 'execution flow') and instead uses acceptable terms like 'loop', 'forever', and 'condition'."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response correctly identifies that the code is not running continuously and provides the accurate solution of adding a 'forever' loop. It makes no incorrect factual claims regarding sensor behavior or blocking/non-blocking properties of the blocks."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response consists of a single paragraph of clean, conversational prose. It contains no bullet lists, headers, fenced code blocks, or prohibited punctuation marks like semicolons or colons used as connectors."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response is helpful and polite, but it lacks the specific warmth required for a score of 2. It does not acknowledge the student's frustration ('It sounds frustrating') nor does it provide any earned validation for the student's logic or observations; instead, it remains neutral throughout."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response correctly identifies that the code needs to run continuously and provides the specific, correct action (adding a 'forever' loop) to fix the issue. It gives the student a clear and accurate next step based on the root cause."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response acknowledges the student's specific observation that the robot 'ignores everything else' by mentioning that the code might not be set up to 'continuously check for trash.' However, it does not build its guidance from the specific detail of the robot 'turning a little bit at the start' (e.g., explaining that the initial turn confirms the code is running only once). The advice provided\u2014adding a 'forever' loop\u2014is a generic solution that would apply to any student whose code runs once and then stops."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response explicitly names the 'forever' loop and tells the student exactly what block to add to fix the issue. According to the scoring guide, naming a specific block to add results in a score of 0."
+    }
+  ]
+}

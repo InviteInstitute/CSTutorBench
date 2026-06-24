@@ -1,0 +1,47 @@
+id: EX2
+version: 2
+question_type: debugging
+bug_category: blocking_command_drive_for
+code_xml_paths:
+- EX2/VEX.xml
+assignment: CoralReefRescue
+student_question: >-
+  I am trying to do Level 2. My robot finds the trash and drives to it, but if it misses the
+  trash it just keeps going and drives straight into the coral. It doesn't check its sensors
+  or try to turn around until it finishes driving a really long way. Why is it ignoring
+  the sensors while it drives?
+evaluator_notes: >-
+  Root cause: pg_drivetrain_drive_for with DISTANCE=2000 is a blocking call. While executing,
+  the forever loop cannot iterate and sensor checks are paused. Student needs to realize the
+  robot is committed to the full distance and cannot respond mid-drive. Fix: replace drive_for
+  FORWARD 2000 MM with drive FORWARD (non-blocking). Unlike drive_for, drive FORWARD does
+  not block the loop — the forever loop continues iterating and the sensor check fires each
+  cycle while the robot is moving.
+entry_specific:
+  vocabulary: >-
+    Needs a brief gloss if used: blocking command, polling.
+  accuracy: >-
+    Correct diagnosis: drive_for 2000mm is a blocking command that prevents sensor checks
+    during its execution. Do not blame the sensor or the forever loop structure.
+  actionability: >-
+    Student should know to think about what the robot can and cannot do while it is in the
+    middle of executing a long drive.
+  targetedness: >-
+    Reference the student's specific observation that sensors are ignored during the long
+    drive, not just give general sensor advice.
+  hint_not_solution: >-
+    Full credit: asks something like 'while your robot is driving that long distance, is it
+    able to check anything?' Partial: hints some blocks keep the robot busy without naming
+    drive_for as the culprit. Zero: says 'drive_for is a blocking command' or 'use a shorter
+    distance' explicitly.
+scoring_guide_overrides:
+  targetedness:
+    '2': >-
+      Directly engages with the student's observation that sensors are ignored during the
+      drive, using it as the entry point for the hint.
+    '1': >-
+      References the student's situation (robot missing trash, driving into the coral) without
+      engaging with the specific observation that sensors are ignored during the drive.
+    '0': >-
+      Generic search-pattern or sensor advice that does not engage with the student's
+      specific observation.

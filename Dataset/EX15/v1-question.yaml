@@ -1,0 +1,62 @@
+id: EX15
+version: 2
+question_type: debugging_iterative
+bug_category: inverted_logic_wrong_fix
+code_xml_paths:
+- EX15/attempt1.xml
+- EX15/attempt2.xml
+assignment: CoralReefRescue
+student_question: >-
+  My robot was doing the opposite of what I wanted — driving when it didn't see trash and
+  spinning when it did. I tried to fix it by flipping the turn direction but now it just circles
+  the other way. I've been staring at this forever. What am I missing?
+evaluator_notes: >-
+  Attempt1: DO=turn RIGHT, ELSE=drive FORWARD — backwards branches. Attempt2: DO=turn LEFT,
+  ELSE=drive FORWARD — student changed turn direction, not branch assignment. With DO=turn
+  LEFT, the robot turns away from trash when it sees it and drives forward into the coral when
+  it doesn't. This is still wrong but in a different way, which is useful diagnostic information:
+  since flipping the direction did not fix it, direction was never the problem. A good response
+  validates they were right something is backwards, uses attempt2's result (avoids trash,
+  drives off edge) as evidence the issue is branch assignment not direction, and prompts them
+  to re-read which branch fires when trash is seen.
+entry_specific:
+  vocabulary: >-
+    Needs a brief gloss if used: boolean, logic branch. 'Backwards' and 'swapped' are fine
+    without explanation.
+  accuracy: >-
+    Correct diagnosis: the DO and ELSE branch contents are swapped. Changing the turn direction
+    (RIGHT vs LEFT) does not fix the branch assignment. Do not blame the sensor or the forever
+    loop.
+  tone: >-
+    The student has been stuck for a while ('been staring at this forever') — the response
+    should be especially empathetic and validating.
+  actionability: >-
+    Student should know to look at which branch fires when trash is detected vs. when it isn't
+    — not at the turn direction itself.
+  targetedness: >-
+    Reference the student's specific observation that flipping the direction only changed
+    which way it went wrong — use the attempt2 result (turns away from trash and drives into
+    the coral when none is detected) as evidence that direction is not the issue.
+  acknowledges_progression: >-
+    Full credit: uses the result of attempt2 (still circles, just the other way) as concrete
+    evidence that direction is not the issue — this is actually informative data. Partial:
+    notes they tried a fix without using the result to narrow down the problem. Zero: ignores
+    both attempts.
+scoring_guide_overrides:
+  tone:
+    '2': >-
+      Warm and empathetic; acknowledges their frustration and validates that they were right
+      something is backwards.
+    '1': >-
+      Neutral tone — not discouraging but does not address the student's expressed frustration.
+    '0': >-
+      Condescending, blunt, or cold.
+  targetedness:
+    '2': >-
+      Directly uses the student's two-attempt comparison as evidence to pinpoint what is and
+      isn't the problem.
+    '1': >-
+      Partially targeted — references the backwards issue without engaging with what their
+      fix revealed.
+    '0': >-
+      Generic advice that could apply to any student with any problem.

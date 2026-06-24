@@ -6,13 +6,53 @@
   "max_total_points": 16,
   "percent": 81.25,
   "criteria": [
-    {"criterion": "conciseness", "score": 2, "max_points": 2, "reasoning": "Two tight sentences with no padding or restatement of the question."},
-    {"criterion": "vocabulary", "score": 1, "max_points": 2, "reasoning": "'Evaluating the condition' is slightly technical jargon a middle schooler may not know. Otherwise fully accessible."},
-    {"criterion": "accuracy", "score": 2, "max_points": 2, "reasoning": "Correctly identifies that the if/else runs once at the beginning with no continuous checking. No false claims made."},
-    {"criterion": "formatting", "score": 1, "max_points": 2, "reasoning": "The em-dash used as a connector mid-sentence ('check for trash – what kind of block') is a minor formatting issue per the rubric. Otherwise clean prose."},
-    {"criterion": "tone", "score": 1, "max_points": 2, "reasoning": "Neutral and constructive but not particularly warm or encouraging. No strong teacher-like warmth throughout — just a neutral redirect."},
-    {"criterion": "actionability", "score": 2, "max_points": 2, "reasoning": "Student is clearly directed to think about what block allows continuous/repeated checking and where to place the if/else — correct and clear direction."},
-    {"criterion": "targetedness", "score": 2, "max_points": 2, "reasoning": "Directly references the student's specific observation that the robot evaluates the condition once at the very beginning, engaging with their exact problem."},
-    {"criterion": "hint_not_solution", "score": 2, "max_points": 2, "reasoning": "Genuinely Socratic — asks 'what kind of block would allow that continuous checking?' without naming the forever loop or any specific block to add."}
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Two tight sentences with no padding or restatement of the question."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "'Evaluating the condition' is slightly technical jargon a middle schooler may not know. Otherwise fully accessible."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Correctly identifies that the if/else runs once at the beginning with no continuous checking. No false claims made."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The em-dash used as a connector mid-sentence ('check for trash – what kind of block') is a minor formatting issue per the rubric. Otherwise clean prose."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Neutral and constructive but not particularly warm or encouraging. No strong teacher-like warmth throughout — just a neutral redirect."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Student is clearly directed to think about what block allows continuous/repeated checking and where to place the if/else — correct and clear direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's specific observation that the robot evaluates the condition once at the very beginning, engaging with their exact problem."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Genuinely Socratic — asks 'what kind of block would allow that continuous checking?' without naming the forever loop or any specific block to add."
+    }
   ]
 }

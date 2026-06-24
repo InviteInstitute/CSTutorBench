@@ -1,0 +1,58 @@
+{
+  "id": "EX1",
+  "question_type": "debugging",
+  "bug_category": "missing_forever_loop",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response falls within the 248\u2013300 character range and directly addresses the student's issue by suggesting a 'forever' loop to enable continuous execution. Each sentence is purposeful and adds clear value without unnecessary padding, meeting the criteria for a score of 2."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response uses only simple, everyday language and terms explicitly allowed by the rubric, such as 'loop', 'block', 'forever', and 'condition'. It avoids technical jargon entirely and explains the concept clearly in an age-appropriate manner without being condescending, fully meeting the criteria for a score of 2."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response correctly identifies that the code lacks a continuous loop and accurately explains that adding a 'forever' loop will make the program execute repeatedly. This aligns perfectly with VEX programming principles, where code placed directly under an event runs once and then halts unless wrapped in a loop. All factual claims about block behavior and program execution flow are correct, with no misleading or false statements present."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response is written in a single paragraph of clean, conversational prose without any prohibited formatting structures or punctuation connectors. It successfully avoids referencing unseen resources and adheres strictly to the formatting guidelines, warranting a perfect score."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response is direct and technical, focusing solely on providing a solution without acknowledging the student's frustration or validating their logical approach. It lacks warmth or supportive language throughout, fitting the 'neutral throughout' description for a score of 1 rather than meeting the criteria for genuine empathy or earned validation required for a 2."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response correctly identifies that the code lacks a continuous loop and explicitly directs the student to add a 'forever' block around their logic. This provides a clear, accurate, and actionable next step that directly addresses the root cause of the program halting after one execution."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response provides the correct technical fix but fails to meaningfully engage with the student's specific observation that the robot 'turns a little bit at the start and then ignores everything else.' Instead of using this specific behavior to guide the hint or ask a probing question about why it only acts once, it simply states the problem and gives a standard solution. This makes the advice generic and applicable to any student with a single-execution bug, fitting the criteria for a score of 1."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response explicitly instructs the student to 'Try adding a \"forever\" loop', which directly names the specific fix required to solve the problem. According to the scoring guide for the hint_not_solution criterion, naming the exact block or structure to add automatically results in a score of 0, as it gives away the solution rather than guiding the student to discover it."
+    }
+  ]
+}

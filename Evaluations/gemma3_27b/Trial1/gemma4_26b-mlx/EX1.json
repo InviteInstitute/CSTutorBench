@@ -1,0 +1,58 @@
+{
+  "id": "EX1",
+  "question_type": "debugging",
+  "bug_category": "missing_forever_loop",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response is 276 characters, which falls within the acceptable range for a score of 2 as specified in the rubric. The content is highly purposeful, directly addressing the student's issue and providing a guiding question without any unnecessary padding or off-topic information."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The language used is clear, direct, and appropriate for a middle schooler. Terms like 'condition' and 'block' are explicitly listed as acceptable without explanation in the rubric, and the overall tone is helpful rather than condescending."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response accurately identifies the root cause of the issue: that the condition is only being evaluated once at the start of the program. It does not make any false claims about block behavior or sensor functionality."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response contains exactly one violation of the formatting criteria: an en-dash used as a clause connector ('...as it moves \u2013 what kind of block...')."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response is helpful and instructional, but it lacks the warmth required for a score of 2. While it explains the technical issue, it does not include genuine frustration acknowledgment (e.g., 'I can see this is frustrating') or explicit validation of the student's observations/instincts as defined by the rubric. It remains neutral and task-oriented."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response correctly identifies that the code is only running once and provides a clear, actionable nudge toward finding a way to make the logic repeat continuously. This directs the student exactly where they need to go (the concept of a loop) without giving away the answer directly."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response acknowledges the student's specific observation that the robot performs an action only once at the start. However, the guidance provided\u2014suggesting a way to make the code check repeatedly\u2014is generic advice for any situation where a program executes once and then stops, which fits the definition of score 1."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response explicitly states that the robot is evaluating the condition 'once', which reveals the diagnosis of the problem as a fact rather than letting the student discover it through questioning alone. This matches the description for a score of 1."
+    }
+  ]
+}

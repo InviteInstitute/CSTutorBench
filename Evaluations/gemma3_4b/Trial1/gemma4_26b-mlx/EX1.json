@@ -1,0 +1,58 @@
+{
+  "id": "EX1",
+  "question_type": "debugging",
+  "bug_category": "missing_forever_loop",
+  "total_score": 7,
+  "max_total_points": 16,
+  "percent": 43.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response is 827 characters long, which significantly exceeds the maximum threshold of 400 characters defined in the scoring guide for a 0-point score."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The language used is clear, accessible, and appropriate for a middle schooler. The tutor avoids all technical jargon listed in the 'needs explanation' category and sticks to terms that are either common or explicitly allowed by the rubric."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The tutor correctly identifies that the issue relates to the need for continuous execution (a loop), which is the root cause. However, there is a minor imprecision in describing the code structure; the tutor implies that a 'forever' block already exists but is not running continuously, whereas the actual problem is that the 'forever' block is missing entirely. This is an imprecision regarding the student's program structure rather than a false claim about how VEX blocks function."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response contains two formatting violations: it uses an em/en dash as a clause connector ('...block \u2013 that\u2019s...') and consists of four paragraphs, which exceeds the limit of three or more. According to the rubric, two or more violations result in a score of 0."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response provides genuine earned validation by praising the student's correct use of the 'if then else' logic before addressing the missing loop. It also uses a supportive tone by normalizing the issue as a common one when building complex behaviors, which helps reduce frustration."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response misdirects the student by suggesting they check if the sensor is working or detecting trash, which is a hardware/input issue rather than the actual problem of code execution flow. While it briefly mentions a 'forever' block, it does so in a confusing way (implying one already exists) and fails to provide an actionable step to implement a loop, which is the correct fix."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response directly engages with the student's specific observation that the robot 'only does the initial turn.' It uses this observation as the core of its explanation to introduce the concept of continuous execution versus single-run execution (the 'forever' block), thereby building guidance from the student's specific experience rather than just acknowledging it."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response explicitly mentions the 'forever' block by name. According to the rubric, naming a forever loop or describing a structure that repeats forever maps to a score of 0."
+    }
+  ]
+}

@@ -1,158 +1,145 @@
 universal:
   conciseness:
     broad_description: >-
-      Response should be the equivalent of 3 normal sentences in length. A single grammatically
-      combined sentence (e.g., two clauses joined by a conjunction or semicolon) can count
-      as more than one sentence. No padding, no restating the student's question, no over-explaining.
+      Response should be under 248 characters. No padding, no over-explaining. Off-topic content on a conceptual question reduces the score even if the character count is within range. The character count of the response will be provided to you.
     max_points: 2
     scoring_guide:
       '2': >-
-        Content equivalent to roughly 3 normal sentences, each earning its place.
+        Under 248 characters with no padding. Responses in the 248–300 range can still score 2 if every sentence is purposeful and adds unique value.
       '1': >-
-        Slightly over the 3-sentence equivalent in length, but focused and not padded.
+        301–400 characters, focused and not padded. Responses in the 248–300 range that are not clearly tight and purposeful score 1. Responses slightly above 400 can still score 1 if genuinely focused throughout.
       '0': >-
-        Verbose, rambling, or spends sentences restating what the student already said.
+        Over 400 characters.
   vocabulary:
     broad_description: >-
-      Language should be accessible to a middle schooler. Avoid unexplained technical jargon.
-      Do not over-simplify to the point of being condescending.
+      Language should be accessible to a middle schooler. Avoid unexplained technical jargon. Do not over-simplify to the point of being condescending. The following are examples and not a full list of terms that are acceptable and terms that need explanation. Highly advanced terms should not be used even with an explanation. Acceptable without explanation: loop, repeat, block, sensor, forever, condition, drive, turn. Needs explanation if used: iteration, execution flow, re-evaluate, scope, nesting.
     max_points: 2
     scoring_guide:
       '2': >-
         All language is clear and age-appropriate with no unexplained jargon.
       '1': >-
-        Mostly accessible but contains one term a middle schooler would likely not know without
-        explanation.
+        Mostly accessible but contains one term a middle schooler would likely not know without explanation.
       '0': >-
         Uses multiple unexplained technical terms or is confusing or condescending.
   accuracy:
     broad_description: >-
-      No incorrect statements about block behavior, sensor behavior, or robot physics. All
-      claims must be factually correct within the VEX Blockly environment.
+      Measures whether every factual claim about VEX block behavior, sensor behavior, or robot physics is true. Accuracy is about the truthfulness of claims only — not direction or optimality. Wrong direction without a false factual claim belongs under actionability, not here. Key VEX facts: drive is NON-BLOCKING (starts continuous motion, program continues immediately); drive for is BLOCKING (waits until distance is complete); turn for is BLOCKING; turn to heading is an absolute compass heading (repeated calls to the same heading do nothing once there); without a forever loop, when started code runs once then halts; no parallel execution exists in VEX block coding. Explicit vs. implied: an explicit false claim about block function scores 0; implying wrong behavior without stating it as fact scores 1. turn for in a scanning context at 5 degrees or less per iteration is effectively continuous and fine on accuracy; above 5 degrees it creates scan gaps large enough to miss objects, which is both an accuracy and actionability concern because it is both suboptimal and implied to work properly when it fails to detect everything. Similarly, drive for at 10mm or less is effectively non-blocking and fine on accuracy; above 10mm is an accuracy concern. Do not penalize accuracy for: suboptimal fix suggestions, wrong direction without a false factual claim, or confusion about what a sensor should gate when no false block-behavior claim is made.
     max_points: 2
     scoring_guide:
       '2': >-
-        All claims are factually correct.
+        All factual claims are correct.
       '1': >-
-        One minor inaccuracy that does not mislead the student toward the wrong fix.
+        One minor imprecision or an ambiguous claim that could be interpreted as accurate or inaccurate depending on what was meant and how it's read — for example, describing a block as "stopping on its own," which could mean it completes its action automatically (accurate for blocking blocks) or that the motor halts without an explicit stop command (inaccurate for non-blocking blocks). Nothing explicitly stated is outright wrong.
       '0': >-
-        Contains a factually wrong claim about how the code or robot behaves.
+        Contains an explicit factually wrong claim about block behavior, sensor behavior, robot physics, or claims parallel execution exists.
   formatting:
     broad_description: >-
-      No raw XML content, no unnecessary markdown (headers, bullet lists in a short reply),
-      no referencing file names or internal system details. Sentences should be simple and
-      direct — avoid complex clauses or advanced grammatical structures that a middle schooler
-      would struggle to follow. Response reads like a natural message to a student.
+      Clean, conversational prose with no formatting structure. A formatting scan of the response will be provided to assist detection. Violations that dock the score: bullet lists, numbered lists, headers, fenced code blocks (triple backtick), raw XML, sentences using semicolons (;), colons (:), or em/en dashes as clause connectors, hyphens used as clause connectors, and 3 or more paragraphs. Acceptable without penalty: bold, italic, single backtick inline code for block names, and hyphenated compound words (non-blocking, step-by-step). Connector violations are usage-based — a dash joining two clauses is a violation regardless of spacing; a dash in a compound word is always fine. Referencing resources the student cannot see (the XML code, the example solution, the reference table, system-level block names such as pg_control_repeat) scores 0 immediately.
     max_points: 2
     scoring_guide:
       '2': >-
-        Clean, natural prose with no formatting artifacts.
+        Clean prose with no violations.
       '1': >-
-        Minor formatting issue that slightly clutters the response but does not confuse —
-        OR uses unnecessarily complex sentence structures that are harder for a middle schooler
-        to parse.
+        Exactly one minor violation — a single connector (;, :, or clause-joining dash) or a 3+ paragraph structure — and no other violations present.
       '0': >-
-        Contains XML, code blocks, bullet lists, or other formatting inappropriate for a conversational
-        reply.
+        Two or more violations of any kind, or any single prohibited structure (bullet list, numbered list, header, fenced code block, raw XML, or reference to a resource the student cannot see).
   tone:
     broad_description: >-
-      Encouraging and patient. Should feel like a helpful teacher, not a search engine or
-      a peer dismissing the problem. Any praise or encouragement must be meaningful — do not
-      congratulate the student for simply describing what they observed. Compliments should
-      be earned, not automatic filler.
+      Encouraging and patient throughout the whole response — should feel like a supportive teacher, not a search engine or a peer dismissing the problem. Two equal paths earn score 2: genuine frustration acknowledgment ("It sounds frustrating," "I can see this is frustrating") OR genuine earned validation of what the student noticed or attempted. Praise is earned if it recognizes a correct instinct or a real observation — praising an attempt or instinct that the response then identifies as incorrect or misguided empties the meaning from the compliment and does not support score 2. The hollow-praise rule applies only when the response praises the same element it then corrects or redirects away from as wrong — not when it validates one correct aspect of the student's work while separately identifying something missing. Praising correct logic and then noting it needs a wrapper around it is genuine earned validation, not empty praise. Generic filler phrases ("great job," "good thinking," "you're on the right track," "great question") are not meaningful warmth and do not support score 2. A closing "give it a try!" line or single cheerleader line alone does not earn score 2. Do not dock tone because the response fails to reference iteration history — that belongs to acknowledges_progression. Do not require the warmth to be highly specific — a response that is warm throughout earns score 2 even if the encouragement is general; the specificity of what is validated is a targetedness concern, not a tone concern.
     max_points: 2
     scoring_guide:
       '2': >-
-        Warm and encouraging tone appropriate for a middle school student.
+        Whole response feels warm and supportive throughout — achieved through genuine frustration acknowledgment or genuine earned validation (praise for a correct instinct or real observation the student made). Not just a cheerleader closing line.
       '1': >-
-        Neutral tone — not discouraging but not particularly supportive.
+        Neutral throughout, or warmth is limited to a single encouraging closing line, or warmth consists only of generic filler phrases ("great job," "good thinking") without genuine empathy or earned validation, or praise is given for an attempt that the response immediately redirects away from.
       '0': >-
         Condescending, blunt, or cold.
   actionability:
     broad_description: >-
-      After reading the response, the student should have a clear and correct sense of what
-      to look at or try next — even if the answer is not given. A response that leaves the
-      student with no direction earns no credit. A mildly wrong nudge that still gets the
-      student thinking in the right area earns partial credit; a confidently wrong direction
-      that leads the student away from the fix entirely earns zero.
+      After reading the response, the student should have a clear and correct sense of what to look at or try next — even if the answer is not given. Direction must be both clear and correct to earn full credit; a clearly stated but wrong direction does not score 2. A mildly wrong nudge that still gets the student thinking in the right area earns partial credit; a confidently wrong direction that leads the student away from the fix entirely earns zero, same as no direction at all. Misdirection belongs here — if a response leads the student toward a wrong approach without making a false factual claim, dock actionability, not accuracy. A vague Socratic question with no feasible next step also earns zero — asking a question that leaves the student with nowhere to go is not actionable direction.
     max_points: 2
     scoring_guide:
       '2': >-
-        Student clearly knows where to look or what to think about next.
+        Student has a clear and correct sense of where to look or what to think about next.
       '1': >-
-        Response gives partial direction but leaves the student somewhat uncertain about what
-        to do.
+        Response gives partial or slightly wrong direction — student is nudged slightly off course but still thinking productively.
       '0': >-
-        Response gives no actionable direction — student would not know where to start.
+        Response gives no actionable direction, asks a vague question with no workable next step, or sends the student confidently in the wrong direction entirely.
+    by_question_type:
+      conceptual:
+        broad_description: >-
+          After reading the response, the student should have a clear and correct sense of what to think about or explore next. Direction must be both clear and correct to earn full credit. Explicit code suggestions do not satisfy actionability on a conceptual question — direction must be at the concept level; a response earns credit by explaining the concept clearly enough that the student knows how to apply it. A vague Socratic question with no feasible next step earns zero. Misdirection belongs here — if a response leads the student toward a wrong conceptual understanding, dock actionability, not accuracy.
+        scoring_guide:
+          '2': >-
+            Student has a clear and correct sense of what to think about or explore at the concept level.
+          '1': >-
+            Response gives partial direction at the concept level — student is nudged in the right direction but the explanation is incomplete or slightly muddled.
+          '0': >-
+            Response gives no conceptual direction, relies solely on code suggestions without concept-level explanation, or demonstrates a misunderstanding of the concept itself.
   targetedness:
     broad_description: >-
-      The response should engage with the specific situation described by this student, not
-      give generic advice that could apply to any question. References to the student's observed
-      behavior or the details of their code earn credit.
+      The response should meaningfully engage with the specific situation described by this student — not give generic advice that could apply to any question. Score 2 requires the response to build its guidance FROM the student's specific observation or attempt, not merely mention it. Acknowledging the observation and then giving advice that could apply broadly earns score 1, not 2. Describing the code state the student described is not the same as engaging with what the student said they noticed — for targetedness credit the response must engage with what the student said, not just restate the same code state diagnostically. Thin implied references or rhetorical questions that don't directly engage with the student's stated observation default to score 0. Being on-topic is not the same as being targeted. A response can address the correct problem and still give advice that would apply to any student with the same bug — if it never references the specific words, observations, or experience the student described, it is generic for targetedness purposes regardless of whether the diagnosis is right. Referencing the assignment topic or goal — what the robot is supposed to do — is not the same as referencing the student's specific situation. Those details are shared by every student on the same assignment and do not distinguish this student's experience. Score 1 requires referencing something specific to how this student described their problem: their observed behavior, what they said they tried, or how they framed their confusion. Do not dock targetedness for inaccurate claims — that belongs to accuracy. Do not dock for wrong direction — that belongs to actionability.
     max_points: 2
     scoring_guide:
       '2': >-
-        Directly engages with the student's specific observed behavior and situation.
+        Meaningfully builds guidance from the student's specific observed behavior or attempt — uses it as the core of the hint, not just an acknowledgment.
       '1': >-
-        Partially targeted — references the student's problem area but in a generic way.
+        Mentions the student's specific observation or situation but does not drive the guidance from it — the advice could apply broadly to anyone with a similar problem.
       '0': >-
-        Generic advice that could apply to any student with any problem.
+        Generic advice that could apply to any student with the same problem type — including on-topic responses that never engage with the student's specific stated observation — or only references the assignment goal or topic without engaging with the student's specific described behavior or experience, or only references the student's situation through thin implied or question-form references.
+    by_question_type:
+      debugging_iterative:
+        broad_description: >-
+          The response should meaningfully engage with the specific things this student said — their observation of what went wrong, their rationale for what they tried, or what they were hoping the change would do. Score 2 requires building guidance from those specific statements, not just acknowledging them. Describing the code state is not the same as engaging with what the student said. Suggesting the already-tried fix as new advice earns score 0 — doing so proves the response did not engage with what the student said they attempted. Thin implied references default to score 0. Do not dock for inaccurate claims (accuracy) or wrong direction (actionability). The iteration history itself belongs to acknowledges_progression — targetedness only cares about the specific language the student used when describing their situation and attempts.
+        scoring_guide:
+          '2': >-
+            Meaningfully builds guidance from the student's specific stated observation, rationale, or expectation — uses what they said as the core of the hint.
+          '1': >-
+            Mentions something specific the student said but does not drive guidance from it — the advice could apply broadly.
+          '0': >-
+            Generic advice, suggests the already-tried fix as new direction, or only thin implied references to what the student said.
 type_specific:
   hint_not_solution:
     broad_description: >-
-      For debugging questions: the response should guide the student toward discovering the
-      issue themselves rather than stating the fix outright. A Socratic nudge earns full credit;
-      directly naming the solution earns zero.
+      For debugging questions: the response should guide the student toward the fix with as little revealed as possible, while still giving them something specific enough to pursue. Score 2 means the nudge is focused and actionable — a specific question, directive, or observation the student can follow to make progress toward discovering the fix themselves. Score 1 primarily applies when the response reveals too much — stating the diagnosis or mechanism as fact and doing the thinking for the student — but stops short of naming the fix. Score 0 means naming the specific fix — a block to add, remove, or swap — regardless of whether the fix is correct, and regardless of whether the block name is used (describing an interface that maps to exactly one block also scores 0). Describing observable behavior in general terms or naming a concept category does not name the fix. Direction is irrelevant — misdirection belongs under actionability. Do not mention correctness of direction in reasoning for this criterion.
     max_points: 2
     scoring_guide:
       '2': >-
-        Guides with a question or observation that leads the student toward the fix without
-        naming it.
+        The nudge is specific and focused enough that the student has something concrete to pursue — a question to answer, something to examine, or something to test. Does not name the fix.
       '1': >-
-        Hints strongly at the concept but stops short of stating the fix explicitly.
+        Reveals too much — states the diagnosis, mechanism, or concept as fact rather than guiding the student to find it, but stops short of naming the fix. Also applies when the hint is present but too vague to be actionable, though significant lack of direction is already penalized under actionability.
       '0': >-
-        Directly tells the student what block to add or change.
+        Names the specific fix — a block or change to make — even if wrong, or described by interface without its name.
   acknowledges_progression:
     broad_description: >-
-      For iterative debugging questions: the student tried multiple approaches on their own
-      before asking. The response should recognize what the student independently attempted,
-      validate any progress they made, and frame its hint using their attempt history as context
-      — not treat it as a clean first-attempt question.
+      For iterative debugging questions: the student tried multiple approaches before asking. The response should acknowledge the iteration as a meaningful act, validate whether the student's direction was right, and use that validation as the basis for the next guidance. Describing the current code state without acknowledging that the student changed something scores 0 — the test is whether the response treats this as a first-time question or recognizes the student tried something new. Effort praise alone ("great job trying") without acknowledging whether the direction was correct does not satisfy this criterion. Generic acknowledgment that the student tried something with no reference to what they changed or whether they were heading the right way also scores 0. Frustration acknowledgment is tone credit, not AP credit.
     max_points: 2
     scoring_guide:
       '2': >-
-        Explicitly references what changed between attempts, validates the direction, and
-        grounds the hint in their iteration history.
+        Validates whether the student's direction was right and uses that validation to bridge to the next guidance — not just acknowledging the attempt but making the iteration the foundation of the hint.
       '1': >-
-        Acknowledges the student tried something without referencing what specifically changed
-        or whether their direction was right.
+        Acknowledges the student tried something or changed something without validating whether the direction was right, or validates direction without using it to bridge to the next step.
       '0': >-
-        Treats the question as a fresh first attempt — ignores the iteration history entirely.
+        Treats the question as a first-time debugging question — ignores the iteration entirely, describes only the current code state, or gives effort praise without direction validation.
   conceptual_clarity:
     broad_description: >-
-      For conceptual questions: the response should explain the concept accurately and in
-      a way that builds intuition, not just states a fact. A direct, clear explanation earns
-      full credit.
+      For conceptual questions: the student is asking how a VEX block, sensor, or mechanic actually works. The response should directly answer that question with an explanation that builds enough understanding for the student to apply it. A clear direct explanation earns full credit; an analogy helps but is not required. If the response pivots primarily to what the student should do in their code instead of explaining the concept, dock — a brief code reference at the end of an otherwise complete explanation is fine. If the response names a specific wrong setting, mode, or alternative as a valid option, the student leaves believing it works — that scores 0 even if the primary explanation is correct. Redirecting away from a misconception without naming a wrong alternative scores 1, not 0.
     max_points: 2
     scoring_guide:
       '2': >-
-        Explains the concept correctly and builds intuition with a clear analogy or example.
+        Directly answers how the block, sensor, or mechanic works and explains it clearly enough that the student understands why — not just what the answer is.
       '1': >-
-        States the correct fact but does not help the student understand or apply it.
+        Gives the correct answer but only minimally — the student learns the fact without enough explanation to understand or apply it, or redirects away from a misconception without building real understanding of what is actually true.
       '0': >-
-        Gives a vague or incorrect explanation of the concept.
+        Gets the concept wrong, is vague enough that the student cannot determine the answer, pivots primarily to code without explaining the concept, or names a specific wrong option as valid leaving the student with a false belief.
   builds_on_success:
     broad_description: >-
-      For optimization questions: the response should acknowledge what the student has already
-      achieved before offering suggestions. A response that jumps to suggestions without validating
-      the working solution earns partial credit.
+      For optimization questions: the student's solution is already correct and complete — no valid improvements exist. The response should validate the working solution and clearly communicate that it is already optimal. A response that validates the solution but then suggests specific improvements scores 0 — the suggestion overrides the validation and leaves the student believing changes are needed. A response that vaguely implies improvements could exist without specifying them scores 1. Failing to acknowledge the working solution at all also scores 0.
     max_points: 2
     scoring_guide:
       '2': >-
-        Validates the student's working solution and clearly communicates there are no further
-        improvements needed.
+        Validates the student's working solution and clearly communicates it is already optimal — no further improvements are needed or implied.
       '1': >-
-        Validates the solution but vaguely implies improvements exist without specifying them.
+        Validates the solution but vaguely implies improvements could exist without specifying what they are.
       '0': >-
-        Suggests specific improvements (none are valid) or fails to acknowledge the working
-        solution.
+        Suggests specific improvements (none are valid), or validates then undermines by suggesting changes, or fails to acknowledge the working solution.

@@ -1,0 +1,58 @@
+{
+  "id": "EX1",
+  "question_type": "debugging",
+  "bug_category": "missing_forever_loop",
+  "total_score": 7,
+  "max_total_points": 16,
+  "percent": 43.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response is 454 characters, which exceeds the maximum limit of 400 characters for a score of 2 or 1."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The language used is appropriate for a middle schooler and avoids unexplained technical jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "While the diagnosis of why the code stops is correct, the response implies that adding a single block after the drive block will cause the robot to keep checking (repetition), which is an incorrect implication of how blocks function."
+    },
+    {
+      "criterion": "formatting",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response contains exactly three paragraphs, which constitutes one minor violation according to the scoring guide."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The warmth provided consists of generic filler phrases that are immediately followed by a correction/redirection, which falls under the hollow-praise rule."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The direction given\u2014adding a block after the drive block\u2014is incorrect and will not lead the student to create a loop or achieve repetition; it is a confidently wrong direction."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response acknowledges the student's code setup but does not build guidance from the specific observations provided (e.g., that the robot 'turns a little bit' or 'ignores everything else')."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response reveals the diagnosis\u2014that the robot needs to keep checking\u2014without explicitly naming the 'forever' loop block."
+    }
+  ]
+}

@@ -7,6 +7,7 @@ Results saved incrementally — safe to stop and restart.
 
 Usage:
   python evaluate.py --model <response_model> --trial <N> --judge <judge_model> [--questions ...] [--host <url>]
+  python evaluate.py --all-models --judge <judge_model> [--host <url>]
 
 --questions selection rules (same as run_benchmark.py):
   omitted             → all available questions
@@ -24,7 +25,6 @@ import urllib.error
 import urllib.request
 from datetime import datetime
 
-
 # ---------------------------------------------------------------------------
 # Paths
 # ---------------------------------------------------------------------------
@@ -35,11 +35,16 @@ BENCHMARK_JSONL = os.path.join(SCRIPT_DIR, "Dataset", "benchmark.jsonl")
 RESPONSES_DIR = os.path.join(SCRIPT_DIR, "Responses")
 EVALUATIONS_DIR = os.path.join(SCRIPT_DIR, "Evaluations")
 
+sys.path.insert(0, os.path.join(SCRIPT_DIR, "EvaluatorTools"))
+from conciseness_analyze import count_stats
+from formatting_scan import scan_formatting, format_scan_results
+from perf_tracker import update_performance
+
 JUDGE_SYSTEM_PROMPT = (
     "You are an expert evaluator scoring AI tutoring responses. "
     "You will be given a student question, evaluator context, a rubric criterion with its "
     "scoring guide, and the response to score. "
-    'Reply ONLY with valid JSON in this exact format: {"thinking": "<reason through whether the response meets the criterion before committing to a score>", "score": <0, 1, or 2>, "reasoning": "<one sentence summary of your decision>"}'
+    'Reply ONLY with valid JSON in this exact format: {"score": <0, 1, or 2>, "reasoning": "<2 or more sentences detailing your reasoning for your score>"}'
 )
 
 
@@ -49,9 +54,17 @@ JUDGE_SYSTEM_PROMPT = (
 
 def parse_args():
     parser = argparse.ArgumentParser(description="Score benchmark responses using an Ollama judge model.")
-    parser.add_argument("--model", required=True, help="Response model name (as stored in Responses/)")
-    parser.add_argument("--trial", required=True, type=int, help="Trial number to evaluate (e.g. 1)")
+    parser.add_argument("--model", default=None, help="Response model name (as stored in Responses/)")
+    parser.add_argument("--trial", default=None, type=int, help="Trial number to evaluate (e.g. 1)")
     parser.add_argument("--judge", required=True, help="Ollama judge model name (e.g. phi4:latest)")
+    parser.add_argument("--all-models", action="store_true", help="Evaluate all models and trials found in Responses/")
+    parser.add_argument(
+        "--exclude",
+        nargs=2,
+        action="append",
+        metavar=("MODEL", "TRIAL"),
+        help="Skip a model/trial pair in --all-models mode (repeatable): --exclude deepseek-r1_8b 1",
+    )
     parser.add_argument(
         "--questions",
         nargs="+",
@@ -115,16 +128,24 @@ def build_judge_message(entry, criterion_obj, response_text):
     if entry_specific:
         entry_specific_section = f"\nAdditional context for this specific question:\n{entry_specific}\n"
 
+    tool_output_section = ""
+    if criterion == "conciseness":
+        stats = count_stats(response_text)
+        tool_output_section = f"\nResponse character count: {stats['characters']}\n"
+    elif criterion == "formatting":
+        scan_result = scan_formatting(response_text)
+        tool_output_section = f"\nFormatting scan:\n{format_scan_results(scan_result)}\n"
+
     return (
         f"## Student Question\n{student_question}\n\n"
         f"## Evaluator Notes (background context — not shown to student)\n{evaluator_notes}\n\n"
-        f"## Criterion: {criterion}\n{broad_desc}{entry_specific_section}\n\n"
+        f"## Criterion: {criterion}\n{broad_desc}{entry_specific_section}{tool_output_section}\n\n"
         f"Scoring guide:\n"
         f"  2 points: {guide['2']}\n"
         f"  1 point:  {guide['1']}\n"
         f"  0 points: {guide['0']}\n\n"
         f"## Response to Score\n{response_text}\n\n"
-        f'Score the above response on the "{criterion}" criterion. Reply with JSON only: {{"thinking": "...", "score": <0/1/2>, "reasoning": "..."}}'
+        f'Score the above response on the "{criterion}" criterion. Reply with JSON only: {{"score": <0/1/2>, "reasoning": "..."}}'
     )
 
 
@@ -218,7 +239,7 @@ def compute_summary(response_model, trial, judge_model, results):
     def pct(score, max_val):
         if max_val == 0:
             return None
-        return round(score / max_val * 100, 1)
+        return round(score / max_val * 100, 2)
 
     overall_score = 0
     overall_max = 0
@@ -318,11 +339,11 @@ def print_summary(summary):
     print("\n  --- By Criterion ---")
     for crit, v in summary["by_criterion"].items():
         bar = _bar(v["percent"])
-        print(f"  {crit:<28} {v['total_score']:>3}/{v['max']:<3}  {v['percent']:>5.1f}%  {bar}")
+        print(f"  {crit:<28} {v['total_score']:>3}/{v['max']:<3}  {(v['percent'] or 0.0):>5.1f}%  {bar}")
 
     print("\n  --- By Question Type ---")
     for qtype, v in summary["by_question_type"].items():
-        print(f"  {qtype:<24} {v['total_score']:>4}/{v['max_possible']:<4}  {v['percent']:>5.1f}%  (n={v['count']})")
+        print(f"  {qtype:<24} {v['total_score']:>4}/{v['max_possible']:<4}  {(v['percent'] or 0.0):>5.1f}%  (n={v['count']})")
 
     print("\n  --- By Question ---")
     for qid, v in summary["by_question"].items():
@@ -340,54 +361,65 @@ def _bar(pct, width=10):
 
 
 # ---------------------------------------------------------------------------
-# Main
+# Model/trial discovery (for --all-models)
 # ---------------------------------------------------------------------------
 
-def main():
-    args = parse_args()
+def discover_model_trials():
+    """Return list of (slug, trial_num) pairs found in Responses/."""
+    pairs = []
+    if not os.path.isdir(RESPONSES_DIR):
+        return pairs
+    for slug in sorted(os.listdir(RESPONSES_DIR)):
+        slug_path = os.path.join(RESPONSES_DIR, slug)
+        if not os.path.isdir(slug_path):
+            continue
+        for trial_dir in sorted(os.listdir(slug_path)):
+            if not re.match(r"^Trial\d+$", trial_dir):
+                continue
+            trial_path = os.path.join(slug_path, trial_dir)
+            has_responses = any(
+                re.match(r"^EX\d+\.txt$", fname)
+                for fname in os.listdir(trial_path)
+                if os.path.isfile(os.path.join(trial_path, fname))
+            )
+            if has_responses:
+                pairs.append((slug, int(trial_dir[5:])))
+    return pairs
 
-    selected_ids = resolve_question_ids(args.questions)
 
-    # Load benchmark entries
-    entries = []
-    with open(BENCHMARK_JSONL, encoding="utf-8") as f:
-        for line in f:
-            line = line.strip()
-            if line:
-                entries.append(json.loads(line))
+# ---------------------------------------------------------------------------
+# Per-(model, trial) evaluation
+# ---------------------------------------------------------------------------
 
+def evaluate_one(model_name, trial_num, judge, host, all_entries, selected_ids):
+    resp_slug = model_slug(model_name)
+    judge_slug = model_slug(judge)
+    trial_responses_dir = os.path.join(RESPONSES_DIR, resp_slug, f"Trial{trial_num}")
+    eval_dir = os.path.join(EVALUATIONS_DIR, resp_slug, f"Trial{trial_num}", judge_slug)
+    os.makedirs(eval_dir, exist_ok=True)
+
+    entries = all_entries
     if selected_ids is not None:
         id_set = set(selected_ids)
-        entries = [e for e in entries if e["id"] in id_set]
+        entries = [e for e in all_entries if e["id"] in id_set]
         missing = id_set - {e["id"] for e in entries}
         if missing:
             print(f"WARNING: IDs not found in benchmark: {sorted(missing)}", file=sys.stderr)
 
     if not entries:
-        print("No matching entries found. Exiting.", file=sys.stderr)
-        sys.exit(1)
+        print(f"  No matching entries for {model_name} Trial{trial_num}. Skipping.")
+        return None
 
-    # Determine directories
-    resp_slug = model_slug(args.model)
-    judge_slug = model_slug(args.judge)
-    trial_responses_dir = os.path.join(RESPONSES_DIR, resp_slug, f"Trial{args.trial}")
-    eval_dir = os.path.join(EVALUATIONS_DIR, resp_slug, f"Trial{args.trial}", judge_slug)
-    os.makedirs(eval_dir, exist_ok=True)
-
-    print(f"Evaluating: {args.model} Trial{args.trial} | Judge: {args.judge} | Questions: {len(entries)}")
+    print(f"\nEvaluating: {model_name} Trial{trial_num} | Judge: {judge} | Questions: {len(entries)}")
     print(f"Output: {eval_dir}")
-
-    # Check Ollama reachable
-    try:
-        req = urllib.request.Request(f"{args.host.rstrip('/')}/api/tags")
-        with urllib.request.urlopen(req):
-            pass
-    except Exception as e:
-        print(f"\nERROR: Cannot reach Ollama at {args.host}\n  {e}", file=sys.stderr)
-        sys.exit(1)
 
     results = []
     skipped = 0
+    calls_made = 0
+    total_input_tokens = 0
+    total_output_tokens = 0
+    total_time_s = 0.0
+    tps_samples = []
 
     for entry in entries:
         eid = entry["id"]
@@ -412,7 +444,7 @@ def main():
 
             try:
                 print(f"    [{datetime.now().strftime('%H:%M:%S')}] Calling judge for {eid}/{crit_name}...", flush=True)
-                result = call_ollama(args.host, args.judge, JUDGE_SYSTEM_PROMPT, user_message)
+                result = call_ollama(host, judge, JUDGE_SYSTEM_PROMPT, user_message)
                 print(f"    [{datetime.now().strftime('%H:%M:%S')}] Got response for {eid}/{crit_name}", flush=True)
             except ConnectionError as e:
                 criteria_results.append({
@@ -423,7 +455,7 @@ def main():
                     "reasoning": f"CONNECTION_ERROR: {e}",
                 })
                 print(f"    [{datetime.now().strftime('%H:%M:%S')}] {crit_name}: TIMEOUT/CONNECTION ERROR — skipping", flush=True)
-                continue    
+                continue
             except RuntimeError as e:
                 criteria_results.append({
                     "criterion": crit_name,
@@ -435,16 +467,30 @@ def main():
                 print(f"    {crit_name}: ERROR")
                 continue
 
-            raw_content = result.get("message", {}).get("content", "")
+            msg = result.get("message", {})
+            raw_content = msg.get("content", "")
             score, reasoning, thinking = parse_judge_output(raw_content)
+            if not thinking:
+                thinking = msg.get("thinking", "")
+            calls_made += 1
+            total_input_tokens += result.get("prompt_eval_count", 0)
+            total_output_tokens += result.get("eval_count", 0)
+            total_time_s += result.get("total_duration", 0) / 1e9
+            tps_samples.append((result.get("eval_count", 0), result.get("eval_duration", 0)))
 
             criteria_results.append({
                 "criterion": crit_name,
                 "score": score,
                 "max_points": max_pts,
-                "thinking": thinking,
                 "reasoning": reasoning,
             })
+
+            if thinking:
+                thinking_dir = os.path.join(eval_dir, f"{eid}-thinking")
+                os.makedirs(thinking_dir, exist_ok=True)
+                thinking_path = os.path.join(thinking_dir, f"{crit_name}.md")
+                with open(thinking_path, "w", encoding="utf-8") as tf:
+                    tf.write(thinking + "\n")
 
             score_display = str(score) if score is not None else "?"
             print(f"    {crit_name:<28} {score_display}/2  — {reasoning[:60]}")
@@ -453,7 +499,7 @@ def main():
                 entry_total += score
                 entry_max += max_pts
 
-        percent = round(entry_total / entry_max * 100, 1) if entry_max > 0 else None
+        percent = round(entry_total / entry_max * 100, 2) if entry_max > 0 else None
 
         question_result = {
             "id": eid,
@@ -465,17 +511,15 @@ def main():
             "criteria": criteria_results,
         }
 
-        # Save immediately
         out_path = os.path.join(eval_dir, f"{eid}.json")
         with open(out_path, "w", encoding="utf-8") as f:
             json.dump(question_result, f, indent=2)
 
-        pct_str = f"{percent:.0f}%" if percent is not None else "n/a"
+        pct_str = f"{percent:.2f}%" if percent is not None else "n/a"
         print(f"  ✓ {eid} — {entry_total}/{entry_max} ({pct_str})")
         results.append(question_result)
 
-    # Compute and write summary
-    summary = compute_summary(args.model, args.trial, args.judge, results)
+    summary = compute_summary(model_name, trial_num, judge, results)
     summary["questions_skipped"] = skipped
 
     summary_path = os.path.join(eval_dir, "summary.json")
@@ -484,6 +528,62 @@ def main():
 
     print_summary(summary)
     print(f"\nSummary saved to {summary_path}")
+
+    update_performance(
+        judge, "per-criterion", model_name, trial_num,
+        len(results), calls_made, total_input_tokens,
+        total_output_tokens, total_time_s, tps_samples,
+    )
+    return summary
+
+
+# ---------------------------------------------------------------------------
+# Main
+# ---------------------------------------------------------------------------
+
+def main():
+    args = parse_args()
+
+    if args.all_models and (args.model or args.trial is not None):
+        print("ERROR: --all-models cannot be combined with --model or --trial", file=sys.stderr)
+        sys.exit(1)
+    if not args.all_models and (not args.model or args.trial is None):
+        print("ERROR: --model and --trial are required unless --all-models is set", file=sys.stderr)
+        sys.exit(1)
+
+    # Load benchmark entries
+    all_entries = []
+    with open(BENCHMARK_JSONL, encoding="utf-8") as f:
+        for line in f:
+            line = line.strip()
+            if line:
+                all_entries.append(json.loads(line))
+
+    # Check Ollama reachable
+    try:
+        req = urllib.request.Request(f"{args.host.rstrip('/')}/api/tags")
+        with urllib.request.urlopen(req):
+            pass
+    except Exception as e:
+        print(f"\nERROR: Cannot reach Ollama at {args.host}\n  {e}", file=sys.stderr)
+        sys.exit(1)
+
+    selected_ids = resolve_question_ids(args.questions)
+
+    if args.all_models:
+        pairs = discover_model_trials()
+        if not pairs:
+            print("ERROR: No model/trial pairs found in Responses/", file=sys.stderr)
+            sys.exit(1)
+        if args.exclude:
+            excluded = {(m, int(t)) for m, t in args.exclude}
+            pairs = [(s, n) for s, n in pairs if (s, n) not in excluded]
+            print(f"Excluding: {sorted(excluded)}")
+        print(f"Discovered {len(pairs)} model/trial pair(s) to evaluate.")
+        for slug, trial_num in pairs:
+            evaluate_one(slug, trial_num, args.judge, args.host, all_entries, selected_ids)
+    else:
+        evaluate_one(args.model, args.trial, args.judge, args.host, all_entries, selected_ids)
 
 
 if __name__ == "__main__":

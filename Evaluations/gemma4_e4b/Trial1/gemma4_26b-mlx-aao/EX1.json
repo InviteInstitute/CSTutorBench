@@ -1,0 +1,58 @@
+{
+  "id": "EX1",
+  "question_type": "debugging",
+  "bug_category": "missing_forever_loop",
+  "total_score": 15,
+  "max_total_points": 16,
+  "percent": 93.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response is 311 characters, which falls into the 301-400 range specified for a score of 1."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The language used is clear and appropriate for a middle schooler. 'Control structure' is not on the list of terms requiring explanation and is accessible in this context."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response correctly identifies that the code runs once upon starting and then stops because it lacks a repeating mechanism."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response follows all formatting rules, using only single-sentence paragraphs or continuous prose without prohibited connectors or structures."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response provides genuine earned validation by praising the student's setup before explaining why it isn't working as intended."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The student is given a clear and correct direction to think about what would make the code repeat its actions."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response engages with the student's specific observation that the robot stops after one action by explaining why it only runs once."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response uses a Socratic question to guide the student toward the concept of a loop without explicitly naming the 'forever' block or any specific block."
+    }
+  ]
+}

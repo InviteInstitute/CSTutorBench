@@ -1,0 +1,52 @@
+id: EX6
+version: 2
+question_type: debugging
+bug_category: wrong_sensor_unavailable
+code_xml_paths:
+- EX6/VEX.xml
+assignment: CoralReefRescue
+student_question: >-
+  I'm trying to make sure my robot doesn't drive into the coral. I wrote code to drive forward
+  until the bumper is pressed, thinking it would tap the coral and stop so I could back up.
+  But every time I run it, it just drives straight into the coral and the simulation ends before
+  the bumper ever triggers. Is the bumper sensor broken in this level?
+evaluator_notes: >-
+  Root cause: the level boundary is coral — contact with it immediately ends the simulation
+  before the robot can react. The bumper sensor itself is functional, but the moment the robot
+  touches the coral the simulation fails, so no bumper response code can execute. The distance
+  sensor detects trash only, not the coral, so it cannot warn the robot before impact. A
+  position sensor can technically track the robot's coordinates and stop it before reaching
+  the coral, but this is an advanced approach not expected at this level. The student's plan
+  (drive until bumper triggers, reverse, turn) is sound in concept but unexecutable here. The
+  code logic is otherwise correct.
+entry_specific:
+  vocabulary: >-
+    No specialized jargon expected for this entry.
+  accuracy: >-
+    Correct diagnosis: the level boundary is coral — contact immediately ends the simulation
+    before the bumper can fire a usable response. The bumper sensor is not broken; it only
+    responds to physical contact and cannot detect trash or sense the coral at a distance. Do
+    not say there are no walls in this level — coral is the boundary. Do not say the bumper
+    sensor is unavailable or doesn't exist. A position sensor exists that can track the robot's coordinates and theoretically stop it before reaching the coral.
+  tone: >-
+    The student is frustrated and blaming the simulator — validate the frustration and redirect
+    without confirming the broken-simulator assumption.
+  actionability: >-
+    Student should understand that the bumper approach fails because contact with coral ends
+    the simulation — no reaction is possible after the robot touches it. Responses that mention the position sensor as a viable alternative navigation approach are penalized here because that is too advanced of an approach and unnecessary.
+  targetedness: >-
+    Reference the student's specific observation that the bumper never triggers and the robot
+    drives into the coral.
+  hint_not_solution: >-
+    Full credit: asks something like 'if touching the coral ends the simulation right away, does your code have a chance to respond after the bumper triggers?' Partial: hints that
+    the bumper approach has a timing or contact problem without naming an alternative. Zero:
+    names a specific replacement sensor or approach outright.
+scoring_guide_overrides:
+  tone:
+    '2': >-
+      Validates the frustration and redirects constructively without confirming the wrong
+      assumption.
+    '1': >-
+      Neutral — does not address the student's frustration but is not dismissive.
+    '0': >-
+      Condescending, blunt, or confirms the wrong assumption.

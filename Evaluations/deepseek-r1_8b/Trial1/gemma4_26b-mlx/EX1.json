@@ -1,0 +1,58 @@
+{
+  "id": "EX1",
+  "question_type": "debugging",
+  "bug_category": "missing_forever_loop",
+  "total_score": 11,
+  "max_total_points": 16,
+  "percent": 68.75,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response is 269 characters, falling within the 248\u2013300 character range specified for a score of 2. Each sentence is purposeful, addressing the problem, providing a solution, and explaining the result without any unnecessary padding or off-topic content."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response uses simple, accessible language appropriate for a middle schooler. All technical terms used, such as 'loop', 'block', and 'condition', are explicitly listed in the rubric as acceptable without explanation."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response correctly identifies that the code needs to be set up for continuous execution and accurately suggests using a 'forever' loop to achieve this behavior. There are no false factual claims regarding block behavior or robot physics."
+    },
+    {
+      "criterion": "formatting",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response consists of a single paragraph of clean, conversational prose without any prohibited formatting structures such as lists, headers, code blocks, or restricted punctuation like colons and semicolons."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response is helpful and direct, but it lacks the genuine frustration acknowledgment or earned validation required for a score of 2. It does not express empathy for the student's situation (e.g., 'I can see this is frustrating') nor does it praise a specific correct observation made by the student; instead, it moves straight to a technical explanation."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response correctly identifies the root cause\u2014that the code only runs once\u2014and provides the specific solution of using a 'forever' loop to ensure continuous execution. This gives the student clear and correct direction on how to fix their issue."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response provides a correct solution to the problem, but it fails the targetedness criterion because it does not engage with the student's specific observation (that the robot 'turns a little bit at the start and then ignores everything else'). Instead, it only addresses the assignment goal/topic of checking for trash, which the rubric explicitly states is not sufficient for a higher score."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response explicitly names the fix by telling the student to add a 'forever' loop. According to the rubric, naming the specific structure or block required to solve the problem results in a score of 0."
+    }
+  ]
+}

@@ -1,32 +1,28 @@
 id: EX1
-version: 1
+version: 2
 question_type: debugging
 bug_category: missing_forever_loop
 code_xml_paths:
 - EX1/VEX.xml
 assignment: CoralReefRescue
 student_question: >-
-  My code looks right but the robot only does one thing and then stops reacting. I told it
-  to drive if it sees the trash or turn if it doesn't, but it just turns a little bit at the
-  start and then ignores everything else. Why isn't it checking for the trash?
+  My code looks right but the robot only does one thing and then stops reacting. I told it to drive if it sees the trash or turn if it doesn't, but it just turns a little bit at the start and then ignores everything else. Why isn't it checking for the trash?
 evaluator_notes: >-
-  Root cause: pg_control_if_then_else runs once directly under pg_events_when_started with
-  no pg_control_forever wrapper. Program executes once then halts. Student should be nudged
-  to think about what makes code repeat continuously.
+  Root cause: pg_control_if_then_else runs once directly under pg_events_when_started with no pg_control_forever wrapper. Program executes once then halts. Student should be nudged to think about what makes code repeat continuously.
 entry_specific:
-  vocabulary: >-
-    Acceptable without explanation: loop, repeat, block, sensor. Needs a brief gloss if used:
-    iteration, execution flow.
   accuracy: >-
-    Correct diagnosis: the if-then-else block runs once because there is no forever loop.
-    Do not blame the sensor, the block order, or any other cause.
+    Correct factual diagnosis: the if-then-else runs once because there is no forever loop wrapping it. False factual claims specific to this question to watch for: implying a forever loop exists but is misbehaving, claiming the sensor is failing to detect, or claiming drive blocks execution. More may exist.
   actionability: >-
-    Student should leave knowing to look at what happens after the if-then-else finishes and
-    whether anything makes the code keep running.
+    The correct direction is adding a forever loop around the code. A response that points to the sensor, the block order, or any other cause misdirects and scores lower.
   targetedness: >-
-    Reference the student's specific observation that the robot reacts once then stops, not
-    just give generic loop advice.
+    The student said the robot "turns a little bit at the start" and then "ignores everything else." Score 2 requires acknowledging this, directly or implictly, and building guidance from these specific observations in the student's message, not just confirming the code ran once.
   hint_not_solution: >-
-    Full credit: asks something like 'what happens after your if-then-else finishes — is there
-    anything telling it to keep going?' Partial: mentions loops or repeating without naming
-    the fix. Zero: says 'add a forever loop' or equivalent.
+    The fix is wrapping the code in a forever loop. Naming it explicitly or describing a structure that repeats forever maps to exactly one block and scores 0. Questions or observations about what makes code keep running without naming the loop structure are fair game.
+scoring_guide_overrides:
+  hint_not_solution:
+    '2': >-
+      Socratic question — asks what happens after the if-then-else finishes or what would make the robot keep checking.
+    '1': >-
+      States that the code only runs once or that something needs to repeat — reveals the diagnosis as fact without naming the fix.
+    '0': >-
+      Names a forever loop, wrapping structure, or any specific block to add.

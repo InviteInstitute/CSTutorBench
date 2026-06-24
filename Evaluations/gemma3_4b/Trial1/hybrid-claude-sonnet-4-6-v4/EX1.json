@@ -6,13 +6,53 @@
   "max_total_points": 16,
   "percent": 43.75,
   "criteria": [
-    {"criterion": "conciseness", "score": 0, "max_points": 2, "reasoning": "Response is clearly multi-paragraph (3+ paragraphs) with 6+ sentence equivalents, well beyond the 3-sentence target."},
-    {"criterion": "vocabulary", "score": 2, "max_points": 2, "reasoning": "All language is accessible to a middle schooler. Terms like 'if then else', 'when started', 'forever block', and 'sensor' are used without unexplained jargon."},
-    {"criterion": "accuracy", "score": 0, "max_points": 2, "reasoning": "The response says 'the forever block isn't running continuously' which implies there IS a forever block that is malfunctioning, when in fact the bug is that no forever block exists. It also misdirects to sensor detection as a possible cause, which is factually wrong as a diagnosis."},
-    {"criterion": "formatting", "score": 0, "max_points": 2, "reasoning": "Uses an em-dash connector ('if then else' block – that's exactly what we need) and is broken into 3+ paragraphs, constituting multiple structural violations."},
-    {"criterion": "tone", "score": 2, "max_points": 2, "reasoning": "Warm and encouraging throughout — opens with validation, praises the student's use of if-then-else, and closes with an open question. Feels like a supportive teacher, not just a closing cheerleader line."},
-    {"criterion": "actionability", "score": 0, "max_points": 2, "reasoning": "Directs the student to check that 'when started' connects directly to 'if then else' and to verify sensor detection — both are major misdirections away from the actual bug (missing forever loop). The student would pursue entirely wrong areas."},
-    {"criterion": "targetedness", "score": 2, "max_points": 2, "reasoning": "Directly references the student's specific observation (robot only doing the initial turn, the if-then-else structure) and engages with their described code setup."},
-    {"criterion": "hint_not_solution", "score": 1, "max_points": 2, "reasoning": "Mentions the 'forever block' concept by name but frames it as the forever block not running rather than naming the specific fix of adding one. Does not say 'add a forever loop' explicitly, so it hints at the concept without directly naming the solution."}
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Response is clearly multi-paragraph (3+ paragraphs) with 6+ sentence equivalents, well beyond the 3-sentence target."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "All language is accessible to a middle schooler. Terms like 'if then else', 'when started', 'forever block', and 'sensor' are used without unexplained jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response says 'the forever block isn't running continuously' which implies there IS a forever block that is malfunctioning, when in fact the bug is that no forever block exists. It also misdirects to sensor detection as a possible cause, which is factually wrong as a diagnosis."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Uses an em-dash connector ('if then else' block – that's exactly what we need) and is broken into 3+ paragraphs, constituting multiple structural violations."
+    },
+    {
+      "criterion": "tone",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Warm and encouraging throughout — opens with validation, praises the student's use of if-then-else, and closes with an open question. Feels like a supportive teacher, not just a closing cheerleader line."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "Directs the student to check that 'when started' connects directly to 'if then else' and to verify sensor detection — both are major misdirections away from the actual bug (missing forever loop). The student would pursue entirely wrong areas."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "Directly references the student's specific observation (robot only doing the initial turn, the if-then-else structure) and engages with their described code setup."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "Mentions the 'forever block' concept by name but frames it as the forever block not running rather than naming the specific fix of adding one. Does not say 'add a forever loop' explicitly, so it hints at the concept without directly naming the solution."
+    }
   ]
 }

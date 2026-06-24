@@ -1,0 +1,58 @@
+{
+  "id": "EX1",
+  "question_type": "debugging",
+  "bug_category": "missing_forever_loop",
+  "total_score": 5,
+  "max_total_points": 16,
+  "percent": 31.25,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response is 827 characters, which significantly exceeds the maximum limit of 400 characters for a score of 0."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The language used is accessible and appropriate for a middle schooler, with no unexplained technical jargon."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response implies that a 'forever' block exists but isn't running continuously, which is an imprecise description of the student's code where the loop is actually missing entirely."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response contains two violations: it uses an en-dash as a clause connector and consists of four paragraphs."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The tone includes generic filler phrases like 'really common issue' and provides empty praise for the 'if then else' block which is immediately followed by a correction regarding its execution."
+    },
+    {
+      "criterion": "actionability",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response misdirects the student toward checking sensor detection and connection rather than addressing the missing loop structure required to fix the issue."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "While the tutor acknowledges the student's observation about the initial turn, the guidance provided is generic advice regarding sensors that could apply to many different problems."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response names the 'forever' block explicitly, which violates the rule against naming specific blocks or structures to add."
+    }
+  ]
+}

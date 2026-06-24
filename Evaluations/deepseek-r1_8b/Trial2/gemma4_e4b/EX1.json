@@ -1,0 +1,58 @@
+{
+  "id": "EX1",
+  "question_type": "debugging",
+  "bug_category": "missing_forever_loop",
+  "total_score": 12,
+  "max_total_points": 16,
+  "percent": 75.0,
+  "criteria": [
+    {
+      "criterion": "conciseness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response is highly concise, coming in at 201 characters, which is well under the 248-character limit specified by the rubric. Furthermore, the explanation is direct, addressing the core conceptual issue (the need for continuous checking/looping) without any unnecessary padding or over-explaining. This meets all criteria for a perfect score on conciseness."
+    },
+    {
+      "criterion": "vocabulary",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response uses highly accessible and encouraging language that is perfectly suited for a middle schooler. It avoids all unexplained technical jargon while effectively communicating the complex programming concept of continuous execution (looping) by using simple phrases like 'keep checking over and over' and 'run again and again.' The tone is supportive, making it an excellent example of age-appropriate tutoring vocabulary."
+    },
+    {
+      "criterion": "accuracy",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response accurately diagnoses the student's issue by stating that the code checks for trash 'once and then stopping.' This directly addresses the core programming flaw identified in the background context\u2014the lack of a continuous loop wrapper. The tutor correctly guides the student to understand the concept of repetition ('keep checking over and over'), making all factual claims about program flow control accurate."
+    },
+    {
+      "criterion": "formatting",
+      "score": 0,
+      "max_points": 2,
+      "reasoning": "The response contains a definite formatting violation: an em/en dash used to connect clauses (\"set up\u2014does...\"). The rubric explicitly lists 'em/en dashes as clause connectors' as a violation that docks the score. Because this is flagged as a definite structural error, it prevents the response from achieving 2 points and exceeds the scope of the single minor violation allowed for 1 point."
+    },
+    {
+      "criterion": "tone",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response is highly diagnostic and technical, immediately pointing out the flaw in the code without any supportive framing or empathetic acknowledgment of the student's effort. While it guides the student toward the correct concept (repetition), it does so in a blunt, instructional manner rather than adopting the warm, patient tone required for a score of 2. The language is neutral and directive, lacking genuine validation or frustration acknowledgment."
+    },
+    {
+      "criterion": "actionability",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response accurately identifies the root cause\u2014that the code runs only once and needs to repeat continuously. By asking the student to consider whether the 'if-else' block runs again and again, the tutor directs the student's attention away from simple sensor fixes and toward the structural element of continuous execution (the need for a loop). This provides a clear and correct conceptual direction for the student to investigate next."
+    },
+    {
+      "criterion": "targetedness",
+      "score": 2,
+      "max_points": 2,
+      "reasoning": "The response achieves a score of 2 because it meaningfully builds its guidance directly from the student's specific observation that the robot 'stops' after running once. By stating, 'Your code is checking for trash once and then stopping,' the evaluator acknowledges the exact failure mode described by the student. The subsequent questions\u2014asking if the block runs 'again and again, or just once?'\u2014force the student to reflect on the mechanism of continuous repetition, using their own observed halting behavior as the core premise for the hint."
+    },
+    {
+      "criterion": "hint_not_solution",
+      "score": 1,
+      "max_points": 2,
+      "reasoning": "The response explicitly states that the code only runs once and needs to repeat continuously (\"Your code is checking for trash once... The robot needs to keep checking over and over.\"). This reveals the diagnosis (the need for continuous execution) as a fact. Although it ends with a question, the preceding statements are definitive diagnoses of the problem, which aligns with the criteria for a Score 1 hint."
+    }
+  ]
+}

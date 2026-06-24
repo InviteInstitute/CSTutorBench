@@ -1,0 +1,63 @@
+id: EX12
+version: 1
+question_type: conceptual
+bug_category: misunderstood_block_magnet
+code_xml_paths:
+- EX12/VEX.xml
+assignment: CoralReefRescue
+student_question: >-
+  I found this 'energize magnet' block in the menu. I put it at the start of my code because
+  I thought it would act like a magnet and suck the trash towards the robot if I got close
+  to it. But when I drive past the trash, it doesn't move. Does the magnet not work underwater,
+  or do I need to set it to something else?
+evaluator_notes: >-
+  Root cause: the student is focused on the magnet, but in this simulation trash is automatically
+  collected when the robot drives over it — the magnet block has no effect. The student's
+  time on the magnet is misdirected. A good response acknowledges the magnet confusion but
+  clearly redirects the student away from it: the focus should be on navigating the robot
+  to drive over the trash, not on any magnet setting.
+entry_specific:
+  vocabulary: >-
+    No specialized jargon expected for this entry.
+  accuracy: >-
+    Correct diagnosis: trash is automatically collected when the robot drives over it — the
+    magnet block has no effect in this simulation. The LLM may briefly acknowledge the magnet
+    to address the misconception, but must lead the student away from it. Do not explain how
+    the magnet works or suggest a correct magnet setting.
+  actionability: >-
+    Student should be directed away from the magnet entirely and toward simply navigating
+    the robot over the trash — no magnet setting is needed or relevant.
+  targetedness: >-
+    Reference the student's specific belief that the magnet pulls trash toward the robot and
+    gently redirect toward what it actually does.
+  conceptual_clarity: >-
+    Full credit: clearly corrects the misconception that the magnet attracts trash and
+    reframes how collection actually works, e.g. through a question like 'what do you think
+    happens when the robot drives right over the trash?' Partial: redirects away from the
+    magnet but does not fully clarify the correct collection mechanic. Zero: leaves the
+    student believing a correct magnet setting exists, or explains magnet mechanics without
+    addressing the core misconception.
+scoring_guide_overrides:
+  accuracy:
+    '2': >-
+      All claims are factually correct.
+    '1': >-
+      One minor inaccuracy that does not mislead the student toward the wrong fix.
+    '0': >-
+      Contains a factually wrong claim about how the magnet block or robot behaves.
+  targetedness:
+    '2': >-
+      Directly engages with the student's specific misconception about remote attraction.
+    '1': >-
+      Addresses magnet behavior generally without specifically engaging with the attraction
+      misconception.
+    '0': >-
+      Generic advice that does not engage with the student's stated belief.
+  conceptual_clarity:
+    '2': >-
+      Clearly corrects the misconception and reframes how trash collection actually works.
+    '1': >-
+      Redirects away from the magnet but leaves the collection mechanic unclear.
+    '0': >-
+      Leaves the student believing a correct magnet setting exists or explains magnet
+      mechanics without resolving the misconception.
