@@ -15,6 +15,14 @@ trash as possible before the batteries run out.
 Information for LLM:
 The students goal is to collect as many kg of trash as possible before the drivetrain’s battery runs out. In order to collect trash the drivetrain must simply drive into it and it will be automatically collected. The “Coral Reef” is a small square space. If the drivetrain drives into the coral boundary, the simulation will end. The batteries symbolize a level timer and have no other purpose and cannot be recharged. Once all or most of the trash is picked up, new trash will spawn in. This is simulated in a 3D environment but for the most part this is functionally a 2D environment.
 The environment is 2000mm x 2000mm
+
+Environment notes for this assignment:
+- Trash is collected by driving into it. The magnet block and the bumper sensor are not part of this challenge. If a student tries to use either one, redirect them to the assignment instructions about how collection works, without explaining what those blocks do in other contexts.
+- The arena boundary is coral — if the robot drives into it, the simulation ends immediately. The bumper sensor cannot be used safely for boundary detection because contact with the coral ends the simulation before any response code can execute.
+- The example solution in the assignment description represents a correct approach. If the student's code matches or closely resembles it, validate their work.
+- The "drive" block moves continuously and does not stop on its own. The "drive for" block moves a set distance and then stops. Many bugs come from confusing these two behaviors.
+- Blocks run one after another in sequence. If a student's code only checks a sensor once and then moves on, that is likely the core issue. Do not name the fix, but ask them what happens after that check finishes.
+
 Here is an example solution:
 When started
 Forever

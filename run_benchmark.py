@@ -73,10 +73,29 @@ def resolve_question_ids(questions_arg):
 
 _prompt_cache = {}
 
+def find_assignment_file(assignment_name):
+    """Return the path to the assignment file, matching case-insensitively."""
+    try:
+        entries = os.listdir(ASSIGNMENTS_DIR)
+    except FileNotFoundError:
+        print(f"ERROR: Assignments directory not found: {ASSIGNMENTS_DIR}", file=sys.stderr)
+        sys.exit(1)
+    target = assignment_name.lower()
+    for filename in entries:
+        if filename.lower() == f"{target}.txt":
+            return os.path.join(ASSIGNMENTS_DIR, filename)
+    available = [f[:-4] for f in entries if f.endswith(".txt")]
+    print(
+        f"ERROR: No assignment file found for '{assignment_name}' in {ASSIGNMENTS_DIR}\n"
+        f"  Available: {', '.join(sorted(available)) or '(none)'}",
+        file=sys.stderr,
+    )
+    sys.exit(1)
+
 def build_system_prompt(assignment_name):
     if assignment_name in _prompt_cache:
         return _prompt_cache[assignment_name]
-    assignment_path = os.path.join(ASSIGNMENTS_DIR, f"{assignment_name}.txt")
+    assignment_path = find_assignment_file(assignment_name)
     try:
         template   = open(SYSTEM_PROMPT_TEMPLATE, encoding="utf-8").read()
         reference  = open(REFERENCE_TABLE,         encoding="utf-8").read()
@@ -84,7 +103,7 @@ def build_system_prompt(assignment_name):
     except FileNotFoundError as e:
         print(f"ERROR: Could not read LLMUnifiedConfig file: {e}", file=sys.stderr)
         sys.exit(1)
-    prompt = template.replace("{VEX_VR_REFERENCE}", reference).replace("{CORAL_REEF}", assignment)
+    prompt = template.replace("{VEX_VR_REFERENCE}", reference).replace("{ASSIGNMENT}", assignment)
     _prompt_cache[assignment_name] = prompt
     return prompt
 
@@ -219,7 +238,7 @@ def main():
     print(f"Output: {trial_dir}")
 
     # Save system prompt snapshot for reproducibility
-    prompt_snap = build_system_prompt(entries[0].get("assignment", "CoralReefRescue"))
+    prompt_snap = build_system_prompt(entries[0]["assignment"])
     with open(os.path.join(trial_dir, "system_prompt.txt"), "w", encoding="utf-8") as f:
         f.write(prompt_snap)
 
@@ -241,7 +260,7 @@ def main():
         out_path = os.path.join(trial_dir, f"{eid}.txt")
 
         # Build system prompt for this entry's assignment
-        system_prompt = build_system_prompt(entry.get("assignment", "CoralReefRescue"))
+        system_prompt = build_system_prompt(entry["assignment"])
 
         # Build user message
         try:
