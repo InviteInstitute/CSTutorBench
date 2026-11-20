@@ -282,3 +282,18 @@ CSTutorBench/
 - [Ollama](https://ollama.com) — for `run_benchmark.py` and the Question Builder test feature
 - `openpyxl` — for `make_grading_sheet.py` and `make_xlsx.py` (`pip install openpyxl`)
 - No additional dependencies for `run_benchmark_aistudio.py` or `evaluate.py`
+
+---
+
+## License
+
+The source code in this repository is released under the [MIT License](LICENSE).
+This covers the Python scripts in the repository root, `EvaluatorTools/`,
+`Dataset/build.py`, and `question_builder/`.
+
+The benchmark content is not covered by the MIT License. This includes the
+questions, programs, and rubric in `Dataset/`, the prompts and assignment files
+in `LLMUnifiedConfig/`, and the model outputs and scores in `Responses/` and
+`Evaluations/`. Please contact the maintainers before reusing these materials.
+
+Copyright (c) 2026 The Board of Trustees of the University of Illinois.
