@@ -172,32 +172,38 @@ def parse_judge_output(raw_content):
     Parse thinking, score, and reasoning from judge output.
     Returns (score_int_or_None, reasoning_str, thinking_str).
     """
-    # Attempt 1: direct parse
+    def parse_error():
+        truncated = raw_content[:200].replace("\n", " ")
+        return None, f"PARSE_ERROR: {truncated}", ""
+
+    def parse_object(obj):
+        if isinstance(obj, dict):
+            score = obj.get("score")
+            # bool is a subclass of int; floats also compare equal to ints.
+            if type(score) is int and score in (0, 1, 2):
+                return score, obj.get("reasoning", ""), obj.get("thinking", "")
+        return parse_error()
+
+    # A valid JSON document with an invalid score is not recoverable.
     try:
-        obj = json.loads(raw_content.strip())
-        score = obj.get("score")
-        reasoning = obj.get("reasoning", "")
-        thinking = obj.get("thinking", "")
-        if score in (0, 1, 2):
-            return score, reasoning, thinking
-    except (json.JSONDecodeError, AttributeError):
+        return parse_object(json.loads(raw_content.strip()))
+    except json.JSONDecodeError:
         pass
 
-    # Attempt 2: find JSON object inside the output (thinking field may contain nested quotes)
-    match = re.search(r'\{.*?"score".*?\}', raw_content, re.DOTALL)
-    if match:
+    # Decode embedded JSON (e.g. fenced output). Unlike matching to the first
+    # closing brace, this handles literal braces in reasoning strings.
+    decoder = json.JSONDecoder()
+    for match in re.finditer(r"\{", raw_content):
         try:
-            obj = json.loads(match.group())
-            score = obj.get("score")
-            reasoning = obj.get("reasoning", "")
-            thinking = obj.get("thinking", "")
-            if score in (0, 1, 2):
-                return score, reasoning, thinking
+            obj, _ = decoder.raw_decode(raw_content, match.start())
         except json.JSONDecodeError:
-            pass
+            continue
+        if isinstance(obj, dict) and "score" in obj:
+            return parse_object(obj)
 
-    # Attempt 3: extract fields individually via regex
-    score_match = re.search(r'"score"\s*:\s*([012])', raw_content)
+    # Preserve recovery for malformed ancillary fields, but only accept a
+    # complete integer token, never a prefix such as 2 from 20 or 2.5.
+    score_match = re.search(r'"score"\s*:\s*([012])(?=\s*[,}])', raw_content)
     reasoning_match = re.search(r'"reasoning"\s*:\s*"([^"]*)"', raw_content)
     thinking_match = re.search(r'"thinking"\s*:\s*"([^"]*)"', raw_content)
     if score_match:
@@ -206,9 +212,7 @@ def parse_judge_output(raw_content):
         thinking = thinking_match.group(1) if thinking_match else ""
         return score, reasoning, thinking
 
-    # Failed
-    truncated = raw_content[:200].replace("\n", " ")
-    return None, f"PARSE_ERROR: {truncated}", ""
+    return parse_error()
 
 
 # ---------------------------------------------------------------------------
@@ -317,22 +321,25 @@ def print_summary(summary):
     print(f"  Date:    {summary['evaluated_at']}")
     print("=" * 60)
     o = summary["overall"]
-    print(f"  Overall: {o['total_score']}/{o['max_possible']}  ({o['percent']}%)")
+    def display_pct(percent):
+        return "n/a" if percent is None else f"{percent:.1f}%"
+
+    print(f"  Overall: {o['total_score']}/{o['max_possible']}  ({display_pct(o['percent'])})")
     print(f"  Evaluated: {summary['questions_evaluated']} question(s)  Skipped: {summary['questions_skipped']}")
 
     print("\n  --- By Criterion ---")
     for crit, v in summary["by_criterion"].items():
         bar = _bar(v["percent"])
-        print(f"  {crit:<28} {v['total_score']:>3}/{v['max']:<3}  {v['percent']:>5.1f}%  {bar}")
+        print(f"  {crit:<28} {v['total_score']:>3}/{v['max']:<3}  {display_pct(v['percent']):>6}  {bar}")
 
     print("\n  --- By Question Type ---")
     for qtype, v in summary["by_question_type"].items():
-        print(f"  {qtype:<24} {v['total_score']:>4}/{v['max_possible']:<4}  {v['percent']:>5.1f}%  (n={v['count']})")
+        print(f"  {qtype:<24} {v['total_score']:>4}/{v['max_possible']:<4}  {display_pct(v['percent']):>6}  (n={v['count']})")
 
     print("\n  --- By Question ---")
     for qid, v in summary["by_question"].items():
-        flag = "✓" if (v["percent"] or 0) >= 75 else "✗"
-        print(f"  {flag} {qid:<5}  {v['score']:>2}/{v['max']:<2}  {(v['percent'] or 0):>5.1f}%  [{v['bug_category']}]")
+        flag = "?" if v["percent"] is None else ("✓" if v["percent"] >= 75 else "✗")
+        print(f"  {flag} {qid:<5}  {v['score']:>2}/{v['max']:<2}  {display_pct(v['percent']):>6}  [{v['bug_category']}]")
 
     print("=" * 60)
 
